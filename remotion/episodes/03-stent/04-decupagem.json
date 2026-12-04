@@ -1,0 +1,889 @@
+{
+  "_nota": "Decupagem do ep. 03 (stent), YouTube Shorts 1080x1920 30fps. Slots estimados com a regra de src/reels/reelsTimeline.ts (CPS 15, LEAD 4, PAD 0.35, MIN 2.6): total ~59,3 s + cartão final 3 s. Os tempos reais virão do manifest de voz. Base de código preparada na Direção 2 (src/episodes/stent); cenas novas ainda em placeholder.",
+  "formato": {
+    "plataforma": "youtube-shorts",
+    "largura": 1080,
+    "altura": 1920,
+    "fps": 30,
+    "idioma_render": "pt"
+  },
+  "paleta": {
+    "fundo": "#0b4a50",
+    "acento": "#5fe3b5",
+    "destaque": "#ffd84a",
+    "luva": "#8e9be8",
+    "parede_arteria": "#cfe9e6",
+    "interior_arteria": "#7fc4c0",
+    "placa": "#f2dc8a",
+    "coagulo": "#8c2f39 (fosco, bloco sólido, sem brilho líquido)",
+    "balao": "#d8fff0 (translúcido, borda menta)",
+    "stent": "#9fb5b1 (cinza-menta)",
+    "cateter": "#e8f0ef com ponta menta"
+  },
+  "hud": {
+    "medidorFluxo": {
+      "nome": "FLUXO",
+      "estilo": "Molde do VisionGauge (src/episodes/catarata/overlays.tsx): barra vertical 46x230 com rótulo FLUXO/FLOW, canto esquerdo (left 36, top 120). SEM selo, SEM dígitos, SEM '?'. Cor: menta > 70, laranja 30-70, vermelho < 30 (#ff5d5d).",
+      "curva_ilustrativa": [
+        {
+          "beat": "wall",
+          "t": 0,
+          "nivel": 100
+        },
+        {
+          "beat": "narrow",
+          "t": 0,
+          "nivel": 100
+        },
+        {
+          "beat": "narrow",
+          "t": 100,
+          "nivel": 40
+        },
+        {
+          "beat": "lupa",
+          "t": 0,
+          "nivel": 40
+        },
+        {
+          "beat": "lupa",
+          "t": 110,
+          "nivel": 8
+        },
+        {
+          "beat": "wrist",
+          "t": 0,
+          "nivel": 8,
+          "obs": "barra fica visível mas esmaecida durante o acesso"
+        },
+        {
+          "beat": "balloon",
+          "t": 0,
+          "nivel": 8
+        },
+        {
+          "beat": "balloon",
+          "t": 90,
+          "nivel": 65
+        },
+        {
+          "beat": "stent",
+          "t": 40,
+          "nivel": 90
+        },
+        {
+          "beat": "but",
+          "t": 0,
+          "nivel": 90,
+          "obs": "queda lenta e curta: a artéria PODE voltar a estreitar (não afirmar que volta). Sem '?' e sem dígito."
+        },
+        {
+          "beat": "but",
+          "t": 100,
+          "nivel": 70,
+          "obs": "queda lenta e curta, com '?' no selo: a artéria PODE voltar a estreitar (não afirmar que volta)"
+        }
+      ],
+      "visivel_em": [
+        "wall",
+        "narrow",
+        "lupa",
+        "balloon",
+        "stent",
+        "but"
+      ],
+      "oculto_em": [
+        "hook",
+        "wrist",
+        "travel",
+        "meds",
+        "comment",
+        "share"
+      ],
+      "decisao": "Direção 2: só a barra, sem números (não há fonte para %)."
+    },
+    "mapaDoCorpo": {
+      "nome": "BodyMap (novo, ver modelosNovos)",
+      "estilo": "Inset no lado direito (como o FrontView: right 40, top 860, 300 px, borda menta, fundo rgba(4,36,40,.78)): silhueta de bloco do Nico com o ponto de interesse aceso em menta. Regra do CLAUDE.md: 'em close-ups, silhueta no canto com o local destacado'.",
+      "visivel_em": {
+        "wall": "coração aceso",
+        "wrist": "pulso aceso",
+        "travel": "rota pulso→cotovelo→peito desenhada pelo cateter em tempo real",
+        "balloon": "coração aceso",
+        "stent": "coração aceso"
+      }
+    },
+    "legendas": "WordCaptions do Reels: uma palavra por vez, top 1240, fonte 112/900, inalterado. Não colocar nada de HUD nessa faixa (y 1180-1340)."
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "slot": {
+        "inicio_s": 0,
+        "fim_s": 5.3
+      },
+      "cena": "react",
+      "plano": "close",
+      "camera": "deriva",
+      "cameraDetalhe": "ClinicWorld part=recovery shield=0 (olhos sem névoa de catarata), mouth=open; mesma câmera do case react da catarata (push-in fov 38→36). O primeiro quadro é a capa (rosto em reação + frase do gancho).",
+      "emCena": [
+        "Nico"
+      ],
+      "callout": {
+        "texto_pt": "ARTÉRIA ENTUPIDA",
+        "posicao": "centro, top 400, inclinado -3° (padrão Callouts, 84 px no hook)",
+        "aparece_em_frame": 6
+      },
+      "hud": "nenhum",
+      "sfx": [
+        {
+          "nome": "pop",
+          "frame": 6,
+          "volume": 0.5,
+          "obs": "callout"
+        },
+        {
+          "nome": "beep",
+          "frame": 20,
+          "volume": 0.25,
+          "obs": "monitor cardíaco, 1 batida só"
+        }
+      ],
+      "transicaoEntrada": "nenhuma (primeiro quadro)",
+      "transicaoSaida": "whoosh (corte seco para o corte da artéria)",
+      "cortesInternos": [],
+      "reuso": "src/episodes/stent/index.tsx case 'react' (ClinicWorld + Patient)",
+      "nota": "Direção 2: aprovado o plano react; roteiro atualizado (scene: react)."
+    },
+    {
+      "id": "wall",
+      "slot": {
+        "inicio_s": 5.3,
+        "fim_s": 10.6
+      },
+      "cena": "artery-plaque",
+      "plano": "aberto",
+      "camera": "fixa",
+      "cameraDetalhe": "Corte transversal da artéria na horizontal, tubo claro ocupando a largura; câmera lateral fixa (fov 40) para o espectador ver a placa crescer.",
+      "emCena": [],
+      "callout": {
+        "texto_pt": "PLACA DE GORDURA",
+        "posicao": "fixo: centro, top 520, sem linha-guia; placa enquadrada na faixa y 650-1150",
+        "aparece_em_frame": 10
+      },
+      "hud": "medidorFluxo em 100%; BodyMap com coração aceso.",
+      "sfx": [
+        {
+          "nome": "whoosh",
+          "frame": -6,
+          "volume": 0.4
+        },
+        {
+          "nome": "pop",
+          "frame": 10,
+          "volume": 0.5
+        },
+        {
+          "nome": "gel",
+          "frame": 40,
+          "volume": 0.3,
+          "obs": "acúmulo lento da placa"
+        }
+      ],
+      "transicaoEntrada": "whoosh",
+      "transicaoSaida": "continuidade (mesma cena); câmera inicia push-in",
+      "cortesInternos": [
+        {
+          "em_s": 2.6,
+          "plano": "médio",
+          "descricao": "punch-in de 1,15x na placa crescendo; corte seco com 'tick'"
+        }
+      ],
+      "animacao": "placa cresce de 0 a ~45% do diâmetro do tubo ao longo do beat (parâmetro 0..1 do objeto placa).",
+      "reuso": "nenhum (cena nova). Floor, Lights, Block de BlockKit.tsx; fonte FONT de common/fonts."
+    },
+    {
+      "id": "narrow",
+      "slot": {
+        "inicio_s": 10.6,
+        "fim_s": 15
+      },
+      "cena": "artery-plaque",
+      "plano": "close",
+      "camera": "deriva",
+      "cameraDetalhe": "Push-in até a abertura estreita (fov 40→26), enquadrando só o ponto onde o vão fica estreito.",
+      "emCena": [],
+      "callout": null,
+      "hud": "medidorFluxo cai de 100 para ~40 (laranja). Partículas de fluxo menta (cubinhos de luz, nunca líquido) passam mais devagar e menos numerosas pelo vão. BodyMap permanece.",
+      "sfx": [
+        {
+          "nome": "shimmer-dull",
+          "frame": 20,
+          "volume": 0.4,
+          "obs": "mesmo som do 'cloudy' da catarata: perda"
+        }
+      ],
+      "transicaoEntrada": "continuidade",
+      "transicaoSaida": "continuidade; Lupa entra em quadro no fim (frame ~120)",
+      "cortesInternos": [],
+      "reuso": "VisionGauge como molde do medidor."
+    },
+    {
+      "id": "lupa",
+      "slot": {
+        "inicio_s": 15,
+        "fim_s": 20
+      },
+      "cena": "artery-plaque",
+      "plano": "médio",
+      "camera": "mergulho",
+      "cameraDetalhe": "Primeiros 1,7 s: plano médio, Lupa entra pelo lado esquerdo, levanta a lupa quadrada gigante e aponta para a placa. Aos ~1,7 s (palavras 'A Lupa mostra') a lente cresce e cobre a tela (transição lente-lupa); atrás dela entra o 'corte interno': câmera mergulha para dentro do vaso, a superfície da placa racha, o coágulo (bloco vermelho-escuro fosco) cresce e tampa o tubo até ~3,5 s. Câmera fixa dentro. Direção 2: Lupa (Guide, jaleco) em pose fixa com a lupa levantada, entra de lado por keyframe; transição lente-lupa como overlay 2D; rachadura = duas fendas finas 3D (#c9b45f).",
+      "emCena": [
+        "Lupa (traje jaleco)"
+      ],
+      "callout": {
+        "texto_pt": "COÁGULO",
+        "posicao": "fixo: centro, top 560, sem linha-guia",
+        "aparece_em_frame": 60
+      },
+      "hud": "medidorFluxo cai de 40 para ~8 (vermelho) junto com o coágulo. BodyMap permanece.",
+      "sfx": [
+        {
+          "nome": "shimmer",
+          "frame": 40,
+          "volume": 0.4,
+          "obs": "lente subindo"
+        },
+        {
+          "nome": "whoosh-low",
+          "frame": 50,
+          "volume": 0.4,
+          "obs": "mergulho"
+        },
+        {
+          "nome": "pop",
+          "frame": 60,
+          "volume": 0.5
+        },
+        {
+          "nome": "error",
+          "frame": 95,
+          "volume": 0.4,
+          "obs": "coágulo fecha; suave, igual ao 'tooBig'"
+        }
+      ],
+      "transicaoEntrada": "continuidade",
+      "transicaoSaida": "whoosh para o pulso",
+      "transicaoNoMeio": "lente-lupa (brand/identidade.md): quadrado de vidro com aro menta e brilho, cresce do centro até cobrir os 1080x1920; ao passar de 100% do quadro, o plano externo é trocado pelo plano interno. Duração ~20 frames.",
+      "cortesInternos": [
+        {
+          "em_s": 1.7,
+          "plano": "close",
+          "descricao": "corte interno pela lente (acima)"
+        }
+      ],
+      "nota": "O roteiro foi corrigido para frase condicional ('se a placa rompe'): a rachadura deve aparecer como possibilidade (legenda e voz já dizem 'se'). Sem sangue escorrendo; coágulo é um bloco."
+    },
+    {
+      "id": "wrist",
+      "slot": {
+        "inicio_s": 20,
+        "fim_s": 25.1
+      },
+      "cena": "catheter-wrist",
+      "plano": "close",
+      "camera": "fixa",
+      "cameraDetalhe": "Antebraço e pulso do Nico em blocos, câmera lateral baixa (fov 28), mão e polegar à direita do quadro. Duas luvas lilás (As Mãos) aproximam uma agulha fina da artéria radial (lado do polegar); um ponto menta de luz marca a entrada. Câmera fixa para seguir o gesto do começo ao fim. Direção 2: luvas = Glove estático movido por keyframes (sem pose de pinça); braço com pele e manga do avental (Patient).",
+      "emCena": [
+        "As Mãos (luvas e agulha)",
+        "Nico (só o braço)"
+      ],
+      "callout": {
+        "texto_pt": "ACESSO RADIAL",
+        "posicao": "fixo: centro, top 620, sem linha-guia",
+        "aparece_em_frame": 10
+      },
+      "hud": "BodyMap com o pulso aceso. Medidor FLUXO fica oculto (não é parte desta ação).",
+      "sfx": [
+        {
+          "nome": "whoosh",
+          "frame": -6,
+          "volume": 0.4
+        },
+        {
+          "nome": "pop",
+          "frame": 10,
+          "volume": 0.5
+        },
+        {
+          "nome": "tap",
+          "frame": 80,
+          "volume": 0.4,
+          "obs": "agulha toca o ponto menta; só um toque, sem 'corte'"
+        }
+      ],
+      "transicaoEntrada": "whoosh",
+      "transicaoSaida": "continuidade (mesma cena, mesmo braço)",
+      "cortesInternos": [
+        {
+          "em_s": 2.4,
+          "plano": "médio",
+          "descricao": "recuo curto para mostrar a mão inteira e a agulha entrando; sem tick"
+        }
+      ],
+      "reuso": "Glove de BlockKit.tsx; Block; Floor e Lights."
+    },
+    {
+      "id": "travel",
+      "slot": {
+        "inicio_s": 25.1,
+        "fim_s": 30.6
+      },
+      "cena": "catheter-wrist",
+      "plano": "aberto",
+      "camera": "deriva",
+      "cameraDetalhe": "Plano contínuo de ~4 s (descrito na cena do roteiro): braço translúcido ao longo do quadro vertical, do pulso (embaixo) ao peito/coração (em cima). Câmera sobe junto com a ponta do cateter (travelling lento de baixo para cima), fov 36, sem cortes.",
+      "emCena": [
+        "Nico (braço e tronco translúcidos, avental)"
+      ],
+      "callout": null,
+      "hud": "BodyMap desenha a rota pulso→cotovelo→peito acompanhando a ponta. Sem medidor.",
+      "sfx": [
+        {
+          "nome": "whoosh-low",
+          "frame": 10,
+          "volume": 0.3,
+          "obs": "início da subida"
+        },
+        {
+          "nome": "tick",
+          "frame": 50,
+          "volume": 0.25,
+          "obs": "cotovelo"
+        },
+        {
+          "nome": "ding",
+          "frame": 140,
+          "volume": 0.45,
+          "obs": "chegou ao coração"
+        }
+      ],
+      "transicaoEntrada": "continuidade",
+      "transicaoSaida": "whoosh (corte para dentro do coração/artéria)",
+      "cortesInternos": [],
+      "nota": "Direção 2: slot de 5,5 s aceito; a subida contínua dura ~4 s (frames ~10-130) e o resto segura no coração com o ding. Sem luvas neste plano. Cateter = TubeGeometry numa curva fixa revelada por progresso; câmera por keyframes."
+    },
+    {
+      "id": "balloon",
+      "slot": {
+        "inicio_s": 30.6,
+        "fim_s": 35.8
+      },
+      "cena": "balloon-stent",
+      "plano": "médio",
+      "camera": "fixa",
+      "cameraDetalhe": "Vista lateral do vaso (reuso do cenário artery-plaque com a placa já formada e estreita, ~45%), fov 34. O cateter entra pela esquerda, a ponta com o balão para no vão. O balão se infla e empurra a placa contra a parede. Câmera FIXA durante o ato todo (regra do canal).",
+      "emCena": [],
+      "callout": {
+        "texto_pt": "BALÃO",
+        "posicao": "fixo: centro, top 540, sem linha-guia",
+        "aparece_em_frame": 10
+      },
+      "hud": "medidorFluxo sobe de ~8 para ~65 junto com a inflação do balão. BodyMap com coração aceso.",
+      "sfx": [
+        {
+          "nome": "whoosh",
+          "frame": -6,
+          "volume": 0.4
+        },
+        {
+          "nome": "pop",
+          "frame": 10,
+          "volume": 0.5
+        },
+        {
+          "nome": "unfold",
+          "frame": 40,
+          "volume": 0.5,
+          "obs": "balão inflando (mesmo som da lente que desdobra)"
+        },
+        {
+          "nome": "chime",
+          "frame": 90,
+          "volume": 0.5,
+          "obs": "pulso de luz branca: mudança decisiva"
+        }
+      ],
+      "transicaoEntrada": "whoosh",
+      "transicaoSaida": "continuidade",
+      "pulsoDeLuz": "uma única linha/pulso branco no momento em que a placa encosta na parede (frame ~90).",
+      "cortesInternos": [],
+      "reuso": "cenário artery-plaque (mesmo tubo e placa, parâmetro 'placa' fixo)."
+    },
+    {
+      "id": "stent",
+      "slot": {
+        "inicio_s": 35.8,
+        "fim_s": 40.8
+      },
+      "cena": "balloon-stent",
+      "plano": "close",
+      "camera": "deriva",
+      "cameraDetalhe": "Mesma vista do vaso, push-in leve (fov 34→24). O balão murcha e sai; a malha do stent (cinza-menta) fica no lugar e o vão está mais aberto. Partículas de fluxo menta voltam a passar com fluidez.",
+      "emCena": [],
+      "callout": {
+        "texto_pt": "STENT",
+        "posicao": "fixo: centro, top 540, sem linha-guia",
+        "aparece_em_frame": 10
+      },
+      "hud": "medidorFluxo vai de ~65 para ~90 (menta); BodyMap coração aceso. Depois da ação, limpar anotações (regra do canal) nos últimos ~25 frames, deixando só o stent e o vaso.",
+      "sfx": [
+        {
+          "nome": "pop",
+          "frame": 10,
+          "volume": 0.5
+        },
+        {
+          "nome": "shimmer",
+          "frame": 50,
+          "volume": 0.45,
+          "obs": "fluxo volta"
+        }
+      ],
+      "transicaoEntrada": "continuidade",
+      "transicaoSaida": "whoosh (volta para a artéria em corte transversal)",
+      "cortesInternos": [
+        {
+          "em_s": 2.4,
+          "plano": "médio",
+          "descricao": "recuo de 1,2x para mostrar o vaso inteiro, aberto, com o stent no meio"
+        }
+      ],
+      "nota": "Direção 2: StentMalha modelado já. A simplificação 'balão sai, stent fica' está ACEITA para este teste; o cardiologista deve confirmar (registrado em 05-modelos.md). Se ele pedir, a expansão da malha passa a acompanhar a inflação do balão."
+    },
+    {
+      "id": "but",
+      "slot": {
+        "inicio_s": 40.8,
+        "fim_s": 45.7
+      },
+      "cena": "artery-plaque",
+      "plano": "médio",
+      "camera": "deriva",
+      "cameraDetalhe": "Volta ao tubo em corte transversal, agora com o stent já posto (reuso do cenário); deriva lenta (fov 34→32). Uma camada fina e translúcida de tecido ROSADO-CLARO (#e9b9ae, diferente do amarelo da placa) cresce DENTRO da malha, muito devagar (reestenose é crescimento de tecido, não gordura voltando).",
+      "emCena": [],
+      "callout": null,
+      "hud": "medidorFluxo desce de ~90 para ~70 devagar (sem dígito, sem '?'). BodyMap coração aceso.",
+      "sfx": [
+        {
+          "nome": "whoosh-low",
+          "frame": -6,
+          "volume": 0.4
+        },
+        {
+          "nome": "shimmer-dull",
+          "frame": 60,
+          "volume": 0.35
+        }
+      ],
+      "transicaoEntrada": "whoosh-low (tom de 'mas...')",
+      "transicaoSaida": "whoosh (volta ao mundo da clínica)",
+      "cortesInternos": [
+        {
+          "em_s": 2.4,
+          "plano": "close",
+          "descricao": "corte para o interior da malha, onde o tecido se forma; tick"
+        }
+      ],
+      "nota": "Restrição da Direção: NÃO sugerir que o stent previne infarto nem que a gordura volta. Aqui só 'não cura a causa' e 'pode voltar a estreitar'."
+    },
+    {
+      "id": "meds",
+      "slot": {
+        "inicio_s": 45.7,
+        "fim_s": 50.7
+      },
+      "cena": "clinic-meds",
+      "plano": "médio",
+      "camera": "deriva",
+      "cameraDetalhe": "Cena nova clinic-meds: Nico de frente com o enquadramento do clinic-shield da catarata, sem escudo e sem blur (ClinicWorld recovery shield=0). Overlay 2D StentPill ao lado. (O clinic-pov da catarata é a visão do Nico e não mostra o rosto.)",
+      "emCena": [
+        "Nico"
+      ],
+      "callout": null,
+      "hud": "ícone StentPill (2D SVG, ver modelosNovos). Medidor e BodyMap ocultos.",
+      "sfx": [
+        {
+          "nome": "whoosh",
+          "frame": -6,
+          "volume": 0.4
+        },
+        {
+          "nome": "tap",
+          "frame": 30,
+          "volume": 0.35,
+          "obs": "pílula aparece"
+        }
+      ],
+      "transicaoEntrada": "whoosh",
+      "transicaoSaida": "continuidade (clínica)",
+      "cortesInternos": [
+        {
+          "em_s": 2.5,
+          "plano": "close",
+          "descricao": "close no rosto do Nico, expressão neutra/atenta (na frase 'Não pare sozinho')"
+        }
+      ],
+      "reuso": "src/episodes/stent/index.tsx case 'clinic-meds'"
+    },
+    {
+      "id": "comment",
+      "slot": {
+        "inicio_s": 50.7,
+        "fim_s": 54.7
+      },
+      "cena": "clinic-cta",
+      "plano": "médio",
+      "camera": "deriva",
+      "cameraDetalhe": "Reuso do case 'clinic-cta' (ClinicWorld recovery, mouth=open nesse beat). Nico olha para a câmera e pergunta.",
+      "emCena": [
+        "Nico"
+      ],
+      "callout": {
+        "texto_pt": "VOCÊ SABIA?",
+        "posicao": "centro, top 400, padrão",
+        "aparece_em_frame": 10
+      },
+      "hud": "nenhum",
+      "sfx": [
+        {
+          "nome": "pop",
+          "frame": 10,
+          "volume": 0.5
+        },
+        {
+          "nome": "ding",
+          "frame": 60,
+          "volume": 0.35
+        }
+      ],
+      "transicaoEntrada": "whoosh",
+      "transicaoSaida": "continuidade",
+      "cortesInternos": [],
+      "reuso": "src/episodes/stent/index.tsx case 'clinic-cta'"
+    },
+    {
+      "id": "share",
+      "slot": {
+        "inicio_s": 54.7,
+        "fim_s": 59.4
+      },
+      "cena": "clinic-cta",
+      "plano": "médio",
+      "camera": "deriva",
+      "cameraDetalhe": "Mesmo case, mouth=smile a partir deste beat (como no Reels da catarata); deriva continua. Aviso de saúde entra como legenda pequena: 'Isto não substitui consulta médica'.",
+      "emCena": [
+        "Nico"
+      ],
+      "callout": null,
+      "hud": "faixa de aviso (texto pequeno, inferior, 36 px) com o aviso de saúde, sem sobrepor as legendas de palavra.",
+      "sfx": [
+        {
+          "nome": "shimmer",
+          "frame": 10,
+          "volume": 0.35
+        }
+      ],
+      "transicaoEntrada": "continuidade",
+      "transicaoSaida": "fade para o cartão final",
+      "cortesInternos": [
+        {
+          "em_s": 2.4,
+          "plano": "close",
+          "descricao": "close do Nico sorrindo no 'não substitui consulta médica'"
+        }
+      ],
+      "nota": "Aviso médico no último beat: obrigatório (identidade.md)."
+    }
+  ],
+  "cartaoFinal": {
+    "duracao_s": 3,
+    "palavra": "STENT",
+    "sfx": [
+      {
+        "nome": "type",
+        "frames": "4 + i*3 para i=0..4",
+        "volume": 0.35
+      }
+    ],
+    "nota": "EndCard de ReelsOverlays.tsx tem a palavra CATARATA/CATARACT escrita dentro do componente; precisa receber a palavra por prop (ver adaptacoesDeCodigo)."
+  },
+  "ritmo": {
+    "planos_por_beat": [
+      "close(hook)",
+      "aberto",
+      "close",
+      "médio",
+      "close",
+      "aberto",
+      "médio",
+      "close",
+      "médio",
+      "médio",
+      "médio",
+      "médio"
+    ],
+    "verificacao": "Nunca 5 beats seguidos com o mesmo plano: a maior sequência igual é 'médio' (beats 9-12), mas cada um tem cena diferente ou corte interno (clínica / artéria) e o beat 10 tem corte interno em close. Os beats 'balloon' e 'stent' mudam de plano (médio→close).",
+    "mesma_cena_seguida": "artery-plaque beats 2-4 (três seguidos), mas com plano aberto→close→médio e um corte interno por lente. catheter-wrist beats 5-6 (dois). balloon-stent 7-8 (dois). Cortes internos a cada ~2,4 s em beats longos para chegar perto de 4 s de renovação visual.",
+    "total_cortes_aprox": 20
+  },
+  "adaptacoesDeCodigo": [
+    "FEITO (Direção 2): registro por episódio em src/episodes/ (index.ts, types.ts, catarata/, stent/). src/reels/reelsTimeline.ts é genérico (buildReelTimeline).",
+    "FEITO: EndCard recebe a palavra do episódio (endCardWord).",
+    "FEITO: clinic-meds no stent usa ClinicWorld sem blur nem rewindFlash.",
+    "FEITO: Callouts usam calloutPosition do episódio; stent = px fixos (CALLOUT_TOP em src/episodes/stent/index.tsx).",
+    "FEITO: voz por episódio: npm run voice:stent → public/voice/stent/ (manifest lido pelo calculateMetadata do stent).",
+    "PENDENTE (modelagem/montagem): Sfx do stent a partir do campo sfx de cada beat (EpisodeDef.Sfx)."
+  ],
+  "modelosNovos": [
+    {
+      "nome": "ArteryWorld (cenário artery-plaque)",
+      "beats": [
+        "wall",
+        "narrow",
+        "lupa",
+        "but",
+        "(base de balloon, stent)"
+      ],
+      "descricao": "Cena 3D (ThreeCanvas, mesmo estilo de EyeWorld/ClinicWorld) com o tubo da artéria em corte transversal na horizontal: metade da parede removida para ver o interior. Fundo azul-petróleo #0b4a50, luz branca suave, chão/parede de Floor. Props de entrada: placa (0..1), coágulo (0..1), stent (0..1), fluxo (0..1), câmera.",
+      "formas_e_cores": "Parede: tubo (cilindro aberto) claro #cfe9e6 com espessura de bloco e arestas arredondadas; interior #7fc4c0. Sem sangue líquido; o 'fluxo' é feito por partículas (ver abaixo).",
+      "dificuldade": "média"
+    },
+    {
+      "nome": "PlacaDeGordura (objeto animado)",
+      "beats": [
+        "wall",
+        "narrow",
+        "lupa",
+        "balloon",
+        "stent",
+        "but"
+      ],
+      "descricao": "Depósito que cresce pelo lado interno da parede, feito de blocos arredondados empilhados que brotam (escala 0..1). No beat lupa, duas fendas finas 3D (#c9b45f) crescem na superfície. Pode ser comprimida (espessura) pelo balão.",
+      "formas_e_cores": "Amarelo-claro #f2dc8a, fosco, com 3-5 blocos de tamanhos diferentes; rachadura é uma fenda estreita mais escura #c9b45f.",
+      "dificuldade": "baixa"
+    },
+    {
+      "nome": "CoaguloBloco",
+      "beats": [
+        "lupa"
+      ],
+      "descricao": "Bloco único (ou 3 blocos fundidos) que cresce e preenche a seção do tubo no ponto da placa rompida. Sem escorrimento, sem brilho úmido.",
+      "formas_e_cores": "Vermelho-escuro fosco #8c2f39 (um tom abaixo do alerta #c94b4b do cast). Arestas arredondadas, roughness alto.",
+      "dificuldade": "baixa"
+    },
+    {
+      "nome": "ParticulasDeFluxo",
+      "beats": [
+        "narrow",
+        "lupa",
+        "balloon",
+        "stent",
+        "but"
+      ],
+      "descricao": "Cubinhos/esferas de luz que correm dentro do tubo da esquerda para a direita. Quantidade e velocidade ligadas à variável fluxo (0..1), para mostrar 'menos sangue chega ao coração' sem desenhar sangue.",
+      "formas_e_cores": "Menta #5fe3b5 com emissive; tamanho pequeno; fade nas pontas.",
+      "dificuldade": "baixa"
+    },
+    {
+      "nome": "Lupa na cena de artéria (pose 'aponta')",
+      "beats": [
+        "lupa"
+      ],
+      "descricao": "Guide (src/brand/Guide.tsx, traje jaleco) em pose fixa com a lupa já levantada, entrando de lado por keyframe e se aproximando da placa. Sem animação de braço (Direção 2).",
+      "formas_e_cores": "Assinatura fixa: tufo menta, óculos menta, cachecol menta, lupa quadrada gigante com vidro #d8fff0 translúcido; pele #c98a63, cabelo #2b2d42. Não alterar o visual.",
+      "dificuldade": "baixa"
+    },
+    {
+      "nome": "Transição lente-lupa (overlay)",
+      "beats": [
+        "lupa"
+      ],
+      "descricao": "O quadro de vidro da lupa cresce do centro até cobrir a tela; na saída, a imagem de dentro do vaso já está no lugar (máscara/clip-path). Aro menta e dois traços de brilho como no Guide. Duração ~20 frames. Reaproveitável em todos os episódios (marca).",
+      "formas_e_cores": "Aro menta #5fe3b5, vidro quase transparente com brilho branco diagonal, sombra escura leve.",
+      "dificuldade": "média"
+    },
+    {
+      "nome": "ArmWorld (cenário catheter-wrist)",
+      "beats": [
+        "wrist",
+        "travel"
+      ],
+      "descricao": "Cena 3D com o antebraço do Nico em blocos, mão e polegar, e a artéria radial como tubo claro sob a pele, visível por transparência (braço em camadas translúcidas, como o 'tornar translúcido só o que esconde' do CLAUDE.md). Para o beat travel, o braço cresce para o quadro vertical e o torso do Nico aparece no alto com o coração.",
+      "formas_e_cores": "Pele #e2ad83 com opacity ~0.35 no modo translúcido; artéria #cfe9e6 / interior #7fc4c0; osso opcional #f2eee4. Pulso e cotovelo marcados por blocos.",
+      "dificuldade": "alta"
+    },
+    {
+      "nome": "CoracaoBloco (alvo do cateter)",
+      "beats": [
+        "travel"
+      ],
+      "descricao": "Coração simples de blocos no peito, com a raiz da aorta/artéria coronária onde o cateter termina. Não precisa de câmaras, só silhueta reconhecível.",
+      "formas_e_cores": "Bloco vermelho-rosado dessaturado #d86a6a (ou o alerta #c94b4b), suave, sem brilho úmido; luz menta onde o cateter chega.",
+      "dificuldade": "baixa"
+    },
+    {
+      "nome": "Agulha + ponto de luz de entrada",
+      "beats": [
+        "wrist"
+      ],
+      "descricao": "Agulha fina que entra no ponto da radial; o ponto de entrada é só uma luz menta (nada de furo, sangue ou incisão).",
+      "formas_e_cores": "Agulha cinza-claro #d9dfe0 com ponta menta; ponto de luz menta #5fe3b5 com emissive e halo suave.",
+      "dificuldade": "baixa"
+    },
+    {
+      "nome": "AsMaos (pose de segurar agulha/cateter)",
+      "beats": [
+        "wrist"
+      ],
+      "descricao": "Reusar o Glove estático de BlockKit.tsx movido por keyframes (sem pose de pinça), só no beat wrist (Direção 2).",
+      "formas_e_cores": "Luva lilás #8e9be8 (igual à de Glove). Só luvas, sem rosto.",
+      "dificuldade": "baixa"
+    },
+    {
+      "nome": "CateterViagem (cateter que percorre o braço)",
+      "beats": [
+        "travel",
+        "balloon"
+      ],
+      "descricao": "TubeGeometry sobre curva fixa (CatmullRom) pulso → cotovelo → peito, revelada por progresso 0..1; ponta menta. Câmera por keyframes, sem 'follow'. Versão curta reusada no beat balloon (Direção 2).",
+      "formas_e_cores": "Cateter branco #e8f0ef, espessura fina, ponta menta #5fe3b5 com emissive suave.",
+      "dificuldade": "média"
+    },
+    {
+      "nome": "BalaoInflavel",
+      "beats": [
+        "balloon",
+        "stent"
+      ],
+      "descricao": "Cilindro com pontas arredondadas ao redor do cateter; infla de 0 a 1 (escala radial) empurrando a placa para a parede, e depois murcha e sai. Quando a placa é comprimida, a placa reduz sua espessura (acoplar ao parâmetro da placa).",
+      "formas_e_cores": "Translúcido #d8fff0 opacity ~0.45 com borda menta; leve emissive.",
+      "dificuldade": "média"
+    },
+    {
+      "nome": "StentMalha",
+      "beats": [
+        "stent",
+        "but"
+      ],
+      "descricao": "Malha cilíndrica de anéis + barras diagonais finas (em blocos finos ou linhas grossas), que se expande ao ser posta (0..1). Fica dentro do vaso depois do balão sair. Em 'but', pode receber a camada fina de tecido. Em 'but', recebe por dentro um cilindro fino translúcido de tecido rosado-claro #e9b9ae (escala radial 0..1).",
+      "formas_e_cores": "Cinza-menta #9fb5b1, brilho metálico suave, sem reflexos fortes.",
+      "dificuldade": "média"
+    },
+    {
+      "nome": "BalloonStentWorld (cenário balloon-stent)",
+      "beats": [
+        "balloon",
+        "stent"
+      ],
+      "descricao": "Não é mundo separado: é o ArteryWorld com props (cateter, balão, stent, placa comprimida) e o pulso de luz branca (Direção 2).",
+      "formas_e_cores": "Mesmas do ArteryWorld; pulso branco #ffffff com fade de 12 frames.",
+      "dificuldade": "baixa"
+    },
+    {
+      "nome": "MedidorFluxo (HUD, variante de VisionGauge)",
+      "beats": [
+        "wall",
+        "narrow",
+        "lupa",
+        "balloon",
+        "stent",
+        "but"
+      ],
+      "descricao": "Variante do VisionGauge: barra + rótulo FLUXO/FLOW, curva do bloco hud.medidorFluxo, SEM selo e SEM dígitos (Direção 2).",
+      "formas_e_cores": "Menta #5fe3b5 > 70, laranja #ffb347 30-70, vermelho #ff5d5d < 30; borda branca; texto #06282b.",
+      "dificuldade": "baixa"
+    },
+    {
+      "nome": "BodyMap (inset com silhueta do corpo)",
+      "beats": [
+        "wall",
+        "wrist",
+        "travel",
+        "balloon",
+        "stent",
+        "but"
+      ],
+      "descricao": "Painel pequeno no estilo do FrontView, com silhueta do Nico em blocos (vista frontal, 2D SVG) e pontos acesos em menta: coração e pulso, e a linha pulso→cotovelo→peito desenhada conforme o cateter sobe.",
+      "formas_e_cores": "Fundo rgba(4,36,40,.78), borda menta 3 px, silhueta #a9cfe3, pontos menta com pulso.",
+      "dificuldade": "baixa"
+    },
+    {
+      "nome": "StentPill (ícone HUD 2D)",
+      "beats": [
+        "meds"
+      ],
+      "descricao": "Overlay 2D de duas pílulas de bloco e um mini ícone do stent com escudo, aparecendo ao lado do Nico quando a voz diz 'remédio contra coágulo no stent'. Sem nome de remédio e sem prazo.",
+      "formas_e_cores": "Pílulas brancas e amarelo #ffd84a; escudo menta; mini stent cinza-menta.",
+      "dificuldade": "baixa"
+    },
+    {
+      "nome": "Faixa de aviso de saúde",
+      "beats": [
+        "share"
+      ],
+      "descricao": "Texto pequeno na parte inferior com 'Isto não substitui consulta médica' (já é parte do roteiro; falta a faixa visual na faixa segura).",
+      "formas_e_cores": "Inter 600, branco com contorno do 'outline', 36 px, fundo rgba(4,36,40,.6).",
+      "dificuldade": "baixa"
+    }
+  ],
+  "resumoDificuldade": {
+    "alta": [
+      "ArmWorld (cenário catheter-wrist)"
+    ],
+    "media": [
+      "ArteryWorld",
+      "CateterViagem",
+      "Transição lente-lupa",
+      "BalaoInflavel",
+      "StentMalha"
+    ],
+    "baixa": [
+      "PlacaDeGordura",
+      "CoaguloBloco",
+      "ParticulasDeFluxo",
+      "Lupa em pose fixa",
+      "CoracaoBloco",
+      "Agulha + ponto de luz",
+      "AsMaos (Glove por keyframe)",
+      "MedidorFluxo",
+      "BodyMap",
+      "StentPill",
+      "Faixa de aviso",
+      "BalloonStentWorld (props do ArteryWorld)"
+    ]
+  },
+  "duvidasParaDirecao": [
+    "1. Beat hook: o roteiro tem 'or-face' (paciente deitado, mundo da catarata, olho em close). Para um gancho de coração, decupei com o plano 'react' do Nico sentado, boca aberta. Pode ou prefere outro plano? (Se mantiver 'or-face', o olho fica no centro, o que contradiz o assunto.)",
+    "2. Medidor FLUXO: mostrar '%'? Os números de abertura não têm fonte (a Direção retirou o 70%). Proposta: barra SEM dígitos, só cor e altura. Aprova?",
+    "3. Ordem balão→stent: decupei como no roteiro (balão murcha e sai, depois o stent fica). A Direção pediu revisão do cardiologista; se o stent deve ser montado sobre o balão, o beat 'stent' muda (a malha se abre com o balão). Aguardar a revisão antes de modelar o StentMalha? Ou modelar já com as duas opções?",
+    "4. Beat travel (5,5 s sem corte): a Direção pediu ~4 s para o plano contínuo. Posso cortar para ~4 s encurtando a subida, ou aceitar o plano mais longo? É o plano de maior custo de modelagem (ArmWorld + CateterViagem).",
+    "5. Beat lupa: o corte interno com a lente deve mostrar a placa rachando em 3D (mais caro) ou basta um 'crack' 2D sobre o bloco? Recomendo o crack em 3D simples (duas fendas em bloco).",
+    "6. Beat but: a reestenose (tecido que cresce dentro do stent, segundo a AHA) em amarelo-claro é aceitável visualmente, ou prefere só a queda do medidor sem mostrar o tecido novo?",
+    "7. Callouts: Callouts de ReelsOverlays só projetam o 'point' na cena 'eye'. Nas cenas novas fixei posições em px (y 520-620). Quer que a Modelagem exporte um 'point' 3D por cena em vez disso?",
+    "8. Cartão final 'STENT' é igual em PT e EN. Prefere manter ou colocar 'CATETERISMO' (mais longo, mais letras, 12 s do formato longo não se aplica aos 3 s do Reels)?",
+    "9. O mundo 3D do Nico: quer o Nico com avental (Patient) ou roupa casual (Crew.Nico) nas cenas de artéria/braço? No braço (catheter-wrist) usei pele e avental de paciente."
+  ],
+  "_direcao": "Direção 2 (2026-11-23): APROVADO COM AJUSTES. Decisões em 05-modelos.md, seção 'Decisões da direção'; ajustes aplicados abaixo.",
+  "respostasDaDirecao": [
+    "1. Hook: plano react aprovado (scene: react no roteiro), Nico sem névoa de catarata.",
+    "2. FLUXO: só barra + rótulo, sem selo, dígito ou '?'.",
+    "3. StentMalha modelado já; simplificação aceita para o teste; cardiologista deve confirmar (05-modelos.md).",
+    "4. Travel: slot 5,5 s aceito; subida contínua ~4 s e segura no coração.",
+    "5. Placa rachando: 3D simples (duas fendas).",
+    "6. Reestenose: tecido rosado-claro fino dentro da malha + queda da barra.",
+    "7. Callouts: px fixos por beat, sem linha-guia.",
+    "8. Cartão final STENT igual em PT/EN.",
+    "9. Nico com avental (Patient) em todo o episódio."
+  ]
+}

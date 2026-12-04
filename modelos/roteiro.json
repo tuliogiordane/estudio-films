@@ -1,0 +1,12 @@
+{
+  "versao": 1,
+  "titulo": "Definir título",
+  "nicho": "cirurgia",
+  "plataforma": "a-definir",
+  "fps": 30,
+  "idiomas": ["pt", "en"],
+  "beats": [
+    {"id": "gancho", "tier": 1, "duracaoSeg": 3, "cena": "Definir ação inicial", "acao": "Definir o que acontece", "camera": "Definir enquadramento", "personagens": ["nico_v4", "lupa_v3"], "texto": {"pt": "Definir pergunta", "en": "Define question"}, "locucao": {"pt": "", "en": ""}},
+    {"id": "resposta", "tier": 1, "duracaoSeg": 4, "cena": "Definir revelação", "acao": "Definir transformação visível", "camera": "Definir enquadramento", "personagens": ["lupa_v3"], "texto": {"pt": "Definir resposta", "en": "Define answer"}, "locucao": {"pt": "", "en": ""}}
+  ]
+}

@@ -1,0 +1,51 @@
+{
+ "text": "Geralmente sem ponto? A Vó ia querer costurar isso!",
+ "duration": 3.047,
+ "words": [
+  {
+   "t": 0,
+   "d": 0.48,
+   "text": "Geralmente"
+  },
+  {
+   "t": 0.48,
+   "d": 0.16,
+   "text": "sem"
+  },
+  {
+   "t": 0.64,
+   "d": 0.4,
+   "text": "ponto"
+  },
+  {
+   "t": 1.28,
+   "d": 0.16,
+   "text": "A"
+  },
+  {
+   "t": 1.44,
+   "d": 0.16,
+   "text": "Vó"
+  },
+  {
+   "t": 1.6,
+   "d": 0.08,
+   "text": "ia"
+  },
+  {
+   "t": 1.68,
+   "d": 0.24,
+   "text": "querer"
+  },
+  {
+   "t": 1.92,
+   "d": 0.48,
+   "text": "costurar"
+  },
+  {
+   "t": 2.4,
+   "d": 0.24,
+   "text": "isso"
+  }
+ ]
+}

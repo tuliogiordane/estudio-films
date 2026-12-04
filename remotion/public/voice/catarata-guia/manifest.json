@@ -1,0 +1,184 @@
+{
+  "pt": {
+    "hook": {
+      "quem": "lupa",
+      "duration": 4.911,
+      "fala": [
+        0,
+        4.56
+      ],
+      "palavras": 11
+    },
+    "lupa": {
+      "quem": "lupa",
+      "duration": 4.258,
+      "fala": [
+        0,
+        3.84
+      ],
+      "palavras": 11
+    },
+    "nena-reage": {
+      "quem": "nena",
+      "duration": 4.127,
+      "fala": [
+        0,
+        3.84
+      ],
+      "palavras": 8
+    },
+    "cristalino": {
+      "quem": "lupa",
+      "duration": 4.624,
+      "fala": [
+        0,
+        4.32
+      ],
+      "palavras": 9
+    },
+    "turvo": {
+      "quem": "lupa",
+      "duration": 5.982,
+      "fala": [
+        0,
+        5.6
+      ],
+      "palavras": 12
+    },
+    "nico-janela": {
+      "quem": "nico",
+      "duration": 2.116,
+      "fala": [
+        0,
+        1.76
+      ],
+      "palavras": 7
+    },
+    "anestesia": {
+      "quem": "lupa",
+      "duration": 5.982,
+      "fala": [
+        0,
+        5.6
+      ],
+      "palavras": 11
+    },
+    "calmante": {
+      "quem": "lupa",
+      "duration": 3.344,
+      "fala": [
+        0,
+        3.04
+      ],
+      "palavras": 8
+    },
+    "incisao": {
+      "quem": "lupa",
+      "duration": 4.859,
+      "fala": [
+        0,
+        4.56
+      ],
+      "palavras": 11
+    },
+    "capsulorrexe": {
+      "quem": "lupa",
+      "duration": 4.545,
+      "fala": [
+        0,
+        4.16
+      ],
+      "palavras": 11
+    },
+    "hidrodissecao": {
+      "quem": "lupa",
+      "duration": 3.422,
+      "fala": [
+        0,
+        3.04
+      ],
+      "palavras": 7
+    },
+    "facoemulsificacao": {
+      "quem": "lupa",
+      "duration": 5.277,
+      "fala": [
+        0,
+        4.8
+      ],
+      "palavras": 10
+    },
+    "lente-entra": {
+      "quem": "lupa",
+      "duration": 4.598,
+      "fala": [
+        0,
+        4.24
+      ],
+      "palavras": 8
+    },
+    "lente-abre": {
+      "quem": "lupa",
+      "duration": 4.728,
+      "fala": [
+        0,
+        4.4
+      ],
+      "palavras": 10
+    },
+    "sem-pontos": {
+      "quem": "lupa",
+      "duration": 4.859,
+      "fala": [
+        0,
+        4.56
+      ],
+      "palavras": 10
+    },
+    "nico-ponto": {
+      "quem": "nico",
+      "duration": 3.056,
+      "fala": [
+        0,
+        2.64
+      ],
+      "palavras": 9
+    },
+    "depois": {
+      "quem": "lupa",
+      "duration": 4.859,
+      "fala": [
+        0,
+        4.48
+      ],
+      "palavras": 10
+    },
+    "aviso": {
+      "quem": "lupa",
+      "duration": 5.016,
+      "fala": [
+        0,
+        4.56
+      ],
+      "palavras": 12
+    },
+    "cta": {
+      "quem": "lupa",
+      "duration": 4.31,
+      "fala": [
+        0,
+        4
+      ],
+      "palavras": 8
+    },
+    "canal": {
+      "quem": "lupa",
+      "duration": 1.933,
+      "fala": [
+        0,
+        1.6
+      ],
+      "palavras": 3
+    }
+  }
+}

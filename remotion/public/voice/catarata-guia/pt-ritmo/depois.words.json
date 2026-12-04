@@ -1,0 +1,56 @@
+{
+ "text": "Agora, a lente nova ocupa o lugar do cristalino turvo.",
+ "duration": 4.434,
+ "words": [
+  {
+   "t": 0,
+   "d": 0.509,
+   "text": "Agora"
+  },
+  {
+   "t": 0.8,
+   "d": 0.145,
+   "text": "a"
+  },
+  {
+   "t": 0.945,
+   "d": 0.364,
+   "text": "lente"
+  },
+  {
+   "t": 1.309,
+   "d": 0.509,
+   "text": "nova"
+  },
+  {
+   "t": 1.818,
+   "d": 0.436,
+   "text": "ocupa"
+  },
+  {
+   "t": 2.255,
+   "d": 0.073,
+   "text": "o"
+  },
+  {
+   "t": 2.327,
+   "d": 0.364,
+   "text": "lugar"
+  },
+  {
+   "t": 2.691,
+   "d": 0.073,
+   "text": "do"
+  },
+  {
+   "t": 2.764,
+   "d": 0.727,
+   "text": "cristalino"
+  },
+  {
+   "t": 3.491,
+   "d": 0.582,
+   "text": "turvo"
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "text": "Ah, então a janelinha da Vó embaçou!",
+ "voice": "66db91de0a7a422aae296bd3636c4476",
+ "words": [
+  {
+   "t": 0,
+   "d": 0.24,
+   "text": "Ah"
+  },
+  {
+   "t": 0.24,
+   "d": 0.24,
+   "text": "então"
+  },
+  {
+   "t": 0.48,
+   "d": 0,
+   "text": "a"
+  },
+  {
+   "t": 0.48,
+   "d": 0.48,
+   "text": "janelinha"
+  },
+  {
+   "t": 0.96,
+   "d": 0.08000000000000007,
+   "text": "da"
+  },
+  {
+   "t": 1.04,
+   "d": 0.24,
+   "text": "Vó"
+  },
+  {
+   "t": 1.28,
+   "d": 0.48,
+   "text": "embaçou"
+  }
+ ],
+ "duration": 2.116
+}

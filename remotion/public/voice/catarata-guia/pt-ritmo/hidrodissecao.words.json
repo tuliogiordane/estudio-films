@@ -1,0 +1,41 @@
+{
+ "text": "Um líquido solta o cristalino da cápsula.",
+ "duration": 3.126,
+ "words": [
+  {
+   "t": 0,
+   "d": 0.145,
+   "text": "Um"
+  },
+  {
+   "t": 0.145,
+   "d": 0.436,
+   "text": "líquido"
+  },
+  {
+   "t": 0.582,
+   "d": 0.509,
+   "text": "solta"
+  },
+  {
+   "t": 1.091,
+   "d": 0.073,
+   "text": "o"
+  },
+  {
+   "t": 1.164,
+   "d": 0.8,
+   "text": "cristalino"
+  },
+  {
+   "t": 1.964,
+   "d": 0.073,
+   "text": "da"
+  },
+  {
+   "t": 2.109,
+   "d": 0.655,
+   "text": "cápsula"
+  }
+ ]
+}

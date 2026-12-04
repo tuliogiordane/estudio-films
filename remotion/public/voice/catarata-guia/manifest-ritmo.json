@@ -1,0 +1,84 @@
+{
+  "pt": {
+    "hook": {
+      "quem": "lupa",
+      "duration": 4.469
+    },
+    "lupa": {
+      "quem": "lupa",
+      "duration": 3.888
+    },
+    "nena-reage": {
+      "quem": "nena",
+      "duration": 4.117
+    },
+    "cristalino": {
+      "quem": "lupa",
+      "duration": 4.21
+    },
+    "turvo": {
+      "quem": "lupa",
+      "duration": 5.44
+    },
+    "nico-janela": {
+      "quem": "nico",
+      "duration": 2.115
+    },
+    "anestesia": {
+      "quem": "lupa",
+      "duration": 5.452
+    },
+    "calmante": {
+      "quem": "lupa",
+      "duration": 3.044
+    },
+    "incisao": {
+      "quem": "lupa",
+      "duration": 4.425
+    },
+    "capsulorrexe": {
+      "quem": "lupa",
+      "duration": 4.147
+    },
+    "hidrodissecao": {
+      "quem": "lupa",
+      "duration": 3.126
+    },
+    "facoemulsificacao": {
+      "quem": "lupa",
+      "duration": 4.811
+    },
+    "lente-entra": {
+      "quem": "lupa",
+      "duration": 4.192
+    },
+    "lente-abre": {
+      "quem": "lupa",
+      "duration": 4.316
+    },
+    "sem-pontos": {
+      "quem": "lupa",
+      "duration": 4.424
+    },
+    "nico-ponto": {
+      "quem": "nico",
+      "duration": 3.047
+    },
+    "depois": {
+      "quem": "lupa",
+      "duration": 4.434
+    },
+    "aviso": {
+      "quem": "lupa",
+      "duration": 4.578
+    },
+    "cta": {
+      "quem": "lupa",
+      "duration": 3.932
+    },
+    "canal": {
+      "quem": "lupa",
+      "duration": 1.765
+    }
+  }
+}

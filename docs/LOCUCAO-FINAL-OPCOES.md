@@ -1,0 +1,54 @@
+# Locução final: custo e direito de uso
+
+Consulta em 2026-12-03. Não é parecer jurídico. Nenhuma conta foi criada e nada pago foi gerado. Completa `FISH-AUDIO-USO-COMERCIAL.md`.
+
+## Volume
+
+Episódio 05 (PT): cerca de 1.100 caracteres (Lupa 960, Nico 87, Vó Nena 55). Com 8 vídeos por mês e 3 tentativas por fala: cerca de 27 mil caracteres por mês.
+
+## Comparação
+
+| Opção | Custo no nosso volume | Uso comercial | Pendências |
+|---|---|---|---|
+| Google Cloud, Chirp 3: HD | Grátis até 1 milhão de caracteres/mês; depois US$ 30 por milhão (conferido na página) | Termos: o resultado gerado é dado do cliente e o Google não reivindica propriedade (seção 20.a, conferido; modificado em 2026-11-24) | Exige faturamento ativado e cobra o excedente. Não conferi se o Text-to-Speech está na lista de "Generative AI Services". 30 vozes, pt-BR, controle de ritmo e pausa (em prévia) |
+| ElevenLabs Starter | US$ 6/mês (US$ 1 no primeiro mês, promoção até 15/12) ou US$ 60/ano; 30 mil créditos/mês | Página lista "Commercial License"; termos permitem uso comercial a pagantes. Plano grátis é só não comercial | Regras de vozes da biblioteca e do uso depois de cancelar não confirmadas |
+| Azure Speech | Camada grátis: 0,5 milhão de caracteres/mês; preço pago não aparece na página | Respostas de fórum da Microsoft citam uso comercial só na camada paga; sobre a grátis há respostas conflitantes | Ler os Product Terms |
+| Fish Audio Plus | US$ 15/mês, ou US$ 132/ano | "Commercial use allowed"; o FAQ restringe a vozes verificadas que você possui | As três vozes aprovadas são de outros usuários: não coberto de forma clara |
+| Fish Audio API | US$ 15 por milhão de bytes (centavos por episódio) | Não concedido de forma clara | Idem |
+| Voz do Edge (`msedge-tts`) | Grátis | Área cinzenta: resposta de fórum da Microsoft diz que pode violar os termos sem assinatura Azure | Não publicar com ela |
+| Gravação própria (pessoas reais) | Grátis | Depende só da autorização de quem gravar | Dá mais trabalho |
+
+## Recomendação
+
+Testar o Google Chirp 3: HD: no nosso volume fica dentro da faixa grátis e tem a cláusula de propriedade mais clara entre as lidas.
+
+Riscos: as vozes são outras (precisam ser ouvidas e aprovadas), uma voz de avó convincente não está garantida, e o vídeo e a legenda precisam ser ajustados aos novos tempos.
+
+## Fontes
+
+- https://cloud.google.com/text-to-speech/pricing
+- https://cloud.google.com/terms/service-terms
+- https://docs.cloud.google.com/text-to-speech/docs/chirp3-hd
+- https://elevenlabs.io/pricing
+- https://elevenlabs.io/terms-of-use
+- https://elevenlabs.io/vla
+- https://azure.microsoft.com/en-us/pricing/details/speech/
+- https://learn.microsoft.com/en-us/answers/questions/5805156/please-clarify-the-conflicting-information-regardi
+- https://learn.microsoft.com/en-us/answers/questions/2088770/are-opensource-edge-tts-free-for-commercial-use
+- https://fish.audio/plan/
+- https://fish.audio/terms/
+- https://docs.fish.audio/developer-guide/models-pricing/pricing-and-rate-limits
+
+## Teste do Google: fase 1 (ouvir, sem conta)
+
+Atualização de 2026-12-03.
+
+- A demonstração pública em https://cloud.google.com/text-to-speech?hl=pt-br tem o modelo "Chirp 3: HD Voices" e "Português (Brasil)", sem login para escolher. No painel do computador o botão "Speak it" ficou carregando; a reprodução do áudio não foi confirmada.
+- Termos: https://cloud.google.com/terms/services lista o Text-to-Speech nos serviços de IA e diz que "Generative AI Services also includes any generative AI features or functionality of a Service". O Text-to-Speech não aparece nomeado na lista de IA generativa; a aplicação da cláusula 20.a às vozes Chirp 3 (que a página de preços descreve como baseadas em LLM) é interpretação nossa.
+
+Falas de teste:
+- Lupa: Dentro do olho existe uma lente natural: o cristalino. Com ultrassom, o cristalino é quebrado em pedacinhos e aspirado.
+- Nico: Ah, então a janelinha da Vó embaçou!
+- Nena: Acordada? Trocar uma lente? Me explica isso direitinho.
+
+Fase 2 (só depois de escolher as vozes): conta no Google Cloud, faturamento e acesso à API, feitos pelo Tulio. Falta resolver como obter o tempo de cada palavra (usado na legenda e na boca dos personagens).

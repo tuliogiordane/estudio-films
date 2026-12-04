@@ -1,0 +1,41 @@
+{
+  "_nota": "Equipe de modelos definida pelo Tulio em 2026-11-23. A sessão principal é a ORQUESTRADORA: lê o pedido, pergunta o formato, chama cada função pela ferramenta Agent (model + effort) e confere o resultado. Mudar a equipe = editar este arquivo.",
+  "funcoes": {
+    "pesquisa-e-roteiro": {
+      "modelo": "haiku",
+      "esforco": "medium",
+      "nome": "Haiku 5.5 · Médio",
+      "faz": ["pesquisa e fontes (sources/<slug>.md)", "roteiro no formato narration.json (PT e EN)"],
+      "briefing": ".claude/skills/novo-video/papeis/haiku-pesquisa-roteiro.md",
+      "entrega": ["episodes/<NN-slug>/01-pesquisa.md", "sources/<slug>.md", "episodes/<NN-slug>/02-roteiro.json"]
+    },
+    "decupagem-locucao-montagem": {
+      "modelo": "sonnet",
+      "esforco": "medium",
+      "nome": "Sonnet 5.5 · Médio",
+      "faz": ["decupagem (plano a plano)", "locução (npm run voice + ajuste de ritmo)", "montagem (composições, render, capa, validação, pacote de postagem)"],
+      "briefing": ".claude/skills/novo-video/papeis/sonnet-decupagem-locucao-montagem.md",
+      "entrega": ["episodes/<NN-slug>/04-decupagem.json", "public/voice/*", "renders em Films\\", "episodes/<NN-slug>/07-postagem.md"]
+    },
+    "modelagem-e-direcao": {
+      "modelo": "opus",
+      "esforco": "medium",
+      "nome": "Opus 5.5 · Médio",
+      "faz": ["modelagem 3D em código (cenários, objetos, anatomia, trajes novos)", "direção: aprovar roteiro e fatos, aprovar decupagem, revisar quadros renderizados, checar anti-template"],
+      "briefing": ".claude/skills/novo-video/papeis/opus-modelagem-direcao.md",
+      "entrega": ["episodes/<NN-slug>/03-direcao-roteiro.md", "src/** (modelos novos)", "episodes/<NN-slug>/05-modelos.md", "episodes/<NN-slug>/06-direcao-render.md"]
+    }
+  },
+  "fluxo": [
+    { "passo": 1, "quem": "orquestrador", "o_que": "perguntar formato → nicho/assunto/idiomas" },
+    { "passo": 2, "quem": "pesquisa-e-roteiro", "o_que": "pesquisa + roteiro" },
+    { "passo": 3, "quem": "modelagem-e-direcao", "o_que": "auditar fatos e aprovar o roteiro (portão de qualidade 1)" },
+    { "passo": 4, "quem": "Tulio", "o_que": "ler o roteiro e dar o 'pode seguir'" },
+    { "passo": 5, "quem": "decupagem-locucao-montagem", "o_que": "decupagem; lista também os modelos novos necessários" },
+    { "passo": 6, "quem": "modelagem-e-direcao", "o_que": "aprovar a decupagem e construir os modelos novos" },
+    { "passo": 7, "quem": "decupagem-locucao-montagem", "o_que": "locução + montagem + render + validação + capa" },
+    { "passo": 8, "quem": "modelagem-e-direcao", "o_que": "revisar quadros e som do render (portão de qualidade 2)" },
+    { "passo": 9, "quem": "decupagem-locucao-montagem", "o_que": "corrigir o que a direção pediu e gerar o pacote de postagem" },
+    { "passo": 10, "quem": "Tulio", "o_que": "assistir, aprovar e postar (ou pedir upload)" }
+  ]
+}

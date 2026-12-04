@@ -1,0 +1,91 @@
+{
+ "text": "Eu sou a doutora Lupa, chefe da equipe. Agora eu vou explicar cada etapa com muito cuidado.",
+ "duration": 6.432,
+ "words": [
+  {
+   "t": 0.1,
+   "d": 0.1125,
+   "text": "Eu"
+  },
+  {
+   "t": 0.225,
+   "d": 0.2125,
+   "text": "sou"
+  },
+  {
+   "t": 0.45,
+   "d": 0.0625,
+   "text": "a"
+  },
+  {
+   "t": 0.525,
+   "d": 0.4,
+   "text": "doutora"
+  },
+  {
+   "t": 0.9375,
+   "d": 0.425,
+   "text": "Lupa"
+  },
+  {
+   "t": 1.5875,
+   "d": 0.325,
+   "text": "chefe"
+  },
+  {
+   "t": 1.925,
+   "d": 0.1125,
+   "text": "da"
+  },
+  {
+   "t": 2.05,
+   "d": 0.4875,
+   "text": "equipe"
+  },
+  {
+   "t": 2.8,
+   "d": 0.3375,
+   "text": "Agora"
+  },
+  {
+   "t": 3.15,
+   "d": 0.0625,
+   "text": "eu"
+  },
+  {
+   "t": 3.225,
+   "d": 0.15,
+   "text": "vou"
+  },
+  {
+   "t": 3.3875,
+   "d": 0.475,
+   "text": "explicar"
+  },
+  {
+   "t": 3.9,
+   "d": 0.25,
+   "text": "cada"
+  },
+  {
+   "t": 4.1625,
+   "d": 0.425,
+   "text": "etapa"
+  },
+  {
+   "t": 4.6,
+   "d": 0.1375,
+   "text": "com"
+  },
+  {
+   "t": 4.75,
+   "d": 0.275,
+   "text": "muito"
+  },
+  {
+   "t": 5.0375,
+   "d": 0.525,
+   "text": "cuidado"
+  }
+ ]
+}

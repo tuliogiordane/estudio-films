@@ -1,0 +1,42 @@
+{
+  "_nota": "Uma entrada por episódio. 'pt' e 'en' têm 2 linhas curtas (máx. ~14 caracteres cada, caixa alta). Linha 1 em branco, linha 2 em amarelo. 'mouth': expressão do Bloco (open = choque). Rode 'npm run covers'. 'cloudy': true só para a catarata (olho turvo).",
+  "covers": [
+    {
+      "id": "catarata",
+      "mouth": "open",
+      "pt": [
+        "VOCÊ OPERA",
+        "ACORDADO?"
+      ],
+      "en": [
+        "WIDE AWAKE",
+        "SURGERY?"
+      ],
+      "cloudy": true
+    },
+    {
+      "id": "stent",
+      "mouth": "open",
+      "pt": [
+        "ARTÉRIA ABERTA",
+        "PELO PULSO"
+      ],
+      "en": [
+        "HEART ARTERY",
+        "VIA THE WRIST"
+      ]
+    },
+    {
+      "id": "vesicula",
+      "mouth": "open",
+      "pt": [
+        "VESÍCULA SAI",
+        "POR FURINHOS"
+      ],
+      "en": [
+        "GALLBLADDER",
+        "VIA TINY HOLES"
+      ]
+    }
+  ]
+}

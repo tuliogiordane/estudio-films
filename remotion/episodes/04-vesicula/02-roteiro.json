@@ -1,0 +1,121 @@
+{
+  "_nota": "Roteiro do episódio 04 (vesícula), revisão 2 após reprovação da Direção (2026-11-23). Plataforma: youtube-shorts. PT renderizado; EN pronto no roteiro. Fontes: sources/vesicula.md. Anti-template: cenas e revelação (corte em janela de duas estruturas e tenda de gás) diferentes do stent.",
+  "voices": { "pt": "pt-BR-AntonioNeural", "en": "en-US-AndrewNeural" },
+  "baseRate": "+12%",
+  "cenasNovas": [
+    {
+      "scene": "belly-holes",
+      "descricao": "Barriga de blocos vista de frente, em tom de atlas azul-petróleo. À esquerda, um corte grande e aberto; à direita, alguns furinhos pequenos, cada um com um ponto de luz. A comparação aparece com o contorno da barriga inteiro e sem sangue.",
+      "personagens": []
+    },
+    {
+      "scene": "belly-gas-tent",
+      "descricao": "Barriga de blocos vista de frente, em tom de atlas azul-petróleo. Uma névoa branca suave (gás CO2) entra e a parede do abdômen sobe como uma tenda. Um ponto de luz menta, a câmera, entra por um furinho; dois pontos lilás (As Mãos) indicam os cortes de trabalho. Sem sangue.",
+      "personagens": ["As Mãos (só luvas e instrumento)"]
+    },
+    {
+      "scene": "pear-stalk-cut",
+      "descricao": "Corte transversal em tom de atlas: a vesícula é uma bolsa em forma de pera, na cor natural de bile (verde-oliva escuro, separada do acento menta), presa por um pedúnculo com dois tubos finos. Dentro dela, pedrinhas em bloco cinza aparecem uma a uma. O fígado fica visível ao fundo como marco anatômico, até o fim de clip-lift-out. Sem sangue.",
+      "personagens": ["Nico (reação em close na dor)"]
+    },
+    {
+      "scene": "two-tubes-window",
+      "descricao": "Detalhe do pedúnculo em close. A Lupa quadrada gigante desce e varre a área. Primeiro, o terço inferior da vesícula fica solto do fígado. Depois, ao redor da vesícula surgem só DUAS estruturas, cada uma em cor distinta: o ducto cístico (bile) e a artéria cística. A via biliar principal aparece translúcida ao lado, para mostrar o que não deve ser tocado. Um único pulso de luz branca marca a confirmação antes do corte. Os outros tecidos ficam translúcidos.",
+      "personagens": ["Lupa (levanta a lupa e confere as duas estruturas)"]
+    },
+    {
+      "scene": "clip-lift-out",
+      "descricao": "Em plano contínuo de ~6 s, na ordem: As Mãos fecham as duas estruturas com clipes cinza-menta, um de cada vez; cortam entre os clipes; soltam a vesícula do fígado; e a puxam para fora por um pequeno corte. O fígado segue visível como marco. Sem sangue; um estalo suave de clique marca cada clipe. Sem som de corte.",
+      "personagens": ["As Mãos (só luvas e instrumento)"]
+    },
+    {
+      "scene": "gas-shoulder",
+      "descricao": "Silhueta do Nico de perfil, com a mão no ombro. Dentro do tronco, uma nuvem branca fraca fica sob o diafragma, irritando o nervo frênico: uma linha fina se acende em brilho suave e contínuo, do diafragma até o ombro, sem pulsar (o único pulso de luz está em two-tubes-window). A dor aparece como referida no ombro, não como gás no ombro. Sem sangue.",
+      "personagens": ["Nico (mão no ombro, expressão de desconforto leve)"]
+    },
+    {
+      "scene": "consult-note",
+      "descricao": "Nico sentado, com um cartão de bloco na mão, em frente a um fundo azul-petróleo. O cartão mostra a frase final de aviso. Sem cena de sala de cirurgia.",
+      "personagens": ["Nico (sorriso e cartão de aviso)"]
+    }
+  ],
+  "beats": [
+    {
+      "id": "hook",
+      "scene": "belly-holes",
+      "pt": "Dá para tirar a vesícula por furinhos na barriga?",
+      "en": "Can a gallbladder come out through tiny holes in the belly?",
+      "callout": { "pt": "POR FURINHOS", "en": "TINY HOLES" }
+    },
+    {
+      "id": "stones",
+      "scene": "pear-stalk-cut",
+      "pt": "Bile se acumula na vesícula, e pedrinhas podem se formar nela.",
+      "en": "Bile builds up in the gallbladder, and stones can form in it.",
+      "callout": { "pt": "PEDRINHA", "en": "GALLSTONE" }
+    },
+    {
+      "id": "pain",
+      "scene": "pear-stalk-cut",
+      "pt": "Se uma pedra trava, a dor vem em cima da barriga, no meio ou à direita.",
+      "en": "If a stone blocks it, pain comes in the upper belly, middle or right."
+    },
+    {
+      "id": "treatment",
+      "scene": "belly-gas-tent",
+      "pt": "Quando as pedras dão sintoma, o tratamento usual é tirar a vesícula, muitas vezes por vídeo.",
+      "en": "When stones cause symptoms, the usual fix is removing the gallbladder, often by laparoscopy.",
+      "callout": { "pt": "VIDEOLAPAROSCOPIA", "en": "LAPAROSCOPY" }
+    },
+    {
+      "id": "gas",
+      "scene": "belly-gas-tent",
+      "pt": "Antes, a barriga é enchida com gás CO2. Ele cria espaço para a câmera enxergar.",
+      "en": "First, the belly is filled with CO2 gas. It creates space so the camera can see.",
+      "callout": { "pt": "GÁS CO2", "en": "CO2 GAS" }
+    },
+    {
+      "id": "lupa",
+      "scene": "two-tubes-window",
+      "pt": "A equipe confere: só duas estruturas chegam à vesícula.",
+      "en": "The team checks: only two structures reach the gallbladder.",
+      "slotExtra": 0.5,
+      "callout": { "pt": "DUAS ESTRUTURAS", "en": "TWO STRUCTURES" }
+    },
+    {
+      "id": "clip",
+      "scene": "clip-lift-out",
+      "pt": "Clipes fecham as duas passagens, e a vesícula é retirada do corpo.",
+      "en": "Clips close both passages, and the gallbladder is removed from the body.",
+      "callout": { "pt": "CLIPE", "en": "CLIP" }
+    },
+    {
+      "id": "risk",
+      "scene": "two-tubes-window",
+      "pt": "Mas há risco de lesar a via da bile, em cerca de 3 a cada 1.000 cirurgias.",
+      "en": "But the bile duct can be injured, in about 3 of every 1,000 surgeries.",
+      "callout": { "pt": "VIA DA BILE", "en": "BILE DUCT" }
+    },
+    {
+      "id": "shoulder",
+      "scene": "gas-shoulder",
+      "pt": "Muita gente sente dor no ombro depois. Isso costuma ser gás que sobrou na barriga.",
+      "en": "Many people feel shoulder pain afterward. It is often gas left in the belly.",
+      "callout": { "pt": "DOR NO OMBRO", "en": "SHOULDER PAIN" }
+    },
+    {
+      "id": "comment",
+      "scene": "consult-note",
+      "pt": "Em geral, dá para viver normalmente sem ela. Sabia disso? E aí, comenta com a palavra: BILE.",
+      "en": "Generally, you can live normally without it. Did you know? Comment the word: BILE.",
+      "slotExtra": 1.6,
+      "callout": { "pt": "SEM VESÍCULA", "en": "NO GALLBLADDER" }
+    },
+    {
+      "id": "share",
+      "scene": "consult-note",
+      "pt": "E manda pra quem vai SE operar. MAS LEMBRE-SE, isto não substitui consulta médica.",
+      "en": "And send it to someone who is about to have surgery. BUT REMEMBER, this doesn't replace a doctor's visit."
+    }
+  ]
+}

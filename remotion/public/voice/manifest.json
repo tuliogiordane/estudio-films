@@ -1,0 +1,254 @@
+{
+  "pt": {
+    "hook": {
+      "duration": 4.296,
+      "rate": "+12%"
+    },
+    "rewind": {
+      "duration": 3.672,
+      "rate": "+42%"
+    },
+    "blurry": {
+      "duration": 4.536,
+      "rate": "+12%"
+    },
+    "glasses": {
+      "duration": 4.176,
+      "rate": "+30%"
+    },
+    "lens": {
+      "duration": 4.152,
+      "rate": "+24%"
+    },
+    "cloudy": {
+      "duration": 4.08,
+      "rate": "+36%"
+    },
+    "cataract": {
+      "duration": 4.56,
+      "rate": "+24%"
+    },
+    "common": {
+      "duration": 2.832,
+      "rate": "+12%"
+    },
+    "drops": {
+      "duration": 4.608,
+      "rate": "+36%"
+    },
+    "noPain": {
+      "duration": 4.104,
+      "rate": "+30%"
+    },
+    "how": {
+      "duration": 4.896,
+      "rate": "+24%"
+    },
+    "cut": {
+      "duration": 4.944,
+      "rate": "+12%"
+    },
+    "sag": {
+      "duration": 4.584,
+      "rate": "+24%"
+    },
+    "gel": {
+      "duration": 4.176,
+      "rate": "+12%"
+    },
+    "capsule": {
+      "duration": 4.008,
+      "rate": "+12%"
+    },
+    "rhexis": {
+      "duration": 4.32,
+      "rate": "+12%"
+    },
+    "fluid": {
+      "duration": 3.384,
+      "rate": "+12%"
+    },
+    "tooBig": {
+      "duration": 4.224,
+      "rate": "+12%"
+    },
+    "probe": {
+      "duration": 5.112,
+      "rate": "+18%"
+    },
+    "emulsify": {
+      "duration": 4.152,
+      "rate": "+12%"
+    },
+    "empty": {
+      "duration": 4.512,
+      "rate": "+30%"
+    },
+    "react": {
+      "duration": 4.8,
+      "rate": "+24%"
+    },
+    "iolIn": {
+      "duration": 3.48,
+      "rate": "+12%"
+    },
+    "unfold": {
+      "duration": 5.088,
+      "rate": "+12%"
+    },
+    "seal": {
+      "duration": 4.008,
+      "rate": "+42%"
+    },
+    "clear": {
+      "duration": 3.72,
+      "rate": "+12%"
+    },
+    "answer": {
+      "duration": 4.32,
+      "rate": "+18%"
+    },
+    "home": {
+      "duration": 4.464,
+      "rate": "+12%"
+    },
+    "days": {
+      "duration": 3.888,
+      "rate": "+12%"
+    },
+    "comment": {
+      "duration": 4.68,
+      "rate": "+18%"
+    },
+    "share": {
+      "duration": 3.264,
+      "rate": "+12%"
+    }
+  },
+  "en": {
+    "hook": {
+      "duration": 2.856,
+      "rate": "+12%"
+    },
+    "rewind": {
+      "duration": 3.336,
+      "rate": "+12%"
+    },
+    "blurry": {
+      "duration": 3.912,
+      "rate": "+12%"
+    },
+    "glasses": {
+      "duration": 3.624,
+      "rate": "+12%"
+    },
+    "lens": {
+      "duration": 2.376,
+      "rate": "+12%"
+    },
+    "cloudy": {
+      "duration": 3.432,
+      "rate": "+12%"
+    },
+    "cataract": {
+      "duration": 3.696,
+      "rate": "+12%"
+    },
+    "common": {
+      "duration": 2.352,
+      "rate": "+12%"
+    },
+    "drops": {
+      "duration": 3.96,
+      "rate": "+12%"
+    },
+    "noPain": {
+      "duration": 3.36,
+      "rate": "+12%"
+    },
+    "how": {
+      "duration": 3.768,
+      "rate": "+12%"
+    },
+    "cut": {
+      "duration": 3.768,
+      "rate": "+12%"
+    },
+    "sag": {
+      "duration": 3.792,
+      "rate": "+12%"
+    },
+    "gel": {
+      "duration": 3.408,
+      "rate": "+12%"
+    },
+    "capsule": {
+      "duration": 3.024,
+      "rate": "+12%"
+    },
+    "rhexis": {
+      "duration": 2.856,
+      "rate": "+12%"
+    },
+    "fluid": {
+      "duration": 2.952,
+      "rate": "+12%"
+    },
+    "tooBig": {
+      "duration": 2.88,
+      "rate": "+12%"
+    },
+    "probe": {
+      "duration": 4.248,
+      "rate": "+12%"
+    },
+    "emulsify": {
+      "duration": 3.192,
+      "rate": "+12%"
+    },
+    "empty": {
+      "duration": 3.552,
+      "rate": "+12%"
+    },
+    "react": {
+      "duration": 4.08,
+      "rate": "+12%"
+    },
+    "iolIn": {
+      "duration": 3.216,
+      "rate": "+12%"
+    },
+    "unfold": {
+      "duration": 4.44,
+      "rate": "+12%"
+    },
+    "seal": {
+      "duration": 3.648,
+      "rate": "+12%"
+    },
+    "clear": {
+      "duration": 3.216,
+      "rate": "+12%"
+    },
+    "answer": {
+      "duration": 2.616,
+      "rate": "+12%"
+    },
+    "home": {
+      "duration": 3.096,
+      "rate": "+12%"
+    },
+    "days": {
+      "duration": 3.072,
+      "rate": "+12%"
+    },
+    "comment": {
+      "duration": 3.408,
+      "rate": "+12%"
+    },
+    "share": {
+      "duration": 2.4,
+      "rate": "+12%"
+    }
+  }
+}

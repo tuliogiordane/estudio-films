@@ -1,0 +1,102 @@
+{
+  "_nota": "Nichos do canal. O elenco, a paleta e a estrutura de gancho são os mesmos em todos (ver brand/identidade.md); o que muda é o 'mundo' (cenário) e o tipo de revelação. Não há números de RPM aqui de propósito: não consegui verificar, medir no painel.",
+  "cirurgia": {
+    "status": "ativo",
+    "promessa": "Revelar o que fica escondido dentro do corpo e responder a pergunta que todo mundo tem antes de entrar na sala de cirurgia.",
+    "mundo": "consultório + sala de cirurgia + corte anatômico (atlas azul-petróleo)",
+    "revelacao": "corte transversal do órgão, instrumento entrando e causando mudança visível",
+    "formatoGancho": "Você vai [fazer algo estranho] enquanto [algo acontece dentro de você].",
+    "fontes": "obrigatório: universidades/sociedades médicas, listadas em sources/<episodio>.md",
+    "riscos": [
+      "YouTube trata 'persona de IA de pessoa real falando de saúde' como não monetizável. Nossos personagens são blocos originais e a voz é genérica, mas nunca usar rosto/voz de médico real.",
+      "Conteúdo médico: sempre incluir aviso 'não substitui consulta' e fontes.",
+      "Evitar conteúdo perturbador/sangrento (categoria 'off-putting' do YouTube). Manter o estilo limpo e clínico.",
+      "Assuntos sensíveis (bariátrica, peso) ficam fora por decisão do canal."
+    ],
+    "fila": [
+      "stent-cateterismo",
+      "cesarea",
+      "vesicula-videolaparoscopia",
+      "pedra-no-rim",
+      "apendicite",
+      "implante-dentario",
+      "miopia-laser",
+      "protese-joelho",
+      "hernia-inguinal"
+    ]
+  },
+  "corpo-humano": {
+    "status": "ideia",
+    "promessa": "O que acontece dentro do corpo no dia a dia (soluço, febre, arrepio...).",
+    "mundo": "mesmo elenco, cenário de casa + corte anatômico",
+    "revelacao": "o corpo visto por dentro, em escala",
+    "riscos": [
+      "Mesmas regras de saúde do nicho cirurgia."
+    ]
+  },
+  "como-funciona": {
+    "status": "ideia",
+    "promessa": "Desmontar objetos e sistemas do cotidiano (casa, carro, cidade) para mostrar o que os sustenta.",
+    "mundo": "cenário de bloco com corte transversal",
+    "revelacao": "levantar/abrir a estrutura e mostrar por dentro (inspiração: Desmontando o Mundo)",
+    "riscos": [
+      "Baixo risco de política; verificar fatos técnicos."
+    ]
+  },
+  "dinheiro-simples": {
+    "status": "ideia",
+    "promessa": "Explicar conceitos financeiros básicos com o mesmo elenco.",
+    "mundo": "cenário de casa/loja",
+    "riscos": [
+      "Não dar conselho de investimento personalizado.",
+      "YouTube também restringe 'persona de IA falando de finanças': usar só personagens de bloco, nunca pessoa real simulada."
+    ]
+  },
+  "infantil-engracado": {
+    "status": "ideia",
+    "promessa": "Humor e non-sense com a crew para crianças e famílias.",
+    "mundo": "casa, quintal, escola de bloco",
+    "elenco": [
+      "cacula",
+      "amigo",
+      "pet",
+      "paciente"
+    ],
+    "riscos": [
+      "Conteúdo voltado a crianças tem regras próprias: no YouTube é preciso marcar 'feito para crianças' (restringe comentários e personalização de anúncios — conferir efeitos na receita antes de apostar).",
+      "Evitar conteúdo perturbador ou imitável por crianças (a categoria 'off-putting' e as regras de segurança infantil).",
+      "Non-sense ainda precisa de roteiro novo a cada vídeo (anti-template)."
+    ]
+  },
+  "religioso": {
+    "status": "ideia",
+    "promessa": "Histórias, valores e tradições contados pela crew.",
+    "mundo": "casa da vó, comunidade, cenário bíblico/tradicional de bloco",
+    "elenco": [
+      "vovo",
+      "cacula",
+      "paciente",
+      "guia"
+    ],
+    "riscos": [
+      "Definir ANTES a(s) tradição(ões) religiosa(s) do canal; o tom e as regras mudam muito entre elas.",
+      "Representar figuras sagradas pode ser sensível ou proibido em algumas tradições: decidir com cuidado, preferir contar a história por narração e personagens da crew.",
+      "Checar fatos em fontes da própria tradição e evitar proselitismo agressivo ou promessas milagrosas (risco de política e de reputação)."
+    ]
+  },
+  "curiosidades": {
+    "status": "ideia",
+    "promessa": "'Você sabia?': fatos surpreendentes, explicados visualmente com a Lupa.",
+    "mundo": "cenários variados de bloco, cortes e zooms com a lupa",
+    "elenco": [
+      "guia",
+      "paciente",
+      "amigo",
+      "cacula"
+    ],
+    "riscos": [
+      "Fato verificado com fonte em CADA vídeo (curiosidade falsa derruba a marca).",
+      "Alto risco de virar 'lista repetitiva': variar mecanismo de revelação."
+    ]
+  }
+}

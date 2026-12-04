@@ -1,0 +1,61 @@
+{
+  "_nota": "Specs por plataforma. 'verificado' = confirmado em fonte oficial em 2026-11-23; 'conferir' = veio de blog/terceiros ou muda com frequência, confirmar no painel antes de apostar.",
+  "youtube-shorts": {
+    "nome": "YouTube Shorts",
+    "formato": { "largura": 1080, "altura": 1920, "fps": 30 },
+    "duracao": { "idealSeg": [30, 60], "maxSeg": 180 },
+    "titulo": { "maxCaracteres": 50, "palavraEmMaiuscula": 1, "nota": "As primeiras palavras aparecem no feed. Fonte: vídeo de referência (afirmação do criador, não regra do YouTube)." },
+    "cta": "só no último beat; pedir comentário de UMA palavra",
+    "capa": { "necessaria": true, "formato": "vertical 1080x1920 enviada pelo Studio" },
+    "publicacao": { "agendar": true, "metodo": "Studio ou API Data v3 (status.publishAt)", "relacionado": "vincular ao vídeo longo" },
+    "monetizacao": {
+      "verificado": "Desde 01/02/2027: novo canal entra no YPP com 8.000 horas assistidas em 365 dias OU 20 milhões de views qualificadas de Shorts em 90 dias. Receita de anúncios dos Shorts exige 10 milhões de views qualificadas em 90 dias; abaixo disso o canal segue no YPP e ganha só do longo. Quem já está no YPP não muda. Fonte: blog.youtube (10/08/2026).",
+      "conferir": "Limites de fan funding (500 inscritos) e o que conta como 'view qualificada'.",
+      "implicacao": "Para um canal novo, Shorts sozinhos são um caminho muito longo até a primeira receita. O vídeo longo (8.000 h) e outras fontes são mais realistas."
+    }
+  },
+  "instagram-reels": {
+    "nome": "Instagram Reels",
+    "formato": { "largura": 1080, "altura": 1920, "fps": 30 },
+    "duracao": { "idealSeg": [30, 90], "maxSeg": 180 },
+    "titulo": { "maxCaracteres": 125, "nota": "Legenda curta; a primeira linha é o gancho." },
+    "cta": "comentar + enviar para alguém (envios pesam no alcance para não seguidores)",
+    "capa": { "necessaria": true, "formato": "capa vertical; manter a parte importante no centro (grade do perfil corta)" },
+    "publicacao": { "agendar": true, "metodo": "Meta Graph API (conta profissional ligada a uma Página) ou Meta Business Suite", "conferir": true },
+    "monetizacao": {
+      "verificado": "Os bônus de Reels são por convite e por tempo limitado; o programa antigo 'Reels Play' acabou para novos convites em 2023. Originalidade é exigida (conteúdo não original é penalizado).",
+      "conferir": "Elegibilidade no Brasil. O Facebook tem o 'Creator Fast Track' no Brasil (20 mil seguidores em IG, TikTok ou YouTube + 30 mil views em 30 dias), conferir no Central do Criador.",
+      "implicacao": "Instagram serve sobretudo para audiência e marca; não conte com renda direta no início."
+    }
+  },
+  "tiktok": {
+    "nome": "TikTok",
+    "formato": { "largura": 1080, "altura": 1920, "fps": 30 },
+    "duracao": { "idealSeg": [61, 120], "maxSeg": 600, "nota": "Creator Rewards só paga vídeos com mais de 1 minuto" },
+    "titulo": { "maxCaracteres": 150 },
+    "cta": "comentar + salvar/enviar",
+    "capa": { "necessaria": false },
+    "publicacao": { "agendar": true, "metodo": "TikTok Studio (web) ou Content Posting API (exige aprovação do app)", "conferir": true },
+    "monetizacao": {
+      "conferir": "Blogs de 2024-2026 citam: 18+ anos, 10 mil seguidores, 100 mil views em 30 dias, conta pessoal, vídeos com mais de 1 minuto e Brasil como país elegível. Confirmar no TikTok Studio > Creator Rewards.",
+      "implicacao": "Reels de 2:30 já cumprem o 'mais de 1 minuto'."
+    }
+  },
+  "youtube-longo": {
+    "nome": "YouTube (vídeo longo 16:9)",
+    "formato": { "largura": 1920, "altura": 1080, "fps": 30 },
+    "duracao": { "idealSeg": [480, 720], "maxSeg": 43200, "nota": "Acima de 8 min permite anúncios no meio do vídeo (conferir). Nosso episódio 01 tem 2:30: é bom para retenção, ruim para receita por vídeo." },
+    "titulo": { "maxCaracteres": 70 },
+    "cta": "inscrever + próximo vídeo na tela final",
+    "capa": { "necessaria": true, "formato": "1280x720 horizontal" },
+    "publicacao": { "agendar": true, "metodo": "Studio ou API Data v3" },
+    "monetizacao": {
+      "verificado": "Mesmas regras de entrada do YPP acima (8.000 horas qualificadas em 365 dias para novos canais, a partir de 01/02/2027).",
+      "implicacao": "Horas assistidas valem mais do que views: séries de 8-12 min por tema têm mais retorno que um único vídeo curto."
+    }
+  },
+  "_api_youtube": {
+    "verificado": "Vídeos enviados pela API (videos.insert) por um projeto Google não verificado, criado depois de 28/07/2020, ficam travados como privados até o projeto passar por uma auditoria de conformidade. Fonte: documentação do Google.",
+    "conferir": "Se a API aceita enviar capa (thumbnails.set) para Shorts; custo de cota por upload."
+  }
+}

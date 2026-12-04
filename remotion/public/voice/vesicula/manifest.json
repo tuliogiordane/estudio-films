@@ -1,0 +1,48 @@
+{
+  "pt": {
+    "hook": {
+      "duration": 3.12,
+      "rate": "+12%"
+    },
+    "stones": {
+      "duration": 4.272,
+      "rate": "+12%"
+    },
+    "pain": {
+      "duration": 4.824,
+      "rate": "+12%"
+    },
+    "treatment": {
+      "duration": 5.64,
+      "rate": "+12%"
+    },
+    "gas": {
+      "duration": 5.376,
+      "rate": "+24%"
+    },
+    "lupa": {
+      "duration": 3.984,
+      "rate": "+12%"
+    },
+    "clip": {
+      "duration": 4.512,
+      "rate": "+12%"
+    },
+    "risk": {
+      "duration": 4.92,
+      "rate": "+12%"
+    },
+    "shoulder": {
+      "duration": 5.616,
+      "rate": "+18%"
+    },
+    "comment": {
+      "duration": 7.872,
+      "rate": "+18%"
+    },
+    "share": {
+      "duration": 6.024,
+      "rate": "+12%"
+    }
+  }
+}

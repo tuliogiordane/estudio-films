@@ -1,0 +1,263 @@
+{
+  "status": "COMPLETO nos takes T1 a T9 com o elenco confirmado, para revisão do Tulio. Fatos com fonte (01-pesquisa.md, §4). Não renderizar antes da aprovação.",
+  "voices": {
+    "pt": "pt-BR-ThalitaMultilingualNeural"
+  },
+  "baseRate": "+0%",
+  "aberturaEscolhida": {
+    "pergunta": "Imagina trocarem uma lente dentro do seu olho, com você acordado.",
+    "tela": "COM VOCÊ ACORDADO?",
+    "decidido": "Tulio, 2026-12-03"
+  },
+  "opcoesAbertura": [
+    {
+      "pergunta": "Qual parte do olho é trocada numa cirurgia de catarata?",
+      "titulo": "Qual parte do olho é TROCADA na catarata?"
+    },
+    {
+      "pergunta": "Você operaria o olho acordado?",
+      "titulo": "Você operaria o olho ACORDADO?"
+    },
+    {
+      "pergunta": "Dá para trocar uma lente dentro do seu olho?",
+      "titulo": "Dá para TROCAR uma lente do olho?"
+    }
+  ],
+  "cenasNovas": {
+    "_nota": "Elenco no campo elenco. Cenário: centro cirúrgico (cenario_centro_v1).",
+    "nena-close": "Close da Vó Nena com visão borrada, pergunta na tela (T1).",
+    "lupa-mergulho": "A Lupa em pé junto da cabeceira, Nico ao lado dela; câmera alta atrás da cabeça da Lupa, até a lente sobre o rosto da Vó Nena (T2). Medição nova do mergulho.",
+    "olho-corte": "Olho em corte realista, câmera quase fixa, com o cristalino (T3) e a incisão na borda da córnea (T5). Modelo novo: olho em corte, íris e cristalino.",
+    "olho-antes": "Mesmo corte, cristalino turvo, caminho da luz como ilustração (T4). Sem texto afirmando mecanismo.",
+    "mãos-instrumentos": "As Mãos seguram colírio, ponta de capsulorrexe, ponta de ultrassom e lente dobrada (T5 a T7). Forma geral, sem sangue.",
+    "olho-depois": "Mesmo ângulo do olho em corte de T4, com a lente nova no lugar do cristalino (T8).",
+    "nico-comenta": "Nico em quadro pequeno ou plano rápido ao lado da Lupa para a piada, sem cobrir o olho."
+  },
+  "duracaoTotalAprox": "~74 s",
+  "beats": [
+    {
+      "id": "hook",
+      "quem": "lupa",
+      "scene": "nena-close",
+      "take": "T1",
+      "duracaoSegAprox": 3,
+      "pt": "Imagina trocarem uma lente dentro do seu olho, com você acordado.",
+      "callout": {
+        "pt": "COM VOCÊ ACORDADO?"
+      }
+    },
+    {
+      "id": "lupa",
+      "quem": "lupa",
+      "scene": "lupa-mergulho",
+      "take": "T2",
+      "duracaoSegAprox": 4,
+      "pt": "Eu sou a Lupa. Vem comigo olhar por dentro desse olho."
+    },
+    {
+      "id": "nena-reage",
+      "quem": "nena",
+      "scene": "nena-close",
+      "take": "T2",
+      "duracaoSegAprox": 4,
+      "pt": "Acordada? Trocar uma lente? Me explica isso direitinho."
+    },
+    {
+      "id": "cristalino",
+      "quem": "lupa",
+      "scene": "olho-corte",
+      "take": "T3",
+      "duracaoSegAprox": 4,
+      "pt": "Dentro do olho existe uma lente natural: o cristalino.",
+      "callout": {
+        "pt": "CRISTALINO"
+      }
+    },
+    {
+      "id": "turvo",
+      "quem": "lupa",
+      "scene": "olho-corte",
+      "take": "T3",
+      "duracaoSegAprox": 4,
+      "pt": "Na catarata, esse cristalino fica turvo, e a visão pode ficar embaçada.",
+      "callout": {
+        "pt": "CATARATA"
+      }
+    },
+    {
+      "id": "nico-janela",
+      "quem": "nico",
+      "scene": "olho-antes",
+      "take": "T4",
+      "duracaoSegAprox": 3,
+      "pt": "Ah, então a janelinha da Vó embaçou!",
+      "callout": {
+        "pt": "ANTES: CRISTALINO TURVO"
+      }
+    },
+    {
+      "id": "anestesia",
+      "quem": "lupa",
+      "scene": "mãos-instrumentos",
+      "take": "T5",
+      "duracaoSegAprox": 4,
+      "pt": "Primeiro, o olho fica anestesiado com colírio. Você costuma ficar acordado.",
+      "callout": {
+        "pt": "COLÍRIO ANESTÉSICO"
+      }
+    },
+    {
+      "id": "calmante",
+      "quem": "lupa",
+      "scene": "mãos-instrumentos",
+      "take": "T5",
+      "duracaoSegAprox": 3,
+      "pt": "Você pode receber um calmante leve, se precisar."
+    },
+    {
+      "id": "incisao",
+      "quem": "lupa",
+      "scene": "olho-corte",
+      "take": "T5",
+      "duracaoSegAprox": 4,
+      "pt": "O cirurgião faz uma incisão bem pequena, na borda da córnea.",
+      "callout": {
+        "pt": "INCISÃO NA BORDA DA CÓRNEA"
+      }
+    },
+    {
+      "id": "capsulorrexe",
+      "quem": "lupa",
+      "scene": "mãos-instrumentos",
+      "take": "T6",
+      "duracaoSegAprox": 4,
+      "pt": "Ele abre uma janela redonda na cápsula que envolve o cristalino.",
+      "callout": {
+        "pt": "CAPSULORREXE"
+      }
+    },
+    {
+      "id": "hidrodissecao",
+      "quem": "lupa",
+      "scene": "mãos-instrumentos",
+      "take": "T6",
+      "duracaoSegAprox": 4,
+      "pt": "Um líquido solta o cristalino da cápsula."
+    },
+    {
+      "id": "facoemulsificacao",
+      "quem": "lupa",
+      "scene": "mãos-instrumentos",
+      "take": "T6",
+      "duracaoSegAprox": 4,
+      "pt": "Com ultrassom, o cristalino é quebrado em pedacinhos e aspirado.",
+      "callout": {
+        "pt": "FACOEMULSIFICAÇÃO"
+      }
+    },
+    {
+      "id": "lente-entra",
+      "quem": "lupa",
+      "scene": "mãos-instrumentos",
+      "take": "T7",
+      "duracaoSegAprox": 4,
+      "pt": "Uma lente nova, dobrada, entra pela mesma incisão.",
+      "callout": {
+        "pt": "LENTE INTRAOCULAR"
+      }
+    },
+    {
+      "id": "lente-abre",
+      "quem": "lupa",
+      "scene": "olho-corte",
+      "take": "T7",
+      "duracaoSegAprox": 4,
+      "pt": "Ela se abre dentro da cápsula, geralmente atrás da íris."
+    },
+    {
+      "id": "sem-pontos",
+      "quem": "lupa",
+      "scene": "olho-corte",
+      "take": "T7",
+      "duracaoSegAprox": 4,
+      "pt": "Geralmente não são necessários pontos: a incisão se fecha sozinha."
+    },
+    {
+      "id": "nico-ponto",
+      "quem": "nico",
+      "scene": "nico-comenta",
+      "take": "T7",
+      "duracaoSegAprox": 3,
+      "pt": "Geralmente sem ponto? A Vó ia querer costurar isso!"
+    },
+    {
+      "id": "depois",
+      "quem": "lupa",
+      "scene": "olho-depois",
+      "take": "T8",
+      "duracaoSegAprox": 3,
+      "pt": "Agora, a lente nova ocupa o lugar do cristalino turvo.",
+      "callout": {
+        "pt": "DEPOIS: LENTE NOVA"
+      }
+    },
+    {
+      "id": "aviso",
+      "quem": "lupa",
+      "scene": "olho-depois",
+      "take": "T9",
+      "duracaoSegAprox": 4,
+      "pt": "Este vídeo é informativo e não substitui consulta com o seu médico."
+    },
+    {
+      "id": "cta",
+      "quem": "lupa",
+      "scene": "olho-depois",
+      "take": "T9",
+      "duracaoSegAprox": 4,
+      "pt": "Se quiser entender melhor, comente com a palavra LENTE.",
+      "callout": {
+        "pt": "COMENTE: LENTE"
+      }
+    },
+    {
+      "id": "canal",
+      "quem": "lupa",
+      "scene": "final-canal",
+      "take": "T9",
+      "duracaoSegAprox": 3,
+      "pt": "Sutura em Pixel.",
+      "callout": {
+        "pt": "SUTURA EM PIXEL"
+      }
+    }
+  ],
+  "elenco": {
+    "decidido": "2026-12-03 (Tulio: Vó Nena paciente; Nico auxiliar da Lupa, a critério do Claude)",
+    "lupa": "lupa_v3, fala e explica",
+    "nena": "nena_v4, paciente (sem óculos no mergulho e na cirurgia; roupa de paciente)",
+    "nico": "nico_v4, auxiliar da Lupa: só duas piadas curtas; não segura instrumentos",
+    "maos": "maos, instrumentos"
+  },
+  "vozesFishEscolhidas": {
+    "_nota": "Escolha do Tulio em 2026-12-03, ouvindo testes do Fish Audio (modelo gratuito s3-pro-free, só para teste, não publicar). Antes da locução final: confirmar direito de uso comercial e autorizar eventual custo. vozesPorPersonagem abaixo é a voz neural anterior, mantida como reserva.",
+    "lupa": { "id": "6fbaf5cf18744f4aa1fbcdf94fdbc609", "nomeNoFish": "Voz Feminina Calma Oração", "licensedNoFish": true },
+    "nico": { "id": "66db91de0a7a422aae296bd3636c4476", "nomeNoFish": "Narrador Sereno e Calmo", "licensedNoFish": true },
+    "nena": { "id": "4bc30a871d954b4d98877bab4059216c", "nomeNoFish": "Avó Gentil", "licensedNoFish": false, "estado": "escolhida pelo Tulio para o som; sem selo licensed (enviada por usuário): não publicar com ela sem resolver a origem ou trocar por voz original" }
+  },
+  "vozesPorPersonagem": {
+    "_nota": "Voz neural (reserva). generate-voice.mjs ainda usa uma voz só por roteiro: precisa passar a ler o campo quem antes da locução.",
+    "lupa": {
+      "voz": "pt-BR-ThalitaMultilingualNeural"
+    },
+    "nena": {
+      "voz": "pt-BR-FranciscaNeural",
+      "rate": "-8%",
+      "pitch": "-10%"
+    },
+    "nico": {
+      "voz": "pt-BR-AntonioNeural",
+      "rate": "+12%"
+    }
+  }
+}

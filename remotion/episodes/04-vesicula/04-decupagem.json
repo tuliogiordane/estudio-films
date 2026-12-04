@@ -1,0 +1,608 @@
+{
+  "_nota": "Decupagem do ep. 04 (vesícula / colecistectomia por videolaparoscopia), YouTube Shorts 1080x1920 30fps, só PT renderizado (EN fica no roteiro). Roteiro aprovado: 02-roteiro.json (textos dos beats comment e share editados pelo Tulio: nao alterar). Slots calculados com a regra de src/reels/reelsTimeline.ts (CPS 15, LEAD 4, PAD 0.35, MIN 2.6, usa o MAIOR entre PT e EN + slotExtra): total 62,77 s + cartão final 3 s = 65,77 s. Os tempos reais virão do manifest de voz (a voz PT costuma ser mais curta que o slot, principalmente em 'share', onde o slot é ditado pelo EN de 105 caracteres). Todos os tempos 'em_s' abaixo são relativos ao início do beat e estimados pela fala PT a 15 cps; reajustar depois do manifest. Base de código a seguir: src/episodes/stent (registro por episódio, Scenes/Overlays/Sfx/calloutPosition/calloutDelay).",
+  "direcao": {
+    "data": "2026-11-23",
+    "veredito": "APROVADO COM AJUSTES (já aplicados neste arquivo e no código; detalhes em 05-modelos.md)",
+    "respostas": {
+      "1_belly_holes": "UMA barriga só, grande, em vez de duas lado a lado (cada uma ficaria com ~450 px no 9:16). A comparação vira sequência no mesmo corpo: f10-30 a linha de incisão grande FECHADA é desenhada abaixo do rebordo costal direito (lado esquerdo da tela = 'à esquerda'); f44-58 ela vira contorno tracejado fraco; f40-58 os 4 furinhos acendem. A vesícula verde-oliva aparece pela pele translúcida desde o quadro 0: a pergunta 'Dá para tirar a VESÍCULA por FURINHOS?' tem o órgão e os furos na mesma imagem.",
+      "2_orbita_gas": "Aprovado, com uma mudança: a órbita vai para o lado DIREITO do Nico (-x), onde estão os furinhos e a vesícula. Linhas de contorno de atlas na parede deixam a tenda legível.",
+      "3_clip_5s": "Aprovado ~5 s contínuos (sem slotExtra; o vídeo já está em 58-63 s).",
+      "4_aviso": "Só o cartão (face B). Sem a faixa HealthNotice: aviso duplicado polui o fim.",
+      "5_consult_note": "Fundo azul-petróleo liso (piso da marca, sem ClinicWorld). Nico casual (o mesmo do ep. inteiro), em pé, plano até a cintura (sem cadeira).",
+      "6_pinca_fantasma": "Aprovada: clipe-fantasma translúcido que para ANTES da via biliar + anel #c94b4b só em fade. Liga o 'mas' à janela das duas estruturas. Nunca encosta.",
+      "7_grade_mil": "Aprovada (3 em 1.000, 2 fontes lidas), entra depois do recuo, com anel amarelo nos 3 blocos para ler no celular.",
+      "8_lupa_slot": "Mantém 4,43 s sem slotExtra. Sequência reordenada para caber: a Lupa entra AO LADO DO TRONCO (fim do gás, mesma câmera), a lente dela vira a transição para dentro (f16-34), gordura some f34-54, fundo levantado f40-58, ducto f56-68, artéria f70-82, pulso f104-116. Se a voz PT acabar antes de 104, o pulso pode subir até f96 (mudar só pulseAt em story.ts).",
+      "9_hook_x_capa": "Confirmado: 1º quadro = barriga com a pergunta (regra dos 3 s); a capa continua o Nico em reação (covers.json).",
+      "10_hiss": "Sem som novo: 'whoosh-low' a 0.22 no beat gas (menos coisa para sintetizar e conferir)."
+    },
+    "ajustesExtras": [
+      "Callouts: todos centrados em top 400 (não 480). No shell, o callout centrado só tem 540 px de largura disponível e quebra textos de 2+ palavras em 2 linhas; em 400 eles terminam ~560, acima da faixa do assunto. VIDEOLAPAROSCOPIA (uma palavra) cabe em 76 px sem quebra.",
+      "BodyMapAbdomen: top-left (left 36, top 150, 180 px), não left 40/top 780: em 780 ele invadia a faixa do assunto e a faixa das legendas (até 1270).",
+      "As Mãos no interior do abdome aparecem só como instrumentos finos com uma faixa lilás na haste (luva fora do corpo não faria sentido dentro da cavidade). Fora do corpo, só os pontos lilás (beat gas).",
+      "Rótulos ('DUCTO CÍSTICO', 'ARTÉRIA CÍSTICA') um de cada vez no beat lupa, com linha fina, limpos depois do pulso (texto em src/episodes/vesicula/text.ts).",
+      "pear-stalk-cut sem gordura: o pedúnculo com os dois tubos (ainda neutros, sem nome) aparece desde stones; a cor só 'acende' na janela (lupa).",
+      "Pulso único = cascas brancas sobre o ducto e a artéria + brilho 2D suave, 12 quadros, junto do chime. Dor (pain), nervo (shoulder) e pontos de luz só com brilho estável."
+    ]
+  },
+  "formato": {
+    "plataforma": "youtube-shorts",
+    "largura": 1080,
+    "altura": 1920,
+    "fps": 30,
+    "idioma_render": "pt",
+    "duracao_estimada_s": 65.77
+  },
+  "zonaSegura": {
+    "regra": "Shorts: nada importante com y > 1380 (UI do app). Também evitar a coluna direita x > 940 entre y 1000 e 1380 (botões do Shorts) e y < 140 (título/ícones do topo).",
+    "legendas": "WordCaptions do Reels inalterado: uma palavra por vez, top 1240, 112 px/900. A faixa y 1180-1340 fica LIVRE de HUD e de cena essencial.",
+    "callouts": "Todos os beats: centro, top 400, inclinado -3°, sem linha-guia (Direção: textos de 2+ palavras quebram em 2 linhas no shell e terminam ~560). VIDEOLAPAROSCOPIA cabe em 76 px numa linha.",
+    "bandaDoAssunto": "O objeto principal de toda cena fica enquadrado entre y 560 e y 1150.",
+    "hud": "BodyMapAbdomen no canto superior ESQUERDO (left 36, top 150, 180 px, borda menta, fundo rgba(4,36,40,.78)) — Direção: fora da faixa do assunto e das legendas.",
+    "cartaoDeNico": "Nos beats comment/share o cartão e o rosto do Nico ficam entre y 560 e y 1150."
+  },
+  "paleta": {
+    "fundo": "#0b4a50",
+    "acento": "#5fe3b5 (guia o olhar: câmera, pontos de entrada, anotações. NUNCA em órgão)",
+    "destaque": "#ffd84a (callouts)",
+    "luva": "#8e9be8",
+    "vesicula": "#7d8a3f (verde-oliva de bile, fosca, translúcida ~0.85; interior #5c6b2e). Proibido verde-menta (direção do roteiro).",
+    "bile_nivel": "#b9a63a (líquido de bile dentro da vesícula, bloco translúcido, sem brilho úmido)",
+    "pedrinha": "#b8bcb9 (cinza, blocos pequenos estilizados, 3 a 5 tamanhos)",
+    "figado": "#8f5a48 (marrom-avermelhado dessaturado, fosco; marco anatômico sempre visível de pear-stalk-cut até clip-lift-out)",
+    "ducto_cistico": "#d6c45a (amarelo-bile claro, tubo fino)",
+    "arteria_cistica": "#cf6a62 (vermelho-rosado fosco, tubo fino; sem sangue líquido)",
+    "via_biliar_principal": "#cfe3b0 opacity ~0.35 (translúcida, tubo mais grosso ao lado, com contorno fino)",
+    "clipe": "#9fb5b1 (cinza-menta, fosco)",
+    "instrumento": "#d9dfe0 com ponta menta; haste fina",
+    "gas": "#ffffff (névoa branca suave, opacity 0.15-0.4, billboards/partículas)",
+    "parede_abdominal": "#e2ad83 (pele) opacity 0.35 no modo translúcido; camada muscular #d9a88a opacity 0.3",
+    "nervo_frenico": "#fff1b8 (fio fino, brilho suave CONTÍNUO, nunca pulsa)",
+    "anel_alerta": "#c94b4b (fino, só fade, sem piscar)",
+    "pulso_unico": "#ffffff (UM único pulso de luz no vídeo todo: beat lupa, quadro ~108)"
+  },
+  "regrasGerais": [
+    "UM único pulso de luz no vídeo: beat lupa (two-tubes-window), 12 frames, chime. Em risk, gas-shoulder e nos pontos de luz dos furinhos só fade-in e brilho estável.",
+    "Sem som de corte e sem sangue. 'phaco' e 'drip' ficam de fora deste episódio.",
+    "Quem age em two-tubes-window e clip-lift-out são As Mãos (luva lilás + instrumento fino por um furinho). A Lupa só aponta e desce a lupa gigante; ela não opera.",
+    "Vesícula sempre verde-oliva/bile, nunca menta. O menta é só da câmera/pontos de entrada.",
+    "O fígado fica no quadro de pear-stalk-cut até o fim de clip-lift-out (marco ao mudar de escala).",
+    "A incisão grande em belly-holes é uma linha fechada, estilizada (cicatriz-contorno), nunca ferida aberta.",
+    "Câmera fixa durante qualquer ato que o espectador precise seguir do começo ao fim (clip-lift-out inteiro).",
+    "Depois da ação decisiva, limpar anotações e deixar o quadro respirar (final de clip-lift-out e de two-tubes-window)."
+  ],
+  "hud": {
+    "medidor": "Não há medidor neste episódio (o roteiro não tem grandeza que varie).",
+    "mapaDoCorpo": {
+      "nome": "BodyMapAbdomen (novo, ver modelosNovos)",
+      "estilo": "Inset no lado esquerdo (left 40, top 780, 280 px). Silhueta de bloco do Nico de frente (ou perfil em shoulder) com o ponto/zona acesos em menta.",
+      "visivel_em": {
+        "stones": "vesícula acesa (abdome superior direito)",
+        "pain": "zona alta: primeiro no meio, depois à direita (acompanha 'no meio ou à direita'); zona em brilho fixo amarelo suave, não pisca",
+        "lupa": "vesícula acesa",
+        "clip": "vesícula acesa",
+        "shoulder": "diafragma acende fraco e o ombro direito acende (dor referida), ligados por linha fina"
+      },
+      "oculto_em": ["hook", "treatment", "gas", "risk", "comment", "share"]
+    },
+    "legendas": "Sem HUD na faixa y 1180-1340."
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "slot": { "inicio_s": 0, "fim_s": 4.43, "quadros": 133 },
+      "cena": "belly-holes",
+      "plano": "aberto",
+      "camera": "fixa",
+      "cameraDetalhe": "DIREÇÃO: UMA barriga de bloco do Nico (pescoço ao quadril, braços ao lado, calça), de frente, câmera fixa fov 38, contorno inteiro na faixa 560-1150. Pele translúcida mostra a vesícula verde-oliva sob o fígado (outros órgãos ocultos). f10-30: a linha de incisão grande e FECHADA (traço #cfe3dd com marquinhas de pontos) é desenhada abaixo do rebordo costal direito do Nico (lado esquerdo da tela). f44-58: ela vira contorno tracejado fraco. f40-58: 4 furinhos (umbigo, abaixo do esterno, subcostal direito, flanco direito) acendem em sequência, luz menta estável, sem pulsar. f69: push-in 1,5x para os furinhos + vesícula.",
+      "emCena": [],
+      "callout": {
+        "texto_pt": "POR FURINHOS",
+        "posicao": "centro, top 400, inclinado -3° (padrão do hook)",
+        "aparece_em_frame": 6
+      },
+      "hud": "nenhum",
+      "sfx": [
+        { "nome": "pop", "frame": 6, "volume": 0.5, "obs": "callout" },
+        { "nome": "tick", "frame": 14, "volume": 0.2, "obs": "linha de incisão aparece (traço, sem som de corte)" },
+        { "nome": "tick", "frame": 40, "volume": 0.2, "obs": "furinhos acendendo em sequência (uma batida só por par)" }
+      ],
+      "transicaoEntrada": "nenhuma (primeiro quadro)",
+      "transicaoSaida": "whoosh (corte seco para pear-stalk-cut)",
+      "cortesInternos": [
+        { "em_s": 2.3, "plano": "close", "descricao": "na palavra 'furinhos': push-in rápido (1,5x) para os furinhos da barriga da direita; a barriga com a incisão sai de quadro. Tick leve." }
+      ],
+      "reuso": "Block, Floor, Lights e Patient de src/cataract/BlockKit.tsx (torso).",
+      "nota": "A pergunta tem a imagem que a provoca nos 3 s (exigência da Direção). A capa (covers.json) usa o Nico em reação + a frase, e NÃO é este quadro; o primeiro quadro do vídeo é este. Sem pulso de luz."
+    },
+    {
+      "id": "stones",
+      "slot": { "inicio_s": 4.43, "fim_s": 9.07, "quadros": 139 },
+      "cena": "pear-stalk-cut",
+      "plano": "médio",
+      "camera": "deriva",
+      "cameraDetalhe": "Corte transversal: vesícula-pera verde-oliva presa por pedúnculo com dois tubos finos, fígado marrom ao fundo como marco. Câmera frontal com deriva lenta de aproximação (fov 40→34). 0-2 s: o nível de bile sobe dentro da vesícula (0..1). Depois, 3 a 5 pedrinhas cinza aparecem uma a uma, caindo suave no fundo.",
+      "emCena": [],
+      "callout": {
+        "texto_pt": "PEDRINHA",
+        "posicao": "centro, top 480, sem linha-guia",
+        "aparece_em_frame": 63
+      },
+      "hud": "BodyMapAbdomen com a vesícula acesa.",
+      "sfx": [
+        { "nome": "whoosh", "frame": -6, "volume": 0.4 },
+        { "nome": "gel", "frame": 20, "volume": 0.25, "obs": "bile subindo" },
+        { "nome": "pop", "frame": 63, "volume": 0.5, "obs": "callout, junto da primeira pedrinha" },
+        { "nome": "tap", "frame": 70, "volume": 0.3, "obs": "cada pedrinha pousa (frames 70, 82, 94, 108)" }
+      ],
+      "transicaoEntrada": "whoosh",
+      "transicaoSaida": "continuidade (mesma cena, push-in para close no pedúnculo)",
+      "cortesInternos": [
+        { "em_s": 2.4, "plano": "close", "descricao": "corte para close no interior da vesícula, onde as pedrinhas se acumulam; tick" }
+      ],
+      "reuso": "Floor, Lights, Block. ArteryWorld serve só de referência de organização (props 0..1 por parâmetro).",
+      "nota": "O callout aparece no frame 63 (junto da primeira pedrinha), não em 10: precisa de calloutDelay por beat no episódio."
+    },
+    {
+      "id": "pain",
+      "slot": { "inicio_s": 9.07, "fim_s": 14.3, "quadros": 157 },
+      "cena": "pear-stalk-cut",
+      "plano": "close",
+      "camera": "fixa",
+      "cameraDetalhe": "0-1,4 s: close no pedúnculo, uma pedrinha desce e trava no colo da vesícula (câmera fixa, fov 28). Em 1,4 s (palavras 'a dor vem em cima da barriga') corte para close do Nico de frente, tronco até a cintura, mão na parte de cima da barriga, expressão de desconforto leve (fov 30). Aos 3,3 s ('no meio ou à direita') a mão e o realce amarelo suave deslizam do meio para a direita (movimento lento, sem piscar).",
+      "emCena": ["Nico (mão na barriga alta, desconforto leve)"],
+      "callout": null,
+      "hud": "BodyMapAbdomen: zona alta acende primeiro no meio (a partir de 1,4 s) e depois à direita (3,3 s), brilho fixo amarelo suave.",
+      "sfx": [
+        { "nome": "tap", "frame": 22, "volume": 0.3, "obs": "pedrinha trava no colo" },
+        { "nome": "shimmer-dull", "frame": 44, "volume": 0.3, "obs": "mesma assinatura de 'perda/ruim' do stent, bem baixo, quando o Nico aparece" }
+      ],
+      "transicaoEntrada": "continuidade",
+      "transicaoSaida": "whoosh (corte para a barriga de blocos em belly-gas-tent)",
+      "cortesInternos": [
+        { "em_s": 1.4, "plano": "close", "descricao": "corte seco da pedra travada para o Nico; tick" },
+        { "em_s": 3.3, "plano": "médio", "descricao": "recuo curto de 1,15x para ver tronco e mão indo para a direita, sem som" }
+      ],
+      "reuso": "Patient (Nico com avental) ou Nico casual; expressão nova 'desconforto leve' (ver modelosNovos: NicoPoses).",
+      "nota": "A dor é apresentada como realce amarelo suave e fixo, não como relâmpago nem pulso de luz."
+    },
+    {
+      "id": "treatment",
+      "slot": { "inicio_s": 14.3, "fim_s": 20.93, "quadros": 199 },
+      "cena": "belly-gas-tent",
+      "plano": "aberto",
+      "camera": "deriva",
+      "cameraDetalhe": "Beat longo (6,6 s), 3 imagens. 0-2,1 s: barriga de blocos de frente, aberto, com a camada de pele translúcida mostrando a vesícula verde-oliva com pedrinhas por dentro (câmera deriva lenta, fov 38). 2,1-4,6 s ('tirar a vesícula'): médio na vesícula dentro da barriga, ela se destaca do tecido (os outros tecidos ficam mais translúcidos). 4,6-6,6 s ('por vídeo'): close num dos furinhos da barriga; o ponto menta da câmera entra pelo furinho, câmera segue dolly curto até o furinho.",
+      "emCena": [],
+      "callout": {
+        "texto_pt": "VIDEOLAPAROSCOPIA",
+        "posicao": "centro, top 480, 72 px (17 letras), sem linha-guia",
+        "aparece_em_frame": 138
+      },
+      "hud": "nenhum (BodyMapAbdomen oculto para não competir com a barriga inteira em quadro).",
+      "sfx": [
+        { "nome": "whoosh", "frame": -6, "volume": 0.4 },
+        { "nome": "tick", "frame": 63, "volume": 0.25, "obs": "corte para médio" },
+        { "nome": "tick", "frame": 138, "volume": 0.25, "obs": "corte para close, junto do callout" },
+        { "nome": "pop", "frame": 138, "volume": 0.5, "obs": "callout VIDEOLAPAROSCOPIA" }
+      ],
+      "transicaoEntrada": "whoosh",
+      "transicaoSaida": "continuidade (mesma cena; o gás entra no beat seguinte)",
+      "cortesInternos": [
+        { "em_s": 2.1, "plano": "médio", "descricao": "médio na vesícula realçada dentro da barriga" },
+        { "em_s": 4.6, "plano": "close", "descricao": "close no furinho; ponto menta de câmera aparece" }
+      ],
+      "reuso": "BellyWorld (novo), mesmo cenário de belly-holes com a camada de pele translúcida.",
+      "nota": "Callout depende de calloutDelay (138). O gás só começa no beat 'gas'; aqui o ponto menta só encosta no furinho."
+    },
+    {
+      "id": "gas",
+      "slot": { "inicio_s": 20.93, "fim_s": 26.73, "quadros": 174 },
+      "cena": "belly-gas-tent",
+      "plano": "médio",
+      "camera": "deriva",
+      "cameraDetalhe": "Câmera 3/4 baixa orbitando devagar de frente para perfil (~35°, fov 36) para a tenda ser legível; o contorno da barriga inteira fica em quadro. f10-80: névoa branca de CO2 entra por um furinho e se espalha na cavidade; f45-110: a parede do abdômen sobe suavemente como uma tenda (o espaço aparece entre a parede e os órgãos). f115-140: o ponto menta (a câmera) desliza para dentro de um furinho; f148+: dois pontos lilás (As Mãos) acendem nos outros dois furinhos (só luz estável).",
+      "emCena": ["As Mãos (apenas dois pontos lilás de luz)"],
+      "callout": {
+        "texto_pt": "GÁS CO2",
+        "posicao": "centro, top 480, sem linha-guia",
+        "aparece_em_frame": 55
+      },
+      "hud": "nenhum",
+      "sfx": [
+        { "nome": "shimmer", "frame": 10, "volume": 0.3, "obs": "névoa entrando" },
+        { "nome": "whoosh-low", "frame": 14, "volume": 0.22, "obs": "sopro baixo do gás (ou o novo 'hiss', se criado)" },
+        { "nome": "pop", "frame": 55, "volume": 0.5, "obs": "callout" },
+        { "nome": "unfold", "frame": 60, "volume": 0.35, "obs": "a tenda sobe" },
+        { "nome": "tap", "frame": 132, "volume": 0.3, "obs": "câmera entra no furinho" },
+        { "nome": "tick", "frame": 148, "volume": 0.2, "obs": "pontos lilás acendem" }
+      ],
+      "transicaoEntrada": "continuidade",
+      "transicaoSaida": "lente-lupa (shimmer): o quadrado de vidro cresce a partir do ponto menta e o plano de two-tubes-window já está dentro dele",
+      "cortesInternos": [
+        { "em_s": 3.8, "plano": "close", "descricao": "empurrão de 1,2x sobre o furinho onde o ponto menta entra; sem som" }
+      ],
+      "reuso": "BellyWorld; partículas no estilo de ParticulasDeFluxo (src/episodes/stent/ArteryWorld.tsx).",
+      "nota": "O ponto menta aqui é a câmera. As Mãos aparecem só como luz lilás, sem luvas, para não competir com o beat seguinte."
+    },
+    {
+      "id": "lupa",
+      "slot": { "inicio_s": 26.73, "fim_s": 31.17, "quadros": 133 },
+      "cena": "two-tubes-window",
+      "plano": "médio",
+      "camera": "mergulho",
+      "cameraDetalhe": "DIREÇÃO (reordenado para caber em 4,43 s): f0-16 a Lupa (jaleco) entra andando ao lado do tronco (mesma câmera do fim do gás) e levanta a lupa sobre a barriga; f16-34 a lente dela vira a transição (LensWipe) para o pedúnculo, com gordura opaca sobre o triângulo; f22-40 a pinça (As Mãos) entra pelo furinho e pega o fundo (tap 40); f34-54 a gordura fica translúcida; f40-58 o terço inferior se solta do fígado; f56-68 o ducto cístico ganha cor (tick 62, rótulo); f70-82 a artéria cística ganha cor (tick 76, rótulo); via biliar principal translúcida ao lado, sem ser tocada; f51-92 aproximação 1,25x; f104-116 UM pulso de luz branca (chime 104); f116-126 rótulos somem; segura.",
+      "emCena": ["Lupa (traje jaleco; aponta, não opera)", "As Mãos (luva lilás + pinça)"],
+      "callout": {
+        "texto_pt": "DUAS ESTRUTURAS",
+        "posicao": "centro, top 480, sem linha-guia",
+        "aparece_em_frame": 50
+      },
+      "hud": "BodyMapAbdomen com a vesícula acesa.",
+      "sfx": [
+        { "nome": "shimmer", "frame": 0, "volume": 0.4, "obs": "lente subindo (substitui o whoosh de corte)" },
+        { "nome": "whoosh-low", "frame": 14, "volume": 0.3, "obs": "mergulho" },
+        { "nome": "tap", "frame": 40, "volume": 0.3, "obs": "pinça toca o fundo da vesícula, só um toque" },
+        { "nome": "pop", "frame": 50, "volume": 0.5, "obs": "callout DUAS ESTRUTURAS" },
+        { "nome": "tick", "frame": 62, "volume": 0.25, "obs": "1ª estrutura (ducto) colore" },
+        { "nome": "tick", "frame": 76, "volume": 0.25, "obs": "2ª estrutura (artéria) colore" },
+        { "nome": "chime", "frame": 104, "volume": 0.5, "obs": "ÚNICO pulso de luz do vídeo: confirmação antes do corte" }
+      ],
+      "transicaoEntrada": "lente-lupa (shimmer)",
+      "transicaoSaida": "continuidade (mesma cena, mesmo pedúnculo no beat clip)",
+      "pulsoDeLuz": "um único pulso branco (12 frames, fade) no frame ~104. É o único do episódio.",
+      "cortesInternos": [
+        { "em_s": 1.7, "plano": "close", "descricao": "aproximação de 1,25x (sem corte seco) para os dois tubos finos, enquanto as cores surgem" }
+      ],
+      "reuso": "Guide (jaleco) em pose fixa 'aponta' do stent (src/brand/Guide.tsx); LensWipe (src/brand/LensWipe.tsx); Glove de BlockKit.tsx.",
+      "nota": "Slot curto (4,43 s). Se a voz PT terminar antes, o pulso entra no fim da fala. A frase é 'A equipe confere': na imagem quem pega e levanta são As Mãos; a Lupa só aponta."
+    },
+    {
+      "id": "clip",
+      "slot": { "inicio_s": 31.17, "fim_s": 36.43, "quadros": 158 },
+      "cena": "clip-lift-out",
+      "plano": "médio",
+      "camera": "fixa",
+      "cameraDetalhe": "Plano contínuo de ~5 s (o slot não comporta 6), câmera lateral fixa (fov 34) com pedúnculo, vesícula, fígado ao fundo e o furinho de saída no alto do quadro. Ordem, sem inverter: f20-34 As Mãos fecham um clipe cinza-menta no ducto cístico; f48-62 segundo clipe na artéria cística (um de cada vez); f70-85 corte ENTRE os clipes, só visual: a tesoura fina fecha, as duas extremidades ficam fechadas por clipes; f85-110 a vesícula se solta do fígado; f110-150 a vesícula sobe e sai por um dos furinhos (squash suave ao passar). f150+: quadro limpo mostrando o fígado e o leito, sem anotações.",
+      "emCena": ["As Mãos (luvas e instrumento)"],
+      "callout": {
+        "texto_pt": "CLIPE",
+        "posicao": "centro, top 480, sem linha-guia",
+        "aparece_em_frame": 14
+      },
+      "hud": "BodyMapAbdomen com a vesícula acesa; some no último 1 s.",
+      "sfx": [
+        { "nome": "whoosh-low", "frame": -6, "volume": 0.2, "obs": "troca de cena suave (mesmo pedúnculo)" },
+        { "nome": "pop", "frame": 14, "volume": 0.5, "obs": "callout" },
+        { "nome": "tick", "frame": 28, "volume": 0.5, "obs": "clipe 1: estalo suave de clique" },
+        { "nome": "tick", "frame": 55, "volume": 0.5, "obs": "clipe 2: estalo suave de clique" },
+        { "nome": "whoosh-low", "frame": 112, "volume": 0.25, "obs": "vesícula sai pelo furinho" }
+      ],
+      "transicaoEntrada": "continuidade (mesmo pedúnculo; whoosh-low bem baixo)",
+      "transicaoSaida": "whoosh-low (tom de 'mas...') com varredura reversa curta de 12 quadros (sem flash branco, o pulso único já foi usado)",
+      "cortesInternos": [],
+      "reuso": "Cenário TwoTubesWindow (mesmo modelo, props de clipes/saída).",
+      "nota": "Sem NENHUM som de corte (CLAUDE.md): o corte entre os clipes é só imagem. Sem sangue. Anotações limpas no fim para o espectador ver o que mudou."
+    },
+    {
+      "id": "risk",
+      "slot": { "inicio_s": 36.43, "fim_s": 41.87, "quadros": 163 },
+      "cena": "two-tubes-window",
+      "plano": "close",
+      "camera": "deriva",
+      "cameraDetalhe": "Volta ao pedúnculo ANTES de clipar (a 'volta no tempo' do 'mas'), tecidos translúcidos, via biliar principal agora em destaque (contorno branco fino estável, fade-in, sem pulso). Deriva lenta (fov 28→32). f30-70: uma pinça-fantasma de As Mãos com um clipe-fantasma (translúcido) se aproxima da via biliar principal e para a poucos mm, com um anel fino #c94b4b só em fade (conceito de 'confundir os tubos', sugerido pela Direção); depois recua. Aos 2,5 s (f75), recuo de 1,3x e entra a grade de 1.000 blocos (opcional), com 3 acesos em amarelo.",
+      "emCena": ["As Mãos (pinça-fantasma translúcida)"],
+      "callout": {
+        "texto_pt": "VIA DA BILE",
+        "posicao": "centro, top 480, sem linha-guia",
+        "aparece_em_frame": 50
+      },
+      "hud": "nenhum (opcional: GradeMil, 3 em 1.000, entre y 760 e y 1100).",
+      "sfx": [
+        { "nome": "whoosh-low", "frame": -6, "volume": 0.4, "obs": "tom de 'mas...'" },
+        { "nome": "pop", "frame": 50, "volume": 0.5, "obs": "callout" },
+        { "nome": "error", "frame": 62, "volume": 0.3, "obs": "bem suave, quando o clipe-fantasma para perto da via biliar (igual ao 'tooBig' da catarata)" },
+        { "nome": "tick", "frame": 110, "volume": 0.2, "obs": "3 blocos acendem na grade, se usada" }
+      ],
+      "transicaoEntrada": "whoosh-low com varredura reversa (sem flash)",
+      "transicaoSaida": "whoosh (corte para o perfil do Nico em gas-shoulder)",
+      "cortesInternos": [
+        { "em_s": 2.5, "plano": "médio", "descricao": "recuo de 1,3x para mostrar o conjunto e a grade (sem tick)" }
+      ],
+      "reuso": "TwoTubesWindow com parâmetros ghostClip e cbdHighlight.",
+      "nota": "Sem pulso de luz aqui: o único já foi no beat lupa. O número '3 a cada 1.000' já está na fala; a grade é opcional e depende de a Direção aprovar."
+    },
+    {
+      "id": "shoulder",
+      "slot": { "inicio_s": 41.87, "fim_s": 47.83, "quadros": 179 },
+      "cena": "gas-shoulder",
+      "plano": "médio",
+      "camera": "fixa",
+      "cameraDetalhe": "0-2,7 s: Nico de perfil, com a mão no ombro direito, expressão de desconforto leve (câmera lateral fixa, fov 34). Aos 2,7 s ('Isso costuma ser gás que sobrou') corte para close no tronco translúcido: uma nuvem branca FRACA fica sob o diafragma (lâmina curva) e, de lá, uma linha fina amarelo-claro se acende do diafragma até o ombro, em brilho suave e contínuo (draw-on em 45 quadros). A dor é referida no ombro, o gás NÃO chega ao ombro.",
+      "emCena": ["Nico (perfil, mão no ombro, desconforto leve)"],
+      "callout": {
+        "texto_pt": "DOR NO OMBRO",
+        "posicao": "centro, top 480, sem linha-guia",
+        "aparece_em_frame": 50
+      },
+      "hud": "BodyMapAbdomen em perfil: diafragma e ombro acesos, ligados por linha fina.",
+      "sfx": [
+        { "nome": "whoosh", "frame": -6, "volume": 0.4 },
+        { "nome": "pop", "frame": 50, "volume": 0.5, "obs": "callout" },
+        { "nome": "tick", "frame": 81, "volume": 0.25, "obs": "corte para o tronco" },
+        { "nome": "shimmer-dull", "frame": 90, "volume": 0.3, "obs": "nuvem fraca sob o diafragma" },
+        { "nome": "shimmer", "frame": 108, "volume": 0.25, "obs": "linha do nervo acendendo (contínua, nada de pulso)" }
+      ],
+      "transicaoEntrada": "whoosh",
+      "transicaoSaida": "whoosh (volta ao mundo do consultório)",
+      "cortesInternos": [
+        { "em_s": 2.7, "plano": "close", "descricao": "corte para o tronco translúcido; tick" },
+        { "em_s": 4.9, "plano": "médio", "descricao": "recuo de 1,15x mostrando tronco e ombro juntos com a linha acesa; sem anotação extra" }
+      ],
+      "reuso": "Patient/Nico (perfil), BodyMapAbdomen.",
+      "nota": "Sem 2º pulso de luz (regra da Direção): a linha do nervo é brilho estável."
+    },
+    {
+      "id": "comment",
+      "slot": { "inicio_s": 47.83, "fim_s": 55.27, "quadros": 223 },
+      "cena": "consult-note",
+      "plano": "médio",
+      "camera": "deriva",
+      "cameraDetalhe": "Beat de 7,4 s: 3 imagens. A) 0-3,1 s ('Em geral, dá para viver normalmente sem ela'): Nico sentado, médio, sorrindo, cartão de bloco na mão, em frente ao fundo azul-petróleo (deriva lenta, fov 36). B) 3,1-3,9 s ('Sabia disso?'): corte seco para close no rosto, boca aberta, sobrancelhas arqueadas (fov 26). C) 3,9-7,4 s ('E aí, comenta com a palavra: BILE'): corte para médio, o Nico levanta o cartão (a mão direita sobe), o cartão mostra a palavra BILE grande; aos ~6,0 s o cartão faz um 'pulinho' de escala (1.0→1.06, sem brilho) quando a voz diz BILE.",
+      "emCena": ["Nico (sorriso, depois boca aberta; cartão)"],
+      "callout": {
+        "texto_pt": "SEM VESÍCULA",
+        "posicao": "centro, top 480; some em ~2,3 s para deixar o quadro limpo",
+        "aparece_em_frame": 10
+      },
+      "hud": "nenhum",
+      "sfx": [
+        { "nome": "whoosh", "frame": -6, "volume": 0.4 },
+        { "nome": "pop", "frame": 10, "volume": 0.5, "obs": "callout" },
+        { "nome": "tick", "frame": 93, "volume": 0.25, "obs": "corte para o close" },
+        { "nome": "tick", "frame": 117, "volume": 0.25, "obs": "corte para o médio com o cartão" },
+        { "nome": "ding", "frame": 180, "volume": 0.3, "obs": "palavra BILE (cartão)" }
+      ],
+      "transicaoEntrada": "whoosh",
+      "transicaoSaida": "continuidade (mesma cena; o cartão vira a face de aviso no beat share)",
+      "cortesInternos": [
+        { "em_s": 3.1, "plano": "close", "descricao": "close no rosto em 'Sabia disso?'" },
+        { "em_s": 3.9, "plano": "médio", "descricao": "médio com o cartão BILE levantado" }
+      ],
+      "reuso": "ClinicWorld recovery shield=0 (ep. 03 clinic-cta) ou fundo azul-petróleo liso, se a clínica ficar muito 'sala'; Nico mouth=open/smile.",
+      "nota": "O texto do beat foi editado pelo Tulio e não foi alterado. Duas trocas de imagem no meio (close e cartão) tiram o efeito 'quadro parado' de 7,4 s."
+    },
+    {
+      "id": "share",
+      "slot": { "inicio_s": 55.27, "fim_s": 62.77, "quadros": 225 },
+      "cena": "consult-note",
+      "plano": "médio",
+      "camera": "deriva",
+      "cameraDetalhe": "Beat de 7,5 s: 3 imagens. A voz PT (≈82 caracteres) acaba perto de 5,6 s; o slot do EN sobra ~1,9 s, usados como respiro final. A) 0-2,2 s ('E manda pra quem vai SE operar'): médio do Nico, um ícone de envio (seta/avião de blocos) sai pela direita do cartão e some do quadro (fora de y > 1380). B) 2,2-3,2 s ('MAS LEMBRE-SE'): close no rosto sério-gentil; o cartão desce no canto inferior (y ≤ 1150) virando de BILE para a face de aviso. C) 3,2-7,5 s ('isto não substitui consulta médica'): médio com o cartão do aviso grande (texto ISTO NÃO SUBSTITUI CONSULTA MÉDICA, 3 linhas, ≥ 56 px) e o Nico sorrindo atrás; segura até o fade para o cartão final.",
+      "emCena": ["Nico (sorriso, sério-gentil e sorriso)"],
+      "callout": null,
+      "hud": "O aviso de saúde é o próprio cartão (face B), sem a faixa HealthNotice por cima (evita aviso duplicado). Dúvida para a Direção abaixo.",
+      "sfx": [
+        { "nome": "shimmer", "frame": 20, "volume": 0.3, "obs": "ícone de envio sai" },
+        { "nome": "tick", "frame": 66, "volume": 0.25, "obs": "close em 'MAS LEMBRE-SE'" },
+        { "nome": "tap", "frame": 100, "volume": 0.3, "obs": "cartão vira para a face de aviso" }
+      ],
+      "transicaoEntrada": "continuidade",
+      "transicaoSaida": "fade para o cartão final (últimos 15 quadros)",
+      "cortesInternos": [
+        { "em_s": 2.2, "plano": "close", "descricao": "close no rosto" },
+        { "em_s": 3.2, "plano": "médio", "descricao": "médio com o cartão de aviso grande" }
+      ],
+      "reuso": "Mesma cena e mesmo Nico do beat comment; CartaoBloco com face de aviso.",
+      "nota": "Aviso de saúde no último beat (identidade.md). Texto do roteiro editado pelo Tulio, não alterado."
+    }
+  ],
+  "cartaoFinal": {
+    "duracao_s": 3,
+    "palavra_pt": "VESÍCULA",
+    "sfx": [
+      { "nome": "type", "frames": "4 + i*3 para i=0..7", "volume": 0.35, "obs": "8 letras, últimas aos 25 quadros, cabe nos 90" }
+    ],
+    "nota": "EndCard já recebe a palavra por prop (endCardWord). Confirmar que o acento de VESÍCULA é digitado sem erro (letra única) e que a palavra cabe em 1080 px na fonte do cartão."
+  },
+  "ritmo": {
+    "planos_por_beat": [
+      "aberto (hook, com close)",
+      "médio (stones, com close)",
+      "close (pain, Nico)",
+      "aberto (treatment, com médio e close)",
+      "médio (gas, com close)",
+      "médio (lupa, com close)",
+      "médio (clip, contínuo)",
+      "close (risk, com médio)",
+      "médio (shoulder, com close)",
+      "médio (comment, com close)",
+      "médio (share, com close)"
+    ],
+    "verificacao": "Nunca 5 beats seguidos no mesmo plano. A maior sequência de 'médio' é 3 (gas, lupa, clip) e a de 'médio' no final é 3 (shoulder, comment, share), todas com cortes internos ou troca de cena entre elas. A cena pear-stalk-cut aparece em dois beats seguidos (stones, pain), mas com planos distintos (médio→close, e pain vira para o Nico).",
+    "cenas_seguidas": "pear-stalk-cut (stones, pain); belly-gas-tent (treatment, gas); consult-note (comment, share). Os pares têm mudança de enquadramento ou cenário dentro do beat.",
+    "total_cortes_aprox": 28,
+    "intervalo_medio_s": "~2,3 s por troca de imagem (contando cortes internos e trocas de cena); nenhum plano passa de 4,5 s sem troca, salvo clip-lift-out (plano contínuo de 5 s por exigência do ato)."
+  },
+  "adaptacoesDeCodigo": [
+    "Registrar o episódio em src/episodes/index.ts (id 'vesicula') lendo episodes/04-vesicula/02-roteiro.json; voz: npm run voice com --narration episodes/04-vesicula/02-roteiro.json --out public/voice/vesicula --langs pt.",
+    "Callouts: calloutPosition do episódio com top fixo (480; hook 400) e calloutDelay por beat (stones 63, treatment 138, gas 55, lupa 50, clip 14, risk 50, shoulder 50, comment 10). VIDEOLAPAROSCOPIA em 72 px (prop de tamanho no callout).",
+    "whooshFor: 'two-tubes-window' vindo de belly-gas-tent usa 'shimmer' (lente-lupa); 'clip-lift-out' usa 'whoosh-low' baixo; demais 'whoosh'.",
+    "BodyMap (hoje em src/episodes/stent/overlays.tsx) é específico do braço; generalizar para BodyMapAbdomen com pontos configuráveis e posição à esquerda, sem mexer no do stent.",
+    "HealthNotice do stent não é usado neste episódio (o aviso é o cartão do beat share). Se a Direção quiser a faixa, ela já existe e fica em y ≤ 1360.",
+    "Sfx do episódio a partir do campo sfx de cada beat (EpisodeDef.Sfx). 'phaco' e 'drip' não entram.",
+    "cast.json: acrescentar a expressão 'desconforto leve' do Nico e a pose 'cartão' antes de aparecerem em vídeo (regra do cast)."
+  ],
+  "modelosNovos": [
+    {
+      "nome": "BellyWorld (cenário belly-holes / belly-gas-tent)",
+      "beats": ["hook", "treatment", "gas"],
+      "descricao": "Cena 3D no estilo de ClinicWorld/ArteryWorld: torso de blocos do Nico visto de frente, do peito ao quadril, com camadas: pele (opacidade 0..1), parede muscular (que sobe como tenda 0..1) e cavidade onde ficam fígado e vesícula (visíveis quando a pele é translúcida). Props: furinhos (posições fixas, ver abaixo), tenda (0..1), gás (0..1), pontos de luz (menta, lilás), câmera. No hook, instanciado duas vezes lado a lado (incisão grande × furinhos). Fundo azul-petróleo, Floor, Lights.",
+      "formas_e_cores": "Pele #e2ad83 (opacity 0.35 no modo translúcido), parede muscular #d9a88a opacity 0.3; fígado e vesícula nas cores da paleta. Arestas arredondadas de bloco. Sem sangue.",
+      "referenciaVisual": "Atlas anatômico (vista frontal do abdome com os 4 quadrantes); fotos de pós-operatório de portais laparoscópicos (umbilical + 3 pequenos) como referência de POSIÇÃO. Nada de foto cirúrgica real. Fontes em sources/vesicula.md; refs/ do episódio está vazio.",
+      "reuso": "Patient/Block/Floor/Lights de src/cataract/BlockKit.tsx.",
+      "dificuldade": "média"
+    },
+    {
+      "nome": "IncisaoFechada (linha estilizada de incisão grande)",
+      "beats": ["hook"],
+      "descricao": "Uma linha de incisão única, FECHADA, no lado direito do paciente abaixo do rebordo costal, desenhada como traço fino claro com marquinhas de pontos (cicatriz-contorno). Não há ferida aberta, borda aberta ou sangue (nota da Direção).",
+      "formas_e_cores": "Traço cinza-menta claro #cfe3dd, 8-10 marquinhas curtas, relevo mínimo na pele.",
+      "referenciaVisual": "Símbolo de 'corte' de atlas cirúrgico (traço fino), nada realista.",
+      "dificuldade": "baixa"
+    },
+    {
+      "nome": "Furinhos (portais com ponto de luz)",
+      "beats": ["hook", "treatment", "gas", "clip"],
+      "descricao": "4 furos minúsculos na barriga (umbilical + 3), cada um com um disco de luz menta de brilho estável (fade-in, sem pulsar). No beat gas, dois deles viram pontos lilás (As Mãos) e um recebe o ponto menta da câmera. Em clip-lift-out, o furinho de saída é um deles, com abertura que se estica levemente quando a vesícula passa.",
+      "formas_e_cores": "Furo: círculo escuro #06282b com anel claro; luz menta #5fe3b5 emissive com halo suave; lilás #8e9be8.",
+      "referenciaVisual": "Mesmo estilo dos pontos de luz do 'ponto de entrada' na radial do ep. 03 (Agulha + ponto de luz).",
+      "reuso": "Lógica do ponto de entrada em src/episodes/stent/ArmWorld.tsx.",
+      "dificuldade": "baixa"
+    },
+    {
+      "nome": "NevoaCO2 + TendaAbdominal",
+      "beats": ["gas", "shoulder"],
+      "descricao": "Névoa branca suave (billboards/partículas) que entra por um furinho e se espalha na cavidade; a parede do abdômen sobe como tenda por deformação suave (malha com bump ou escala de um domo), com sombra por baixo para o espaço ficar legível. Em shoulder, a mesma névoa em intensidade FRACA fica sob o diafragma.",
+      "formas_e_cores": "Branco #ffffff, opacity 0.15-0.4, sem brilho gasoso realista; tenda com a cor da parede muscular.",
+      "referenciaVisual": "Esquema de pneumoperitônio em atlas (corte lateral: parede elevada, espaço sob ela). Vista de 3/4 baixa para ler a altura.",
+      "reuso": "Estilo de ParticulasDeFluxo (ArteryWorld).",
+      "dificuldade": "média"
+    },
+    {
+      "nome": "GallbladderWorld (cenário pear-stalk-cut)",
+      "beats": ["stones", "pain"],
+      "descricao": "Corte transversal em tom de atlas: fígado de blocos ao fundo (marco), vesícula em forma de pera de blocos arredondados, presa por pedúnculo com colo e dois tubos finos que descem dele. Props: nível de bile (0..1), pedrinhas (n, cada uma com posição de queda), uma pedra que desliza e trava no colo, câmera. O mesmo cenário alimenta TwoTubesWindow (aproximado).",
+      "formas_e_cores": "Vesícula #7d8a3f (interior #5c6b2e) opacity ~0.85; bile #b9a63a; pedrinhas #b8bcb9; fígado #8f5a48; tubos nas cores de ducto/artéria. Nada de menta na vesícula.",
+      "referenciaVisual": "Prancha clássica de atlas: vesícula em pera com fundo, corpo, infundíbulo (bolsa de Hartmann) e ducto cístico, sobre o leito hepático. Cor de bile natural.",
+      "dificuldade": "média"
+    },
+    {
+      "nome": "PedrinhasDeBloco",
+      "beats": ["stones", "pain", "treatment"],
+      "descricao": "3 a 5 blocos pequenos, cinza, de tamanhos diferentes, que caem suave no fundo da vesícula; uma delas desliza ao colo e trava em pain. Sem textura realista.",
+      "formas_e_cores": "#b8bcb9 fosco, arestas arredondadas, leve sombra.",
+      "referenciaVisual": "Cálculos biliares em ilustração de atlas, simplificados em blocos.",
+      "dificuldade": "baixa"
+    },
+    {
+      "nome": "TwoTubesWindow (cenário two-tubes-window / base de clip-lift-out)",
+      "beats": ["lupa", "clip", "risk"],
+      "descricao": "A revelação do episódio. Detalhe do pedúnculo em close: vesícula, fígado ao fundo, ducto cístico (amarelo-bile), artéria cística (vermelho-rosado fosco), via biliar principal translúcida e mais grossa ao lado, e tecido ao redor com opacidade controlável (0..1). Parâmetros: surround (opacidade do tecido), fundusLift (0..1, terço inferior solto do fígado), revealDuct/revealArtery (0..1), cbdGhost (0..1, via biliar translúcida), cbdHighlight (contorno branco estável), clips (0..2), cut (0..1, só visual), detach (0..1), exit (0..1 trajeto até o furinho), pulse (0..1). Reutilizado em risk, antes do clipe.",
+      "formas_e_cores": "Ver paleta (ducto_cistico, arteria_cistica, via_biliar_principal, clipe, figado, vesicula). Pulso branco #ffffff de 12 quadros.",
+      "referenciaVisual": "Visão crítica de segurança (Strasberg, SAGES): dois e só dois elementos entrando na vesícula, terço inferior solto do fígado, via biliar principal fora do campo. Esquema de livro-texto, não foto operatória.",
+      "dificuldade": "alta"
+    },
+    {
+      "nome": "InstrumentosLaparoscopicos (haste + pinça, clipador, tesoura) com As Mãos",
+      "beats": ["lupa", "clip", "risk"],
+      "descricao": "Hastes finas entrando pelo furinho (por cima do quadro ou pela lateral), com três pontas intercambiáveis: pinça de apreensão (levanta o fundo da vesícula), clipador (fecha o clipe) e tesoura (fecha entre os clipes, só visual). As Mãos aparecem como luva lilás segurando a haste (Glove movido por keyframes). Em risk há uma versão-fantasma translúcida da pinça com clipe.",
+      "formas_e_cores": "Haste e pontas #d9dfe0 com ponta menta; luva #8e9be8; clipe #9fb5b1; fantasma opacity 0.35 + anel #c94b4b só em fade.",
+      "referenciaVisual": "Instrumentos laparoscópicos de 5 mm em esquema; estilizados, sem serrilhas nem mandíbulas realistas.",
+      "reuso": "Glove de BlockKit.tsx (As Mãos por keyframes, sem pose de pinça).",
+      "dificuldade": "média"
+    },
+    {
+      "nome": "VesiculaSolta + saída pelo furinho",
+      "beats": ["clip"],
+      "descricao": "Vesícula verde-oliva que se separa do leito hepático (detach 0..1), sobe e passa pelo furinho do alto do quadro com squash suave (exit 0..1). Sem bolsa de retirada e sem sangue; o leito fica limpo, com o fígado visível.",
+      "formas_e_cores": "Vesícula #7d8a3f; leito hepático #8f5a48 mais claro na área do contato.",
+      "referenciaVisual": "Esquema 'a vesícula sai por um dos cortes' (NHS Worcestershire, em sources/vesicula.md).",
+      "dificuldade": "média"
+    },
+    {
+      "nome": "Lupa na cena (pose 'aponta' + descida da lupa gigante)",
+      "beats": ["lupa"],
+      "descricao": "Guide (jaleco) já pronto, em pose fixa com a lupa levantada, entrando de lado e fazendo a lupa quadrada gigante descer e varrer a área do pedúnculo (keyframes). Ela só aponta para o terço inferior solto e para as duas estruturas; não segura instrumento. LensWipe já existe.",
+      "formas_e_cores": "Assinatura fixa do cast (tufo, óculos e cachecol menta; lupa de vidro #d8fff0). Não alterar.",
+      "reuso": "src/brand/Guide.tsx + LensWipe.tsx; pose do ep. 03 (beat lupa).",
+      "dificuldade": "baixa"
+    },
+    {
+      "nome": "NicoPoses (mão na barriga, mão no ombro, perfil, cartão) + expressão 'desconforto leve'",
+      "beats": ["pain", "shoulder", "comment", "share"],
+      "descricao": "BlockPerson hoje só levanta o braço direito. Faltam: mão na barriga alta, mão no ombro (frente e perfil), braço que segura/levanta o cartão e a expressão 'desconforto leve' (sobrancelhas inclinadas, boca pequena). Mesmas proporções e rosto do Nico; só pose e expressão. Atualizar cast.json (expressões) antes de usar em vídeo.",
+      "formas_e_cores": "Pele #e2ad83, avental #a9cfe3 (Patient) ou casual (Nico) conforme a cena; sem alterar rosto.",
+      "referenciaVisual": "O próprio Nico de src/brand/Crew.tsx; folha de elenco Films\\Marca\\elenco-ficha.png.",
+      "dificuldade": "baixa"
+    },
+    {
+      "nome": "GasShoulderWorld (cenário gas-shoulder: tronco translúcido, diafragma, nervo)",
+      "beats": ["shoulder"],
+      "descricao": "Nico de perfil com o tronco em camadas translúcidas: diafragma (lâmina curva), nuvem fraca sob ele e uma linha fina (nervo frênico) do diafragma até o ombro, que se acende por draw-on com brilho contínuo. O ombro marca onde a dor é sentida. O gás não passa do diafragma.",
+      "formas_e_cores": "Pele translúcida #e2ad83 opacity 0.35; diafragma #d9a88a; nuvem branca fraca; nervo #fff1b8 emissive suave constante.",
+      "referenciaVisual": "Esquema de dor referida (nervo frênico) como em Yang et al., Sci Rep 2021 (sources/vesicula.md): irritação do diafragma, dor no ombro.",
+      "reuso": "Lógica de braço translúcido de src/episodes/stent/ArmWorld.tsx.",
+      "dificuldade": "média"
+    },
+    {
+      "nome": "CartaoBloco (cartão de duas faces: BILE / aviso)",
+      "beats": ["comment", "share"],
+      "descricao": "Cartão de bloco na mão do Nico com face A = palavra BILE (grande, para o pedido de comentário) e face B = ISTO NÃO SUBSTITUI CONSULTA MÉDICA (3 linhas, ≥ 56 px). Vira de A para B em share. Em comment dá um pulinho de escala em BILE (sem brilho).",
+      "formas_e_cores": "Cartão #ffffff com borda menta; texto Inter 900 #06282b; BILE em #7d8a3f só se legível; aviso em #06282b.",
+      "dificuldade": "baixa"
+    },
+    {
+      "nome": "BodyMapAbdomen (inset HUD, variante do BodyMap do stent)",
+      "beats": ["stones", "pain", "lupa", "clip", "shoulder"],
+      "descricao": "Silhueta de bloco do Nico (frente; perfil em shoulder) com pontos acesos configuráveis: vesícula, zona alta (meio/direita), diafragma e ombro, e linha fina entre diafragma e ombro. À esquerda do quadro (left 40, top 780, 280 px).",
+      "formas_e_cores": "Fundo rgba(4,36,40,.78), borda menta 3 px, silhueta #a9cfe3, pontos menta; zona de dor amarelo suave #ffd84a opacity 0.4 (fixo).",
+      "reuso": "src/episodes/stent/overlays.tsx (BodyMap).",
+      "dificuldade": "baixa"
+    },
+    {
+      "nome": "IconeEnvio (seta/avião de blocos)",
+      "beats": ["share"],
+      "descricao": "Ícone 2D que sai do cartão para o lado direito do quadro em 'manda pra quem vai SE operar'. Só gesto, sem texto.",
+      "formas_e_cores": "Menta #5fe3b5 com borda branca; sombra leve.",
+      "dificuldade": "baixa"
+    },
+    {
+      "nome": "GradeMil (3 em 1.000), opcional",
+      "beats": ["risk"],
+      "descricao": "Grade pequena de 1.000 blocos (50x20, bem pequena) em tom apagado com 3 blocos amarelos que acendem (fade) para ilustrar '3 a cada 1.000'. Opcional: depende de a Direção aprovar o número em imagem; mantém o texto em ≥ 56 px se houver legenda.",
+      "formas_e_cores": "Blocos #a9cfe3 opacity 0.35; 3 blocos #ffd84a; entre y 760 e y 1100.",
+      "dificuldade": "baixa"
+    }
+  ],
+  "sfxNovos": [
+    {
+      "nome": "hiss (opcional) — DIREÇÃO: NÃO criar; usar 'whoosh-low' 0.22",
+      "descricao": "Sopro suave filtrado (ruído rosa com envelope lento, sem agudo) para o gás CO2 no beat gas. Decisão da Direção: não sintetizar agora; usar 'whoosh-low' em volume 0.22.",
+      "beats": ["gas"]
+    }
+  ],
+  "resumoDificuldade": {
+    "alta": ["TwoTubesWindow"],
+    "media": [
+      "BellyWorld",
+      "NevoaCO2 + TendaAbdominal",
+      "GallbladderWorld",
+      "InstrumentosLaparoscopicos",
+      "VesiculaSolta + saída pelo furinho",
+      "GasShoulderWorld"
+    ],
+    "baixa": [
+      "IncisaoFechada",
+      "Furinhos",
+      "PedrinhasDeBloco",
+      "Lupa na cena (reuso)",
+      "NicoPoses",
+      "CartaoBloco",
+      "BodyMapAbdomen",
+      "IconeEnvio",
+      "GradeMil (opcional)"
+    ]
+  },
+  "duvidasParaDirecao": [
+    "1. belly-holes: interpretei 'à esquerda... à direita' como DUAS barrigas lado a lado (incisão grande fechada × 4 furinhos), para o contorno de cada barriga caber inteiro. Se prefere uma barriga única com a linha de um lado e os furinhos do outro, modelo uma só.",
+    "2. belly-gas-tent: a tenda só é legível em 3/4 ou perfil. Orbito a câmera de frente para ~35° durante o beat gas (a cena do roteiro diz 'vista de frente'). Aprova?",
+    "3. clip-lift-out: o roteiro diz ~6 s, o slot de 'clip' tem 5,27 s (158 quadros). Comprimi para ~5 s contínuos. Se quiser 6 s, o beat precisa de slotExtra de ~0,8 s no roteiro (a Direção decide, eu não mexo).",
+    "4. share: o aviso de saúde é o cartão (face B) e não há faixa HealthNotice por cima. Quer manter só o cartão ou o cartão e a faixa?",
+    "5. consult-note: reuso do ClinicWorld recovery (como o clinic-cta do stent) ou fundo azul-petróleo liso? O roteiro pede 'sem cena de sala de cirurgia'; o ClinicWorld é consultório mas pode parecer sala.",
+    "6. risk: a pinça-fantasma com clipe perto da via biliar ilustra o 'confundir os tubos' sugerido pela Direção, mas o roteiro diz só 'lesar a via da bile'. Aprova esta imagem ou prefere só destacar a via biliar com contorno estável?",
+    "7. risk: aprova a GradeMil (3 em 1.000, opcional)? O número tem 2 fontes lidas (FACS ~3/1.000; NHS <0,5%).",
+    "8. lupa: o slot é de 4,43 s para lente + Lupa + fundo solto + duas estruturas + pulso. Está apertado. Se a voz PT passar de 3,8 s, o pulso entra no fim da fala; alternativa é a Direção adicionar slotExtra de ~0,5 s em 'lupa'.",
+    "9. hook: o primeiro quadro é a barriga, não o Nico. A capa usa o Nico em reação (covers.json). Confirma esta divisão?",
+    "10. hiss: crio um som novo para o gás (sintetizado no script) ou uso 'whoosh-low'?"
+  ]
+}

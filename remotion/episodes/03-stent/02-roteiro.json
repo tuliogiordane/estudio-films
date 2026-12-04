@@ -1,0 +1,104 @@
+{
+  "_nota": "Roteiro do episódio 03 (stent). Plataforma: youtube-shorts. Só PT será renderizado neste teste; EN fica pronto. Fontes: sources/stent.md. Revisado na Direção 1 (03-direcao-roteiro.md).",
+  "voices": { "pt": "pt-BR-AntonioNeural", "en": "en-US-AndrewNeural" },
+  "baseRate": "+12%",
+  "cenasNovas": [
+    {
+      "scene": "artery-plaque",
+      "descricao": "Corte transversal de uma artéria coronária, em tom de atlas azul-petróleo. A parede aparece como tubo claro; a placa de gordura, amarela-clara, cresce por dentro e fecha o espaço aos poucos. Sem sangue. Na fala 'a Lupa mostra', a lupa quadrada gigante se aproxima da placa e a lente vira a transição para o corte interno: a superfície da placa racha e um coágulo (bloco vermelho-escuro fosco, estilizado, sem líquido escorrendo) cresce e tampa o tubo.",
+      "personagens": ["Nico (reação em close no início)", "Lupa (levanta a lupa e aponta para a placa)"]
+    },
+    {
+      "scene": "catheter-wrist",
+      "descricao": "Pulso de blocos visto de perto. Duas luvas lilás (As Mãos) introduzem uma agulha fina na artéria radial (do lado do polegar). Um cateter fino aparece entrando e subindo pelo braço, passando pelo cotovelo e chegando ao peito, em plano contínuo de ~4 s. Sem sangue; só um ponto menta de luz indica a entrada.",
+      "personagens": ["As Mãos (só luvas e instrumento)"]
+    },
+    {
+      "scene": "balloon-stent",
+      "descricao": "Vista do vaso com a placa. Um balão de bloco se infla dentro da artéria e empurra a placa para a parede (pulso de luz branca marca a mudança decisiva). Depois o balão murcha e sai, e um stent de malha metálica, em tom cinza-menta, fica no lugar, com o vaso mais aberto. Uma única linha de luz marca a decisão.",
+      "personagens": ["As Mãos (só luvas e instrumento)"]
+    }
+  ],
+  "beats": [
+    {
+      "id": "hook",
+      "scene": "react",
+      "pt": "Você sabia que um tubinho pode reabrir uma artéria do coração pelo pulso?",
+      "en": "Did you know a thin tube can reopen a heart artery through your wrist?",
+      "callout": { "pt": "ARTÉRIA ENTUPIDA", "en": "BLOCKED ARTERY" }
+    },
+    {
+      "id": "wall",
+      "scene": "artery-plaque",
+      "pt": "A artéria é um tubo. Com os anos, gordura e colesterol se acumulam nela.",
+      "en": "An artery is a tube. Over the years, fat and cholesterol build up in it.",
+      "callout": { "pt": "PLACA DE GORDURA", "en": "FATTY PLAQUE" }
+    },
+    {
+      "id": "narrow",
+      "scene": "artery-plaque",
+      "pt": "A placa estreita o caminho. Menos sangue chega ao coração.",
+      "en": "The plaque narrows the path. Less blood reaches the heart."
+    },
+    {
+      "id": "lupa",
+      "scene": "artery-plaque",
+      "pt": "A Lupa mostra: se a placa rompe, um coágulo pode fechar a artéria.",
+      "en": "The Lupa shows it: if plaque ruptures, a clot can block the artery.",
+      "callout": { "pt": "COÁGULO", "en": "CLOT" }
+    },
+    {
+      "id": "wrist",
+      "scene": "catheter-wrist",
+      "pt": "O caminho pode começar no pulso: uma agulha entra na artéria radial.",
+      "en": "The way in can start at the wrist: a needle enters the radial artery.",
+      "callout": { "pt": "ACESSO RADIAL", "en": "RADIAL ACCESS" }
+    },
+    {
+      "id": "travel",
+      "scene": "catheter-wrist",
+      "pt": "Por ali, um cateter fino sobe pelas artérias do braço até o coração.",
+      "en": "From there, a thin catheter climbs through the arm's arteries to the heart."
+    },
+    {
+      "id": "balloon",
+      "scene": "balloon-stent",
+      "pt": "Na artéria entupida, um balão inflado empurra a placa contra a parede.",
+      "en": "In the blocked artery, a balloon pushes the plaque against the wall.",
+      "callout": { "pt": "BALÃO", "en": "BALLOON" }
+    },
+    {
+      "id": "stent",
+      "scene": "balloon-stent",
+      "pt": "Depois fica o stent, uma malha metálica que mantém a artéria aberta.",
+      "en": "Then a stent stays: a metal mesh tube that keeps the artery open.",
+      "callout": { "pt": "STENT", "en": "STENT" }
+    },
+    {
+      "id": "but",
+      "scene": "artery-plaque",
+      "pt": "Mas o stent não cura a causa. A artéria pode voltar a estreitar.",
+      "en": "But the stent doesn't cure the cause. The artery can narrow again."
+    },
+    {
+      "id": "meds",
+      "scene": "clinic-meds",
+      "pt": "O médico receita remédio contra coágulo no stent. Não pare sozinho.",
+      "en": "Doctors prescribe pills against stent clots. Don't stop on your own."
+    },
+    {
+      "id": "comment",
+      "scene": "clinic-cta",
+      "pt": "E aí, você sabia? Comenta aqui uma palavra: CORAÇÃO.",
+      "en": "So, did you know? Comment one word here: HEART.",
+      "slotExtra": 0.8,
+      "callout": { "pt": "VOCÊ SABIA?", "en": "DID YOU KNOW?" }
+    },
+    {
+      "id": "share",
+      "scene": "clinic-cta",
+      "pt": "Manda pra quem precisa ver. Isto não substitui consulta médica.",
+      "en": "Send it to someone who needs it. This doesn't replace a doctor."
+    }
+  ]
+}

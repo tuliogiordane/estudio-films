@@ -1,0 +1,62 @@
+{
+ "text": "Imagina trocarem uma lente dentro do seu olho, com você acordado.",
+ "voice": "6fbaf5cf18744f4aa1fbcdf94fdbc609",
+ "words": [
+  {
+   "t": 0,
+   "d": 0.56,
+   "text": "Imagina"
+  },
+  {
+   "t": 0.56,
+   "d": 0.56,
+   "text": "trocarem"
+  },
+  {
+   "t": 1.12,
+   "d": 0.15999999999999992,
+   "text": "uma"
+  },
+  {
+   "t": 1.28,
+   "d": 0.56,
+   "text": "lente"
+  },
+  {
+   "t": 1.84,
+   "d": 0.47999999999999976,
+   "text": "dentro"
+  },
+  {
+   "t": 2.32,
+   "d": 0.16000000000000014,
+   "text": "do"
+  },
+  {
+   "t": 2.48,
+   "d": 0.2400000000000002,
+   "text": "seu"
+  },
+  {
+   "t": 2.72,
+   "d": 0.48,
+   "text": "olho"
+  },
+  {
+   "t": 3.36,
+   "d": 0.16000000000000014,
+   "text": "com"
+  },
+  {
+   "t": 3.52,
+   "d": 0.31999999999999984,
+   "text": "você"
+  },
+  {
+   "t": 3.84,
+   "d": 0.7199999999999998,
+   "text": "acordado"
+  }
+ ],
+ "duration": 4.911
+}

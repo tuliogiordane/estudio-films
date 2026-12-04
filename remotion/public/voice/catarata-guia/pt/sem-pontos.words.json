@@ -1,0 +1,57 @@
+{
+ "text": "Geralmente não são necessários pontos: a incisão se fecha sozinha.",
+ "voice": "6fbaf5cf18744f4aa1fbcdf94fdbc609",
+ "words": [
+  {
+   "t": 0,
+   "d": 0.64,
+   "text": "Geralmente"
+  },
+  {
+   "t": 0.64,
+   "d": 0.16000000000000003,
+   "text": "não"
+  },
+  {
+   "t": 0.8,
+   "d": 0.15999999999999992,
+   "text": "são"
+  },
+  {
+   "t": 0.96,
+   "d": 0.72,
+   "text": "necessários"
+  },
+  {
+   "t": 1.68,
+   "d": 0.72,
+   "text": "pontos"
+  },
+  {
+   "t": 2.72,
+   "d": 0.07999999999999963,
+   "text": "a"
+  },
+  {
+   "t": 2.8,
+   "d": 0.56,
+   "text": "incisão"
+  },
+  {
+   "t": 3.36,
+   "d": 0.16000000000000014,
+   "text": "se"
+  },
+  {
+   "t": 3.52,
+   "d": 0.31999999999999984,
+   "text": "fecha"
+  },
+  {
+   "t": 3.84,
+   "d": 0.7199999999999998,
+   "text": "sozinha"
+  }
+ ],
+ "duration": 4.859
+}

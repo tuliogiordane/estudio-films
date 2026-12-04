@@ -1,0 +1,45 @@
+# Fontes — Ep. 05 Catarata (Sutura em Pixel)
+
+Consulta: 2026-12-03 (todas as consultas desta data, salvo nota).
+Regra (atualizada pelo Tulio em 2026-12-03, `docs/ESTRATEGIA-CANAL.md`): o objetivo é não inventar nem passar desinformação. Aceitas: sociedade médica, universidade, hospital universitário ou centro médico acadêmico, manual ou referência médica reconhecida, revisão sistemática. Para procedimento consolidado (catarata), fonte antiga não desqualifica se concorda com as atuais. Prefere-se 2 fontes que concordem; com 1 só, linguagem cuidadosa. Número só com fonte ao lado e, se as fontes divergem, não usar o número.
+
+## Fontes lidas (texto acessível)
+
+| # | Fonte | Tipo | Link | Data de publicação ou revisão | Fatos que sustenta (resumo do que a página diz) | Situação |
+|---|---|---|---|---|---|---|
+| F-A | National Eye Institute (NIH), "Cataracts" | Órgão oficial de referência (NIH) | https://www.nei.nih.gov/learn-about-eye-health/eye-conditions-and-diseases/cataracts | Última atualização: 2026-08-19 | "A cataract is a cloudy area in the lens of your eye (the clear part of the eye that helps to focus light)". Sintoma: "Your vision is cloudy or blurry". Tratamento: cirurgia remove o cristalino turvo e coloca lente artificial (IOL) | **Aceita** |
+| F-B | University of Florida Health, Eye Institute: "What to know before and after cataract surgery" (reedição de texto do *Washington Post*) | Hospital universitário (texto reeditado de jornal) | https://eye.ufl.edu/2024/03/27/what-to-know-before-and-after-cataract-surgery/ | 2024-03-27 (reedição de 2024-03-17) | Gotas com "numbing drops" na superfície e anestésico dentro do olho; "often awake" com sedação leve; "very small cut" na fronteira entre parte clara e parte branca do olho; cristalino turvo removido e trocado por IOL | **Aceita** |
+| F-C | Cleveland Clinic, "Cataract surgery" (revisado por médico) | Centro médico acadêmico | https://my.clevelandclinic.org/health/procedures/21472-cataract-surgery | Última atualização: 2023-04-05 | Colírio anestésico ("eye drops to numb your eye"); pode receber calmante intravenoso; ultrassom quebra e aspira o cristalino; IOL dobrada entra pela mesma incisão pequena e se desdobra "where the natural lens was"; "usually not needed" pontos; acordado | **Aceita** |
+| F-D | Harvard Health Publishing, "Cataract surgery: what to expect before, during and after" (redirecionado de health.harvard.edu) | Publicação de referência médica da Harvard Medical School (divulgação) | https://www.harvardhealth.org/healthy-aging/cataract-surgery-what-to-expect-before-during-and-after | Última revisão: 2025-12-16 | "You will be awake, but you may receive a sedative intravenously"; "local anesthesia to prevent block pain"; cristalino turvo removido e IOL colocada | **Aceita** |
+| F-E | MSD Manuals (versão PT), "Catarata" | Manual médico de referência | https://www.msdmanuals.com/pt/casa/dist%C3%BArbios-oftalmol%C3%B3gicos/catarata/catarata | Última atualização: nov/2025 | Anestesia local aplicada na superfície, com sedativo; ultrassom fragmenta o cristalino; IOL colocada na cápsula do cristalino; geralmente sem suturas; procedimento de cerca de 30 minutos; pode voltar para casa no mesmo dia | **Aceita** (para os fatos que concordam com as outras) |
+| F-F | UMass Memorial Health, "Cataract Treatment: Implanting a New Lens (IOL)" | Centro médico acadêmico (UMass Memorial, ligado a faculdade de medicina) | https://www.ummhealth.org/health-library/cataract-treatment-implanting-a-new-lens-iol | Sem data visível (só "© 2026") | "In most cases, an IOL is implanted behind the iris (posterior chamber)"; "The posterior capsule and capsular bag also provide support for the IOL"; lentes dobráveis inseridas por "small cuts (incisions) in the cornea"; pontos "not always needed" | **Aceita, sem data** (regra nova não exige data; uso só para o que concorda com as outras) |
+| F-G | Columbia University (Vagelos), "Clear corneal incision" | Universidade (departamento de oftalmologia) | https://www.vagelos.columbia.edu/departments-centers/ophthalmology/education/digital-reference-ophthalmology/lens-and-cataract/surgery-and-complications/clear-corneal-incision | Sem data (só "© 2026") | Incisão "3-mm or slightly smaller"; "clear corneal wounds usually are self-sealing" | **Aceita, sem data**. Número divergente: não usar. |
+| F-H | Boston University, Phaco Primer: "Main wound" | Universidade (oftalmologia) | https://www.bu.edu/eye/phacoprimer/wound | Sem data visível | Keratome de 2,75 mm; ferida de 2 mm; perto do limbo; objetivo "self-sealing" | **Aceita, sem data**. Número divergente: não usar. |
+| F-I | University of Iowa EyeRounds, "Cataracts for medical students: surgery" | Universidade (tutorial de oftalmologia) | https://eyerounds.org/tutorials/cataract-for-Med-Students/Page6.htm | Última atualização: 2010-07-05 | Gota anestésica (lidocaína) na câmara anterior; viscoelástico; capsulorrexe contínua; hidrodissecção; facoemulsificação; IOL dobrada injetada e desdobrada na bolsa capsular; incisão na córnea ou no limbo; nenhuma sutura descrita | **Aceita** (antiga, mas concorda com as atuais) |
+| F-J | EyeWiki (AAO), "Incision Construction" | Sociedade médica (AAO), wiki | https://eyewiki.aao.org/Incision_Construction | Última modificação: 2026-12-03 | Incisão corneana clara 0,5 a 1,5 mm anterior ao limbo; largura "1,8-2,2 mm"; "self-sealing, sutureless wound" | **Aceita**. Número só desta fonte; divergente das outras: não usar. |
+| F-K | Cataract & Refractive Surgery Today (CRST), "The basics of phacoemulsification" | Revista técnica de cirurgia de catarata | https://crstoday.com/articles/2011-may/the-basics-of-phacoemulsification/ | Maio de 2011 | Capsulorrexe contínua; hidrodissecção; fragmentação por ultrassom e aspiração; IOL dobrável dentro do saco capsular; anestesia tópica "the most common choice" | **Aceita** (antiga, concorda com as atuais). Sem número de mm no texto. |
+
+## Fontes que não puderam ser lidas (bloqueio ou formato)
+
+| Fonte | Link | Situação |
+|---|---|---|
+| Mayo Clinic, "Cataract surgery" (duas páginas) | https://www.mayoclinic.org/tests-procedures/cataract-surgery/multimedia/cataract-surgery/img-20005853 e .../about/pac-20384868 | HTTP 403 nas duas tentativas. **Não lida.** |
+| StatPearls, "Phacoemulsification" (142111) | https://www.statpearls.com/ArticleLibrary/viewarticle/142111 e https://www.statpearls.com/point-of-care/142111 | HTTP 403 nas duas. Pela busca (trecho não lido): "2.8 to 3.2 mm keratome". **Não lida.** |
+| StatPearls / NCBI Bookshelf, "Cataract Surgery" (NBK559253) | https://www.ncbi.nlm.nih.gov/books/NBK559253/ | Página de verificação (reCAPTCHA). **Não lida.** |
+| AAO, Preferred Practice Pattern "Cataract in the Adult Eye" (*Ophthalmology* 2022, PMID 34780842) | https://pubmed.ncbi.nlm.nih.gov/34780842/ | PubMed exige cookies; site da AAO 403. **Não lida.** |
+| AAO EyeSmart, "What is cataract surgery" | https://www.aao.org/eye-health/diseases/what-is-cataract-surgery | HTTP 403. **Não lida.** |
+| Hospital Israelita Albert Einstein, "Facectomia" (pathway v.3, PDF) | https://medicalsuite.einstein.br/pratica-medica/Pathways/Facectomia%20v.3.pdf | HTTP 403 (nas duas formas do nome). **Não lida.** |
+| NHS, "Cataract treatment" | https://www.nhs.uk/conditions/cataracts/treatment/ | HTTP 404. **Não lida.** |
+| Diretriz CBO / AMB / ABCCR (2014) | https://www.cbo.net.br/novo/publicacoes/diretrizes/Diretriz%20Catarata%20Final%2017%2012%2014.pdf | PDF compactado, texto ilegível pela ferramenta. **Não lida.** |
+| EyeWiki (AAO), "Phacoemulsification" | https://eyewiki.org/Phacoemulsification e https://eyewiki.aao.org/Phacoemulsification | HTTP 404 e 403. **Não lida.** |
+| Sírio-Libanês (catarata) | busca sem página específica | Nenhuma página do Sírio-Libanês sobre o tema foi encontrada. |
+| Cochrane CD005276 (2020) | https://cochranelibrary.com/cdsr/doi/10.1002/14651858.CD005276.pub4 | HTTP 403. Pela busca, a revisão de 2020 trata de lidocaína intracameral como complemento à anestesia tópica. Não usada. |
+| Borkenstein et al., *Eye* 2023 (revisão narrativa) | https://doi.org/10.1038/s41433-023-02440-z | Redirecionada para login. Não usada. |
+| Eurostat, "Cataract surgeries down 4% in 2021" | https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20230912-1 | Só por busca. Dado da UE. Não usado. |
+| *BMJ Open Ophthalmology* (2021, ~20 milhões/ano no mundo) | link não aberto | Só por busca. Não usado. |
+| Patentes e páginas de paciente sobre a posição do cristalino (USPTO, Saint Luke's, Hawaii Pacific) | — | Só trechos de busca; não usados como fonte. |
+
+## Resumo
+- **Fontes lidas e aceitas:** 11 (F-A a F-K). Três delas (F-F, F-G, F-H) não têm data visível; a regra nova não exige data, e elas entram só onde concordam com as outras.
+- **Não lidas:** 11 (Mayo, StatPearls x2, AAO PPP, AAO EyeSmart, Einstein, NHS, CBO, EyeWiki phaco, Cochrane, Borkenstein, Eurostat, BMJ). Por isso não sustentam nenhum fato.
+- Contagem final por fonte: 11 aceitas e lidas, 11 não lidas.

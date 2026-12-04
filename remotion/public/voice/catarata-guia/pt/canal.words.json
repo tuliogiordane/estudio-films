@@ -1,0 +1,22 @@
+{
+ "text": "Sutura em Pixel.",
+ "voice": "6fbaf5cf18744f4aa1fbcdf94fdbc609",
+ "words": [
+  {
+   "t": 0,
+   "d": 0.72,
+   "text": "Sutura"
+  },
+  {
+   "t": 0.8,
+   "d": 0.15999999999999992,
+   "text": "em"
+  },
+  {
+   "t": 0.96,
+   "d": 0.6400000000000001,
+   "text": "Pixel"
+  }
+ ],
+ "duration": 1.933
+}

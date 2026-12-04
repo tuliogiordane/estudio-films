@@ -1,0 +1,46 @@
+{
+ "text": "Uma lente nova, dobrada, entra pela mesma incisão.",
+ "duration": 4.192,
+ "words": [
+  {
+   "t": 0,
+   "d": 0.218,
+   "text": "Uma"
+  },
+  {
+   "t": 0.218,
+   "d": 0.364,
+   "text": "lente"
+  },
+  {
+   "t": 0.582,
+   "d": 0.509,
+   "text": "nova"
+  },
+  {
+   "t": 1.164,
+   "d": 0.727,
+   "text": "dobrada"
+  },
+  {
+   "t": 2.182,
+   "d": 0.364,
+   "text": "entra"
+  },
+  {
+   "t": 2.545,
+   "d": 0.218,
+   "text": "pela"
+  },
+  {
+   "t": 2.764,
+   "d": 0.509,
+   "text": "mesma"
+  },
+  {
+   "t": 3.273,
+   "d": 0.582,
+   "text": "incisão"
+  }
+ ]
+}

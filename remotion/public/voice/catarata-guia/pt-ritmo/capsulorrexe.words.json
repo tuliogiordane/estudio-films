@@ -1,0 +1,61 @@
+{
+ "text": "Ele abre uma janela redonda na cápsula que envolve o cristalino.",
+ "duration": 4.147,
+ "words": [
+  {
+   "t": 0,
+   "d": 0.218,
+   "text": "Ele"
+  },
+  {
+   "t": 0.218,
+   "d": 0.218,
+   "text": "abre"
+  },
+  {
+   "t": 0.436,
+   "d": 0.145,
+   "text": "uma"
+  },
+  {
+   "t": 0.582,
+   "d": 0.436,
+   "text": "janela"
+  },
+  {
+   "t": 1.018,
+   "d": 0.582,
+   "text": "redonda"
+  },
+  {
+   "t": 1.6,
+   "d": 0.073,
+   "text": "na"
+  },
+  {
+   "t": 1.673,
+   "d": 0.655,
+   "text": "cápsula"
+  },
+  {
+   "t": 2.327,
+   "d": 0.145,
+   "text": "que"
+  },
+  {
+   "t": 2.473,
+   "d": 0.436,
+   "text": "envolve"
+  },
+  {
+   "t": 2.909,
+   "d": 0.073,
+   "text": "o"
+  },
+  {
+   "t": 2.982,
+   "d": 0.8,
+   "text": "cristalino"
+  }
+ ]
+}

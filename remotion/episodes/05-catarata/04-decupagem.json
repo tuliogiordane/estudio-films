@@ -1,0 +1,703 @@
+{
+  "_nota": "Decupagem do ep. 05 (catarata). Tempos medidos na voz-GUIA (Fish Audio, modelo gratuito; Lupa acelerada 10%). A locução final pode mudar alguns décimos: recalcular pelos arquivos finais. Quadros relativos ao início de cada beat.",
+  "status": "RASCUNHO: aguarda aprovação do Tulio e a revisão de direção/modelagem. Nada foi modelado, animado nem renderizado.",
+  "data": "2026-12-03",
+  "formato": {
+    "largura": 1080,
+    "altura": 1920,
+    "fps": 30,
+    "idioma": "pt",
+    "quadros": 2505,
+    "duracao_s": 83.5
+  },
+  "voz": {
+    "guia": "public/voice/catarata-guia/pt-ritmo/",
+    "ritmo": {
+      "lupa": 1.1,
+      "nico": 1,
+      "nena": 1
+    },
+    "folga_s": 0.45,
+    "vozes": "ver vozesFishEscolhidas em 02-roteiro.json"
+  },
+  "cenario": "cenario_centro_v1 em todos os takes",
+  "zonaSegura": "nada essencial abaixo de y 1380 nem na coluna direita (x > 940, y 1000 a 1380); assunto entre y 560 e 1150",
+  "texto": {
+    "callout": "centro, top 400",
+    "legendas": "uma palavra por vez, top 1240",
+    "etapa": "canto superior esquerdo, y 150",
+    "marco": "nos planos do olho, miniatura do rosto da Vó no canto superior direito com o olho marcado em menta"
+  },
+  "regras": [
+    "um único pulso de luz (lente-abre)",
+    "sem sangue e sem som realista de corte ou sucção",
+    "câmera fixa enquanto um instrumento age",
+    "As Mãos operam; Lupa explica; Nico não segura instrumento",
+    "Vó Nena sem óculos no mergulho e na cirurgia, com roupa de paciente",
+    "quadro 0 do vídeo = capa do feed"
+  ],
+  "beats": [
+    {
+      "id": "hook",
+      "take": "T1",
+      "quem": "lupa",
+      "inicio_quadro": 0,
+      "quadros": 138,
+      "duracao_s": 4.6,
+      "fala_pt": "Imagina trocarem uma lente dentro do seu olho, com você acordado.",
+      "etapa": null,
+      "plano": "close",
+      "camera": "parada no quadro 0; depois recua devagar do olho para o rosto",
+      "cena": "Quadro 0 = capa B: olho da Vó Nena aberto com o abridor de pálpebra e a ponta de ultrassom chegando (sem tocar), pergunta inteira na tela. Depois a ponta sai, a visão embaça e abre para o rosto dela deitada.",
+      "emCena": [
+        "nena"
+      ],
+      "callout": {
+        "pt": "COM VOCÊ ACORDADO?",
+        "entra_quadro": 0
+      },
+      "sfx": [
+        {
+          "nome": "room",
+          "quadro": 0,
+          "volume": 0.12
+        },
+        {
+          "nome": "shimmer-dull",
+          "quadro": 15,
+          "volume": 0.25
+        }
+      ],
+      "transicaoSaida": "corte",
+      "capa": {
+        "quadro": 0,
+        "escolhida": "B (Tulio, 2026-12-03)",
+        "composicao": "Capa05 {\"opcao\":\"B\"}",
+        "arquivo": "out/validacao-2026-12-03/capas/CAPA-APROVADA-B.png",
+        "texto": "COM VOCÊ ACORDADO?"
+      }
+    },
+    {
+      "id": "lupa",
+      "take": "T2",
+      "quem": "lupa",
+      "inicio_quadro": 138,
+      "quadros": 119,
+      "duracao_s": 3.97,
+      "fala_pt": "Eu sou a Lupa. Vem comigo olhar por dentro desse olho.",
+      "etapa": null,
+      "plano": "aberto",
+      "camera": "mergulho, parte 1: começa recuada (mostra centro cirúrgico, maca e equipe) e vai por cima do ombro da Lupa",
+      "cena": "Lupa em pé na cabeceira, Nico ao lado; ela se apresenta e leva a lupa na direção do rosto.",
+      "emCena": [
+        "lupa",
+        "nena",
+        "nico"
+      ],
+      "callout": null,
+      "sfx": [
+        {
+          "nome": "mergulho-trilha (nova versão, no tempo deste take)",
+          "quadro": 0,
+          "volume": 0.8
+        }
+      ],
+      "transicaoSaida": "corte seco para o rosto"
+    },
+    {
+      "id": "nena-reage",
+      "take": "T2",
+      "quem": "nena",
+      "inicio_quadro": 257,
+      "quadros": 129,
+      "duracao_s": 4.3,
+      "fala_pt": "Acordada? Trocar uma lente? Me explica isso direitinho.",
+      "etapa": null,
+      "plano": "close",
+      "camera": "fixa",
+      "cena": "Rosto da Vó Nena, sobrancelhas levantadas, boca sincronizada; a borda da lupa já aparece no quadro.",
+      "emCena": [
+        "nena"
+      ],
+      "callout": null,
+      "sfx": [
+        {
+          "nome": "pop",
+          "quadro": 0,
+          "volume": 0.2
+        }
+      ],
+      "transicaoSaida": "volta ao ângulo da lupa"
+    },
+    {
+      "id": "cristalino",
+      "take": "T3",
+      "quem": "lupa",
+      "inicio_quadro": 386,
+      "quadros": 132,
+      "duracao_s": 4.4,
+      "fala_pt": "Dentro do olho existe uma lente natural: o cristalino.",
+      "etapa": "1/4 · O problema",
+      "plano": "mergulho → detalhe",
+      "camera": "mergulho, parte 2: a lente cresce sobre o olho e a imagem de dentro é o olho em corte",
+      "cena": "O mergulho termina nos primeiros 2 segundos e revela o olho em corte; o cristalino (ainda claro) é apontado quando ela diz 'cristalino', com linha fina.",
+      "emCena": [
+        "lupa (voz)",
+        "olho em corte"
+      ],
+      "callout": {
+        "pt": "CRISTALINO",
+        "entra_quadro": 92
+      },
+      "sfx": [
+        {
+          "nome": "whoosh-low",
+          "quadro": 0,
+          "volume": 0.3
+        },
+        {
+          "nome": "tap",
+          "quadro": 92,
+          "volume": 0.25
+        }
+      ],
+      "transicaoSaida": "lente-lupa"
+    },
+    {
+      "id": "turvo",
+      "take": "T3",
+      "quem": "lupa",
+      "inicio_quadro": 518,
+      "quadros": 167,
+      "duracao_s": 5.57,
+      "fala_pt": "Na catarata, esse cristalino fica turvo, e a visão pode ficar embaçada.",
+      "etapa": "1/4 · O problema",
+      "plano": "detalhe",
+      "camera": "fixa",
+      "cena": "O cristalino fica turvo aos poucos; um quadro pequeno mostra a visão embaçando junto.",
+      "emCena": [
+        "olho em corte"
+      ],
+      "callout": {
+        "pt": "CATARATA",
+        "entra_quadro": 70
+      },
+      "sfx": [
+        {
+          "nome": "shimmer-dull",
+          "quadro": 70,
+          "volume": 0.3
+        }
+      ],
+      "transicaoSaida": "contínuo"
+    },
+    {
+      "id": "nico-janela",
+      "take": "T4",
+      "quem": "nico",
+      "inicio_quadro": 685,
+      "quadros": 67,
+      "duracao_s": 2.23,
+      "fala_pt": "Ah, então a janelinha da Vó embaçou!",
+      "etapa": "1/4 · O problema",
+      "plano": "detalhe + Nico no quadro pequeno",
+      "camera": "fixa",
+      "cena": "Caminho da luz entra pela córnea e se espalha no cristalino turvo (ilustração, sem texto de mecanismo). Nico comenta num quadro pequeno embaixo à esquerda, acima das legendas.",
+      "emCena": [
+        "nico",
+        "olho em corte"
+      ],
+      "callout": {
+        "pt": "ANTES: CRISTALINO TURVO",
+        "entra_quadro": 0
+      },
+      "sfx": [
+        {
+          "nome": "pop",
+          "quadro": 0,
+          "volume": 0.3
+        }
+      ],
+      "transicaoSaida": "whoosh"
+    },
+    {
+      "id": "anestesia",
+      "take": "T5",
+      "quem": "lupa",
+      "inicio_quadro": 752,
+      "quadros": 167,
+      "duracao_s": 5.57,
+      "fala_pt": "Primeiro, o olho fica anestesiado com colírio. Você costuma ficar acordado.",
+      "etapa": "2/4 · Preparo",
+      "plano": "médio no olho (externo)",
+      "camera": "fixa",
+      "cena": "Olho de fora com blefarostato; a mão enluvada traz o frasco e pinga uma gota.",
+      "emCena": [
+        "maos",
+        "nena (rosto)"
+      ],
+      "callout": {
+        "pt": "COLÍRIO ANESTÉSICO",
+        "entra_quadro": 76
+      },
+      "sfx": [
+        {
+          "nome": "whoosh",
+          "quadro": 0,
+          "volume": 0.2
+        },
+        {
+          "nome": "drip",
+          "quadro": 76,
+          "volume": 0.45
+        }
+      ],
+      "transicaoSaida": "whoosh"
+    },
+    {
+      "id": "calmante",
+      "take": "T5",
+      "quem": "lupa",
+      "inicio_quadro": 919,
+      "quadros": 97,
+      "duracao_s": 3.23,
+      "fala_pt": "Você pode receber um calmante leve, se precisar.",
+      "etapa": "2/4 · Preparo",
+      "plano": "médio",
+      "camera": "deriva curta para o rosto",
+      "cena": "Rosto tranquilo da Vó; monitor ao fundo com batimento regular. Sem seringa e sem nome de remédio.",
+      "emCena": [
+        "nena",
+        "lupa (voz)"
+      ],
+      "callout": null,
+      "sfx": [
+        {
+          "nome": "beep",
+          "quadro": 12,
+          "volume": 0.18
+        }
+      ],
+      "transicaoSaida": "corte"
+    },
+    {
+      "id": "incisao",
+      "take": "T5",
+      "quem": "lupa",
+      "inicio_quadro": 1016,
+      "quadros": 138,
+      "duracao_s": 4.6,
+      "fala_pt": "O cirurgião faz uma incisão bem pequena, na borda da córnea.",
+      "etapa": "2/4 · Acesso",
+      "plano": "detalhe (corte)",
+      "camera": "fixa",
+      "cena": "Mesmo olho em corte; a lâmina se aproxima, faz a pequena abertura na borda da córnea e sai. Sem sangue.",
+      "emCena": [
+        "maos",
+        "olho em corte"
+      ],
+      "callout": {
+        "pt": "INCISÃO NA BORDA DA CÓRNEA",
+        "entra_quadro": 35
+      },
+      "sfx": [
+        {
+          "nome": "tap",
+          "quadro": 35,
+          "volume": 0.35
+        }
+      ],
+      "transicaoSaida": "aproxima no cristalino"
+    },
+    {
+      "id": "capsulorrexe",
+      "take": "T6",
+      "quem": "lupa",
+      "inicio_quadro": 1154,
+      "quadros": 127,
+      "duracao_s": 4.23,
+      "fala_pt": "Ele abre uma janela redonda na cápsula que envolve o cristalino.",
+      "etapa": "3/4 · Retirada",
+      "plano": "detalhe de frente (pupila)",
+      "camera": "fixa",
+      "cena": "Vista de frente: instrumento entra pela incisão e abre a janela redonda na cápsula; o círculo se completa junto com a fala.",
+      "emCena": [
+        "maos",
+        "olho (vista frontal)"
+      ],
+      "callout": {
+        "pt": "CAPSULORREXE",
+        "entra_quadro": 17
+      },
+      "sfx": [
+        {
+          "nome": "tick",
+          "quadro": 17,
+          "volume": 0.3
+        }
+      ],
+      "transicaoSaida": "contínuo"
+    },
+    {
+      "id": "hidrodissecao",
+      "take": "T6",
+      "quem": "lupa",
+      "inicio_quadro": 1281,
+      "quadros": 97,
+      "duracao_s": 3.23,
+      "fala_pt": "Um líquido solta o cristalino da cápsula.",
+      "etapa": "3/4 · Retirada",
+      "plano": "detalhe (corte)",
+      "camera": "fixa",
+      "cena": "Cânula fina; uma onda clara passa entre a cápsula e o cristalino, que se solta um pouco.",
+      "emCena": [
+        "maos",
+        "olho em corte"
+      ],
+      "callout": null,
+      "sfx": [
+        {
+          "nome": "gel",
+          "quadro": 4,
+          "volume": 0.25
+        }
+      ],
+      "transicaoSaida": "contínuo"
+    },
+    {
+      "id": "facoemulsificacao",
+      "take": "T6",
+      "quem": "lupa",
+      "inicio_quadro": 1378,
+      "quadros": 145,
+      "duracao_s": 4.83,
+      "fala_pt": "Com ultrassom, o cristalino é quebrado em pedacinhos e aspirado.",
+      "etapa": "3/4 · Retirada",
+      "plano": "detalhe (corte), um pouco mais fechado",
+      "camera": "fixa",
+      "cena": "Ponta de ultrassom quebra o cristalino turvo em pedaços que entram na ponta, até a cápsula ficar vazia. Estilizado, sem ruído de sucção realista.",
+      "emCena": [
+        "maos",
+        "olho em corte"
+      ],
+      "callout": {
+        "pt": "FACOEMULSIFICAÇÃO",
+        "entra_quadro": 7
+      },
+      "sfx": [
+        {
+          "nome": "phaco",
+          "quadro": 7,
+          "volume": 0.25
+        }
+      ],
+      "transicaoSaida": "contínuo"
+    },
+    {
+      "id": "lente-entra",
+      "take": "T7",
+      "quem": "lupa",
+      "inicio_quadro": 1523,
+      "quadros": 130,
+      "duracao_s": 4.33,
+      "fala_pt": "Uma lente nova, dobrada, entra pela mesma incisão.",
+      "etapa": "4/4 · Lente nova",
+      "plano": "detalhe (corte)",
+      "camera": "fixa",
+      "cena": "Injetor entra pela mesma incisão com a lente enrolada.",
+      "emCena": [
+        "maos",
+        "olho em corte"
+      ],
+      "callout": {
+        "pt": "LENTE INTRAOCULAR",
+        "entra_quadro": 7
+      },
+      "sfx": [
+        {
+          "nome": "whoosh-low",
+          "quadro": 0,
+          "volume": 0.2
+        },
+        {
+          "nome": "tap",
+          "quadro": 7,
+          "volume": 0.25
+        }
+      ],
+      "transicaoSaida": "contínuo"
+    },
+    {
+      "id": "lente-abre",
+      "take": "T7",
+      "quem": "lupa",
+      "inicio_quadro": 1653,
+      "quadros": 134,
+      "duracao_s": 4.47,
+      "fala_pt": "Ela se abre dentro da cápsula, geralmente atrás da íris.",
+      "etapa": "4/4 · Lente nova",
+      "plano": "detalhe (corte e frente)",
+      "camera": "fixa",
+      "cena": "A lente desdobra devagar dentro da cápsula, as duas hastes se apoiam. ÚNICO pulso de luz do vídeo quando ela assenta.",
+      "emCena": [
+        "olho em corte"
+      ],
+      "callout": null,
+      "sfx": [
+        {
+          "nome": "unfold",
+          "quadro": 6,
+          "volume": 0.4
+        },
+        {
+          "nome": "chime",
+          "quadro": 110,
+          "volume": 0.35
+        }
+      ],
+      "transicaoSaida": "contínuo"
+    },
+    {
+      "id": "sem-pontos",
+      "take": "T7",
+      "quem": "lupa",
+      "inicio_quadro": 1787,
+      "quadros": 138,
+      "duracao_s": 4.6,
+      "fala_pt": "Geralmente não são necessários pontos: a incisão se fecha sozinha.",
+      "etapa": "4/4 · Lente nova",
+      "plano": "detalhe na incisão",
+      "camera": "deriva curta até a incisão",
+      "cena": "Instrumentos já fora; a pequena abertura encosta e fecha. Anotações somem antes do fim.",
+      "emCena": [
+        "olho em corte"
+      ],
+      "callout": null,
+      "sfx": [],
+      "transicaoSaida": "contínuo"
+    },
+    {
+      "id": "nico-ponto",
+      "take": "T7",
+      "quem": "nico",
+      "inicio_quadro": 1925,
+      "quadros": 93,
+      "duracao_s": 3.1,
+      "fala_pt": "Geralmente sem ponto? A Vó ia querer costurar isso!",
+      "etapa": null,
+      "plano": "médio",
+      "camera": "fixa",
+      "cena": "Corte rápido: Nico brinca ao lado da Lupa, que balança a cabeça sorrindo. Ninguém segura instrumento.",
+      "emCena": [
+        "nico",
+        "lupa"
+      ],
+      "callout": null,
+      "sfx": [
+        {
+          "nome": "pop",
+          "quadro": 0,
+          "volume": 0.3
+        }
+      ],
+      "transicaoSaida": "corte seco"
+    },
+    {
+      "id": "depois",
+      "take": "T8",
+      "quem": "lupa",
+      "inicio_quadro": 2018,
+      "quadros": 136,
+      "duracao_s": 4.53,
+      "fala_pt": "Agora, a lente nova ocupa o lugar do cristalino turvo.",
+      "etapa": "4/4 · Resultado",
+      "plano": "detalhe (corte), mesmo ângulo do T4",
+      "camera": "fixa",
+      "cena": "Antes e depois no mesmo ângulo: a luz atravessa a lente nova e chega ao fundo do olho; a visão no quadro pequeno clareia.",
+      "emCena": [
+        "olho em corte"
+      ],
+      "callout": {
+        "pt": "DEPOIS: LENTE NOVA",
+        "entra_quadro": 28
+      },
+      "sfx": [
+        {
+          "nome": "rewind",
+          "quadro": 0,
+          "volume": 0.2
+        },
+        {
+          "nome": "shimmer",
+          "quadro": 28,
+          "volume": 0.35
+        }
+      ],
+      "transicaoSaida": "volta ao centro cirúrgico"
+    },
+    {
+      "id": "aviso",
+      "take": "T9",
+      "quem": "lupa",
+      "inicio_quadro": 2154,
+      "quadros": 138,
+      "duracao_s": 4.6,
+      "fala_pt": "Este vídeo é informativo e não substitui consulta com o seu médico.",
+      "etapa": null,
+      "plano": "médio",
+      "camera": "fixa",
+      "cena": "Vó Nena já com os óculos de volta, ao lado da Lupa; aviso de saúde em texto discreto.",
+      "emCena": [
+        "lupa",
+        "nena"
+      ],
+      "callout": null,
+      "sfx": [],
+      "transicaoSaida": "fade curto"
+    },
+    {
+      "id": "cta",
+      "take": "T9",
+      "quem": "lupa",
+      "inicio_quadro": 2292,
+      "quadros": 123,
+      "duracao_s": 4.1,
+      "fala_pt": "Se quiser entender melhor, comente com a palavra LENTE.",
+      "etapa": null,
+      "plano": "médio",
+      "camera": "aproximação leve na Lupa",
+      "cena": "Lupa aponta para a palavra LENTE na tela.",
+      "emCena": [
+        "lupa",
+        "nena"
+      ],
+      "callout": {
+        "pt": "COMENTE: LENTE",
+        "entra_quadro": 89
+      },
+      "sfx": [
+        {
+          "nome": "ding",
+          "quadro": 89,
+          "volume": 0.3
+        }
+      ],
+      "transicaoSaida": "fade curto"
+    },
+    {
+      "id": "canal",
+      "take": "T9",
+      "quem": "lupa",
+      "inicio_quadro": 2415,
+      "quadros": 90,
+      "duracao_s": 3,
+      "fala_pt": "Sutura em Pixel.",
+      "etapa": null,
+      "plano": "cartão final",
+      "camera": "fixa",
+      "cena": "Nome 'Sutura em Pixel' digitado, @ do canal (a definir), frase de uso de IA em letra pequena e fade para o escuro.",
+      "emCena": [],
+      "callout": {
+        "pt": "SUTURA EM PIXEL",
+        "entra_quadro": 0
+      },
+      "sfx": [
+        {
+          "nome": "type",
+          "quadro": 0,
+          "volume": 0.25
+        }
+      ],
+      "transicaoSaida": "fade para o escuro"
+    }
+  ],
+  "modelosNovos": [
+    {
+      "nome": "olho em corte realista (esclera, coroide, retina, córnea, câmara, íris castanha, corpo ciliar, vítreo)",
+      "beats": "cristalino a depois",
+      "referencia": "referencias/05-catarata/",
+      "prioridade": 1
+    },
+    {
+      "nome": "cristalino claro, turvo e em pedaços; saco capsular com janela redonda",
+      "beats": "cristalino a lente-abre",
+      "referencia": "referencias/05-catarata/A2-catarata/",
+      "prioridade": 1
+    },
+    {
+      "nome": "vista frontal do olho (íris, pupila, cápsula)",
+      "beats": "capsulorrexe, lente-abre",
+      "referencia": "referencias/05-catarata/A1-iris/",
+      "prioridade": 1
+    },
+    {
+      "nome": "olho externo da Vó com pálpebras abertas e blefarostato",
+      "beats": "anestesia",
+      "prioridade": 2
+    },
+    {
+      "nome": "frasco de colírio e gota",
+      "beats": "anestesia",
+      "prioridade": 2
+    },
+    {
+      "nome": "lâmina de incisão",
+      "beats": "incisao",
+      "prioridade": 2
+    },
+    {
+      "nome": "instrumento de capsulorrexe (pinça ou cistótomo)",
+      "beats": "capsulorrexe",
+      "prioridade": 2
+    },
+    {
+      "nome": "cânula de hidrodissecção",
+      "beats": "hidrodissecao",
+      "prioridade": 2
+    },
+    {
+      "nome": "ponta de facoemulsificação com manga",
+      "beats": "facoemulsificacao",
+      "referencia": "referencias/05-catarata/B-instrumentos/",
+      "prioridade": 1
+    },
+    {
+      "nome": "injetor e lente intraocular dobrável com duas hastes abertas",
+      "beats": "lente-entra, lente-abre, depois",
+      "referencia": "referencias/05-catarata/B-instrumentos/",
+      "prioridade": 1
+    },
+    {
+      "nome": "roupa de paciente da Vó Nena e óculos ocultáveis",
+      "beats": "hook a sem-pontos",
+      "prioridade": 2
+    },
+    {
+      "nome": "medição do mergulho sobre o rosto (posição da Lupa, mão, vidro)",
+      "beats": "lupa, cristalino",
+      "prioridade": 1
+    },
+    {
+      "nome": "trilha de som do mergulho no novo tempo (código)",
+      "beats": "lupa, cristalino",
+      "prioridade": 3
+    },
+    {
+      "nome": "cartão final vertical com nome do canal",
+      "beats": "canal",
+      "prioridade": 3
+    }
+  ],
+  "ordemDeProducao": [
+    "1. olho em corte e cristalino em quadros parados para aprovação",
+    "2. instrumentos em quadros parados",
+    "3. Vó Nena paciente e medição do mergulho (contact sheet)",
+    "4. montagem dos takes",
+    "5. som, legendas e prévia"
+  ],
+  "pendencias": [
+    "@ do canal",
+    "uso comercial das vozes (decisão do Tulio: resolver depois)",
+    "geração da locução final pode ter custo: pedir autorização"
+  ]
+}

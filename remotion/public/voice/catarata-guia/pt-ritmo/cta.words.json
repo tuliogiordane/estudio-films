@@ -1,0 +1,46 @@
+{
+ "text": "Se quiser entender melhor, comente uma palavra: LENTE.",
+ "duration": 3.932,
+ "words": [
+  {
+   "t": 0,
+   "d": 0.145,
+   "text": "Se"
+  },
+  {
+   "t": 0.145,
+   "d": 0.291,
+   "text": "quiser"
+  },
+  {
+   "t": 0.436,
+   "d": 0.436,
+   "text": "entender"
+  },
+  {
+   "t": 0.873,
+   "d": 0.509,
+   "text": "melhor"
+  },
+  {
+   "t": 1.527,
+   "d": 0.436,
+   "text": "comente"
+  },
+  {
+   "t": 1.964,
+   "d": 0.145,
+   "text": "uma"
+  },
+  {
+   "t": 2.109,
+   "d": 0.582,
+   "text": "palavra"
+  },
+  {
+   "t": 2.982,
+   "d": 0.655,
+   "text": "LENTE"
+  }
+ ]
+}

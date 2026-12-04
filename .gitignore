@@ -1,0 +1,17 @@
+# dependências e temporários
+node_modules/
+__pycache__/
+*.pyc
+*.log
+
+# segredos
+.env
+.env.*
+!.env.example
+**/.claude/settings.local.json
+
+# pesados que podem ser recriados
+remotion/out/*
+!remotion/out/entrega/
+remotion/blender/out/**/*.png
+*.blend1

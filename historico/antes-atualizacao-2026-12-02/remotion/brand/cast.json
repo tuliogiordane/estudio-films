@@ -1,0 +1,122 @@
+{
+  "_nota": "Elenco recorrente do canal (ficha visual: Films\\Marca\\elenco-ficha.png). Todos são originais (estilo bloco), usados em TODOS os nichos. O visual mora em src/cataract/BlockKit.tsx (Patient) e deve ser estendido por aqui, nunca copiado de personagens de terceiros.",
+  "paleta": {
+    "fundo": "#0b4a50",
+    "luz": "#ffffff",
+    "acento": "#5fe3b5",
+    "destaque": "#ffd84a",
+    "pele": "#e2ad83",
+    "cabelo": "#3a2a1f",
+    "avental": "#a9cfe3",
+    "luva": "#8e9be8",
+    "alerta": "#c94b4b"
+  },
+  "fonte": "Inter (800/900 para destaque, 600 para texto)",
+  "personagens": [
+    {
+      "id": "paciente",
+      "nome": "Nico",
+      "papel": "Protagonista de todos os vídeos: o espectador (você). Reage, sente curiosidade e medo.",
+      "visual": "corpo de blocos, cabeça quadrada, olhos grandes expressivos, avental azul-claro de paciente",
+      "expressoes": [
+        "neutra",
+        "boca aberta (choque)",
+        "sorriso",
+        "embaçado",
+        "desconforto leve (sobrancelhas com a ponta de dentro levantada + boca pequena; props browTilt≈0.28 e mouth='small'; ep. 04)"
+      ],
+      "poses": {
+        "_nota": "Adicionadas no ep. 04 (2026-11-23). Só pose e expressão: rosto, proporções e adereço-assinatura (alças menta da mochila) iguais. Código: props armR/armL ({elbow, hand} em coordenadas do corpo), browTilt, mouth='small' e bodyOpacity de BlockPerson/Nico em src/brand/Crew.tsx; usadas em src/episodes/vesicula/NicoWorld.tsx + story.ts.",
+        "mao-na-barriga": "mão direita na parte de cima da barriga (dor), desliza do meio para a direita dele",
+        "mao-no-ombro": "mão esquerda cruzando o peito até o alto do ombro direito (vista de perfil)",
+        "segura-cartao": "braço direito sobe e segura um cartão à altura do peito (o cartão é 2D)",
+        "corpo-translucido": "roupa e braços translúcidos (bodyOpacity) para mostrar órgãos por dentro; cabeça sempre opaca"
+      },
+      "existe": true,
+      "arquetipo": "O curioso: faz a pergunta que o espectador faria, reage, tem medo, se espanta. É o 'você'.",
+      "codigo": "src/brand/Crew.tsx → Nico (roupa casual); com avental de paciente: Patient em src/cataract/BlockKit.tsx"
+    },
+    {
+      "id": "cirurgiao",
+      "nome": "As Mãos",
+      "papel": "Equipe cirúrgica aparece só como mãos enluvadas e instrumentos (regra do canal).",
+      "visual": "luva lilás #8e9be8, gesto preciso",
+      "existe": true
+    },
+    {
+      "id": "guia",
+      "nome": "Lupa",
+      "papel": "HEAD DOCTOR do canal, especialista em tudo (decisão do Tulio, 2026-12-02). FALA: ela explica cada etapa dos procedimentos, de forma extremamente detalhada. Continua sendo a guia que revela o que está escondido: aparece, aponta e levanta a lupa; a lupa é a transição para o corte/zoom interno em QUALQUER nicho. A lupa dela serve para o efeito de zoom no paciente, no procedimento ou nos órgãos, mostrando com precisão o que será feito. (Antes: não falava.)",
+      "existe": true,
+      "visual": "Mesmas proporções do Bloco. Assinatura fixa: tufo de cabelo menta, óculos grandes de armação menta, cachecol menta e lupa quadrada gigante na mão direita. Pele #c98a63, cabelo #2b2d42.",
+      "trajes": {
+        "jaleco": "saúde/cirurgia",
+        "capacete": "como funciona",
+        "moletom": "cotidiano"
+      },
+      "regra": "Só a roupa muda entre nichos. Corpo, rosto e acessórios nunca mudam. Não simula médico real.",
+      "codigo": "src/brand/Guide.tsx (props: outfit, mouth, lupa). Ficha: npx remotion still src/index.ts Elenco-ficha ../Marca/elenco-ficha.png",
+      "aprovado": "2026-11-23",
+      "arquetipo": "O guia que revela: calma, observadora, aponta com a lupa."
+    },
+    {
+      "id": "cacula",
+      "nome": "Pipo",
+      "arquetipo": "A criança pequena, 6 anos: pergunta 'por quê?' sem parar, ideias non-sense, risada fácil.",
+      "papel": "Estrela do nicho infantil/engraçado; vira a pergunta ingênua nos outros nichos.",
+      "identidade": "Menor que os outros, cabeça grande, cor viva (laranja ou rosa), adereço: balão ou chupeta de bloco.",
+      "bordao": "A definir",
+      "existe": true,
+      "codigo": "src/brand/Crew.tsx → Pipo",
+      "visual_v1": "primeira versão desenhada em 2026-11-23, sujeita a ajustes"
+    },
+    {
+      "id": "vovo",
+      "nome": "Vó Nena",
+      "arquetipo": "A sábia calorosa: conta histórias, tradição, conselho simples.",
+      "papel": "Voz de calma e valores em nichos de fé/tradição, histórias e cotidiano.",
+      "identidade": "Cabelo branco em coque, xale colorido, óculos de leitura, adereço: bule ou livro grande.",
+      "bordao": "A definir",
+      "voz": {
+        "teste": "pt-BR-FranciscaNeural, velocidade -8%, tom -10% (aprovada pelo Tulio em 2026-12-01 como melhor que versões mais graves)",
+        "nao_fazer": "Não envelhecer a voz baixando tom/velocidade além disso: -18%/-22% e -24%/-30% ficaram 'péssimas' (Tulio, 2026-12-01).",
+        "como_soar_mais_velha": "A idade vem do ROTEIRO, não do som: frases com pausas (reticências, vírgulas), ritmo de quem conta história e expressões de avó, como 'ai, meu filho…', 'ai, meu querido…', 'no meu tempo…', 'senta aqui, que eu te conto…', 'olha só…'. Usar com moderação (1 por fala), sem caricatura."
+      },
+      "existe": true,
+      "codigo": "src/brand/Crew.tsx → VoNena",
+      "visual_v1": "primeira versão desenhada em 2026-11-23, sujeita a ajustes"
+    },
+    {
+      "id": "amigo",
+      "nome": "Zeca",
+      "arquetipo": "O amigo cômico: exagera, erra, faz piada física.",
+      "papel": "Alívio cômico em qualquer nicho; protagonista do humor non-sense.",
+      "personalidade": "Jovem extremamente irreverente (decisão do Tulio, 2026-12-02). NUNCA tem expressão séria. Se um dia ficar sério, só por algo triste que ele esteja vivendo. O rosto dele já é um sorriso grande; o teste de expressões mostrou que worried/sad/angry continuam alegres, o que combina com isso.",
+      "identidade": "Silhueta alta e magra, cor amarela, adereço: boné virado ou skate de bloco.",
+      "bordao": "A definir",
+      "existe": true,
+      "codigo": "src/brand/Crew.tsx → Zeca",
+      "visual_v1": "primeira versão desenhada em 2026-11-23, sujeita a ajustes"
+    },
+    {
+      "id": "pet",
+      "nome": "Pixel",
+      "arquetipo": "O mascote sem fala: reage com som e gesto.",
+      "papel": "Gancho visual e de som (risadas, sustos); aparece em todos os nichos.",
+      "identidade": "Cachorro de blocos, orelhas quadradas, cor caramelo, adereço: coleira menta.",
+      "bordao": "(sons característicos)",
+      "existe": true,
+      "codigo": "src/brand/Crew.tsx → Pixel",
+      "visual_v1": "primeira versão desenhada em 2026-11-23, sujeita a ajustes"
+    }
+  ],
+  "_principio": "O elenco existe para ser reaproveitado em QUALQUER nicho. Cada personagem tem um PAPEL de identidade (personalidade, bordão, silhueta, cor, adereço) que não muda; o nicho só muda o cenário, o traje e o assunto. Nomes abaixo são provisórios até o Tulio escolher.",
+  "regras_de_reuso": [
+    "Todo personagem novo entra aqui ANTES de aparecer em vídeo: arquétipo, silhueta/cor/adereço, bordão, nichos onde atua.",
+    "Só o traje e o cenário mudam entre nichos; rosto, proporção e adereço-assinatura nunca mudam.",
+    "Todos são personagens de bloco originais. Nunca simular pessoa real, nem usar designs de terceiros.",
+    "Personagens da crew dão identidade à marca; o roteiro de cada vídeo continua sendo novo (anti-template)."
+  ],
+  "_nomes_aprovados": "Conjunto A aprovado pelo Tulio em 2026-11-23: Nico, Lupa, Pipo, Vó Nena, Zeca, Pixel. 'Bloco' foi abandonado de propósito (nome do canal de referência 'Vida de Bloco'). Verificar @ e marca (INPI) antes de publicar.",
+  "modelos3d": "2026-11-24: modelos 3D (Blender) em blender/ → public/cast3d/*.glb, usados por src/brand/Cast3D.tsx. Substituem o elenco de blocos (Crew.tsx) nos próximos vídeos. Ver blender/README.md."
+}

@@ -1,0 +1,52 @@
+{
+  "pt": {
+    "hook": {
+      "duration": 4.368,
+      "rate": "+12%"
+    },
+    "wall": {
+      "duration": 4.824,
+      "rate": "+30%"
+    },
+    "narrow": {
+      "duration": 4.08,
+      "rate": "+24%"
+    },
+    "lupa": {
+      "duration": 4.56,
+      "rate": "+18%"
+    },
+    "wrist": {
+      "duration": 4.44,
+      "rate": "+12%"
+    },
+    "travel": {
+      "duration": 4.632,
+      "rate": "+12%"
+    },
+    "balloon": {
+      "duration": 4.344,
+      "rate": "+12%"
+    },
+    "stent": {
+      "duration": 4.344,
+      "rate": "+12%"
+    },
+    "but": {
+      "duration": 4.44,
+      "rate": "+18%"
+    },
+    "meds": {
+      "duration": 4.608,
+      "rate": "+24%"
+    },
+    "comment": {
+      "duration": 4.368,
+      "rate": "+30%"
+    },
+    "share": {
+      "duration": 4.392,
+      "rate": "+24%"
+    }
+  }
+}

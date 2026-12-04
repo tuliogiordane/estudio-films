@@ -1,0 +1,52 @@
+{
+ "text": "Dentro do olho existe uma lente natural: o cristalino.",
+ "voice": "6fbaf5cf18744f4aa1fbcdf94fdbc609",
+ "words": [
+  {
+   "t": 0,
+   "d": 0.4,
+   "text": "Dentro"
+  },
+  {
+   "t": 0.4,
+   "d": 0.16000000000000003,
+   "text": "do"
+  },
+  {
+   "t": 0.56,
+   "d": 0.48,
+   "text": "olho"
+  },
+  {
+   "t": 1.12,
+   "d": 0.48,
+   "text": "existe"
+  },
+  {
+   "t": 1.6,
+   "d": 0.15999999999999992,
+   "text": "uma"
+  },
+  {
+   "t": 1.76,
+   "d": 0.4800000000000002,
+   "text": "lente"
+  },
+  {
+   "t": 2.24,
+   "d": 0.7199999999999998,
+   "text": "natural"
+  },
+  {
+   "t": 3.28,
+   "d": 0.08000000000000007,
+   "text": "o"
+  },
+  {
+   "t": 3.36,
+   "d": 0.9600000000000004,
+   "text": "cristalino"
+  }
+ ],
+ "duration": 4.624
+}

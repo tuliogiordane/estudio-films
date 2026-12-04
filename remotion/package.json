@@ -1,0 +1,50 @@
+{
+  "name": "my-film",
+  "version": "1.0.0",
+  "description": "My Remotion video",
+  "repository": {},
+  "license": "UNLICENSED",
+  "engines": {
+    "node": "^20.19.0 || ^22.13.0 || >=24"
+  },
+  "private": true,
+  "dependencies": {
+    "@remotion/cli": "4.0.546",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.546",
+    "@remotion/three": "4.0.546",
+    "@remotion/media": "4.0.546",
+    "@remotion/fonts": "4.0.546",
+    "@react-three/fiber": "9.8.2",
+    "three": "0.180.0",
+    "msedge-tts": "2.1.1"
+  },
+  "devDependencies": {
+    "@remotion/eslint-config-flat": "4.0.546",
+    "@types/react": "19.3.0",
+    "@types/web": "0.0.166",
+    "eslint": "10.15.0",
+    "prettier": "3.8.1",
+    "typescript": "5.9.3",
+    "@types/three": "0.180.0"
+  },
+  "scripts": {
+    "dev": "remotion studio",
+    "build": "remotion bundle",
+    "upgrade": "remotion upgrade",
+    "lint": "eslint src && tsc",
+    "sfx": "node scripts/sfx/generate-sfx.mjs",
+    "voice": "node scripts/voice/generate-voice.mjs",
+    "srt:stent": "node scripts/voice/make-srt.mjs --narration episodes/03-stent/02-roteiro.json --manifest public/voice/stent/manifest.json --lang pt --out ../Shorts/Stent-roteiro-dublagem-PT.srt",
+    "voice:stent": "node scripts/voice/generate-voice.mjs --narration episodes/03-stent/02-roteiro.json --out public/voice/stent --langs pt",
+    "srt:vesicula": "node scripts/voice/make-srt.mjs --narration episodes/04-vesicula/02-roteiro.json --manifest public/voice/vesicula/manifest.json --lang pt --out ../Shorts/Vesicula-roteiro-dublagem-PT.srt",
+    "voice:vesicula": "node scripts/voice/generate-voice.mjs --narration episodes/04-vesicula/02-roteiro.json --out public/voice/vesicula --langs pt",
+    "covers": "node scripts/covers/render-covers.mjs",
+    "validate": "node scripts/publish/validate.mjs",
+    "usage": "node scripts/usage/usage.mjs"
+  },
+  "allowScripts": {
+    "esbuild": false
+  }
+}

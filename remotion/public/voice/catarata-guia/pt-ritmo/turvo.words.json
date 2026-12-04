@@ -1,0 +1,66 @@
+{
+ "text": "Na catarata, esse cristalino fica turvo, e a visão pode ficar embaçada.",
+ "duration": 5.44,
+ "words": [
+  {
+   "t": 0,
+   "d": 0.145,
+   "text": "Na"
+  },
+  {
+   "t": 0.145,
+   "d": 0.727,
+   "text": "catarata"
+  },
+  {
+   "t": 1.164,
+   "d": 0.218,
+   "text": "esse"
+  },
+  {
+   "t": 1.382,
+   "d": 0.655,
+   "text": "cristalino"
+  },
+  {
+   "t": 2.036,
+   "d": 0.291,
+   "text": "fica"
+  },
+  {
+   "t": 2.327,
+   "d": 0.582,
+   "text": "turvo"
+  },
+  {
+   "t": 3.2,
+   "d": 0.145,
+   "text": "e"
+  },
+  {
+   "t": 3.345,
+   "d": 0,
+   "text": "a"
+  },
+  {
+   "t": 3.345,
+   "d": 0.364,
+   "text": "visão"
+  },
+  {
+   "t": 3.709,
+   "d": 0.291,
+   "text": "pode"
+  },
+  {
+   "t": 4,
+   "d": 0.364,
+   "text": "ficar"
+  },
+  {
+   "t": 4.364,
+   "d": 0.727,
+   "text": "embaçada"
+  }
+ ]
+}
