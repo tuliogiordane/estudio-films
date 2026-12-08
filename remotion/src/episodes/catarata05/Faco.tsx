@@ -4,7 +4,7 @@ import React, { useMemo } from "react";
 import { AbsoluteFill, Audio, Easing, interpolate, random, Sequence, staticFile, useCurrentFrame } from "remotion";
 import * as THREE from "three";
 import { mergeVertices } from "three/examples/jsm/utils/BufferGeometryUtils.js";
-import fala from "../../../public/voice/catarata-guia/pt-eleven/facoemulsificacao.words.json";
+import fala from "../../../public/voice/catarata-guia/pt-v4/facoemulsificacao.words.json";
 import { tween } from "../../common/anim";
 import { FONT } from "../../common/fonts";
 import { EstudoOlho } from "./Estudo";
@@ -142,11 +142,10 @@ export const Faco05: React.FC<{ rotulo?: boolean; lingua?: Lingua }> = ({ rotulo
       <AbsoluteFill style={{ opacity: 1 - suave(f, 126, 136) }}>
         <Rotulo texto={tx.faco} entra={7} ponto={[735, 790]} topo={270} />
       </AbsoluteFill>
-      <Audio src={staticFile("sfx/room.wav")} loop volume={0.22} />
-      <Audio src={staticFile("voice/catarata-guia/pt-eleven/facoemulsificacao.mp3")} />
+      <Audio src={staticFile("voice/catarata-guia/pt-v4/facoemulsificacao.mp3")} />
       <Legenda texto={fala.text} palavras={fala.words} />
       <Sequence from={7} durationInFrames={123} layout="none">
-        <Audio src={staticFile("sfx/phaco.wav")} loop volume={(q) => 0.25 * Math.min(1, q / 4) * Math.min(1, (123 - q) / 10)} />
+        <Audio src={staticFile("sfx/phaco.wav")} loop volume={(q) => 0.03 * Math.min(1, q / 4) * Math.min(1, (123 - q) / 10)} />
       </Sequence>
       {rotulo ? <div style={{ position: "absolute", left: 40, top: 30, fontFamily: FONT, fontWeight: 800, fontSize: 38, color: "#fff", textShadow: "0 2px 8px #0008" }}>Faco 05 · quadro {f}</div> : null}
     </AbsoluteFill>

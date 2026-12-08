@@ -6,7 +6,7 @@ import React, { useLayoutEffect, useMemo } from "react";
 import { AbsoluteFill, Audio, Easing, Sequence, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import * as THREE from "three";
 import { Cenario3D } from "../../brand/CenarioTeste";
-import fala from "../../../public/voice/catarata-guia/pt-eleven/calmante.words.json";
+import fala from "../../../public/voice/catarata-guia/pt-v4/calmante.words.json";
 import { Lights } from "../../cataract/BlockKit";
 import { tween } from "../../common/anim";
 import { FONT } from "../../common/fonts";
@@ -141,12 +141,11 @@ export const Calmante05: React.FC<{ rotulo?: boolean; lingua?: Lingua }> = ({ ro
         <Monitor f={f} position={MONITOR} olhaPara={CAM_DE} />
       </ThreeCanvas>
       <Etapa texto={TEXTO[lingua].etapa2} entra={-20} />
-      <Audio src={staticFile("sfx/room.wav")} loop volume={0.22} />
-      <Audio src={staticFile("voice/catarata-guia/pt-eleven/calmante.mp3")} />
+      <Audio src={staticFile("voice/catarata-guia/pt-v4/calmante.mp3")} />
       <Legenda texto={fala.text} palavras={fala.words} />
       {[0, 1, 2].map((i) => (
         <Sequence key={i} from={PRIMEIRA + i * BATIDA} layout="none">
-          <Audio src={staticFile("sfx/beep.wav")} volume={0.18} />
+          <Audio src={staticFile("sfx/beep.wav")} volume={0.03} />
         </Sequence>
       ))}
       {rotulo ? <div style={{ position: "absolute", left: 40, top: 30, fontFamily: FONT, fontWeight: 800, fontSize: 38, color: "#fff", textShadow: "0 2px 8px #0008" }}>Calmante 05 · quadro {f}</div> : null}

@@ -30,13 +30,15 @@ export const Canal05: React.FC<{ rotulo?: boolean; lingua?: Lingua }> = ({ rotul
       </svg>
       <div style={{ position: "absolute", top: 1070, left: 70, right: 70, textAlign: "center", opacity: ia, fontFamily: FONT, fontWeight: 600, fontSize: 34, lineHeight: 1.4, color: "#cfeee6", whiteSpace: "pre-line" }}>{tx.ia}</div>
       <AbsoluteFill style={{ background: "#021417", opacity: escuro }} />
-      <Audio src={staticFile("sfx/room.wav")} loop volume={(q) => 0.18 * Math.min(1, Math.max(0, (CANAL05_FRAMES - q) / 14))} />
-      <Audio src={staticFile("voice/catarata-guia/pt-eleven/canal.mp3")} />
+      <Audio src={staticFile("voice/catarata-guia/pt-v4/canal.mp3")} />
+      <Sequence from={CANAL05_FRAMES - 50} layout="none">
+        <Audio src={staticFile("sfx/identidade/marca.wav")} volume={0.063} />
+      </Sequence>
       {Array.from({ length: total }, (_, i) => i)
         .filter((i) => tx.canal[i].trim())
         .map((i) => (
           <Sequence key={i} from={em(i)} durationInFrames={4} layout="none">
-            <Audio src={staticFile("sfx/type.wav")} volume={0.16} />
+            <Audio src={staticFile("sfx/identidade/rotulo.wav")} volume={0.03} />
           </Sequence>
         ))}
       {rotulo ? <div style={{ position: "absolute", left: 40, top: 30, fontFamily: FONT, fontWeight: 800, fontSize: 38, color: "#fff" }}>Canal 05 · quadro {f}</div> : null}

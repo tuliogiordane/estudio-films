@@ -3,7 +3,7 @@
 import React from "react";
 import { AbsoluteFill, Audio, Easing, Sequence, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import * as THREE from "three";
-import fala from "../../../public/voice/catarata-guia/pt-eleven/lente-abre.words.json";
+import fala from "../../../public/voice/catarata-guia/pt-v4/lente-abre.words.json";
 import { tween } from "../../common/anim";
 import { FONT } from "../../common/fonts";
 import { EstudoOlho } from "./Estudo";
@@ -101,14 +101,13 @@ export const LenteAbre05: React.FC<{ rotulo?: boolean; lingua?: Lingua }> = ({ r
         {luz > 0 ? <AbsoluteFill style={{ background: brilho(D / 2 - 7, D / 2 - 7, 90 + 220 * pulso), mixBlendMode: "screen" }} /> : null}
       </div>
       <Etapa texto={TEXTO[lingua].etapaLente} entra={-20} />
-      <Audio src={staticFile("sfx/room.wav")} loop volume={0.22} />
-      <Audio src={staticFile("voice/catarata-guia/pt-eleven/lente-abre.mp3")} />
+      <Audio src={staticFile("voice/catarata-guia/pt-v4/lente-abre.mp3")} />
       <Legenda texto={fala.text} palavras={fala.words} />
       <Sequence from={6} layout="none">
-        <Audio src={staticFile("sfx/unfold.wav")} volume={0.4} />
+        <Audio src={staticFile("sfx/unfold.wav")} volume={0.06} />
       </Sequence>
       <Sequence from={ASSENTA} layout="none">
-        <Audio src={staticFile("sfx/chime.wav")} volume={(q) => 0.35 * Math.min(1, Math.max(0, (LENTE_ABRE05_FRAMES - ASSENTA - q) / 8))} />
+        <Audio src={staticFile("sfx/identidade/pulso.wav")} volume={(q) => 0.06 * Math.min(1, Math.max(0, (LENTE_ABRE05_FRAMES - ASSENTA - q) / 8))} />
       </Sequence>
       {rotulo ? <div style={{ position: "absolute", left: 40, top: 30, fontFamily: FONT, fontWeight: 800, fontSize: 38, color: "#fff", textShadow: "0 2px 8px #0008" }}>Lente abre 05 · quadro {f}</div> : null}
     </AbsoluteFill>

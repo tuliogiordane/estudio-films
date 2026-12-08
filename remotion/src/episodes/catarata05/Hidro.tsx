@@ -3,7 +3,7 @@
 import React, { useMemo } from "react";
 import { AbsoluteFill, Audio, Easing, Sequence, staticFile, useCurrentFrame } from "remotion";
 import * as THREE from "three";
-import fala from "../../../public/voice/catarata-guia/pt-eleven/hidrodissecao.words.json";
+import fala from "../../../public/voice/catarata-guia/pt-v4/hidrodissecao.words.json";
 import { tween } from "../../common/anim";
 import { FONT } from "../../common/fonts";
 import { EstudoOlho } from "./Estudo";
@@ -71,11 +71,10 @@ export const Hidro05: React.FC<{ rotulo?: boolean; lingua?: Lingua }> = ({ rotul
         }
       />
       <Etapa texto={TEXTO[lingua].etapaRetirada} entra={-20} />
-      <Audio src={staticFile("sfx/room.wav")} loop volume={0.22} />
-      <Audio src={staticFile("voice/catarata-guia/pt-eleven/hidrodissecao.mp3")} />
+      <Audio src={staticFile("voice/catarata-guia/pt-v4/hidrodissecao.mp3")} />
       <Legenda texto={fala.text} palavras={fala.words} />
       <Sequence from={15} layout="none">
-        <Audio src={staticFile("sfx/gel.wav")} volume={0.25} />
+        <Audio src={staticFile("sfx/gel.wav")} volume={0.04} />
       </Sequence>
       {rotulo ? <div style={{ position: "absolute", left: 40, top: 30, fontFamily: FONT, fontWeight: 800, fontSize: 38, color: "#fff", textShadow: "0 2px 8px #0008" }}>Hidro 05 · quadro {f}</div> : null}
     </AbsoluteFill>

@@ -6,7 +6,7 @@ import React, { useLayoutEffect, useMemo } from "react";
 import { AbsoluteFill, Audio, Easing, Sequence, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import * as THREE from "three";
 import { Blefarostato, Colirio } from "./Instrumentos";
-import fala from "../../../public/voice/catarata-guia/pt-eleven/anestesia.words.json";
+import fala from "../../../public/voice/catarata-guia/pt-v4/anestesia.words.json";
 import { tween } from "../../common/anim";
 import { FONT } from "../../common/fonts";
 import { Etapa, Legenda, Rotulo } from "./Legendas";
@@ -161,15 +161,14 @@ export const Anestesia05: React.FC<{ rotulo?: boolean; lingua?: Lingua }> = ({ r
       <AbsoluteFill style={{ opacity: 1 - suave(f, 137, 147) }}>
         <Rotulo texto={tx.colirio} entra={PINGA} ponto={PONTO} topo={232} />
       </AbsoluteFill>
-      <Audio src={staticFile("sfx/room.wav")} loop volume={0.22} />
-      <Audio src={staticFile("voice/catarata-guia/pt-eleven/anestesia.mp3")} />
+      <Audio src={staticFile("voice/catarata-guia/pt-v4/anestesia.mp3")} />
       <Legenda texto={fala.text} palavras={fala.words} />
-      <Audio src={staticFile("sfx/whoosh.wav")} volume={0.2} />
+      <Audio src={staticFile("sfx/identidade/camera.wav")} volume={0.04} />
       <Sequence from={PINGA} layout="none">
-        <Audio src={staticFile("sfx/drip.wav")} volume={0.45} />
+        <Audio src={staticFile("sfx/drip.wav")} volume={0.06} />
       </Sequence>
       <Sequence from={ANESTESIA05_FRAMES - 10} layout="none">
-        <Audio src={staticFile("sfx/whoosh.wav")} volume={0.2} />
+        <Audio src={staticFile("sfx/identidade/camera.wav")} volume={0.04} />
       </Sequence>
       {rotulo ? <div style={{ position: "absolute", left: 40, top: 30, fontFamily: FONT, fontWeight: 800, fontSize: 38, color: "#fff", textShadow: "0 2px 8px #0008" }}>Anestesia 05 · quadro {f}</div> : null}
     </AbsoluteFill>

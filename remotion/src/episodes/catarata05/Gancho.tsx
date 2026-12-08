@@ -3,7 +3,7 @@
 import { ThreeCanvas } from "@remotion/three";
 import React from "react";
 import { AbsoluteFill, Audio, Easing, Sequence, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
-import fala from "../../../public/voice/catarata-guia/pt-eleven/hook.words.json";
+import fala from "../../../public/voice/catarata-guia/pt-v4/hook.words.json";
 import { autoBlink } from "../../brand/expressions";
 import { tween } from "../../common/anim";
 import { FONT } from "../../common/fonts";
@@ -45,12 +45,11 @@ export const Gancho05: React.FC<{ rotulo?: boolean; lingua?: Lingua }> = ({ rotu
       ) : null}
       <Sombra css={SOMBRA_CAPA} />
       <Pergunta topo={330} linhas={TEXTO[lingua].pergunta} />
-      <Audio src={staticFile("sfx/room.wav")} loop volume={0.12} />
-      <Audio src={staticFile("voice/catarata-guia/pt-eleven/hook.mp3")} />
+      <Audio src={staticFile("voice/catarata-guia/pt-v4/hook.mp3")} />
       {/* sem legenda no quadro 0: ele é a capa do feed */}
       {f > 0 ? <Legenda texto={fala.text} palavras={fala.words} /> : null}
       <Sequence from={15} layout="none">
-        <Audio src={staticFile("sfx/shimmer-dull.wav")} volume={0.25} />
+        <Audio src={staticFile("sfx/identidade/zoom-sai.wav")} volume={0.05} />
       </Sequence>
       {rotulo ? <div style={{ position: "absolute", left: 40, top: 30, fontFamily: FONT, fontWeight: 800, fontSize: 38, color: "#fff", textShadow: "0 2px 8px #0008" }}>Gancho 05 · quadro {f}</div> : null}
     </AbsoluteFill>

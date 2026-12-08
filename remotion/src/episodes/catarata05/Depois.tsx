@@ -5,7 +5,7 @@ import { useThree } from "@react-three/fiber";
 import React, { useLayoutEffect } from "react";
 import { AbsoluteFill, Audio, Easing, Sequence, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import * as THREE from "three";
-import fala from "../../../public/voice/catarata-guia/pt-eleven/depois.words.json";
+import fala from "../../../public/voice/catarata-guia/pt-v4/depois.words.json";
 import { Cast3D, CAST_SCALE } from "../../brand/Cast3D";
 import { Cenario3D } from "../../brand/CenarioTeste";
 import { autoBlink } from "../../brand/expressions";
@@ -131,12 +131,11 @@ export const Depois05: React.FC<{ rotulo?: boolean; lingua?: Lingua }> = ({ rotu
         <div style={{ fontSize: 82, lineHeight: 1.12 }}>{tx.nova}</div>
       </div>
       <Visao f={f} titulo={tx.visao} />
-      <Audio src={staticFile("sfx/room.wav")} loop volume={0.22} />
-      <Audio src={staticFile("voice/catarata-guia/pt-eleven/depois.mp3")} />
+      <Audio src={staticFile("voice/catarata-guia/pt-v4/depois.mp3")} />
       <Legenda texto={fala.text} palavras={fala.words} />
-      <Audio src={staticFile("sfx/rewind.wav")} volume={0.2} />
+      <Audio src={staticFile("sfx/identidade/zoom-sai.wav")} volume={0.05} />
       <Sequence from={28} layout="none">
-        <Audio src={staticFile("sfx/shimmer.wav")} volume={0.35} />
+        <Audio src={staticFile("sfx/identidade/pulso.wav")} volume={0.06} />
       </Sequence>
       {rotulo ? <div style={{ position: "absolute", left: 40, top: 30, fontFamily: FONT, fontWeight: 800, fontSize: 38, color: "#fff", textShadow: "0 2px 8px #0008" }}>Depois 05 · quadro {f}</div> : null}
     </AbsoluteFill>

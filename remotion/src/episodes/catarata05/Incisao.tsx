@@ -3,7 +3,7 @@
 import React from "react";
 import { AbsoluteFill, Audio, Easing, Sequence, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import * as THREE from "three";
-import fala from "../../../public/voice/catarata-guia/pt-eleven/incisao.words.json";
+import fala from "../../../public/voice/catarata-guia/pt-v4/incisao.words.json";
 import { tween } from "../../common/anim";
 import { FONT } from "../../common/fonts";
 import { EstudoOlho, type Enquadre } from "./Estudo";
@@ -86,14 +86,13 @@ export const Incisao05: React.FC<{ rotulo?: boolean; lingua?: Lingua }> = ({ rot
       <AbsoluteFill style={{ opacity: 1 - suave(f, 108, 118) }}>
         <Rotulo texto={tx.incisao} entra={TOCA} ponto={entrada} topo={250} />
       </AbsoluteFill>
-      <Audio src={staticFile("sfx/room.wav")} loop volume={0.22} />
-      <Audio src={staticFile("voice/catarata-guia/pt-eleven/incisao.mp3")} />
+      <Audio src={staticFile("voice/catarata-guia/pt-v4/incisao.mp3")} />
       <Legenda texto={fala.text} palavras={fala.words} />
       <Sequence from={TOCA} layout="none">
-        <Audio src={staticFile("sfx/tap.wav")} volume={0.35} />
+        <Audio src={staticFile("sfx/tap.wav")} volume={0.05} />
       </Sequence>
       <Sequence from={116} layout="none">
-        <Audio src={staticFile("sfx/whoosh-low.wav")} volume={0.25} />
+        <Audio src={staticFile("sfx/identidade/camera.wav")} volume={0.04} />
       </Sequence>
       {rotulo ? <div style={{ position: "absolute", left: 40, top: 30, fontFamily: FONT, fontWeight: 800, fontSize: 38, color: "#fff", textShadow: "0 2px 8px #0008" }}>Incisão 05 · quadro {f}</div> : null}
     </AbsoluteFill>

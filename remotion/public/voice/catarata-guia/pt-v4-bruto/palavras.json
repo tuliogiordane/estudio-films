@@ -1,0 +1,1042 @@
+{
+ "hook": {
+  "duration": 4.56,
+  "words": [
+   {
+    "text": "Imagina",
+    "start": 0.08,
+    "end": 0.56
+   },
+   {
+    "text": "trocarem",
+    "start": 0.68,
+    "end": 1.04
+   },
+   {
+    "text": "uma",
+    "start": 1.16,
+    "end": 1.28
+   },
+   {
+    "text": "lente",
+    "start": 1.36,
+    "end": 1.76
+   },
+   {
+    "text": "dentro",
+    "start": 1.84,
+    "end": 2.16
+   },
+   {
+    "text": "do",
+    "start": 2.24,
+    "end": 2.32
+   },
+   {
+    "text": "seu",
+    "start": 2.36,
+    "end": 2.56
+   },
+   {
+    "text": "olho,",
+    "start": 2.64,
+    "end": 3.04
+   },
+   {
+    "text": "com",
+    "start": 3.12,
+    "end": 3.2
+   },
+   {
+    "text": "você",
+    "start": 3.28,
+    "end": 3.52
+   },
+   {
+    "text": "acordado?",
+    "start": 3.6,
+    "end": 4.64
+   }
+  ]
+ },
+ "lupa": {
+  "duration": 3.76,
+  "words": [
+   {
+    "text": "Eu",
+    "start": 0.137,
+    "end": 0.16
+   },
+   {
+    "text": "sou",
+    "start": 0.24,
+    "end": 0.32
+   },
+   {
+    "text": "a",
+    "start": 0.4,
+    "end": 0.48
+   },
+   {
+    "text": "Lupa!",
+    "start": 0.56,
+    "end": 1.24
+   },
+   {
+    "text": "Vem",
+    "start": 1.44,
+    "end": 1.6
+   },
+   {
+    "text": "comigo",
+    "start": 1.68,
+    "end": 1.92
+   },
+   {
+    "text": "olhar",
+    "start": 1.96,
+    "end": 2.16
+   },
+   {
+    "text": "por",
+    "start": 2.24,
+    "end": 2.4
+   },
+   {
+    "text": "dentro",
+    "start": 2.52,
+    "end": 2.72
+   },
+   {
+    "text": "desse",
+    "start": 2.8,
+    "end": 3.04
+   },
+   {
+    "text": "olho.",
+    "start": 3.16,
+    "end": 3.76
+   }
+  ]
+ },
+ "nena-reage": {
+  "duration": 4.24,
+  "words": [
+   {
+    "text": "Acordada?",
+    "start": 0.21,
+    "end": 0.96
+   },
+   {
+    "text": "Trocar",
+    "start": 1.12,
+    "end": 1.44
+   },
+   {
+    "text": "uma",
+    "start": 1.52,
+    "end": 1.6
+   },
+   {
+    "text": "lente?",
+    "start": 1.68,
+    "end": 2.28
+   },
+   {
+    "text": "Me",
+    "start": 2.547,
+    "end": 2.56
+   },
+   {
+    "text": "explica",
+    "start": 2.68,
+    "end": 3.04
+   },
+   {
+    "text": "isso",
+    "start": 3.12,
+    "end": 3.36
+   },
+   {
+    "text": "direitinho.",
+    "start": 3.48,
+    "end": 4.32
+   }
+  ]
+ },
+ "cristalino": {
+  "duration": 3.84,
+  "words": [
+   {
+    "text": "Dentro",
+    "start": 0.08,
+    "end": 0.4
+   },
+   {
+    "text": "do",
+    "start": 0.48,
+    "end": 0.56
+   },
+   {
+    "text": "olho",
+    "start": 0.64,
+    "end": 0.96
+   },
+   {
+    "text": "existe",
+    "start": 1.04,
+    "end": 1.28
+   },
+   {
+    "text": "uma",
+    "start": 1.36,
+    "end": 1.52
+   },
+   {
+    "text": "lente",
+    "start": 1.56,
+    "end": 1.84
+   },
+   {
+    "text": "natural:",
+    "start": 1.92,
+    "end": 2.8
+   },
+   {
+    "text": "o",
+    "start": 2.84,
+    "end": 2.88
+   },
+   {
+    "text": "cristalino.",
+    "start": 2.96,
+    "end": 3.92
+   }
+  ]
+ },
+ "turvo": {
+  "duration": 4.8,
+  "words": [
+   {
+    "text": "Na",
+    "start": 0.08,
+    "end": 0.16
+   },
+   {
+    "text": "catarata,",
+    "start": 0.28,
+    "end": 1.04
+   },
+   {
+    "text": "esse",
+    "start": 1.16,
+    "end": 1.28
+   },
+   {
+    "text": "cristalino",
+    "start": 1.32,
+    "end": 1.84
+   },
+   {
+    "text": "fica",
+    "start": 1.947,
+    "end": 2.16
+   },
+   {
+    "text": "turvo,",
+    "start": 2.24,
+    "end": 2.88
+   },
+   {
+    "text": "e",
+    "start": 2.92,
+    "end": 2.96
+   },
+   {
+    "text": "a",
+    "start": 3,
+    "end": 3.04
+   },
+   {
+    "text": "visão",
+    "start": 3.24,
+    "end": 3.44
+   },
+   {
+    "text": "pode",
+    "start": 3.52,
+    "end": 3.68
+   },
+   {
+    "text": "ficar",
+    "start": 3.76,
+    "end": 3.92
+   },
+   {
+    "text": "embaçada.",
+    "start": 3.96,
+    "end": 4.88
+   }
+  ]
+ },
+ "nico-janela": {
+  "duration": 3.28,
+  "words": [
+   {
+    "text": "Ah,",
+    "start": 0.16,
+    "end": 0.6
+   },
+   {
+    "text": "então",
+    "start": 0.8,
+    "end": 1.2
+   },
+   {
+    "text": "a",
+    "start": 1.24,
+    "end": 1.28
+   },
+   {
+    "text": "janelinha",
+    "start": 1.36,
+    "end": 1.84
+   },
+   {
+    "text": "da",
+    "start": 1.92,
+    "end": 2
+   },
+   {
+    "text": "Vó",
+    "start": 2.08,
+    "end": 2.24
+   },
+   {
+    "text": "embaçou!",
+    "start": 2.32,
+    "end": 3.28
+   }
+  ]
+ },
+ "anestesia": {
+  "duration": 4.96,
+  "words": [
+   {
+    "text": "Primeiro,",
+    "start": 0.08,
+    "end": 0.8
+   },
+   {
+    "text": "o",
+    "start": 0.88,
+    "end": 0.96
+   },
+   {
+    "text": "olho",
+    "start": 1.04,
+    "end": 1.2
+   },
+   {
+    "text": "fica",
+    "start": 1.24,
+    "end": 1.44
+   },
+   {
+    "text": "anestesiado",
+    "start": 1.48,
+    "end": 2.16
+   },
+   {
+    "text": "com",
+    "start": 2.2,
+    "end": 2.24
+   },
+   {
+    "text": "colírio.",
+    "start": 2.32,
+    "end": 3.12
+   },
+   {
+    "text": "Você",
+    "start": 3.24,
+    "end": 3.36
+   },
+   {
+    "text": "costuma",
+    "start": 3.48,
+    "end": 3.76
+   },
+   {
+    "text": "ficar",
+    "start": 3.84,
+    "end": 4
+   },
+   {
+    "text": "acordado.",
+    "start": 4.08,
+    "end": 4.96
+   }
+  ]
+ },
+ "incisao": {
+  "duration": 4.24,
+  "words": [
+   {
+    "text": "O",
+    "start": 0,
+    "end": 0.08
+   },
+   {
+    "text": "cirurgião",
+    "start": 0.2,
+    "end": 0.72
+   },
+   {
+    "text": "faz",
+    "start": 0.8,
+    "end": 1.04
+   },
+   {
+    "text": "uma",
+    "start": 1.12,
+    "end": 1.2
+   },
+   {
+    "text": "incisão",
+    "start": 1.28,
+    "end": 1.76
+   },
+   {
+    "text": "bem",
+    "start": 1.84,
+    "end": 2.08
+   },
+   {
+    "text": "pequena,",
+    "start": 2.2,
+    "end": 2.8
+   },
+   {
+    "text": "na",
+    "start": 2.88,
+    "end": 3.04
+   },
+   {
+    "text": "borda",
+    "start": 3.12,
+    "end": 3.44
+   },
+   {
+    "text": "da",
+    "start": 3.48,
+    "end": 3.52
+   },
+   {
+    "text": "córnea.",
+    "start": 3.6,
+    "end": 4.32
+   }
+  ]
+ },
+ "capsulorrexe": {
+  "duration": 4.0,
+  "words": [
+   {
+    "text": "Ele",
+    "start": 0,
+    "end": 0.24
+   },
+   {
+    "text": "abre",
+    "start": 0.32,
+    "end": 0.52
+   },
+   {
+    "text": "uma",
+    "start": 0.56,
+    "end": 0.64
+   },
+   {
+    "text": "janela",
+    "start": 0.72,
+    "end": 1.04
+   },
+   {
+    "text": "redonda",
+    "start": 1.12,
+    "end": 1.68
+   },
+   {
+    "text": "na",
+    "start": 1.76,
+    "end": 1.84
+   },
+   {
+    "text": "cápsula",
+    "start": 1.92,
+    "end": 2.4
+   },
+   {
+    "text": "que",
+    "start": 2.48,
+    "end": 2.56
+   },
+   {
+    "text": "envolve",
+    "start": 2.72,
+    "end": 3.04
+   },
+   {
+    "text": "o",
+    "start": 3.08,
+    "end": 3.12
+   },
+   {
+    "text": "cristalino.",
+    "start": 3.16,
+    "end": 4.08
+   }
+  ]
+ },
+ "hidrodissecao": {
+  "duration": 2.88,
+  "words": [
+   {
+    "text": "Um",
+    "start": 0,
+    "end": 0.16
+   },
+   {
+    "text": "líquido",
+    "start": 0.24,
+    "end": 0.72
+   },
+   {
+    "text": "solta",
+    "start": 0.8,
+    "end": 1.12
+   },
+   {
+    "text": "o",
+    "start": 1.16,
+    "end": 1.2
+   },
+   {
+    "text": "cristalino",
+    "start": 1.24,
+    "end": 1.92
+   },
+   {
+    "text": "da",
+    "start": 1.96,
+    "end": 2
+   },
+   {
+    "text": "cápsula.",
+    "start": 2.08,
+    "end": 2.96
+   }
+  ]
+ },
+ "facoemulsificacao": {
+  "duration": 4.24,
+  "words": [
+   {
+    "text": "Com",
+    "start": 0.133,
+    "end": 0.16
+   },
+   {
+    "text": "ultrassom,",
+    "start": 0.24,
+    "end": 1.04
+   },
+   {
+    "text": "o",
+    "start": 1.12,
+    "end": 1.16
+   },
+   {
+    "text": "cristalino",
+    "start": 1.2,
+    "end": 1.68
+   },
+   {
+    "text": "é",
+    "start": 1.72,
+    "end": 1.76
+   },
+   {
+    "text": "quebrado",
+    "start": 1.84,
+    "end": 2.24
+   },
+   {
+    "text": "em",
+    "start": 2.32,
+    "end": 2.4
+   },
+   {
+    "text": "pedacinhos",
+    "start": 2.48,
+    "end": 3.28
+   },
+   {
+    "text": "e",
+    "start": 3.32,
+    "end": 3.36
+   },
+   {
+    "text": "aspirado.",
+    "start": 3.48,
+    "end": 4.32
+   }
+  ]
+ },
+ "lente-entra": {
+  "duration": 4.16,
+  "words": [
+   {
+    "text": "Uma",
+    "start": 0.069,
+    "end": 0.16
+   },
+   {
+    "text": "lente",
+    "start": 0.24,
+    "end": 0.56
+   },
+   {
+    "text": "nova,",
+    "start": 0.72,
+    "end": 1.32
+   },
+   {
+    "text": "dobrada,",
+    "start": 1.44,
+    "end": 2.28
+   },
+   {
+    "text": "entra",
+    "start": 2.4,
+    "end": 2.64
+   },
+   {
+    "text": "pela",
+    "start": 2.68,
+    "end": 2.88
+   },
+   {
+    "text": "mesma",
+    "start": 2.96,
+    "end": 3.28
+   },
+   {
+    "text": "incisão.",
+    "start": 3.36,
+    "end": 4.16
+   }
+  ]
+ },
+ "lente-abre": {
+  "duration": 4.08,
+  "words": [
+   {
+    "text": "Ela",
+    "start": 0,
+    "end": 0.24
+   },
+   {
+    "text": "se",
+    "start": 0.32,
+    "end": 0.4
+   },
+   {
+    "text": "abre",
+    "start": 0.48,
+    "end": 0.8
+   },
+   {
+    "text": "dentro",
+    "start": 0.92,
+    "end": 1.12
+   },
+   {
+    "text": "da",
+    "start": 1.2,
+    "end": 1.28
+   },
+   {
+    "text": "cápsula,",
+    "start": 1.36,
+    "end": 2.16
+   },
+   {
+    "text": "normalmente",
+    "start": 2.36,
+    "end": 2.8
+   },
+   {
+    "text": "atrás",
+    "start": 2.88,
+    "end": 3.2
+   },
+   {
+    "text": "da",
+    "start": 3.28,
+    "end": 3.36
+   },
+   {
+    "text": "íris.",
+    "start": 3.44,
+    "end": 4.16
+   }
+  ]
+ },
+ "sem-pontos": {
+  "duration": 4.24,
+  "words": [
+   {
+    "text": "Geralmente",
+    "start": 0,
+    "end": 0.64
+   },
+   {
+    "text": "não",
+    "start": 0.72,
+    "end": 0.8
+   },
+   {
+    "text": "são",
+    "start": 0.88,
+    "end": 1.04
+   },
+   {
+    "text": "necessários",
+    "start": 1.12,
+    "end": 1.68
+   },
+   {
+    "text": "pontos:",
+    "start": 1.72,
+    "end": 2.48
+   },
+   {
+    "text": "a",
+    "start": 2.52,
+    "end": 2.56
+   },
+   {
+    "text": "incisão",
+    "start": 2.64,
+    "end": 3.04
+   },
+   {
+    "text": "se",
+    "start": 3.12,
+    "end": 3.2
+   },
+   {
+    "text": "fecha",
+    "start": 3.36,
+    "end": 3.52
+   },
+   {
+    "text": "sozinha.",
+    "start": 3.64,
+    "end": 4.32
+   }
+  ]
+ },
+ "nico-ponto": {
+  "duration": 4.48,
+  "words": [
+   {
+    "text": "Sem",
+    "start": 0.24,
+    "end": 0.48
+   },
+   {
+    "text": "ponto?",
+    "start": 0.64,
+    "end": 1.16
+   },
+   {
+    "text": "[short",
+    "start": 1.2,
+    "end": 1.48
+   },
+   {
+    "text": "pause]",
+    "start": 1.62,
+    "end": 1.8
+   },
+   {
+    "text": "A",
+    "start": 2,
+    "end": 2.16
+   },
+   {
+    "text": "Vó",
+    "start": 2.24,
+    "end": 2.48
+   },
+   {
+    "text": "ia",
+    "start": 2.56,
+    "end": 2.64
+   },
+   {
+    "text": "querer",
+    "start": 2.72,
+    "end": 3.04
+   },
+   {
+    "text": "COSTURAR",
+    "start": 3.12,
+    "end": 3.84
+   },
+   {
+    "text": "isso!",
+    "start": 4,
+    "end": 4.56
+   }
+  ]
+ },
+ "depois": {
+  "duration": 4.0,
+  "words": [
+   {
+    "text": "Agora,",
+    "start": 0.08,
+    "end": 0.8
+   },
+   {
+    "text": "a",
+    "start": 0.96,
+    "end": 1.04
+   },
+   {
+    "text": "lente",
+    "start": 1.12,
+    "end": 1.44
+   },
+   {
+    "text": "nova",
+    "start": 1.52,
+    "end": 1.84
+   },
+   {
+    "text": "ocupa",
+    "start": 1.92,
+    "end": 2.16
+   },
+   {
+    "text": "o",
+    "start": 2.2,
+    "end": 2.24
+   },
+   {
+    "text": "lugar",
+    "start": 2.28,
+    "end": 2.56
+   },
+   {
+    "text": "do",
+    "start": 2.64,
+    "end": 2.72
+   },
+   {
+    "text": "cristalino",
+    "start": 2.76,
+    "end": 3.28
+   },
+   {
+    "text": "turvo.",
+    "start": 3.36,
+    "end": 4.08
+   }
+  ]
+ },
+ "aviso": {
+  "duration": 4.48,
+  "words": [
+   {
+    "text": "Este",
+    "start": 0.28,
+    "end": 0.32
+   },
+   {
+    "text": "vídeo",
+    "start": 0.4,
+    "end": 0.8
+   },
+   {
+    "text": "é",
+    "start": 0.88,
+    "end": 0.92
+   },
+   {
+    "text": "informativo",
+    "start": 0.96,
+    "end": 1.92
+   },
+   {
+    "text": "e",
+    "start": 2,
+    "end": 2.16
+   },
+   {
+    "text": "não",
+    "start": 2.24,
+    "end": 2.4
+   },
+   {
+    "text": "substitui",
+    "start": 2.52,
+    "end": 3.04
+   },
+   {
+    "text": "consulta",
+    "start": 3.28,
+    "end": 3.52
+   },
+   {
+    "text": "com",
+    "start": 3.56,
+    "end": 3.6
+   },
+   {
+    "text": "o",
+    "start": 3.64,
+    "end": 3.68
+   },
+   {
+    "text": "seu",
+    "start": 3.72,
+    "end": 3.84
+   },
+   {
+    "text": "médico.",
+    "start": 3.92,
+    "end": 4.56
+   }
+  ]
+ },
+ "cta": {
+  "duration": 3.6,
+  "words": [
+   {
+    "text": "Se",
+    "start": 0.08,
+    "end": 0.12
+   },
+   {
+    "text": "quiser",
+    "start": 0.16,
+    "end": 0.4
+   },
+   {
+    "text": "entender",
+    "start": 0.48,
+    "end": 0.8
+   },
+   {
+    "text": "melhor,",
+    "start": 0.88,
+    "end": 1.48
+   },
+   {
+    "text": "comente",
+    "start": 1.6,
+    "end": 2
+   },
+   {
+    "text": "com",
+    "start": 2.04,
+    "end": 2.08
+   },
+   {
+    "text": "a",
+    "start": 2.12,
+    "end": 2.16
+   },
+   {
+    "text": "palavra",
+    "start": 2.24,
+    "end": 2.64
+   },
+   {
+    "text": "LENTE.",
+    "start": 2.96,
+    "end": 3.68
+   }
+  ]
+ },
+ "canal": {
+  "duration": 1.84,
+  "words": [
+   {
+    "text": "Sutura",
+    "start": 0.16,
+    "end": 0.72
+   },
+   {
+    "text": "em",
+    "start": 0.84,
+    "end": 0.96
+   },
+   {
+    "text": "Pixel.",
+    "start": 1.24,
+    "end": 1.84
+   }
+  ]
+ },
+ "calmante": {
+  "duration": 3.2,
+  "words": [
+   {
+    "text": "Você",
+    "start": 0.08,
+    "end": 0.32
+   },
+   {
+    "text": "pode",
+    "start": 0.4,
+    "end": 0.56
+   },
+   {
+    "text": "receber",
+    "start": 0.64,
+    "end": 0.96
+   },
+   {
+    "text": "um",
+    "start": 1.04,
+    "end": 1.12
+   },
+   {
+    "text": "calmante",
+    "start": 1.2,
+    "end": 1.52
+   },
+   {
+    "text": "leve,",
+    "start": 1.6,
+    "end": 2.08
+   },
+   {
+    "text": "se",
+    "start": 2.16,
+    "end": 2.24
+   },
+   {
+    "text": "precisar.",
+    "start": 2.32,
+    "end": 3.2
+   }
+  ]
+ }
+}

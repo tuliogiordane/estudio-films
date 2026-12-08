@@ -1,0 +1,191 @@
+{
+ "modelo": "eleven_v4",
+ "vozes": {
+  "lupa": "GDzHdQOi6jjf8zaXhCYD",
+  "nico": "plASsyS7JE6GCAvx9uIc",
+  "nena": "FrCDCQwye0euHmliGxP9"
+ },
+ "total_caracteres": 1285,
+ "falas": [
+  {
+   "id": "hook",
+   "quem": "lupa",
+   "voice_id": "GDzHdQOi6jjf8zaXhCYD",
+   "model_id": "eleven_v4",
+   "texto_original": "Imagina trocarem uma lente dentro do seu olho, com você acordado.",
+   "texto_v4": "[curious] Imagina trocarem uma lente dentro do seu olho, com você acordado?",
+   "caracteres": 75
+  },
+  {
+   "id": "lupa",
+   "quem": "lupa",
+   "voice_id": "GDzHdQOi6jjf8zaXhCYD",
+   "model_id": "eleven_v4",
+   "texto_original": "Eu sou a Lupa. Vem comigo olhar por dentro desse olho.",
+   "texto_v4": "[excited] Eu sou a Lupa! Vem comigo olhar por dentro desse olho.",
+   "caracteres": 64
+  },
+  {
+   "id": "nena-reage",
+   "quem": "nena",
+   "voice_id": "FrCDCQwye0euHmliGxP9",
+   "model_id": "eleven_v4",
+   "texto_original": "Acordada? Trocar uma lente? Me explica isso direitinho.",
+   "texto_v4": "[surprised] Acordada? Trocar uma lente? [warmly] Me explica isso direitinho.",
+   "caracteres": 76
+  },
+  {
+   "id": "cristalino",
+   "quem": "lupa",
+   "voice_id": "GDzHdQOi6jjf8zaXhCYD",
+   "model_id": "eleven_v4",
+   "texto_original": "Dentro do olho existe uma lente natural: o cristalino.",
+   "texto_v4": "[curious] Dentro do olho existe uma lente natural: o cristalino.",
+   "caracteres": 64
+  },
+  {
+   "id": "turvo",
+   "quem": "lupa",
+   "voice_id": "GDzHdQOi6jjf8zaXhCYD",
+   "model_id": "eleven_v4",
+   "texto_original": "Na catarata, esse cristalino fica turvo, e a visão pode ficar embaçada.",
+   "texto_v4": "[concerned] Na catarata, esse cristalino fica turvo, e a visão pode ficar embaçada.",
+   "caracteres": 83
+  },
+  {
+   "id": "nico-janela",
+   "quem": "nico",
+   "voice_id": "plASsyS7JE6GCAvx9uIc",
+   "model_id": "eleven_v4",
+   "texto_original": "Ah, então a janelinha da Vó embaçou!",
+   "texto_v4": "[amused] Ah, então a janelinha da Vó embaçou!",
+   "caracteres": 45
+  },
+  {
+   "id": "anestesia",
+   "quem": "lupa",
+   "voice_id": "GDzHdQOi6jjf8zaXhCYD",
+   "model_id": "eleven_v4",
+   "texto_original": "Primeiro, o olho fica anestesiado com colírio. Você costuma ficar acordado.",
+   "texto_v4": "[reassuring] Primeiro, o olho fica anestesiado com colírio. Você costuma ficar acordado.",
+   "caracteres": 88
+  },
+  {
+   "id": "calmante",
+   "quem": "lupa",
+   "voice_id": "GDzHdQOi6jjf8zaXhCYD",
+   "model_id": "eleven_v4",
+   "texto_original": "Você pode receber um calmante leve, se precisar.",
+   "texto_v4": "[warmly] Você pode receber um calmante leve, se precisar.",
+   "caracteres": 57
+  },
+  {
+   "id": "incisao",
+   "quem": "lupa",
+   "voice_id": "GDzHdQOi6jjf8zaXhCYD",
+   "model_id": "eleven_v4",
+   "texto_original": "O cirurgião faz uma incisão bem pequena, na borda da córnea.",
+   "texto_v4": "O cirurgião faz uma incisão bem pequena, na borda da córnea.",
+   "caracteres": 60
+  },
+  {
+   "id": "capsulorrexe",
+   "quem": "lupa",
+   "voice_id": "GDzHdQOi6jjf8zaXhCYD",
+   "model_id": "eleven_v4",
+   "texto_original": "Ele abre uma janela redonda na cápsula que envolve o cristalino.",
+   "texto_v4": "Ele abre uma janela redonda na cápsula que envolve o cristalino.",
+   "caracteres": 64
+  },
+  {
+   "id": "hidrodissecao",
+   "quem": "lupa",
+   "voice_id": "GDzHdQOi6jjf8zaXhCYD",
+   "model_id": "eleven_v4",
+   "texto_original": "Um líquido solta o cristalino da cápsula.",
+   "texto_v4": "Um líquido solta o cristalino da cápsula.",
+   "caracteres": 41
+  },
+  {
+   "id": "facoemulsificacao",
+   "quem": "lupa",
+   "voice_id": "GDzHdQOi6jjf8zaXhCYD",
+   "model_id": "eleven_v4",
+   "texto_original": "Com ultrassom, o cristalino é quebrado em pedacinhos e aspirado.",
+   "texto_v4": "[curious] Com ultrassom, o cristalino é quebrado em pedacinhos e aspirado.",
+   "caracteres": 74
+  },
+  {
+   "id": "lente-entra",
+   "quem": "lupa",
+   "voice_id": "GDzHdQOi6jjf8zaXhCYD",
+   "model_id": "eleven_v4",
+   "texto_original": "Uma lente nova, dobrada, entra pela mesma incisão.",
+   "texto_v4": "[excited] Uma lente nova, dobrada, entra pela mesma incisão.",
+   "caracteres": 60
+  },
+  {
+   "id": "lente-abre",
+   "quem": "lupa",
+   "voice_id": "GDzHdQOi6jjf8zaXhCYD",
+   "model_id": "eleven_v4",
+   "texto_original": "Ela se abre dentro da cápsula, normalmente atrás da íris.",
+   "texto_v4": "Ela se abre dentro da cápsula, normalmente atrás da íris.",
+   "caracteres": 57
+  },
+  {
+   "id": "sem-pontos",
+   "quem": "lupa",
+   "voice_id": "GDzHdQOi6jjf8zaXhCYD",
+   "model_id": "eleven_v4",
+   "texto_original": "Geralmente não são necessários pontos: a incisão se fecha sozinha.",
+   "texto_v4": "Geralmente não são necessários pontos: a incisão se fecha sozinha.",
+   "caracteres": 66
+  },
+  {
+   "id": "nico-ponto",
+   "quem": "nico",
+   "voice_id": "plASsyS7JE6GCAvx9uIc",
+   "model_id": "eleven_v4",
+   "texto_original": "Sem ponto? A Vó ia querer costurar isso!",
+   "texto_v4": "[amused] Sem ponto? [short pause] [mischievously] A Vó ia querer COSTURAR isso!",
+   "caracteres": 79
+  },
+  {
+   "id": "depois",
+   "quem": "lupa",
+   "voice_id": "GDzHdQOi6jjf8zaXhCYD",
+   "model_id": "eleven_v4",
+   "texto_original": "Agora, a lente nova ocupa o lugar do cristalino turvo.",
+   "texto_v4": "[satisfied] Agora, a lente nova ocupa o lugar do cristalino turvo.",
+   "caracteres": 66
+  },
+  {
+   "id": "aviso",
+   "quem": "lupa",
+   "voice_id": "GDzHdQOi6jjf8zaXhCYD",
+   "model_id": "eleven_v4",
+   "texto_original": "Este vídeo é informativo e não substitui consulta com o seu médico.",
+   "texto_v4": "[calmly] Este vídeo é informativo e não substitui consulta com o seu médico.",
+   "caracteres": 76
+  },
+  {
+   "id": "cta",
+   "quem": "lupa",
+   "voice_id": "GDzHdQOi6jjf8zaXhCYD",
+   "model_id": "eleven_v4",
+   "texto_original": "Se quiser entender melhor, comente com a palavra LENTE.",
+   "texto_v4": "[warmly] Se quiser entender melhor, comente com a palavra LENTE.",
+   "caracteres": 64
+  },
+  {
+   "id": "canal",
+   "quem": "lupa",
+   "voice_id": "GDzHdQOi6jjf8zaXhCYD",
+   "model_id": "eleven_v4",
+   "texto_original": "Sutura em Pixel.",
+   "texto_v4": "[proudly] Sutura em Pixel.",
+   "caracteres": 26
+  }
+ ]
+}

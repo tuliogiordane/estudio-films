@@ -1,7 +1,7 @@
 // Ep. 05 inteiro: os trechos aprovados em sequência, na ordem da decupagem (2505 quadros, 83,5 s).
 //   npx remotion render src/index.ts Catarata05-PT out/x.mp4 --concurrency=2 --timeout=120000
 import React from "react";
-import { AbsoluteFill, Series } from "remotion";
+import { AbsoluteFill, Audio, staticFile, Series } from "remotion";
 import { Anestesia05, ANESTESIA05_FRAMES } from "./Anestesia";
 import { Calmante05, CALMANTE05_FRAMES } from "./Calmante";
 import { Canal05, CANAL05_FRAMES } from "./Canal";
@@ -53,5 +53,7 @@ export const Episodio05: React.FC<{ lingua?: Lingua }> = ({ lingua = "pt" }) => 
       ))}
     </Series>
     <LupaNoEpisodio />
+    {/* trilha A (marimba suave, original, gerada por scripts/sfx/identidade-som.py): entra devagar e sai junto com o fim */}
+    <Audio src={staticFile("sfx/identidade/trilha-a.wav")} volume={(q) => 0.12 * Math.min(1, q / 45) * Math.min(1, (EPISODIO05_FRAMES - q) / 90)} />
   </AbsoluteFill>
 );

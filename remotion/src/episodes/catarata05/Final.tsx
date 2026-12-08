@@ -5,8 +5,8 @@ import { useThree } from "@react-three/fiber";
 import React, { useLayoutEffect } from "react";
 import { AbsoluteFill, Audio, Easing, interpolate, Sequence, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import * as THREE from "three";
-import falaAviso from "../../../public/voice/catarata-guia/pt-eleven/aviso.words.json";
-import falaCta from "../../../public/voice/catarata-guia/pt-eleven/cta.words.json";
+import falaAviso from "../../../public/voice/catarata-guia/pt-v4/aviso.words.json";
+import falaCta from "../../../public/voice/catarata-guia/pt-v4/cta.words.json";
 import { Cast3D, CAST_SCALE, type Pose } from "../../brand/Cast3D";
 import { Cenario3D } from "../../brand/CenarioTeste";
 import { autoBlink, EXPRESSIONS, visemesFromWords, type Morphs } from "../../brand/expressions";
@@ -80,8 +80,7 @@ export const Aviso05: React.FC<{ rotulo?: boolean; lingua?: Lingua }> = ({ rotul
       <div style={{ position: "absolute", left: 90, right: 90, top: 262, textAlign: "center", opacity: o }}>
         <div style={{ display: "inline-block", background: "rgba(4,36,40,.86)", border: "3px solid #5fe3b5", borderRadius: 30, padding: "20px 36px 22px", fontFamily: FONT, fontWeight: 700, fontSize: 42, lineHeight: 1.3, color: "#fff", whiteSpace: "pre-line" }}>{tx.aviso}</div>
       </div>
-      <Audio src={staticFile("sfx/room.wav")} loop volume={0.22} />
-      <Audio src={staticFile("voice/catarata-guia/pt-eleven/aviso.mp3")} />
+      <Audio src={staticFile("voice/catarata-guia/pt-v4/aviso.mp3")} />
       <Legenda texto={falaAviso.text} palavras={falaAviso.words} />
       <Fusao f={f} fim={AVISO05_FRAMES} />
       <Rotulagem lingua={rotulo ? "Aviso 05" : ""} f={f} />
@@ -108,11 +107,10 @@ export const Cta05: React.FC<{ rotulo?: boolean; lingua?: Lingua }> = ({ rotulo 
           </div>
         </div>
       ) : null}
-      <Audio src={staticFile("sfx/room.wav")} loop volume={0.22} />
-      <Audio src={staticFile("voice/catarata-guia/pt-eleven/cta.mp3")} />
+      <Audio src={staticFile("voice/catarata-guia/pt-v4/cta.mp3")} />
       <Legenda texto={falaCta.text} palavras={falaCta.words} />
       <Sequence from={PALAVRA_EM} layout="none">
-        <Audio src={staticFile("sfx/ding.wav")} volume={0.3} />
+        <Audio src={staticFile("sfx/identidade/marca.wav")} volume={0.063} />
       </Sequence>
       <Fusao f={f} fim={CTA05_FRAMES} />
       <Rotulagem lingua={rotulo ? "Chamada 05" : ""} f={f} />

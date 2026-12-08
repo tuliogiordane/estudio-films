@@ -9,8 +9,8 @@ import * as THREE from "three";
 import { Cast3D, CAST_SCALE } from "../../brand/Cast3D";
 import { Cenario3D } from "../../brand/CenarioTeste";
 import { autoBlink, visemesFromWords, type Morphs } from "../../brand/expressions";
-import falaNico from "../../../public/voice/catarata-guia/pt-eleven/nico-janela.words.json";
-import falaTurvo from "../../../public/voice/catarata-guia/pt-eleven/turvo.words.json";
+import falaNico from "../../../public/voice/catarata-guia/pt-v4/nico-janela.words.json";
+import falaTurvo from "../../../public/voice/catarata-guia/pt-v4/turvo.words.json";
 import { Lights } from "../../cataract/BlockKit";
 import { tween } from "../../common/anim";
 import { FONT } from "../../common/fonts";
@@ -20,7 +20,7 @@ import { falando } from "./Mergulho";
 import { TEXTO, type Lingua } from "./text";
 
 export const NICO_EM = 167; // durações da decupagem: 167 + 67
-export const TURVO05_FRAMES = NICO_EM + 67;
+export const TURVO05_FRAMES = NICO_EM + 98; // 67 da decupagem + 31 para a fala v4
 
 const FPS = 30;
 const MENTA = "#5fe3b5";
@@ -202,21 +202,20 @@ export const Turvo05: React.FC<{ rotulo?: boolean; lingua?: Lingua }> = ({ rotul
         <Antes f={f} kicker={tx.antes} texto={tx.turvo} />
       )}
       <QuadroNico f={f} />
-      <Audio src={staticFile("sfx/room.wav")} loop volume={(q) => 0.22 * Math.min(1, q / 8)} />
       <Sequence durationInFrames={NICO_EM} layout="none">
-        <Audio src={staticFile("voice/catarata-guia/pt-eleven/turvo.mp3")} />
+        <Audio src={staticFile("voice/catarata-guia/pt-v4/turvo.mp3")} />
         <Legenda texto={falaTurvo.text} palavras={falaTurvo.words} />
       </Sequence>
       <Sequence from={70} layout="none">
-        <Audio src={staticFile("sfx/shimmer-dull.wav")} volume={0.3} />
+        <Audio src={staticFile("sfx/identidade/zoom-sai.wav")} volume={0.05} />
       </Sequence>
       <Sequence from={NICO_EM} layout="none">
-        <Audio src={staticFile("sfx/pop.wav")} volume={0.3} />
-        <Audio src={staticFile("voice/catarata-guia/pt-eleven/nico-janela.mp3")} />
+        <Audio src={staticFile("sfx/identidade/rotulo.wav")} volume={0.04} />
+        <Audio src={staticFile("voice/catarata-guia/pt-v4/nico-janela.mp3")} />
         <Legenda texto={falaNico.text} palavras={falaNico.words} />
       </Sequence>
       <Sequence from={TURVO05_FRAMES - 10} layout="none">
-        <Audio src={staticFile("sfx/whoosh.wav")} volume={0.25} />
+        <Audio src={staticFile("sfx/identidade/camera.wav")} volume={0.04} />
       </Sequence>
       {rotulo ? <div style={{ position: "absolute", left: 40, top: 30, fontFamily: FONT, fontWeight: 800, fontSize: 38, color: "#fff", textShadow: "0 2px 8px #0008" }}>Turvo 05 · quadro {f}</div> : null}
     </AbsoluteFill>

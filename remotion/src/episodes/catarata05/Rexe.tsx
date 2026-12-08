@@ -3,7 +3,7 @@
 import React from "react";
 import { AbsoluteFill, Audio, Easing, Sequence, staticFile, useCurrentFrame } from "remotion";
 import * as THREE from "three";
-import fala from "../../../public/voice/catarata-guia/pt-eleven/capsulorrexe.words.json";
+import fala from "../../../public/voice/catarata-guia/pt-v4/capsulorrexe.words.json";
 import { tween } from "../../common/anim";
 import { FONT } from "../../common/fonts";
 import { EstudoOlho } from "./Estudo";
@@ -71,11 +71,10 @@ export const Rexe05: React.FC<{ rotulo?: boolean; lingua?: Lingua }> = ({ rotulo
       <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(3,28,32,.88) 0%, rgba(3,28,32,.66) 22%, rgba(3,28,32,0) 31%)" }} />
       <Etapa texto={tx.etapaRetirada} entra={0} />
       <Rotulo texto={tx.rexe} entra={17} ponto={[471, 634]} topo={270} />
-      <Audio src={staticFile("sfx/room.wav")} loop volume={0.22} />
-      <Audio src={staticFile("voice/catarata-guia/pt-eleven/capsulorrexe.mp3")} />
+      <Audio src={staticFile("voice/catarata-guia/pt-v4/capsulorrexe.mp3")} />
       <Legenda texto={fala.text} palavras={fala.words} />
       <Sequence from={17} layout="none">
-        <Audio src={staticFile("sfx/tick.wav")} volume={0.3} />
+        <Audio src={staticFile("sfx/tick.wav")} volume={0.05} />
       </Sequence>
       {rotulo ? <div style={{ position: "absolute", left: 40, top: 30, fontFamily: FONT, fontWeight: 800, fontSize: 38, color: "#fff", textShadow: "0 2px 8px #0008" }}>Capsulorrexe 05 · quadro {f}</div> : null}
     </AbsoluteFill>

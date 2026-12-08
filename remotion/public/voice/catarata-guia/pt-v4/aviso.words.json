@@ -1,0 +1,66 @@
+{
+ "text": "Este vídeo é informativo e não substitui consulta com o seu médico.",
+ "duration": 4.436,
+ "words": [
+  {
+   "t": 0.24,
+   "d": 0.12,
+   "text": "Este"
+  },
+  {
+   "t": 0.36,
+   "d": 0.48,
+   "text": "vídeo"
+  },
+  {
+   "t": 0.84,
+   "d": 0.08,
+   "text": "é"
+  },
+  {
+   "t": 0.92,
+   "d": 1.04,
+   "text": "informativo"
+  },
+  {
+   "t": 1.96,
+   "d": 0.24,
+   "text": "e"
+  },
+  {
+   "t": 2.2,
+   "d": 0.28,
+   "text": "não"
+  },
+  {
+   "t": 2.48,
+   "d": 0.76,
+   "text": "substitui"
+  },
+  {
+   "t": 3.24,
+   "d": 0.28,
+   "text": "consulta"
+  },
+  {
+   "t": 3.52,
+   "d": 0.08,
+   "text": "com"
+  },
+  {
+   "t": 3.6,
+   "d": 0.08,
+   "text": "o"
+  },
+  {
+   "t": 3.68,
+   "d": 0.2,
+   "text": "seu"
+  },
+  {
+   "t": 3.88,
+   "d": 0.556,
+   "text": "médico."
+  }
+ ]
+}

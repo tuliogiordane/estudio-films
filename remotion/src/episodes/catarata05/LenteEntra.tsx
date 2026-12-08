@@ -2,7 +2,7 @@
 import React from "react";
 import { AbsoluteFill, Audio, Easing, Sequence, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import * as THREE from "three";
-import fala from "../../../public/voice/catarata-guia/pt-eleven/lente-entra.words.json";
+import fala from "../../../public/voice/catarata-guia/pt-v4/lente-entra.words.json";
 import { tween } from "../../common/anim";
 import { FONT } from "../../common/fonts";
 import { EstudoOlho } from "./Estudo";
@@ -51,12 +51,11 @@ export const LenteEntra05: React.FC<{ rotulo?: boolean; lingua?: Lingua }> = ({ 
       />
       <Etapa texto={tx.etapaLente} entra={0} />
       <Rotulo texto={tx.lio} entra={7} ponto={ponto} topo={270} />
-      <Audio src={staticFile("sfx/room.wav")} loop volume={0.22} />
-      <Audio src={staticFile("voice/catarata-guia/pt-eleven/lente-entra.mp3")} />
+      <Audio src={staticFile("voice/catarata-guia/pt-v4/lente-entra.mp3")} />
       <Legenda texto={fala.text} palavras={fala.words} />
-      <Audio src={staticFile("sfx/whoosh-low.wav")} volume={0.2} />
+      <Audio src={staticFile("sfx/identidade/camera.wav")} volume={0.04} />
       <Sequence from={7} layout="none">
-        <Audio src={staticFile("sfx/tap.wav")} volume={0.25} />
+        <Audio src={staticFile("sfx/tap.wav")} volume={0.04} />
       </Sequence>
       {rotulo ? <div style={{ position: "absolute", left: 40, top: 30, fontFamily: FONT, fontWeight: 800, fontSize: 38, color: "#fff", textShadow: "0 2px 8px #0008" }}>Lente entra 05 · quadro {f}</div> : null}
     </AbsoluteFill>

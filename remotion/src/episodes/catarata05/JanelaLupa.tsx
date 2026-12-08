@@ -5,17 +5,17 @@ import { useThree } from "@react-three/fiber";
 import React, { useLayoutEffect } from "react";
 import { AbsoluteFill, Easing, interpolate, useCurrentFrame } from "remotion";
 import * as THREE from "three";
-import falaCristalino from "../../../public/voice/catarata-guia/pt-eleven/cristalino.words.json";
-import falaTurvo from "../../../public/voice/catarata-guia/pt-eleven/turvo.words.json";
-import falaAnestesia from "../../../public/voice/catarata-guia/pt-eleven/anestesia.words.json";
-import falaCalmante from "../../../public/voice/catarata-guia/pt-eleven/calmante.words.json";
-import falaCapsulorrexe from "../../../public/voice/catarata-guia/pt-eleven/capsulorrexe.words.json";
-import falaHidrodissecao from "../../../public/voice/catarata-guia/pt-eleven/hidrodissecao.words.json";
-import falaLenteEntra from "../../../public/voice/catarata-guia/pt-eleven/lente-entra.words.json";
-import falaLenteAbre from "../../../public/voice/catarata-guia/pt-eleven/lente-abre.words.json";
-import falaSemPontos from "../../../public/voice/catarata-guia/pt-eleven/sem-pontos.words.json";
-import falaFaco from "../../../public/voice/catarata-guia/pt-eleven/facoemulsificacao.words.json";
-import falaIncisao from "../../../public/voice/catarata-guia/pt-eleven/incisao.words.json";
+import falaCristalino from "../../../public/voice/catarata-guia/pt-v4/cristalino.words.json";
+import falaTurvo from "../../../public/voice/catarata-guia/pt-v4/turvo.words.json";
+import falaAnestesia from "../../../public/voice/catarata-guia/pt-v4/anestesia.words.json";
+import falaCalmante from "../../../public/voice/catarata-guia/pt-v4/calmante.words.json";
+import falaCapsulorrexe from "../../../public/voice/catarata-guia/pt-v4/capsulorrexe.words.json";
+import falaHidrodissecao from "../../../public/voice/catarata-guia/pt-v4/hidrodissecao.words.json";
+import falaLenteEntra from "../../../public/voice/catarata-guia/pt-v4/lente-entra.words.json";
+import falaLenteAbre from "../../../public/voice/catarata-guia/pt-v4/lente-abre.words.json";
+import falaSemPontos from "../../../public/voice/catarata-guia/pt-v4/sem-pontos.words.json";
+import falaFaco from "../../../public/voice/catarata-guia/pt-v4/facoemulsificacao.words.json";
+import falaIncisao from "../../../public/voice/catarata-guia/pt-v4/incisao.words.json";
 import { Cast3D, CAST_SCALE } from "../../brand/Cast3D";
 import { autoBlink, EXPRESSIONS, visemesFromWords, type Morphs, type VisemeCue } from "../../brand/expressions";
 import { Lights } from "../../cataract/BlockKit";
@@ -78,19 +78,20 @@ export const TesteLupaFaco: React.FC<P> = ({ lingua }) => (
   </AbsoluteFill>
 );
 
+// Em 2026-12-08 a cena do Nico (turvo) ganhou +31 quadros para a fala v4: tudo depois dela andou 31.
 /** Falas narradas pela Lupa e o quadro do episódio em que cada uma começa (ordem da decupagem). */
 const FALAS: [{ words: { t: number; d: number; text: string }[] }, number][] = [
   [falaCristalino, 386],
   [falaTurvo, 518],
-  [falaAnestesia, 752],
-  [falaCalmante, 919],
-  [falaIncisao, 1016],
-  [falaCapsulorrexe, 1154],
-  [falaHidrodissecao, 1281],
-  [falaFaco, 1378],
-  [falaLenteEntra, 1523],
-  [falaLenteAbre, 1653],
-  [falaSemPontos, 1787],
+  [falaAnestesia, 783],
+  [falaCalmante, 950],
+  [falaIncisao, 1047],
+  [falaCapsulorrexe, 1185],
+  [falaHidrodissecao, 1312],
+  [falaFaco, 1409],
+  [falaLenteEntra, 1554],
+  [falaLenteAbre, 1684],
+  [falaSemPontos, 1818],
 ];
 const CUES = FALAS.flatMap(([fala, inicio]) => visemesFromWords(fala.words, FPS, inicio));
 
@@ -100,7 +101,7 @@ const CUES = FALAS.flatMap(([fala, inicio]) => visemesFromWords(fala.words, FPS,
 export const LupaNoEpisodio: React.FC = () => (
   <>
     <JanelaLupa cues={CUES} de={454} ate={685} />
-    <JanelaLupa cues={CUES} de={752} ate={1763} />
-    <JanelaLupa cues={CUES} de={1791} ate={1919} topo={236} />
+    <JanelaLupa cues={CUES} de={783} ate={1794} />
+    <JanelaLupa cues={CUES} de={1822} ate={1950} topo={236} />
   </>
 );
