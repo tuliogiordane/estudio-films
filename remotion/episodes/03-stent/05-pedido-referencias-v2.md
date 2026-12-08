@@ -167,7 +167,7 @@ Data: 2026-12-08 · Objetivo: o mesmo nível visual do Ep. 05 (catarata). Eu mod
 
 | # | O que | Para quê | Qtd | Prior. | Busca |
 |---|---|---|---|---|---|
-| H1 | **Cesto de tricô/crochê** com novelo e agulha de crochê, **renda/crochê** fechado (padrão de malha) | piada 13 (Nico/Vó); o padrão de crochê pode **ecoar a malha do stent** num corte visual | 3 | P2 | `"crochet doily pattern close up"`, `"yarn basket crochet hook"` |
+| H1 | **Cesto de tricô/crochê** com novelo e agulha de crochê, **renda/crochê** fechado (padrão de malha) | piada 13 (Nena: "crochê até nas veias"); o padrão de crochê **vira a malha do stent** num corte visual (e volta) | 3 | P2 | `"crochet doily pattern close up"`, `"yarn basket crochet hook"` |
 | H2 | **Chave inglesa**, **desentupidor de pia** e **cano seccionado entupido** (corte transversal) | piada 6 (Nico "encanador"); a imagem do cano entupido reforça o "antes" | 3 | P2 | `"pipe cross section clog blockage diagram"`, `"plumber wrench plunger"` |
 | H3 | **Cadeira de balanço da Vó** ou sofá + manta (cena da Nena) | ambiente da paciente | 1 | P3 | `"rocking chair grandmother cozy living room"` |
 

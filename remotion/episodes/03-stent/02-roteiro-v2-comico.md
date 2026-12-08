@@ -22,7 +22,7 @@ Data: 2026-12-08 · Status: **rascunho para o Tulio reescrever as piadas**. Nada
 | 10 | Lupa | Um cateter fino sobe pelas artérias do braço até o coração. | Cateter sobe braço (corpo translúcido) até o peito, plano contínuo | "sobe" | OK |
 | 11 | Lupa | Na artéria entupida, um balão é inflado e empurra a placa contra a parede. | Balão infla, placa vai à parede. Callout: BALÃO | "inflado" | **fraco** (fonte de outra artéria) |
 | 12 | Lupa | Depois, fica o stent: uma malha metálica que mantém a artéria aberta. | Balão murcha e sai, malha fica. Callout: STENT. Pulso de luz único | "stent" | **fraco** (mesma fonte) |
-| 13 | **Nico** | Uma malhinha? A Vó ia querer fazer crochê com isso! | Nico olha a malha, Nena sorri | "crochê" | **piada 2** (gag recorrente: ver abaixo) |
+| 13 | **Nena** | Mas gente! Isso que eu chamo de ter crochê até nas veias! | Malha do stent "vira" crochê num corte e volta; Nena de mãos no rosto, rindo | "crochê" | **piada 2** (do Tulio; Nena, que faz crochê) |
 | 14 | Lupa | Mas o stent não cura a causa: a artéria pode voltar a estreitar. | Artéria com malha, estreitando de leve | "causa" | OK |
 | 15 | Lupa | Por isso o médico receita remédio contra coágulo no stent. Não pare sozinho. | Comprimidos e relógio, sem marca | "sozinho" | **fraco** (revisar) |
 | 16 | **Nena** | Entendi tudo! Vou tomar no horário, sem esquecer. | Nena sorrindo, fecha o vídeo emocional | — | reação (reforça a mensagem de segurança) |
@@ -37,7 +37,8 @@ Data: 2026-12-08 · Status: **rascunho para o Tulio reescrever as piadas**. Nada
 ## Por que estas piadas (e o que mudar)
 - **Nena abre com um mal-entendido real** (muita gente acha que é cirurgia aberta). Humor de reação, sem informação falsa: a Lupa explica em seguida.
 - **Nico: "cano entupido"** é a analogia que o público já faz. A Lupa não repete a metáfora (regra: sem redundância). *Risco:* a analogia do cano simplifica. Se preferir, troque por outra.
-- **Nico: "crochê"** repete a estrutura "A Vó ia querer + trabalho manual" do Ep. 05 ("costurar"). Vira **gag recorrente do canal** (Vó Nena e a agulha), ou troque para evitar repetição. Você decide.
+- **Nena: "crochê até nas veias"** (texto do Tulio, 2026-12-08): trocadilho com a expressão "ter X nas veias", dita pela própria Nena, que faz crochê. Fugiu da estrutura "A Vó ia querer…" do Ep. 05 ("costurar"), então não repete. "Veias" é de propósito (a expressão); a Lupa diz "artéria" certo nas falas 14 e 15.
+- **Nico fica com uma piada só** ("encanador"). Se quiser repor a segunda, usar uma das de reserva.
 - **Nena fecha** com compromisso de tomar o remédio: ajuda na mensagem de saúde e dá fim afetivo.
 
 ## Reserva (se quiser mais humor, sem gastar tempo extra)
