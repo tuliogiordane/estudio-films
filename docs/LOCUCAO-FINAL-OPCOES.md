@@ -93,3 +93,15 @@ Chave da API guardada na variável `ELEVENLABS_API_KEY` (51 caracteres, escopo r
 Cena (duração) / fala do Fish, em segundos: gancho 4,60 / 4,47; anestesia 5,57 / 5,45; calmante 3,23 / 3,04; incisão 4,60 / 4,43; capsulorrexe 4,23 / 4,15; hidrodissecação 3,23 / 3,13; facoemulsificação 4,83 / 4,81; lente-entra 4,33 / 4,19; lente-abre 4,47 / 4,32; sem-pontos 4,60 / 4,42; nico-ponto 3,10 / 3,05; depois 4,53 / 4,43; aviso 4,60 / 4,58; cta 4,10 / 4,10. Mergulho + turvo juntos: 20,5 s de cena para 19,8 s de fala (lupa 3,89, nena 4,12, cristalino 4,21, turvo 5,44, nico 2,11).
 
 Folga quase nula: a voz da ElevenLabs precisa caber nessas janelas. Se passar, acelerar a fala (ex.: atempo) ou alongar a cena e refazer o trecho. Ordem combinada pelo Tulio: ver o tempo com o Fish, e só depois de confirmado gastar créditos da ElevenLabs (teste de até 400 créditos).
+
+## Teste ElevenLabs (2026-12-08, autorizado pelo Tulio, teto de 400 créditos)
+
+Modelo `eleven_multilingual_v2`, endpoint `with-timestamps`, 145 caracteres no total (54 + 36 + 55). Arquivos em `remotion/public/voice/teste-elevenlabs/` (mp3 e tempos por caractere).
+
+| Voz | ElevenLabs | Fish (mesma fala no episódio) |
+|---|---|---|
+| Lupa (RGymW84CSmfVugnA5tvA) | 3,25 s | 4,21 s |
+| Nico (YU8EsJtXFMyKMxYtheDk) | 2,55 s | 2,11 s |
+| Vó Nena (FrCDCQwye0euHmliGxP9) | 4,41 s | 4,12 s |
+
+Observação: as falas do Fish do episódio foram ajustadas de ritmo; as da ElevenLabs estão em velocidade natural, sem ajuste.
