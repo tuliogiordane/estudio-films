@@ -8,8 +8,8 @@ import * as THREE from "three";
 const MENTA = "#7fe3c4";
 
 /** Malha do stent ao longo de +X. `expande` 0..1: raio de crimpado (0,16) até aberto (0,5). */
-export const StentMalha: React.FC<{ expande?: number; comp?: number; opacidade?: number }> = ({ expande = 1, comp = 1.8, opacidade = 1 }) => {
-  const r = 0.16 + 0.34 * expande;
+export const StentMalha: React.FC<{ expande?: number; comp?: number; opacidade?: number; rMin?: number; rMax?: number; brilho?: number }> = ({ expande = 1, comp = 1.8, opacidade = 1, rMin = 0.16, rMax = 0.5, brilho = 0 }) => {
+  const r = rMin + (rMax - rMin) * expande;
   const aneis = 7;
   const picos = 9;
   const geos = useMemo(() => {
@@ -40,7 +40,7 @@ export const StentMalha: React.FC<{ expande?: number; comp?: number; opacidade?:
     <group>
       {geos.map((g, i) => (
         <mesh key={i} geometry={g}>
-          <meshStandardMaterial color="#aebfbb" metalness={0.75} roughness={0.35} transparent={opacidade < 1} opacity={opacidade} />
+          <meshStandardMaterial color="#aebfbb" metalness={0.75} roughness={0.35} transparent={opacidade < 1} opacity={opacidade} emissive="#7fe3c4" emissiveIntensity={brilho} />
         </mesh>
       ))}
     </group>

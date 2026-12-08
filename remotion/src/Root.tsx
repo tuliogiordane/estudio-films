@@ -1,3 +1,4 @@
+import { SequenciaBalao, SequenciaStent, EstudoBalaoStent, FRAMES_BALAO, FRAMES_STENT } from "./episodes/stent03/BalaoStent";
 import { PlanoCateter, EstudoPlanoCateter, FRAMES_CATETER } from "./episodes/stent03/PlanoCateter";
 import { EstudoPuncao, SequenciaPuncao, FRAMES_PUNCAO } from "./episodes/stent03/Puncao";
 import { EstudoAcesso } from "./episodes/stent03/Acesso";
@@ -108,6 +109,9 @@ export const RemotionRoot: React.FC = () => {
         <Still id="Coracao03-Estudo" component={EstudoCoracao} width={1080} height={1920} defaultProps={{}} />
         <Still id="Modelos03-Estudo" component={EstudoModelos} width={1080} height={1920} defaultProps={{}} />
         <Still id="Puncao03-Estudo" component={EstudoPuncao} width={1080} height={1920} defaultProps={{}} />
+        <Composition id="Balao03-Sequencia" component={SequenciaBalao} width={1080} height={1920} fps={30} durationInFrames={FRAMES_BALAO} defaultProps={{}} />
+        <Composition id="Stent03-Sequencia" component={SequenciaStent} width={1080} height={1920} fps={30} durationInFrames={FRAMES_STENT} defaultProps={{}} />
+        <Still id="BalaoStent03-Estudo" component={EstudoBalaoStent} width={1080} height={1920} defaultProps={{}} />
         <Composition id="Cateter03-Sequencia" component={PlanoCateter} width={1080} height={1920} fps={30} durationInFrames={FRAMES_CATETER} defaultProps={{}} />
         <Still id="Cateter03-Estudo" component={EstudoPlanoCateter} width={1080} height={1920} defaultProps={{}} />
         <Composition id="Puncao03-Sequencia" component={SequenciaPuncao} width={1080} height={1920} fps={30} durationInFrames={FRAMES_PUNCAO} defaultProps={{}} />
