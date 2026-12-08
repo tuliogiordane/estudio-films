@@ -172,7 +172,7 @@
       "scene": "olho-corte",
       "take": "T7",
       "duracaoSegAprox": 4,
-      "pt": "Ela se abre dentro da cápsula, geralmente atrás da íris."
+      "pt": "Ela se abre dentro da cápsula, normalmente atrás da íris."
     },
     {
       "id": "sem-pontos",
@@ -188,7 +188,7 @@
       "scene": "nico-comenta",
       "take": "T7",
       "duracaoSegAprox": 3,
-      "pt": "Geralmente sem ponto? A Vó ia querer costurar isso!"
+      "pt": "Sem ponto? A Vó ia querer costurar isso!"
     },
     {
       "id": "depois",

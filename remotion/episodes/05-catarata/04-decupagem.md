@@ -68,7 +68,7 @@ Ponta de ultrassom quebra o cristalino turvo em pedaços que entram na ponta, at
 
 Injetor entra pela mesma incisão com a lente enrolada. Texto na tela: **LENTE INTRAOCULAR**.
 
-**0:55 · Lupa** (4.47 s): “Ela se abre dentro da cápsula, geralmente atrás da íris.”
+**0:55 · Lupa** (4.47 s): “Ela se abre dentro da cápsula, normalmente atrás da íris.”
 
 A lente desdobra devagar dentro da cápsula, as duas hastes se apoiam. ÚNICO pulso de luz do vídeo quando ela assenta.
 
@@ -76,7 +76,7 @@ A lente desdobra devagar dentro da cápsula, as duas hastes se apoiam. ÚNICO pu
 
 Instrumentos já fora; a pequena abertura encosta e fecha. Anotações somem antes do fim.
 
-**1:04 · Nico** (3.1 s): “Geralmente sem ponto? A Vó ia querer costurar isso!”
+**1:04 · Nico** (3.1 s): “Sem ponto? A Vó ia querer costurar isso!”
 
 Corte rápido: Nico brinca ao lado da Lupa, que balança a cabeça sorrindo. Ninguém segura instrumento.
 
