@@ -8,13 +8,17 @@ import * as THREE from "three";
 import { GLTFLoader } from "three/examples/jsm/loaders/GLTFLoader.js";
 import caminho from "../../../public/modelos/stent03/caminho-cateter.json";
 
-const PONTOS = (caminho as { pontos: number[][] }).pontos.map((p) => new THREE.Vector3(p[0], p[1], p[2]));
-const CURVA = new THREE.CatmullRomCurve3(PONTOS, false, "centripetal");
+export const PONTOS = (caminho as { pontos: number[][] }).pontos.map((p) => new THREE.Vector3(p[0], p[1], p[2]));
+export const CURVA = new THREE.CatmullRomCurve3(PONTOS, false, "centripetal");
 const SEG = 400, RAD = 10;
 
-const Glb: React.FC<{ nome: string; vis?: (n: THREE.Object3D) => void }> = ({ nome }) => {
+export const Glb: React.FC<{ nome: string; vis?: (n: THREE.Object3D) => void }> = ({ nome, vis }) => {
   const g = useLoader(GLTFLoader, staticFile(`modelos/stent03/${nome}.glb`));
-  const cena = useMemo(() => g.scene.clone(true), [g]);
+  const cena = useMemo(() => {
+    const c = g.scene.clone(true);
+    if (vis) c.traverse(vis);
+    return c;
+  }, [g, vis]);
   return <primitive object={cena} />;
 };
 

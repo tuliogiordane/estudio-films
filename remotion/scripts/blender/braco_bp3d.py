@@ -95,20 +95,23 @@ grupo("VeiasCardiacas", nomes["coronary sinus tree"], "veia")
 
 # --- caminho do cateter: centro das artérias em ordem punho -> aorta
 def linha(f, n=8, de_baixo=True):
-    V = (ler(f)[0] - CENTRO) * ESC
+    V = (np.vstack([ler(x)[0] for x in (f if isinstance(f, (set, list, tuple)) else [f]) if caminho(x)]) - CENTRO) * ESC
     c = V.mean(0); u, s, vt = np.linalg.svd(V - c, full_matrices=False); ax = vt[0]
     t = (V - c) @ ax; qs = np.linspace(t.min(), t.max(), n + 1); pts = []
     for a, b in zip(qs[:-1], qs[1:]):
         m = (t >= a) & (t <= b)
         if m.any(): pts.append(V[m].mean(0))
     return np.array(pts)
-seg = [linha(next(iter(nomes[n]))) for n in ("right radial artery", "right brachial artery", "right axillary artery", "right subclavian artery", "brachiocephalic artery", "ascending aorta")]
+seg = [linha(sorted(nomes[n]), n=14 if n.endswith("radial artery") or n.endswith("brachial artery") else 8) for n in ("right radial artery", "right brachial artery", "right axillary artery", "right subclavian artery", "brachiocephalic artery", "ascending aorta")]
 ordem = [seg[0] if seg[0][0, 2] < seg[0][-1, 2] else seg[0][::-1]]
 for s_ in seg[1:]:
     fim = ordem[-1][-1]
     ordem.append(s_ if np.linalg.norm(s_[0] - fim) < np.linalg.norm(s_[-1] - fim) else s_[::-1])
 # a aorta ascendente: do fim do tronco braquiocefálico desce até a raiz (menor z)
 if ordem[-1][0, 2] < ordem[-1][-1, 2]: ordem[-1] = ordem[-1][::-1]
+# a radial (vários arquivos) sobe até o cotovelo e passa do início da braquial: corta a radial onde a braquial começa
+z_cot = ordem[1][0][2]
+ordem[0] = ordem[0][ordem[0][:, 2] <= z_cot]
 pts = np.vstack(ordem)
 glb = [[round(float(p[0]), 4), round(float(p[2]), 4), round(float(-p[1]), 4)] for p in pts]
 # o tronco braquiocefálico do BP3D inclui a carótida (sobe ao pescoço): corta acima do arco e liga ao início da aorta ascendente

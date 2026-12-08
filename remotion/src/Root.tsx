@@ -1,3 +1,4 @@
+import { EstudoPuncao } from "./episodes/stent03/Puncao";
 import { EstudoAcesso } from "./episodes/stent03/Acesso";
 import { Composition, Folder, Still } from "remotion";
 import { Cast3DSheet } from "./brand/Cast3DSheet";
@@ -105,6 +106,7 @@ export const RemotionRoot: React.FC = () => {
         <Still id="Instrumentos03-Estudo" component={EstudoInstrumentos} width={1080} height={1920} defaultProps={{}} />
         <Still id="Coracao03-Estudo" component={EstudoCoracao} width={1080} height={1920} defaultProps={{}} />
         <Still id="Modelos03-Estudo" component={EstudoModelos} width={1080} height={1920} defaultProps={{}} />
+        <Still id="Puncao03-Estudo" component={EstudoPuncao} width={1080} height={1920} defaultProps={{}} />
         <Still id="Acesso03-Estudo" component={EstudoAcesso} width={1080} height={1920} defaultProps={{}} />
         <Still id="Braco03-Estudo" component={EstudoBraco} width={1080} height={1920} defaultProps={{}} />
         <Still id="Arteria03-Estudo" component={EstudoArteria} width={1080} height={1920} defaultProps={{}} />

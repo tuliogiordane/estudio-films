@@ -1,4 +1,5 @@
 {
+  "_nota_2026_12_08": "Na prática (decisão do Tulio, 2026-12-08): pesquisa e roteiro pelo Haiku, auditoria de fatos pelo Opus, e o resto (decupagem, modelagem, montagem) fica na sessão principal. Os papéis abaixo são o plano original de 2026-11-23.",
   "_nota": "Equipe de modelos definida pelo Tulio em 2026-11-23. A sessão principal é a ORQUESTRADORA: lê o pedido, pergunta o formato, chama cada função pela ferramenta Agent (model + effort) e confere o resultado. Mudar a equipe = editar este arquivo.",
   "funcoes": {
     "pesquisa-e-roteiro": {
