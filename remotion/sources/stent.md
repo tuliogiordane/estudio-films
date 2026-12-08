@@ -25,3 +25,25 @@ Consultado em: 2026-11-23. Notas parafraseadas. Revisar com cardiologista interv
 
 ## Fontes brasileiras (SBC, SBHCI, InCor)
 - Revista Brasileira de Cardiologia Invasiva e Revista Brasileira de Cardiologia (SciELO): resumos de busca indicam tendência crescente do acesso radial no InCor. Não confirmado por leitura de texto integral. Diretrizes oficiais da SBC (cardiol.br) não foram encontradas nesta busca: a checar antes de publicar.
+
+## Verificação para o roteiro v2 (2026-12-08)
+- MedlinePlus, Coronary Artery Disease: https://medlineplus.gov/coronaryarterydisease.html (atualizado em 31/07/2026; texto: "the blood vessels that carry blood and oxygen to your heart muscle"). Confirma a fala 4 (coronária leva sangue ao músculo do coração).
+- NHLBI, Coronary Heart Disease: https://www.nhlbi.nih.gov/health/coronary-heart-disease (atualizado em 27/12/2024; "arteries of the heart cannot deliver enough oxygen-rich blood to the heart muscle"). Apoio indireto à fala 4.
+- NHLBI, CHD Causes: https://www.nhlbi.nih.gov/health/coronary-heart-disease/causes (27/12/2024): placa estreita as artérias; mais chance de coágulos que bloqueiam o fluxo. Esta página **não usa a palavra "ruptura"**; a ruptura está em NHLBI Heart Attack Causes (já lida) e Harvard.
+- AHA, What Is Coronary Angioplasty (PDF "Answers by Heart"): **não abriu como texto** (voltou binário). Não conta como fonte lida.
+- Diretriz SBC/SBHCI de intervenção coronária percutânea (2017), citada em resumos (Afya) como classe I-A para o acesso radial por reduzir complicações hemorrágicas. **PDF oficial não aberto**: não usar no roteiro até ler em publicacoes.cardiol.br.
+
+### Situação das falas do roteiro v2 depois da verificação
+| Fala | Fatos | Fontes lidas | Situação |
+|---|---|---|---|
+| 4 coronária leva sangue ao músculo | MedlinePlus (explícito) + NHLBI (indireto) | 2 | OK |
+| 5 placa de gordura na parede | Harvard + NHLBI CHD causes | 2 | OK |
+| 7 placa estreita, menos sangue | NHLBI + UCSD | 2 | OK |
+| 8 ruptura leva a coágulo | NHLBI Heart Attack Causes + Harvard | 2 | OK |
+| 9 e 10 acesso radial, cateter até o coração | Texas Heart + Harvard + MedlinePlus | 3 | OK |
+| 11 balão empurra a placa | MedlinePlus coronária + Cleveland Clinic | 2 | OK (coronária) |
+| 12 stent é malha metálica | MedlinePlus + AHA (Stent) + NHLBI Stents | 3 | OK |
+| 14 não cura a causa, pode estreitar | MedlinePlus + Harvard | 2 | OK |
+| 15 remédio contra coágulo no stent, não parar sozinho | MedlinePlus + AHA (Stent) + NHLBI + Cleveland Clinic | 4 | OK |
+
+Pendência que continua: revisão de cardiologista (anotada desde novembro) e leitura da diretriz SBC.

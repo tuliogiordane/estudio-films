@@ -1,0 +1,581 @@
+{
+ "_nota": "Decupagem v2 do ep. 03 (stent), no padrão do Ep. 05. Durações ESTIMADAS pelo tamanho do texto (0,07 s por letra + 0,5 s); recalcular com a voz final (ElevenLabs v4) antes de animar. Sons: família 'identidade' (zoom-entra, zoom-sai, camera, rotulo, marca, pulso) + trilha A contínua, sem ambiente de fundo.",
+ "status": "RASCUNHO: aguarda o Tulio e as referências visuais P1. Nada foi modelado, animado nem renderizado.",
+ "data": "2026-12-08",
+ "formato": {
+  "largura": 1080,
+  "altura": 1920,
+  "fps": 30,
+  "idioma": "pt",
+  "quadros": 2743,
+  "duracao_s": 91.4
+ },
+ "voz": {
+  "modelo": "eleven_v4",
+  "lupa": "Raquel GDzHdQOi6jjf8zaXhCYD",
+  "nico": "Marcio plASsyS7JE6GCAvx9uIc",
+  "nena": "Edna FrCDCQwye0euHmliGxP9",
+  "ajuste": "scripts/voice/v4-ajustar.py (adaptar a janelas e âncoras deste episódio)"
+ },
+ "cenario": "cenario_centro_v1 nas cenas do consultório; corte anatômico de atlas azul-petróleo nas cenas internas",
+ "zonaSegura": "nada essencial abaixo de y 1380 nem na coluna direita (x > 940, y 1000 a 1380); assunto entre y 560 e 1150",
+ "texto": {
+  "callout": "centro, top 400",
+  "legendas": "uma palavra por vez, top 1240",
+  "etapa": "canto superior esquerdo, y 150",
+  "marco": "nos planos internos, miniatura do corpo da Nena no canto superior direito com o local marcado em menta"
+ },
+ "regras": [
+  "um único pulso de luz (stent)",
+  "sem sangue e sem som realista de corte ou sucção",
+  "movimento só humano: cateter se move no próprio eixo; a câmera faz o resto",
+  "a malha do stent só vira crochê no corte da fala 13 (humor), nunca na cena médica"
+ ],
+ "beats": [
+  {
+   "id": "hook",
+   "take": "T1",
+   "quem": "lupa",
+   "inicio_quadro": 0,
+   "quadros": 145,
+   "duracao_s": 4.83,
+   "fala_pt": "Imagina desentupirem uma artéria do seu coração... pelo pulso?",
+   "etapa": null,
+   "plano": "close",
+   "camera": "deriva lenta de aproximação ao pulso da Vó Nena, mão aberta sobre a manta",
+   "cena": "Começa com a visão borrada e foca na Nena deitada; a pergunta aparece na tela no quadro 0; callout no pulso.",
+   "emCena": [
+    "nena"
+   ],
+   "callout": {
+    "pt": "PELO PULSO?",
+    "entra_quadro": 0
+   },
+   "sfx": [
+    {
+     "nome": "zoom-sai",
+     "quadro": 3,
+     "volume": 0.05
+    }
+   ],
+   "transicaoSaida": "corte"
+  },
+  {
+   "id": "lupa",
+   "take": "T2",
+   "quem": "lupa",
+   "inicio_quadro": 145,
+   "quadros": 135,
+   "duracao_s": 4.5,
+   "fala_pt": "Eu sou a Lupa! Vem comigo olhar por dentro dessa artéria.",
+   "etapa": null,
+   "plano": "aberto",
+   "camera": "mergulho parte 1: recuada (centro cirúrgico) e entra na direção do peito da Nena",
+   "cena": "A Lupa levanta a lupa quadrada; zoom entra no corpo (transição da lupa).",
+   "emCena": [
+    "lupa",
+    "nena"
+   ],
+   "callout": null,
+   "sfx": [
+    {
+     "nome": "zoom-entra",
+     "quadro": 0,
+     "volume": 0.05
+    }
+   ],
+   "transicaoSaida": "zoom"
+  },
+  {
+   "id": "nena-reage",
+   "take": "T2",
+   "quem": "nena",
+   "inicio_quadro": 280,
+   "quadros": 162,
+   "duracao_s": 5.4,
+   "fala_pt": "Pelo pulso? Achei que abriam o peito todo! Me explica isso direitinho.",
+   "etapa": null,
+   "plano": "close",
+   "camera": "corte para o rosto da Nena, câmera estática com leve aproximação",
+   "cena": "Nena surpresa e depois carinhosa; Lupa ao fundo sorri.",
+   "emCena": [
+    "nena",
+    "lupa"
+   ],
+   "callout": null,
+   "sfx": [],
+   "transicaoSaida": "corte"
+  },
+  {
+   "id": "coronaria",
+   "take": "T3",
+   "quem": "lupa",
+   "inicio_quadro": 442,
+   "quadros": 158,
+   "duracao_s": 5.27,
+   "fala_pt": "A artéria coronária é um tubo que leva sangue ao músculo do coração.",
+   "etapa": "1/4 · Placa",
+   "plano": "médio",
+   "camera": "mergulho parte 2: câmera interna do peito até o coração translúcido; segue a coronária descendente anterior",
+   "cena": "Coração em corte de atlas, coronárias em destaque; miniatura do corpo da Nena no canto superior direito com o peito marcado em menta.",
+   "emCena": [
+    "lupa"
+   ],
+   "callout": {
+    "pt": "ARTÉRIA CORONÁRIA",
+    "entra_quadro": 0
+   },
+   "sfx": [
+    {
+     "nome": "zoom-entra",
+     "quadro": 0,
+     "volume": 0.05
+    },
+    {
+     "nome": "rotulo",
+     "quadro": 10,
+     "volume": 0.032
+    }
+   ],
+   "transicaoSaida": "corte"
+  },
+  {
+   "id": "placa",
+   "take": "T3",
+   "quem": "lupa",
+   "inicio_quadro": 600,
+   "quadros": 156,
+   "duracao_s": 5.2,
+   "fala_pt": "Com os anos, gordura e colesterol se acumulam na parede: é a placa.",
+   "etapa": "1/4 · Placa",
+   "plano": "close",
+   "camera": "entra no lúmen e aproxima da parede; câmera quase parada",
+   "cena": "Corte transversal da artéria: 3 camadas da parede; a placa amarela cresce por dentro (capa fibrosa e núcleo de gordura visíveis). Sem sangue.",
+   "emCena": [
+    "lupa"
+   ],
+   "callout": {
+    "pt": "PLACA DE GORDURA",
+    "entra_quadro": 0
+   },
+   "sfx": [
+    {
+     "nome": "rotulo",
+     "quadro": 10,
+     "volume": 0.032
+    }
+   ],
+   "transicaoSaida": "corte"
+  },
+  {
+   "id": "nico-encanador",
+   "take": "T4",
+   "quem": "nico",
+   "inicio_quadro": 756,
+   "quadros": 110,
+   "duracao_s": 3.67,
+   "fala_pt": "Ah, então é cano entupido! Chama o encanador!",
+   "etapa": "1/4 · Placa",
+   "plano": "médio",
+   "camera": "câmera de corte curto: o Nico aparece em quadro, como no Ep. 05",
+   "cena": "Nico mima chave inglesa e desentupidor, olhando para o cano do corte.",
+   "emCena": [
+    "nico"
+   ],
+   "callout": null,
+   "sfx": [
+    {
+     "nome": "rotulo",
+     "quadro": 3,
+     "volume": 0.04
+    }
+   ],
+   "transicaoSaida": "corte"
+  },
+  {
+   "id": "estreita",
+   "take": "T3",
+   "quem": "lupa",
+   "inicio_quadro": 866,
+   "quadros": 141,
+   "duracao_s": 4.7,
+   "fala_pt": "A placa estreita o caminho, e chega menos sangue ao coração.",
+   "etapa": "1/4 · Placa",
+   "plano": "médio",
+   "camera": "câmera acompanha a luz passando pelo tubo estreito",
+   "cena": "Um caminho de luz fina atravessa o lúmen estreitado; o músculo do coração ao fundo escurece de leve.",
+   "emCena": [
+    "lupa"
+   ],
+   "callout": null,
+   "sfx": [],
+   "transicaoSaida": "corte"
+  },
+  {
+   "id": "coagulo",
+   "take": "T3",
+   "quem": "lupa",
+   "inicio_quadro": 1007,
+   "quadros": 149,
+   "duracao_s": 4.97,
+   "fala_pt": "Se a placa rompe, pode se formar um coágulo que fecha a artéria.",
+   "etapa": "1/4 · Placa",
+   "plano": "close",
+   "camera": "a lupa gigante se aproxima da placa e a lente vira o corte interno",
+   "cena": "A capa da placa racha e um coágulo (bloco escuro fosco, sem líquido) cresce e tampa o tubo.",
+   "emCena": [
+    "lupa"
+   ],
+   "callout": {
+    "pt": "COÁGULO",
+    "entra_quadro": 0
+   },
+   "sfx": [
+    {
+     "nome": "zoom-entra",
+     "quadro": 0,
+     "volume": 0.05
+    },
+    {
+     "nome": "rotulo",
+     "quadro": 10,
+     "volume": 0.032
+    }
+   ],
+   "transicaoSaida": "corte"
+  },
+  {
+   "id": "radial",
+   "take": "T5",
+   "quem": "lupa",
+   "inicio_quadro": 1156,
+   "quadros": 149,
+   "duracao_s": 4.97,
+   "fala_pt": "Para reabrir, o médico entra por uma artéria do pulso, a radial.",
+   "etapa": "2/4 · Acesso",
+   "plano": "close",
+   "camera": "câmera sobre o pulso da Nena, de lado; mantém quieta durante a punção",
+   "cena": "As Mãos apoiam o punho em extensão; agulha fina entra na artéria radial; ponto menta no local da entrada. Sem sangue.",
+   "emCena": [
+    "nena",
+    "maos"
+   ],
+   "callout": {
+    "pt": "ACESSO RADIAL",
+    "entra_quadro": 0
+   },
+   "sfx": [
+    {
+     "nome": "rotulo",
+     "quadro": 10,
+     "volume": 0.032
+    }
+   ],
+   "transicaoSaida": "corte"
+  },
+  {
+   "id": "cateter",
+   "take": "T5",
+   "quem": "lupa",
+   "inicio_quadro": 1305,
+   "quadros": 150,
+   "duracao_s": 5.0,
+   "fala_pt": "Um cateter fino sobe pelas artérias do braço até o coração.",
+   "etapa": "2/4 · Acesso",
+   "plano": "aberto",
+   "camera": "plano contínuo de cerca de 4 s: acompanha o cateter subindo do pulso, passando pelo cotovelo, até o peito",
+   "cena": "Braço e tórax translúcidos; o cateter percorre radial, braquial, subclávia e aorta; chega à raiz da aorta.",
+   "emCena": [
+    "nena",
+    "maos"
+   ],
+   "callout": null,
+   "sfx": [
+    {
+     "nome": "camera",
+     "quadro": 2,
+     "volume": 0.04
+    }
+   ],
+   "transicaoSaida": "corte"
+  },
+  {
+   "id": "balao",
+   "take": "T6",
+   "quem": "lupa",
+   "inicio_quadro": 1455,
+   "quadros": 170,
+   "duracao_s": 5.67,
+   "fala_pt": "Na artéria entupida, um balão é inflado e empurra a placa contra a parede.",
+   "etapa": "3/4 · Balão",
+   "plano": "médio",
+   "camera": "câmera lateral do vaso; fixa durante a inflação (ação de início ao fim)",
+   "cena": "O balão sobe até a placa e infla; a placa vai para a parede; o vaso abre.",
+   "emCena": [
+    "maos"
+   ],
+   "callout": {
+    "pt": "BALÃO",
+    "entra_quadro": 0
+   },
+   "sfx": [
+    {
+     "nome": "rotulo",
+     "quadro": 10,
+     "volume": 0.032
+    }
+   ],
+   "transicaoSaida": "corte"
+  },
+  {
+   "id": "stent",
+   "take": "T6",
+   "quem": "lupa",
+   "inicio_quadro": 1625,
+   "quadros": 160,
+   "duracao_s": 5.33,
+   "fala_pt": "Depois, fica o stent: uma malha metálica que mantém a artéria aberta.",
+   "etapa": "4/4 · Stent",
+   "plano": "close",
+   "camera": "câmera lateral, a mesma do balão",
+   "cena": "O balão murcha e sai; a malha de metal cinza-menta fica na parede. Pulso de luz único no instante em que a malha se firma.",
+   "emCena": [
+    "maos"
+   ],
+   "callout": {
+    "pt": "STENT",
+    "entra_quadro": 0
+   },
+   "sfx": [
+    {
+     "nome": "pulso",
+     "quadro": 30,
+     "volume": 0.06
+    },
+    {
+     "nome": "rotulo",
+     "quadro": 10,
+     "volume": 0.032
+    }
+   ],
+   "transicaoSaida": "corte"
+  },
+  {
+   "id": "nena-croche",
+   "take": "T7",
+   "quem": "nena",
+   "inicio_quadro": 1785,
+   "quadros": 135,
+   "duracao_s": 4.5,
+   "fala_pt": "Mas gente! Isso que eu chamo de ter crochê até nas veias!",
+   "etapa": "4/4 · Stent",
+   "plano": "close",
+   "camera": "corte para a malha do stent e, em seguida, para a Nena",
+   "cena": "A malha 'vira' um crochê em corte e volta; Nena de mãos no rosto, rindo.",
+   "emCena": [
+    "nena"
+   ],
+   "callout": null,
+   "sfx": [
+    {
+     "nome": "rotulo",
+     "quadro": 3,
+     "volume": 0.04
+    }
+   ],
+   "transicaoSaida": "corte"
+  },
+  {
+   "id": "mas",
+   "take": "T6",
+   "quem": "lupa",
+   "inicio_quadro": 1920,
+   "quadros": 149,
+   "duracao_s": 4.97,
+   "fala_pt": "Mas o stent não cura a causa: a artéria pode voltar a estreitar.",
+   "etapa": "4/4 · Stent",
+   "plano": "médio",
+   "camera": "câmera recua da artéria com o stent",
+   "cena": "Artéria com o stent; uma camada fina de tecido cresce por dentro, estreitando de leve.",
+   "emCena": [
+    "lupa"
+   ],
+   "callout": null,
+   "sfx": [],
+   "transicaoSaida": "corte"
+  },
+  {
+   "id": "remedio",
+   "take": "T8",
+   "quem": "lupa",
+   "inicio_quadro": 2069,
+   "quadros": 175,
+   "duracao_s": 5.83,
+   "fala_pt": "Por isso o médico receita remédio contra coágulo no stent. Não pare sozinho.",
+   "etapa": null,
+   "plano": "médio",
+   "camera": "câmera estática na mesa do consultório",
+   "cena": "Comprimidos sem marca, um relógio marcando a hora, a caneta do médico; sem texto de dose.",
+   "emCena": [
+    "lupa"
+   ],
+   "callout": null,
+   "sfx": [
+    {
+     "nome": "rotulo",
+     "quadro": 3,
+     "volume": 0.04
+    }
+   ],
+   "transicaoSaida": "corte"
+  },
+  {
+   "id": "nena-final",
+   "take": "T8",
+   "quem": "nena",
+   "inicio_quadro": 2244,
+   "quadros": 118,
+   "duracao_s": 3.93,
+   "fala_pt": "Entendi tudo! Vou tomar no horário, sem esquecer.",
+   "etapa": null,
+   "plano": "close",
+   "camera": "câmera estática no rosto da Nena",
+   "cena": "Nena sorrindo e acenando com a cabeça.",
+   "emCena": [
+    "nena"
+   ],
+   "callout": null,
+   "sfx": [],
+   "transicaoSaida": "corte"
+  },
+  {
+   "id": "aviso",
+   "take": "T9",
+   "quem": "lupa",
+   "inicio_quadro": 2362,
+   "quadros": 156,
+   "duracao_s": 5.2,
+   "fala_pt": "Este vídeo é informativo e não substitui consulta com o seu médico.",
+   "etapa": null,
+   "plano": "médio",
+   "camera": "câmera quase parada",
+   "cena": "Fundo do consultório; Lupa fala para a câmera.",
+   "emCena": [
+    "lupa"
+   ],
+   "callout": null,
+   "sfx": [],
+   "transicaoSaida": "corte"
+  },
+  {
+   "id": "cta",
+   "take": "T9",
+   "quem": "lupa",
+   "inicio_quadro": 2518,
+   "quadros": 135,
+   "duracao_s": 4.5,
+   "fala_pt": "Se quiser entender melhor, comente com a palavra CORAÇÃO.",
+   "etapa": null,
+   "plano": "médio",
+   "camera": "câmera quase parada",
+   "cena": "Callout COMENTE: CORAÇÃO.",
+   "emCena": [
+    "lupa"
+   ],
+   "callout": {
+    "pt": "COMENTE: CORAÇÃO",
+    "entra_quadro": 0
+   },
+   "sfx": [
+    {
+     "nome": "rotulo",
+     "quadro": 10,
+     "volume": 0.032
+    }
+   ],
+   "transicaoSaida": "corte"
+  },
+  {
+   "id": "canal",
+   "take": "T9",
+   "quem": "lupa",
+   "inicio_quadro": 2653,
+   "quadros": 90,
+   "duracao_s": 3.0,
+   "fala_pt": "Sutura em Pixel.",
+   "etapa": null,
+   "plano": "cartão",
+   "camera": "cartão final",
+   "cena": "Título digitado, sublinhado ondulado menta, fade para preto.",
+   "emCena": [],
+   "callout": {
+    "pt": "SUTURA EM PIXEL",
+    "entra_quadro": 0
+   },
+   "sfx": [
+    {
+     "nome": "marca",
+     "quadro": 0,
+     "volume": 0.063
+    }
+   ],
+   "transicaoSaida": "fim"
+  }
+ ],
+ "ancoras_de_voz": {
+  "coronaria": "coronária",
+  "placa": "placa",
+  "coagulo": "coágulo",
+  "radial": "radial",
+  "balao": "inflado",
+  "stent": "stent",
+  "nena-croche": "crochê",
+  "cta": "CORAÇÃO"
+ },
+ "modelosNovos": [
+  {
+   "nome": "coração translúcido com coronárias (DA, CD, Cx)",
+   "beats": "coronaria",
+   "referencia": "referencias/03-stent/A1",
+   "prioridade": 1
+  },
+  {
+   "nome": "artéria em corte com 3 camadas, placa (capa e núcleo), coágulo",
+   "beats": "placa a coagulo",
+   "referencia": "referencias/03-stent/B1, B2, B3",
+   "prioridade": 1
+  },
+  {
+   "nome": "braço translúcido e caminho radial → aorta",
+   "beats": "radial, cateter",
+   "referencia": "referencias/03-stent/C1, D1",
+   "prioridade": 1
+  },
+  {
+   "nome": "agulha, introdutor, fio-guia, cateter-balão e stent crimpado/expandido",
+   "beats": "radial a stent",
+   "referencia": "referencias/03-stent/E1, E2, E4, E5, E6, F1",
+   "prioridade": 1
+  },
+  {
+   "nome": "adereços de humor: chave inglesa, desentupidor, crochê",
+   "beats": "nico-encanador, nena-croche",
+   "referencia": "referencias/03-stent/H1, H2",
+   "prioridade": 2
+  }
+ ],
+ "ordemDeProducao": [
+  "1. artéria em corte e placa em quadros parados para aprovação",
+  "2. instrumentos (agulha, balão, stent) em quadros parados",
+  "3. plano contínuo do cateter",
+  "4. voz v4 (precisa de autorização de créditos)",
+  "5. trilha A + efeitos, mixagem em -14 LUFS"
+ ],
+ "pendencias": [
+  "@ do canal",
+  "referências P1 do Tulio",
+  "revisão de cardiologista e leitura da diretriz SBC/SBHCI",
+  "autorização de créditos de voz (estimativa: cerca de 1.300 caracteres)",
+  "recalcular durações com a voz final"
+ ]
+}
