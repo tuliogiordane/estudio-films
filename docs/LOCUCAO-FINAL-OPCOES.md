@@ -56,3 +56,12 @@ Fase 2 (só depois de escolher as vozes): conta no Google Cloud, faturamento e a
 ## Decisão de 2026-12-08: Google descartado
 
 O Tulio viu que o Google Cloud pede pré-pagamento de R$ 170 para ativar o faturamento. Não usaremos o Google. Restam: ElevenLabs Starter, Azure (a confirmar se a conta exige cartão), gravação com pessoas reais, ou Fish Audio com resposta por escrito do suporte.
+
+## Decisão de 2026-12-08: ElevenLabs Starter
+
+O Tulio escolheu tentar a ElevenLabs Starter (promoção de US$ 1 no primeiro mês, até 15/12; depois US$ 6/mês).
+
+- Regra de uso, página oficial (https://elevenlabs.io/docs/help-center/legal/can-i-publish-the-content-i-generate-on-the-platform): todos os planos pagos incluem licença comercial, exceto serviços Beta; "Content generated during a paid subscription can be used commercially, and indefinitely". Conteúdo criado fora de assinatura paga não pode ser usado comercialmente. O plano grátis não tem licença comercial.
+- Pagamento (https://elevenlabs.io/docs/help-center/account/payment-billing/what-kind-of-payment-is-accepted): cartão de crédito, Apple Pay, Google Pay (e UPI só na Índia). Cartão pré-pago "não é suportado diretamente", mas dá para tentar. Pix e Brasil não são mencionados. O Tulio não tem cartão: ponto em aberto.
+- Gerar só dentro da assinatura paga; evitar serviços Beta.
+- Chave da API: o Tulio guarda numa variável de ambiente do Windows (ELEVENLABS_API_KEY) e nunca cola no chat.

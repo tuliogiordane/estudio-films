@@ -29,7 +29,7 @@ Resumo do que foi decidido nas conversas, para retomar sem perder nada. Detalhes
 - Título escolhido: "Trocam a lente do olho com você ACORDADO?" (textos em `07-postagem.md`).
 
 ## O que falta para publicar
-1. Locução final: as vozes atuais são de teste e não podem ser publicadas. Ver `LOCUCAO-FINAL-OPCOES.md`. Google descartado em 2026-12-08 (pré-pagamento de R$ 170); escolher outra opção.
+1. Locução final: as vozes atuais são de teste e não podem ser publicadas. Ver `LOCUCAO-FINAL-OPCOES.md`. Google descartado (pré-pagamento de R$ 170). Escolhida em 2026-12-08: ElevenLabs Starter; falta meio de pagamento (sem cartão).
 2. Definir o @ do canal (cartão final).
 3. Depois da voz: regerar vídeo e legenda em versão nova.
 4. No dia de postar: reler a política de aviso de uso de IA das plataformas.
