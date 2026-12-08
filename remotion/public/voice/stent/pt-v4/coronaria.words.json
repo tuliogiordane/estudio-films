@@ -1,0 +1,71 @@
+{
+ "text": "A artéria coronária é um tubo que leva sangue ao músculo do coração.",
+ "duration": 4.4,
+ "words": [
+  {
+   "t": 0.0,
+   "d": 0.2,
+   "text": "A"
+  },
+  {
+   "t": 0.2,
+   "d": 0.36,
+   "text": "artéria"
+  },
+  {
+   "t": 0.56,
+   "d": 0.76,
+   "text": "coronária"
+  },
+  {
+   "t": 1.32,
+   "d": 0.12,
+   "text": "é"
+  },
+  {
+   "t": 1.44,
+   "d": 0.16,
+   "text": "um"
+  },
+  {
+   "t": 1.6,
+   "d": 0.48,
+   "text": "tubo"
+  },
+  {
+   "t": 2.08,
+   "d": 0.16,
+   "text": "que"
+  },
+  {
+   "t": 2.24,
+   "d": 0.32,
+   "text": "leva"
+  },
+  {
+   "t": 2.56,
+   "d": 0.4,
+   "text": "sangue"
+  },
+  {
+   "t": 2.96,
+   "d": 0.16,
+   "text": "ao"
+  },
+  {
+   "t": 3.12,
+   "d": 0.44,
+   "text": "músculo"
+  },
+  {
+   "t": 3.56,
+   "d": 0.12,
+   "text": "do"
+  },
+  {
+   "t": 3.68,
+   "d": 0.72,
+   "text": "coração."
+  }
+ ]
+}

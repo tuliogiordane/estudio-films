@@ -1,0 +1,51 @@
+{
+ "text": "Imagina desentupirem uma artéria do seu coração... pelo pulso?",
+ "duration": 4.4,
+ "words": [
+  {
+   "t": 0.133,
+   "d": 0.507,
+   "text": "Imagina"
+  },
+  {
+   "t": 0.64,
+   "d": 0.72,
+   "text": "desentupirem"
+  },
+  {
+   "t": 1.36,
+   "d": 0.24,
+   "text": "uma"
+  },
+  {
+   "t": 1.6,
+   "d": 0.36,
+   "text": "artéria"
+  },
+  {
+   "t": 1.96,
+   "d": 0.12,
+   "text": "do"
+  },
+  {
+   "t": 2.08,
+   "d": 0.28,
+   "text": "seu"
+  },
+  {
+   "t": 2.36,
+   "d": 1.053,
+   "text": "coração..."
+  },
+  {
+   "t": 3.413,
+   "d": 0.347,
+   "text": "pelo"
+  },
+  {
+   "t": 3.76,
+   "d": 0.64,
+   "text": "pulso?"
+  }
+ ]
+}

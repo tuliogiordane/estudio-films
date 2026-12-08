@@ -16,6 +16,7 @@ import { ExpressionsSheet, OrgansSheet } from "./brand/Cast3DExtras";
 import { CastSheet } from "./brand/CastSheet";
 import { LupaSheet } from "./brand/LupaSheet";
 import { NicoEncanador, FRAMES_NICO_ENCANADOR } from "./episodes/stent03/NicoEncanador";
+import { Corte1Stent03, CORTE1_FRAMES } from "./episodes/stent03/Corte1";
 import { Lab } from "./episodes/vesicula3d/Lab";
 import { EstudoOlho } from "./episodes/catarata05/Estudo";
 import { EstudoArteria } from "./episodes/stent03/Arteria";
@@ -114,6 +115,7 @@ export const RemotionRoot: React.FC = () => {
         <Composition id="Stent03-Sequencia" component={SequenciaStent} width={1080} height={1920} fps={30} durationInFrames={FRAMES_STENT} defaultProps={{}} />
         <Composition id="Croche03-Sequencia" component={SequenciaCroche} width={1080} height={1920} fps={30} durationInFrames={FRAMES_CROCHE} defaultProps={{}} />
         <Composition id="NicoEncanador03" component={NicoEncanador} width={1080} height={1920} fps={30} durationInFrames={FRAMES_NICO_ENCANADOR} defaultProps={{}} />
+        <Composition id="Corte1-Stent03" component={Corte1Stent03} width={1080} height={1920} fps={30} durationInFrames={CORTE1_FRAMES} defaultProps={{}} />
         <Composition id="Mas03-Sequencia" component={SequenciaMas} width={1080} height={1920} fps={30} durationInFrames={FRAMES_MAS} defaultProps={{}} />
         <Still id="BalaoStent03-Estudo" component={EstudoBalaoStent} width={1080} height={1920} defaultProps={{}} />
         <Composition id="Cateter03-Sequencia" component={PlanoCateter} width={1080} height={1920} fps={30} durationInFrames={FRAMES_CATETER} defaultProps={{}} />

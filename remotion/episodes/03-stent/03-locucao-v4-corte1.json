@@ -1,0 +1,12 @@
+{
+ "modelo": "eleven_v4",
+ "vozes": { "lupa": "GDzHdQOi6jjf8zaXhCYD", "nico": "plASsyS7JE6GCAvx9uIc", "nena": "FrCDCQwye0euHmliGxP9" },
+ "falas": [
+  { "id": "hook", "quem": "lupa", "texto_v4": "[curious] Imagina desentupirem uma artéria do seu coração... pelo pulso?" },
+  { "id": "lupa", "quem": "lupa", "texto_v4": "[excited] Eu sou a Lupa! Vem comigo olhar por dentro dessa artéria." },
+  { "id": "nena-reage", "quem": "nena", "texto_v4": "[surprised] Pelo pulso? Achei que abriam o peito todo! [warmly] Me explica isso direitinho." },
+  { "id": "coronaria", "quem": "lupa", "texto_v4": "A artéria coronária é um tubo que leva sangue ao músculo do coração." },
+  { "id": "placa", "quem": "lupa", "texto_v4": "Com os anos, gordura e colesterol se acumulam na parede: é a placa." },
+  { "id": "nico-encanador", "quem": "nico", "texto_v4": "[amused] Ah, então é cano entupido! [mischievously] Chama o encanador!" }
+ ]
+}

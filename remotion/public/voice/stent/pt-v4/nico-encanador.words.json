@@ -1,0 +1,46 @@
+{
+ "text": "Ah, então é cano entupido! Chama o encanador!",
+ "duration": 4.0,
+ "words": [
+  {
+   "t": 0.16,
+   "d": 0.32,
+   "text": "Ah,"
+  },
+  {
+   "t": 0.48,
+   "d": 0.48,
+   "text": "então"
+  },
+  {
+   "t": 0.96,
+   "d": 0.16,
+   "text": "é"
+  },
+  {
+   "t": 1.12,
+   "d": 0.32,
+   "text": "cano"
+  },
+  {
+   "t": 1.44,
+   "d": 1.28,
+   "text": "entupido!"
+  },
+  {
+   "t": 2.72,
+   "d": 0.267,
+   "text": "Chama"
+  },
+  {
+   "t": 2.987,
+   "d": 0.053,
+   "text": "o"
+  },
+  {
+   "t": 3.04,
+   "d": 0.96,
+   "text": "encanador!"
+  }
+ ]
+}
