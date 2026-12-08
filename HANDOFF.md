@@ -36,6 +36,9 @@ Também: `maos`, `organs`, `cenario_sala_v1`, `cenario_centro_v1`. Versões anti
 
 - **Estratégia do canal fechada (2026-12-03):** `docs/ESTRATEGIA-CANAL.md`. Próximo passo: análise prévia da catarata (`episodes/05-catarata/`), só em texto, antes de qualquer render. Os episódios 01 a 04 antigos não serão reaproveitados nem publicados.
 
+## Atualização (2026-12-08)
+- **Leia primeiro `docs/HANDOFF-SESSAO-2026-12-08.md`** (estado completo: GitHub, voz final na ElevenLabs, render do v3, pendências e o plano de análise de links).
+
 ## Atualização (2026-12-04)
 - Episódio 05 (catarata) animado, montado e aprovado em português, com vozes de teste. Estado atual, regras combinadas e pendências: `docs/COMBINADOS.md` (ler primeiro).
 
