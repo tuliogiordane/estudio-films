@@ -11,6 +11,11 @@ Resumo do que foi decidido nas conversas, para retomar sem perder nada. Detalhes
 - Nenhum gasto de crédito ou contratação sem autorização explícita. Chaves nunca são copiadas nem escritas em arquivos.
 - Publicação é manual, feita pelo Tulio.
 
+## Regras de roteiro
+- Evitar redundância: não repetir a mesma palavra, o mesmo conectivo ou a mesma ressalva em falas seguidas (exemplo: três "geralmente" seguidos no ep. 05, trocados em 2026-12-08). Antes de fechar um roteiro, ler as falas em sequência e procurar repetições de palavra, de ressalva e de estrutura de frase.
+- Quando uma fala só repete a ressalva da fala anterior (ex.: piada que ecoa o "geralmente" da Lupa), tirar a repetição.
+- Nada de promessa médica sem ressalva; a ressalva fica em uma única fala, a que carrega a informação.
+
 ## Regras de animação
 - Movimento só humano: nenhuma junta gira além do real; resolver com jogo de câmera. Instrumento se move no próprio eixo ou apoiado na incisão.
 - Um único pulso de luz por vídeo.

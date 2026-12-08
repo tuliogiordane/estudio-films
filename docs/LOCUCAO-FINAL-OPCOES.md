@@ -105,3 +105,12 @@ Modelo `eleven_multilingual_v2`, endpoint `with-timestamps`, 145 caracteres no t
 | Vó Nena (FrCDCQwye0euHmliGxP9) | 4,41 s | 4,12 s |
 
 Observação: as falas do Fish do episódio foram ajustadas de ritmo; as da ElevenLabs estão em velocidade natural, sem ajuste.
+
+## Narração final do episódio 05 (2026-12-08, geração autorizada pelo Tulio, teto de 1.500 créditos)
+
+- Geradas as 20 falas, uma passada, modelo `eleven_multilingual_v2`: 1.092 caracteres (mais 145 do teste curto: 1.237 no total). Nenhuma fala repetida.
+- Brutos (sem ajuste) em `remotion/public/voice/catarata-guia/pt-eleven-bruto/` (mp3 e tempo por caractere). Não apagar: são o original pago.
+- Versão ajustada em `remotion/public/voice/catarata-guia/pt-eleven/` (mp3 e `.words.json` no mesmo formato da pasta do Fish). As cenas passaram a ler desta pasta. A narração de teste do Fish continua em `pt-ritmo/` e no histórico do Git (para voltar: trocar `pt-eleven` por `pt-ritmo` nas cenas e `cta` por `cta-v2`).
+- Ajuste de cada fala (script no histórico da sessão): velocidade entre 0,90x e 1,10x (Lupa mais lenta que o natural para se aproximar do ritmo antigo; Vó Nena e Nico levemente aceleradas para caber na cena), atraso inicial para que a palavra ligada a um evento visual caia no mesmo quadro de antes (colírio, incisão, turvo, cristalino, íris, fecha, costurar, médico, LENTE etc.), nível de volume igualado ao do Fish (mediana -18,5 LUFS por fala) para manter o equilíbrio com os efeitos sonoros.
+- Folga mínima de 0,12 s antes do fim de cada cena.
+- Ajustes gerais do roteiro: ver `docs/COMBINADOS.md` ("Regras de roteiro").

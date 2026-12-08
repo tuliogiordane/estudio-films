@@ -12,9 +12,9 @@ import * as THREE from "three";
 import { Cast3D, CAST_SCALE, type Pose } from "../../brand/Cast3D";
 import { Cenario3D } from "../../brand/CenarioTeste";
 import { autoBlink, EXPRESSIONS, mouthAt, visemesFromWords, type Morphs, type VisemeCue } from "../../brand/expressions";
-import falaCristalino from "../../../public/voice/catarata-guia/pt-ritmo/cristalino.words.json";
-import falaLupa from "../../../public/voice/catarata-guia/pt-ritmo/lupa.words.json";
-import falaNena from "../../../public/voice/catarata-guia/pt-ritmo/nena-reage.words.json";
+import falaCristalino from "../../../public/voice/catarata-guia/pt-eleven/cristalino.words.json";
+import falaLupa from "../../../public/voice/catarata-guia/pt-eleven/lupa.words.json";
+import falaNena from "../../../public/voice/catarata-guia/pt-eleven/nena-reage.words.json";
 import { Lights } from "../../cataract/BlockKit";
 import { tween } from "../../common/anim";
 import { FONT } from "../../common/fonts";
@@ -292,15 +292,15 @@ export const Mergulho05: React.FC<{ rotulo?: boolean; lingua?: Lingua }> = ({ ro
       ) : null}
       <Audio src={staticFile("sfx/ep05-mergulho.wav")} volume={0.5} />
       <Sequence durationInFrames={T2} layout="none">
-        <Audio src={staticFile("voice/catarata-guia/pt-ritmo/lupa.mp3")} />
+        <Audio src={staticFile("voice/catarata-guia/pt-eleven/lupa.mp3")} />
         <Legenda texto={falaLupa.text} palavras={falaLupa.words} />
       </Sequence>
       <Sequence from={T2} durationInFrames={T3 - T2} layout="none">
-        <Audio src={staticFile("voice/catarata-guia/pt-ritmo/nena-reage.mp3")} />
+        <Audio src={staticFile("voice/catarata-guia/pt-eleven/nena-reage.mp3")} />
         <Legenda texto={falaNena.text} palavras={falaNena.words} />
       </Sequence>
       <Sequence from={T3} layout="none">
-        <Audio src={staticFile("voice/catarata-guia/pt-ritmo/cristalino.mp3")} />
+        <Audio src={staticFile("voice/catarata-guia/pt-eleven/cristalino.mp3")} />
         <Legenda texto={falaCristalino.text} palavras={falaCristalino.words} />
         <Etapa texto={tx.etapa1} entra={58} />
         <MiniaturaNena entra={62} nome={tx.vo} />

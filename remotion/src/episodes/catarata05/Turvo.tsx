@@ -9,8 +9,8 @@ import * as THREE from "three";
 import { Cast3D, CAST_SCALE } from "../../brand/Cast3D";
 import { Cenario3D } from "../../brand/CenarioTeste";
 import { autoBlink, visemesFromWords, type Morphs } from "../../brand/expressions";
-import falaNico from "../../../public/voice/catarata-guia/pt-ritmo/nico-janela.words.json";
-import falaTurvo from "../../../public/voice/catarata-guia/pt-ritmo/turvo.words.json";
+import falaNico from "../../../public/voice/catarata-guia/pt-eleven/nico-janela.words.json";
+import falaTurvo from "../../../public/voice/catarata-guia/pt-eleven/turvo.words.json";
 import { Lights } from "../../cataract/BlockKit";
 import { tween } from "../../common/anim";
 import { FONT } from "../../common/fonts";
@@ -204,7 +204,7 @@ export const Turvo05: React.FC<{ rotulo?: boolean; lingua?: Lingua }> = ({ rotul
       <QuadroNico f={f} />
       <Audio src={staticFile("sfx/room.wav")} loop volume={(q) => 0.22 * Math.min(1, q / 8)} />
       <Sequence durationInFrames={NICO_EM} layout="none">
-        <Audio src={staticFile("voice/catarata-guia/pt-ritmo/turvo.mp3")} />
+        <Audio src={staticFile("voice/catarata-guia/pt-eleven/turvo.mp3")} />
         <Legenda texto={falaTurvo.text} palavras={falaTurvo.words} />
       </Sequence>
       <Sequence from={70} layout="none">
@@ -212,7 +212,7 @@ export const Turvo05: React.FC<{ rotulo?: boolean; lingua?: Lingua }> = ({ rotul
       </Sequence>
       <Sequence from={NICO_EM} layout="none">
         <Audio src={staticFile("sfx/pop.wav")} volume={0.3} />
-        <Audio src={staticFile("voice/catarata-guia/pt-ritmo/nico-janela.mp3")} />
+        <Audio src={staticFile("voice/catarata-guia/pt-eleven/nico-janela.mp3")} />
         <Legenda texto={falaNico.text} palavras={falaNico.words} />
       </Sequence>
       <Sequence from={TURVO05_FRAMES - 10} layout="none">

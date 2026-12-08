@@ -2,7 +2,7 @@
 import React from "react";
 import { AbsoluteFill, Audio, Easing, Sequence, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import * as THREE from "three";
-import fala from "../../../public/voice/catarata-guia/pt-ritmo/lente-entra.words.json";
+import fala from "../../../public/voice/catarata-guia/pt-eleven/lente-entra.words.json";
 import { tween } from "../../common/anim";
 import { FONT } from "../../common/fonts";
 import { EstudoOlho } from "./Estudo";
@@ -52,7 +52,7 @@ export const LenteEntra05: React.FC<{ rotulo?: boolean; lingua?: Lingua }> = ({ 
       <Etapa texto={tx.etapaLente} entra={0} />
       <Rotulo texto={tx.lio} entra={7} ponto={ponto} topo={270} />
       <Audio src={staticFile("sfx/room.wav")} loop volume={0.22} />
-      <Audio src={staticFile("voice/catarata-guia/pt-ritmo/lente-entra.mp3")} />
+      <Audio src={staticFile("voice/catarata-guia/pt-eleven/lente-entra.mp3")} />
       <Legenda texto={fala.text} palavras={fala.words} />
       <Audio src={staticFile("sfx/whoosh-low.wav")} volume={0.2} />
       <Sequence from={7} layout="none">

@@ -3,7 +3,7 @@
 import React from "react";
 import { AbsoluteFill, Audio, Easing, Sequence, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import * as THREE from "three";
-import fala from "../../../public/voice/catarata-guia/pt-ritmo/lente-abre.words.json";
+import fala from "../../../public/voice/catarata-guia/pt-eleven/lente-abre.words.json";
 import { tween } from "../../common/anim";
 import { FONT } from "../../common/fonts";
 import { EstudoOlho } from "./Estudo";
@@ -102,7 +102,7 @@ export const LenteAbre05: React.FC<{ rotulo?: boolean; lingua?: Lingua }> = ({ r
       </div>
       <Etapa texto={TEXTO[lingua].etapaLente} entra={-20} />
       <Audio src={staticFile("sfx/room.wav")} loop volume={0.22} />
-      <Audio src={staticFile("voice/catarata-guia/pt-ritmo/lente-abre.mp3")} />
+      <Audio src={staticFile("voice/catarata-guia/pt-eleven/lente-abre.mp3")} />
       <Legenda texto={fala.text} palavras={fala.words} />
       <Sequence from={6} layout="none">
         <Audio src={staticFile("sfx/unfold.wav")} volume={0.4} />

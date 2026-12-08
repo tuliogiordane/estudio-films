@@ -1,0 +1,56 @@
+{
+ "text": "Com ultrassom, o cristalino é quebrado em pedacinhos e aspirado.",
+ "duration": 4.331,
+ "words": [
+  {
+   "t": 0.158,
+   "d": 0.322,
+   "text": "Com"
+  },
+  {
+   "t": 0.481,
+   "d": 0.787,
+   "text": "ultrassom,"
+  },
+  {
+   "t": 1.267,
+   "d": 0.103,
+   "text": "o"
+  },
+  {
+   "t": 1.371,
+   "d": 0.529,
+   "text": "cristalino"
+  },
+  {
+   "t": 1.9,
+   "d": 0.064,
+   "text": "é"
+  },
+  {
+   "t": 1.964,
+   "d": 0.427,
+   "text": "quebrado"
+  },
+  {
+   "t": 2.391,
+   "d": 0.09,
+   "text": "em"
+  },
+  {
+   "t": 2.481,
+   "d": 0.838,
+   "text": "pedacinhos"
+  },
+  {
+   "t": 3.318,
+   "d": 0.064,
+   "text": "e"
+  },
+  {
+   "t": 3.383,
+   "d": 0.948,
+   "text": "aspirado."
+  }
+ ]
+}

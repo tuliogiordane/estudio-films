@@ -1,0 +1,56 @@
+{
+ "text": "Ela se abre dentro da cápsula, normalmente atrás da íris.",
+ "duration": 4.131,
+ "words": [
+  {
+   "t": 0.58,
+   "d": 0.336,
+   "text": "Ela"
+  },
+  {
+   "t": 0.916,
+   "d": 0.18,
+   "text": "se"
+  },
+  {
+   "t": 1.096,
+   "d": 0.297,
+   "text": "abre"
+  },
+  {
+   "t": 1.392,
+   "d": 0.284,
+   "text": "dentro"
+  },
+  {
+   "t": 1.677,
+   "d": 0.142,
+   "text": "da"
+  },
+  {
+   "t": 1.819,
+   "d": 0.58,
+   "text": "cápsula,"
+  },
+  {
+   "t": 2.399,
+   "d": 0.529,
+   "text": "normalmente"
+  },
+  {
+   "t": 2.928,
+   "d": 0.322,
+   "text": "atrás"
+  },
+  {
+   "t": 3.25,
+   "d": 0.168,
+   "text": "da"
+  },
+  {
+   "t": 3.418,
+   "d": 0.713,
+   "text": "íris."
+  }
+ ]
+}

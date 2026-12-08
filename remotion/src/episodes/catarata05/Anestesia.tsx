@@ -6,7 +6,7 @@ import React, { useLayoutEffect, useMemo } from "react";
 import { AbsoluteFill, Audio, Easing, Sequence, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import * as THREE from "three";
 import { Blefarostato, Colirio } from "./Instrumentos";
-import fala from "../../../public/voice/catarata-guia/pt-ritmo/anestesia.words.json";
+import fala from "../../../public/voice/catarata-guia/pt-eleven/anestesia.words.json";
 import { tween } from "../../common/anim";
 import { FONT } from "../../common/fonts";
 import { Etapa, Legenda, Rotulo } from "./Legendas";
@@ -162,7 +162,7 @@ export const Anestesia05: React.FC<{ rotulo?: boolean; lingua?: Lingua }> = ({ r
         <Rotulo texto={tx.colirio} entra={PINGA} ponto={PONTO} topo={232} />
       </AbsoluteFill>
       <Audio src={staticFile("sfx/room.wav")} loop volume={0.22} />
-      <Audio src={staticFile("voice/catarata-guia/pt-ritmo/anestesia.mp3")} />
+      <Audio src={staticFile("voice/catarata-guia/pt-eleven/anestesia.mp3")} />
       <Legenda texto={fala.text} palavras={fala.words} />
       <Audio src={staticFile("sfx/whoosh.wav")} volume={0.2} />
       <Sequence from={PINGA} layout="none">

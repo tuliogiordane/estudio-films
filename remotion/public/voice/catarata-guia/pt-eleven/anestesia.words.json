@@ -1,0 +1,61 @@
+{
+ "text": "Primeiro, o olho fica anestesiado com colírio. Você costuma ficar acordado.",
+ "duration": 5.338,
+ "words": [
+  {
+   "t": 0.545,
+   "d": 0.607,
+   "text": "Primeiro,"
+  },
+  {
+   "t": 1.152,
+   "d": 0.077,
+   "text": "o"
+  },
+  {
+   "t": 1.228,
+   "d": 0.207,
+   "text": "olho"
+  },
+  {
+   "t": 1.435,
+   "d": 0.207,
+   "text": "fica"
+  },
+  {
+   "t": 1.642,
+   "d": 0.736,
+   "text": "anestesiado"
+  },
+  {
+   "t": 2.377,
+   "d": 0.168,
+   "text": "com"
+  },
+  {
+   "t": 2.545,
+   "d": 0.851,
+   "text": "colírio."
+  },
+  {
+   "t": 3.396,
+   "d": 0.322,
+   "text": "Você"
+  },
+  {
+   "t": 3.718,
+   "d": 0.361,
+   "text": "costuma"
+  },
+  {
+   "t": 4.079,
+   "d": 0.297,
+   "text": "ficar"
+  },
+  {
+   "t": 4.376,
+   "d": 0.962,
+   "text": "acordado."
+  }
+ ]
+}

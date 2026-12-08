@@ -6,7 +6,7 @@ import React, { useLayoutEffect, useMemo } from "react";
 import { AbsoluteFill, Audio, Easing, Sequence, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import * as THREE from "three";
 import { Cenario3D } from "../../brand/CenarioTeste";
-import fala from "../../../public/voice/catarata-guia/pt-ritmo/calmante.words.json";
+import fala from "../../../public/voice/catarata-guia/pt-eleven/calmante.words.json";
 import { Lights } from "../../cataract/BlockKit";
 import { tween } from "../../common/anim";
 import { FONT } from "../../common/fonts";
@@ -142,7 +142,7 @@ export const Calmante05: React.FC<{ rotulo?: boolean; lingua?: Lingua }> = ({ ro
       </ThreeCanvas>
       <Etapa texto={TEXTO[lingua].etapa2} entra={-20} />
       <Audio src={staticFile("sfx/room.wav")} loop volume={0.22} />
-      <Audio src={staticFile("voice/catarata-guia/pt-ritmo/calmante.mp3")} />
+      <Audio src={staticFile("voice/catarata-guia/pt-eleven/calmante.mp3")} />
       <Legenda texto={fala.text} palavras={fala.words} />
       {[0, 1, 2].map((i) => (
         <Sequence key={i} from={PRIMEIRA + i * BATIDA} layout="none">

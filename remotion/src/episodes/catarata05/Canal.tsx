@@ -31,7 +31,7 @@ export const Canal05: React.FC<{ rotulo?: boolean; lingua?: Lingua }> = ({ rotul
       <div style={{ position: "absolute", top: 1070, left: 70, right: 70, textAlign: "center", opacity: ia, fontFamily: FONT, fontWeight: 600, fontSize: 34, lineHeight: 1.4, color: "#cfeee6", whiteSpace: "pre-line" }}>{tx.ia}</div>
       <AbsoluteFill style={{ background: "#021417", opacity: escuro }} />
       <Audio src={staticFile("sfx/room.wav")} loop volume={(q) => 0.18 * Math.min(1, Math.max(0, (CANAL05_FRAMES - q) / 14))} />
-      <Audio src={staticFile("voice/catarata-guia/pt-ritmo/canal.mp3")} />
+      <Audio src={staticFile("voice/catarata-guia/pt-eleven/canal.mp3")} />
       {Array.from({ length: total }, (_, i) => i)
         .filter((i) => tx.canal[i].trim())
         .map((i) => (

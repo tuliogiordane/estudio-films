@@ -3,7 +3,7 @@
 import React, { useMemo } from "react";
 import { AbsoluteFill, Audio, Easing, Sequence, staticFile, useCurrentFrame } from "remotion";
 import * as THREE from "three";
-import fala from "../../../public/voice/catarata-guia/pt-ritmo/hidrodissecao.words.json";
+import fala from "../../../public/voice/catarata-guia/pt-eleven/hidrodissecao.words.json";
 import { tween } from "../../common/anim";
 import { FONT } from "../../common/fonts";
 import { EstudoOlho } from "./Estudo";
@@ -72,7 +72,7 @@ export const Hidro05: React.FC<{ rotulo?: boolean; lingua?: Lingua }> = ({ rotul
       />
       <Etapa texto={TEXTO[lingua].etapaRetirada} entra={-20} />
       <Audio src={staticFile("sfx/room.wav")} loop volume={0.22} />
-      <Audio src={staticFile("voice/catarata-guia/pt-ritmo/hidrodissecao.mp3")} />
+      <Audio src={staticFile("voice/catarata-guia/pt-eleven/hidrodissecao.mp3")} />
       <Legenda texto={fala.text} palavras={fala.words} />
       <Sequence from={15} layout="none">
         <Audio src={staticFile("sfx/gel.wav")} volume={0.25} />

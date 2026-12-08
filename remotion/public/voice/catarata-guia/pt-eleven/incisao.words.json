@@ -1,0 +1,61 @@
+{
+ "text": "O cirurgião faz uma incisão bem pequena, na borda da córnea.",
+ "duration": 3.516,
+ "words": [
+  {
+   "t": 0.274,
+   "d": 0.154,
+   "text": "O"
+  },
+  {
+   "t": 0.428,
+   "d": 0.413,
+   "text": "cirurgião"
+  },
+  {
+   "t": 0.842,
+   "d": 0.193,
+   "text": "faz"
+  },
+  {
+   "t": 1.035,
+   "d": 0.129,
+   "text": "uma"
+  },
+  {
+   "t": 1.164,
+   "d": 0.413,
+   "text": "incisão"
+  },
+  {
+   "t": 1.577,
+   "d": 0.206,
+   "text": "bem"
+  },
+  {
+   "t": 1.783,
+   "d": 0.464,
+   "text": "pequena,"
+  },
+  {
+   "t": 2.247,
+   "d": 0.117,
+   "text": "na"
+  },
+  {
+   "t": 2.364,
+   "d": 0.283,
+   "text": "borda"
+  },
+  {
+   "t": 2.647,
+   "d": 0.142,
+   "text": "da"
+  },
+  {
+   "t": 2.79,
+   "d": 0.727,
+   "text": "córnea."
+  }
+ ]
+}

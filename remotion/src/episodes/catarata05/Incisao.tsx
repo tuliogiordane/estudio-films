@@ -3,7 +3,7 @@
 import React from "react";
 import { AbsoluteFill, Audio, Easing, Sequence, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import * as THREE from "three";
-import fala from "../../../public/voice/catarata-guia/pt-ritmo/incisao.words.json";
+import fala from "../../../public/voice/catarata-guia/pt-eleven/incisao.words.json";
 import { tween } from "../../common/anim";
 import { FONT } from "../../common/fonts";
 import { EstudoOlho, type Enquadre } from "./Estudo";
@@ -87,7 +87,7 @@ export const Incisao05: React.FC<{ rotulo?: boolean; lingua?: Lingua }> = ({ rot
         <Rotulo texto={tx.incisao} entra={TOCA} ponto={entrada} topo={250} />
       </AbsoluteFill>
       <Audio src={staticFile("sfx/room.wav")} loop volume={0.22} />
-      <Audio src={staticFile("voice/catarata-guia/pt-ritmo/incisao.mp3")} />
+      <Audio src={staticFile("voice/catarata-guia/pt-eleven/incisao.mp3")} />
       <Legenda texto={fala.text} palavras={fala.words} />
       <Sequence from={TOCA} layout="none">
         <Audio src={staticFile("sfx/tap.wav")} volume={0.35} />

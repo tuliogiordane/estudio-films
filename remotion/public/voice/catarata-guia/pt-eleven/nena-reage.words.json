@@ -1,0 +1,46 @@
+{
+ "text": "Acordada? Trocar uma lente? Me explica isso direitinho.",
+ "duration": 4.199,
+ "words": [
+  {
+   "t": 0.0,
+   "d": 0.89,
+   "text": "Acordada?"
+  },
+  {
+   "t": 0.89,
+   "d": 0.444,
+   "text": "Trocar"
+  },
+  {
+   "t": 1.334,
+   "d": 0.19,
+   "text": "uma"
+  },
+  {
+   "t": 1.523,
+   "d": 0.811,
+   "text": "lente?"
+  },
+  {
+   "t": 2.334,
+   "d": 0.156,
+   "text": "Me"
+  },
+  {
+   "t": 2.491,
+   "d": 0.545,
+   "text": "explica"
+  },
+  {
+   "t": 3.035,
+   "d": 0.256,
+   "text": "isso"
+  },
+  {
+   "t": 3.291,
+   "d": 0.908,
+   "text": "direitinho."
+  }
+ ]
+}

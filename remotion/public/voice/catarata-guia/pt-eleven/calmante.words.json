@@ -1,0 +1,46 @@
+{
+ "text": "Você pode receber um calmante leve, se precisar.",
+ "duration": 3.035,
+ "words": [
+  {
+   "t": 0.0,
+   "d": 0.322,
+   "text": "Você"
+  },
+  {
+   "t": 0.322,
+   "d": 0.31,
+   "text": "pode"
+  },
+  {
+   "t": 0.632,
+   "d": 0.412,
+   "text": "receber"
+  },
+  {
+   "t": 1.044,
+   "d": 0.091,
+   "text": "um"
+  },
+  {
+   "t": 1.135,
+   "d": 0.529,
+   "text": "calmante"
+  },
+  {
+   "t": 1.664,
+   "d": 0.348,
+   "text": "leve,"
+  },
+  {
+   "t": 2.012,
+   "d": 0.142,
+   "text": "se"
+  },
+  {
+   "t": 2.154,
+   "d": 0.881,
+   "text": "precisar."
+  }
+ ]
+}

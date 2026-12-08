@@ -1,0 +1,61 @@
+{
+ "text": "Eu sou a Lupa. Vem comigo olhar por dentro desse olho.",
+ "duration": 3.034,
+ "words": [
+  {
+   "t": 0.0,
+   "d": 0.193,
+   "text": "Eu"
+  },
+  {
+   "t": 0.193,
+   "d": 0.168,
+   "text": "sou"
+  },
+  {
+   "t": 0.361,
+   "d": 0.078,
+   "text": "a"
+  },
+  {
+   "t": 0.439,
+   "d": 0.387,
+   "text": "Lupa."
+  },
+  {
+   "t": 0.826,
+   "d": 0.168,
+   "text": "Vem"
+  },
+  {
+   "t": 0.993,
+   "d": 0.374,
+   "text": "comigo"
+  },
+  {
+   "t": 1.368,
+   "d": 0.27,
+   "text": "olhar"
+  },
+  {
+   "t": 1.638,
+   "d": 0.207,
+   "text": "por"
+  },
+  {
+   "t": 1.844,
+   "d": 0.349,
+   "text": "dentro"
+  },
+  {
+   "t": 2.193,
+   "d": 0.348,
+   "text": "desse"
+  },
+  {
+   "t": 2.541,
+   "d": 0.493,
+   "text": "olho."
+  }
+ ]
+}

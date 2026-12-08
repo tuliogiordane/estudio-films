@@ -2,7 +2,7 @@
 // que encosta e fecha sozinha. A anotação some antes do fim.
 import React from "react";
 import { AbsoluteFill, Audio, Easing, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
-import fala from "../../../public/voice/catarata-guia/pt-ritmo/sem-pontos.words.json";
+import fala from "../../../public/voice/catarata-guia/pt-eleven/sem-pontos.words.json";
 import { tween } from "../../common/anim";
 import { FONT } from "../../common/fonts";
 import { EstudoOlho, type Enquadre } from "./Estudo";
@@ -49,7 +49,7 @@ export const SemPontos05: React.FC<{ rotulo?: boolean; lingua?: Lingua }> = ({ r
         <Etapa texto={TEXTO[lingua].etapaLente} entra={-20} />
       </AbsoluteFill>
       <Audio src={staticFile("sfx/room.wav")} loop volume={0.22} />
-      <Audio src={staticFile("voice/catarata-guia/pt-ritmo/sem-pontos.mp3")} />
+      <Audio src={staticFile("voice/catarata-guia/pt-eleven/sem-pontos.mp3")} />
       <Legenda texto={fala.text} palavras={fala.words} />
       {rotulo ? <div style={{ position: "absolute", left: 40, top: 30, fontFamily: FONT, fontWeight: 800, fontSize: 38, color: "#fff", textShadow: "0 2px 8px #0008" }}>Sem pontos 05 · quadro {f}</div> : null}
     </AbsoluteFill>

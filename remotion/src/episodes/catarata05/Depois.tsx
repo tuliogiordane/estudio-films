@@ -5,7 +5,7 @@ import { useThree } from "@react-three/fiber";
 import React, { useLayoutEffect } from "react";
 import { AbsoluteFill, Audio, Easing, Sequence, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import * as THREE from "three";
-import fala from "../../../public/voice/catarata-guia/pt-ritmo/depois.words.json";
+import fala from "../../../public/voice/catarata-guia/pt-eleven/depois.words.json";
 import { Cast3D, CAST_SCALE } from "../../brand/Cast3D";
 import { Cenario3D } from "../../brand/CenarioTeste";
 import { autoBlink } from "../../brand/expressions";
@@ -132,7 +132,7 @@ export const Depois05: React.FC<{ rotulo?: boolean; lingua?: Lingua }> = ({ rotu
       </div>
       <Visao f={f} titulo={tx.visao} />
       <Audio src={staticFile("sfx/room.wav")} loop volume={0.22} />
-      <Audio src={staticFile("voice/catarata-guia/pt-ritmo/depois.mp3")} />
+      <Audio src={staticFile("voice/catarata-guia/pt-eleven/depois.mp3")} />
       <Legenda texto={fala.text} palavras={fala.words} />
       <Audio src={staticFile("sfx/rewind.wav")} volume={0.2} />
       <Sequence from={28} layout="none">

@@ -5,7 +5,7 @@ import { useThree } from "@react-three/fiber";
 import React, { useLayoutEffect } from "react";
 import { AbsoluteFill, Audio, Easing, interpolate, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import * as THREE from "three";
-import fala from "../../../public/voice/catarata-guia/pt-ritmo/nico-ponto.words.json";
+import fala from "../../../public/voice/catarata-guia/pt-eleven/nico-ponto.words.json";
 import { Cast3D, CAST_SCALE } from "../../brand/Cast3D";
 import { Cenario3D } from "../../brand/CenarioTeste";
 import { autoBlink, EXPRESSIONS, visemesFromWords, type Morphs } from "../../brand/expressions";
@@ -66,7 +66,7 @@ export const NicoPonto05: React.FC<{ rotulo?: boolean; lingua?: Lingua }> = ({ r
       </ThreeCanvas>
       <Audio src={staticFile("sfx/room.wav")} loop volume={0.22} />
       <Audio src={staticFile("sfx/pop.wav")} volume={0.3} />
-      <Audio src={staticFile("voice/catarata-guia/pt-ritmo/nico-ponto.mp3")} />
+      <Audio src={staticFile("voice/catarata-guia/pt-eleven/nico-ponto.mp3")} />
       <Legenda texto={fala.text} palavras={fala.words} />
       {rotulo ? <div style={{ position: "absolute", left: 40, top: 30, fontFamily: FONT, fontWeight: 800, fontSize: 38, color: "#fff", textShadow: "0 2px 8px #0008" }}>Nico ponto 05 · quadro {f}</div> : null}
     </AbsoluteFill>
