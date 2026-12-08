@@ -87,3 +87,9 @@ Fontes: https://elevenlabs.io/docs/overview/models, https://elevenlabs.io/docs/o
 | Pipo | (nenhuma achada) | não usado no ep. 05; faltou voz de criança |
 
 Chave da API guardada na variável `ELEVENLABS_API_KEY` (51 caracteres, escopo restrito: leituras de assinatura e de modelos retornam `missing_permissions`, o que mostra que a chave é reconhecida). Nenhum áudio foi gerado ainda.
+
+## Janela de tempo de cada fala (medida em 2026-12-08, narração de teste do Fish no vídeo v2 aprovado)
+
+Cena (duração) / fala do Fish, em segundos: gancho 4,60 / 4,47; anestesia 5,57 / 5,45; calmante 3,23 / 3,04; incisão 4,60 / 4,43; capsulorrexe 4,23 / 4,15; hidrodissecação 3,23 / 3,13; facoemulsificação 4,83 / 4,81; lente-entra 4,33 / 4,19; lente-abre 4,47 / 4,32; sem-pontos 4,60 / 4,42; nico-ponto 3,10 / 3,05; depois 4,53 / 4,43; aviso 4,60 / 4,58; cta 4,10 / 4,10. Mergulho + turvo juntos: 20,5 s de cena para 19,8 s de fala (lupa 3,89, nena 4,12, cristalino 4,21, turvo 5,44, nico 2,11).
+
+Folga quase nula: a voz da ElevenLabs precisa caber nessas janelas. Se passar, acelerar a fala (ex.: atempo) ou alongar a cena e refazer o trecho. Ordem combinada pelo Tulio: ver o tempo com o Fish, e só depois de confirmado gastar créditos da ElevenLabs (teste de até 400 créditos).
