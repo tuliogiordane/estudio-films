@@ -65,3 +65,13 @@ O Tulio escolheu tentar a ElevenLabs Starter (promoção de US$ 1 no primeiro m�
 - Pagamento (https://elevenlabs.io/docs/help-center/account/payment-billing/what-kind-of-payment-is-accepted): cartão de crédito, Apple Pay, Google Pay (e UPI só na Índia). Cartão pré-pago "não é suportado diretamente", mas dá para tentar. Pix e Brasil não são mencionados. O Tulio não tem cartão: ponto em aberto.
 - Gerar só dentro da assinatura paga; evitar serviços Beta.
 - Chave da API: o Tulio guarda numa variável de ambiente do Windows (ELEVENLABS_API_KEY) e nunca cola no chat.
+
+## ElevenLabs: próximos passos (2026-12-08, assinatura feita pelo Tulio)
+
+Fontes: https://elevenlabs.io/docs/overview/models, https://elevenlabs.io/docs/overview/administration/workspaces/api-keys, https://elevenlabs.io/docs/api-reference/text-to-speech/convert-with-timestamps, https://elevenlabs.io/docs/help-center/account/general/what-happens-to-my-content-after-my-subscription-ends
+
+- Modelo: usar Eleven Multilingual v2 (`eleven_multilingual_v2`, lista "Portuguese (Brazil, Portugal)", descrito como geração anterior). Evitar v3 por enquanto: a página não diz se é estável e o endereço da ajuda dele contém "alpha"; serviços Beta ficam fora da licença comercial.
+- Vozes: "Voices" > "Explore", filtrar português. As vozes prontas são em inglês; as nativas ficam na categoria Professional, com etiqueta de idioma. O direito de uso comercial de voz da biblioteca não está dito nas páginas lidas: preferir voz que o plano permita sem restrição do dono e conferir o aviso "notice period".
+- Chave da API: criada em https://elevenlabs.io/app/settings/api-keys, restrita ao Text to Speech e com cota de créditos; guardada na variável `ELEVENLABS_API_KEY` do Windows. Se o plano Starter dá acesso à API: não confirmado.
+- Tempos: o endpoint `/v1/text-to-speech/{voice_id}/with-timestamps` devolve tempo por caractere (não por palavra); as palavras saem do agrupamento.
+- Créditos: cada caractere conta (inclui espaços e pontuação).
