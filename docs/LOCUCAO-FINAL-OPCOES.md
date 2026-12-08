@@ -52,3 +52,7 @@ Falas de teste:
 - Nena: Acordada? Trocar uma lente? Me explica isso direitinho.
 
 Fase 2 (só depois de escolher as vozes): conta no Google Cloud, faturamento e acesso à API, feitos pelo Tulio. Falta resolver como obter o tempo de cada palavra (usado na legenda e na boca dos personagens).
+
+## Decisão de 2026-12-08: Google descartado
+
+O Tulio viu que o Google Cloud pede pré-pagamento de R$ 170 para ativar o faturamento. Não usaremos o Google. Restam: ElevenLabs Starter, Azure (a confirmar se a conta exige cartão), gravação com pessoas reais, ou Fish Audio com resposta por escrito do suporte.
