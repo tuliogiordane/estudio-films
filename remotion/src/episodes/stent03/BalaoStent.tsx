@@ -13,9 +13,10 @@ import { R_LUZ } from "./Arteria";
 
 export const FRAMES_BALAO = 170;
 export const FRAMES_STENT = 160;
+export const FRAMES_MAS = 149;
 
 const MENTA = "#5fe3b5";
-const COMP = 3.2; // comprimento do trecho de artéria (eixo local Z; depois gira para o eixo X do mundo)
+const COMP = 6.4; // comprimento do trecho de artéria (eixo local Z; depois gira para o eixo X do mundo)
 const R_INT = 0.82, R_MED = 1.0, R_ADV = 1.2;
 const K = 1.2; // escala dos instrumentos: balão inflado (0,633) × 1,2 = 0,76 = raio do lúmen
 const R_DOB = 0.22; // raio do balão dobrado (as 3 asas)
@@ -32,25 +33,47 @@ const meioAnel = (ri: number, re: number) => {
   return new THREE.ExtrudeGeometry(s, { depth: COMP, bevelEnabled: false, curveSegments: 64 });
 };
 
-/** Placa de A0 a A1 (perfil seno sobre o arco todo), mas só a metade de trás (a de x>0, ângulo ≥ −π/2). */
-const placaMeia = (esp: number, rBase: number, folga = 0) => {
-  const s = new THREE.Shape();
-  const n = 48;
+const suaveCos = (d: number, cheio: number, zero: number) => (d <= cheio ? 1 : d >= zero ? 0 : 0.5 * (1 + Math.cos((Math.PI * (d - cheio)) / (zero - cheio))));
+const L_PLACA = 2.6; // comprimento da placa (afina nas pontas)
+const L_JANELA = 1.7; // trecho que o balão/stent comprime (comprimento do stent)
+
+/** Placa em metade de vaso (lado de trás), com espessura variando ao longo do comprimento. `compressao` 1 = cheia, ~0.12 = achatada sob o stent. */
+const placaGeo = (esp: number, compressao: number) => {
+  const na = 44, nz = 160;
+  const pos: number[] = [], idx: number[] = [];
   const aIni = -Math.PI / 2;
-  const pts: [number, number][] = [];
-  for (let i = 0; i <= n; i++) {
-    const a = aIni + (A1 - aIni) * (i / n);
-    pts.push([Math.cos(a) * rBase, Math.sin(a) * rBase]);
+  const prof = (a: number) => Math.pow(Math.sin(Math.PI * Math.min(1, Math.max(0, (a - A0) / (A1 - A0)))), 0.7);
+  const th = (z: number) => {
+    const d = Math.abs(z - COMP / 2);
+    return esp * suaveCos(d, L_PLACA / 2 - 0.6, L_PLACA / 2) * (1 - (1 - compressao) * suaveCos(d, L_JANELA / 2 - 0.1, L_JANELA / 2 + 0.3));
+  };
+  for (let iz = 0; iz <= nz; iz++) {
+    const z = (iz / nz) * COMP, t = th(z);
+    for (let ia = 0; ia <= na; ia++) {
+      const a = aIni + (A1 - aIni) * (ia / na);
+      const r = R_LUZ + 0.001 - prof(a) * t;
+      pos.push(Math.cos(a) * r, Math.sin(a) * r, z);
+    }
   }
-  s.moveTo(pts[0][0], pts[0][1]);
-  pts.forEach(([x, y]) => s.lineTo(x, y));
-  for (let i = n; i >= 0; i--) {
-    const a = aIni + (A1 - aIni) * (i / n);
-    const t = (a - A0) / (A1 - A0);
-    const prof = Math.pow(Math.sin(Math.PI * t), 0.7) * esp;
-    s.lineTo(Math.cos(a) * (rBase - prof - folga), Math.sin(a) * (rBase - prof - folga));
+  for (let iz = 0; iz < nz; iz++) for (let ia = 0; ia < na; ia++) {
+    const a0 = iz * (na + 1) + ia, a1 = a0 + 1, b0 = a0 + na + 1, b1 = b0 + 1;
+    idx.push(a0, b0, a1, a1, b0, b1);
   }
-  return new THREE.ExtrudeGeometry(s, { depth: COMP + 0.02, bevelEnabled: false, curveSegments: 48 });
+  const g = new THREE.BufferGeometry();
+  g.setAttribute("position", new THREE.Float32BufferAttribute(pos, 3)); g.setIndex(idx); g.computeVertexNormals();
+  // faixas da face de corte (plano x=0): capa (28% da espessura, voltada ao lúmen) e núcleo (o resto, junto à parede)
+  const faixa = (f0: number, f1: number) => {
+    const p: number[] = [], ix: number[] = [];
+    for (let iz = 0; iz <= nz; iz++) {
+      const z = (iz / nz) * COMP, t = th(z);
+      p.push(0, -(R_LUZ + 0.001 - t * f0), z, 0, -(R_LUZ + 0.001 - t * f1), z);
+    }
+    for (let iz = 0; iz < nz; iz++) { const a = iz * 2; ix.push(a, a + 2, a + 1, a + 1, a + 2, a + 3); }
+    const h = new THREE.BufferGeometry();
+    h.setAttribute("position", new THREE.Float32BufferAttribute(p, 3)); h.setIndex(ix); h.computeVertexNormals();
+    return h;
+  };
+  return { superficie: g, capa: faixa(1, 0.72), nucleo: faixa(0.72, 0) };
 };
 
 /** Artéria cortada ao meio no sentido do comprimento; `compressao` 1 = placa cheia, ~0.12 = placa achatada contra a parede. */
@@ -58,17 +81,17 @@ const ArteriaCorte: React.FC<{ compressao: number }> = ({ compressao }) => {
   const adv = useMemo(() => meioAnel(R_MED, R_ADV), []);
   const med = useMemo(() => meioAnel(R_INT, R_MED), []);
   const int = useMemo(() => meioAnel(R_LUZ, R_INT), []);
-  const esp = 0.42 * Math.max(0.04, compressao);
-  const capa = useMemo(() => placaMeia(esp, R_LUZ + 0.001), [esp]);
-  const miolo = useMemo(() => placaMeia(esp * 0.72, R_LUZ + 0.005, 0.0), [esp]);
+  const q = Math.round(compressao * 100) / 100;
+  const placa = useMemo(() => placaGeo(0.46, q), [q]);
   return (
     // gira o eixo Z local para o eixo X do mundo; o lado removido (x local < 0) é o que ficaria voltado para a câmera
     <group rotation={[0, Math.PI / 2, 0]} position={[-COMP / 2, 0, 0]}>
       <mesh geometry={adv}><meshStandardMaterial color="#e8b79a" roughness={0.8} side={THREE.DoubleSide} /></mesh>
       <mesh geometry={med}><meshStandardMaterial color="#c9575f" roughness={0.7} side={THREE.DoubleSide} /></mesh>
-      <mesh geometry={int}><meshStandardMaterial color="#f3dcc8" roughness={0.5} side={THREE.DoubleSide} /></mesh>
-      <mesh geometry={capa} position={[0, 0, -0.01]}><meshStandardMaterial color="#f4df8d" roughness={0.45} emissive="#7a6419" emissiveIntensity={0.25} /></mesh>
-      <mesh geometry={miolo} position={[0, 0, -0.02]}><meshStandardMaterial color="#d9b13c" roughness={0.9} /></mesh>
+      <mesh geometry={int}><meshStandardMaterial color="#f0c6b3" roughness={0.32} emissive="#7a3f33" emissiveIntensity={0.22} side={THREE.DoubleSide} /></mesh>
+      <mesh geometry={placa.superficie}><meshStandardMaterial color="#f4df8d" roughness={0.4} emissive="#7a6419" emissiveIntensity={0.25} side={THREE.DoubleSide} /></mesh>
+      <mesh geometry={placa.capa}><meshStandardMaterial color="#f4df8d" roughness={0.45} emissive="#7a6419" emissiveIntensity={0.2} side={THREE.DoubleSide} /></mesh>
+      <mesh geometry={placa.nucleo}><meshStandardMaterial color="#cf9f2c" roughness={0.9} side={THREE.DoubleSide} /></mesh>
     </group>
   );
 };
@@ -112,6 +135,39 @@ const CateterBalao: React.FC<{ infla: number }> = ({ infla }) => {
   );
 };
 
+/** Tecido novo (neoíntima): camada fina rosada que cresce por dentro do stent, cobrindo as hastes e estreitando de leve o vaso. t 0..1. */
+const NEO_MAX = 0.11; // raio perdido no ponto máximo (~14% do lúmen)
+const Neointima: React.FC<{ t: number }> = ({ t }) => {
+  const geo = useMemo(() => {
+    const nz = 100, na = 28, esp = NEO_MAX * t;
+    const pos: number[] = [], idx: number[] = [];
+    for (let iz = 0; iz <= nz; iz++) {
+      const z = (iz / nz) * COMP, d = Math.abs(z - COMP / 2);
+      const f = suaveCos(d, L_JANELA / 2 - 0.1, L_JANELA / 2 + 0.25);
+      for (let ia = 0; ia <= na; ia++) {
+        const a = -Math.PI / 2 + Math.PI * (ia / na);
+        const r = R_LUZ - 0.004 - esp * f;
+        pos.push(Math.cos(a) * r, Math.sin(a) * r, z);
+      }
+    }
+    for (let iz = 0; iz < nz; iz++) for (let ia = 0; ia < na; ia++) {
+      const a0 = iz * (na + 1) + ia, b0 = a0 + na + 1;
+      idx.push(a0, b0, a0 + 1, a0 + 1, b0, b0 + 1);
+    }
+    const g = new THREE.BufferGeometry();
+    g.setAttribute("position", new THREE.Float32BufferAttribute(pos, 3)); g.setIndex(idx); g.computeVertexNormals();
+    return g;
+  }, [t]);
+  if (t <= 0.01) return null;
+  return (
+    <group rotation={[0, Math.PI / 2, 0]} position={[-COMP / 2, 0, 0]}>
+      <mesh geometry={geo}>
+        <meshStandardMaterial color="#f0a9a6" roughness={0.45} emissive="#8a3b3b" emissiveIntensity={0.18} transparent opacity={0.88} side={THREE.DoubleSide} />
+      </mesh>
+    </group>
+  );
+};
+
 /** Pulso de luz único: anel menta que se expande ao longo da artéria. t 0..1. */
 const Pulso: React.FC<{ t: number }> = ({ t }) => {
   if (t <= 0 || t >= 1) return null;
@@ -124,17 +180,17 @@ const Pulso: React.FC<{ t: number }> = ({ t }) => {
   );
 };
 
-const Camera: React.FC<{ largura: number }> = ({ largura }) => {
+const Camera: React.FC<{ largura: number; elev: number }> = ({ largura, elev }) => {
   const camera = useThree((s) => s.camera) as THREE.PerspectiveCamera;
   const { width, height } = useVideoConfig();
   useLayoutEffect(() => {
     const FOV = 18;
     const d = ((largura * height) / width / 2) / Math.tan((FOV * Math.PI) / 360);
-    const e = (14 * Math.PI) / 180; // vista um pouco de cima, para ver o fundo do vaso e a placa
+    const e = (elev * Math.PI) / 180; // vista um pouco de cima, para ver o fundo do vaso e a placa
     camera.fov = FOV; camera.near = 0.5; camera.far = 200;
     camera.position.set(0.15, Math.sin(e) * d, Math.cos(e) * d);
     camera.lookAt(0, -0.1, 0); camera.updateProjectionMatrix();
-  }, [camera, largura, width, height]);
+  }, [camera, largura, elev, width, height]);
   return null;
 };
 
@@ -149,14 +205,17 @@ export type EstadoCena = {
   pulso: number; // 0..1 (0 = sem pulso)
   brilho: number;
   largura: number;
+  elev?: number;
+  /** 0..1 espessura do tecido novo dentro do stent */
+  neo?: number;
 };
 
-export const CenaBalaoStent: React.FC<EstadoCena> = ({ x, infla, compressao, stentE, stentVisivel, balaoVisivel, pulso, brilho, largura }) => {
+export const CenaBalaoStent: React.FC<EstadoCena> = ({ x, infla, compressao, stentE, stentVisivel, balaoVisivel, pulso, brilho, largura, elev = 24, neo = 0 }) => {
   const { width, height } = useVideoConfig();
   return (
     <AbsoluteFill style={{ background: "radial-gradient(ellipse 90% 55% at 50% 42%, #17686d 0%, #0b4a50 45%, #052a30 100%)" }}>
       <ThreeCanvas width={width} height={height} flat gl={{ alpha: true, antialias: true }}>
-        <Camera largura={largura} />
+        <Camera largura={largura} elev={elev} />
         <hemisphereLight args={["#eaf6f4", "#2a3d3f", 1.2]} />
         <directionalLight position={[-5, 8, 9]} intensity={1.8} color="#fff4e6" />
         <directionalLight position={[6, 2, 6]} intensity={0.55} color="#cfeee6" />
@@ -168,6 +227,7 @@ export const CenaBalaoStent: React.FC<EstadoCena> = ({ x, infla, compressao, ste
           </group>
         ) : null}
         {balaoVisivel ? <group position={[x, 0, 0]} scale={K}><CateterBalao infla={infla} /></group> : null}
+        <Neointima t={neo} />
         <Pulso t={pulso} />
       </ThreeCanvas>
     </AbsoluteFill>
@@ -192,11 +252,19 @@ export const estadoStent = (f: number): EstadoCena => ({
   brilho: interpolate(f, [34, 40, 58], [0, 0.9, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }), largura: 3.0,
 });
 
+/** beat "mas" (149 quadros): stent já no lugar; tecido novo cresce por dentro (20–110) enquanto a câmera recua e sobe de leve. */
+export const estadoMas = (f: number): EstadoCena => ({
+  x: 0, infla: 0, compressao: 0.12, stentE: 1, stentVisivel: true, balaoVisivel: false, pulso: 0, brilho: 0,
+  neo: ent(f, 20, 110, 0, 1, Easing.inOut(Easing.quad)),
+  largura: ent(f, 0, 149, 3.0, 5.2, Easing.inOut(Easing.cubic)), elev: ent(f, 0, 149, 24, 30, Easing.inOut(Easing.cubic)),
+});
+
 export const SequenciaBalao: React.FC = () => <CenaBalaoStent {...estadoBalao(useCurrentFrame())} />;
+export const SequenciaMas: React.FC = () => <CenaBalaoStent {...estadoMas(useCurrentFrame())} />;
 export const SequenciaStent: React.FC = () => <CenaBalaoStent {...estadoStent(useCurrentFrame())} />;
 
 /** Quadro de aprovação de qualquer ponto de qualquer um dos dois beats. */
-export const EstudoBalaoStent: React.FC<{ beat?: "balao" | "stent"; quadro?: number }> = ({ beat = "balao", quadro = 100 }) => {
+export const EstudoBalaoStent: React.FC<{ beat?: "balao" | "stent" | "mas"; quadro?: number }> = ({ beat = "balao", quadro = 100 }) => {
   const f = Math.max(0, quadro);
-  return <CenaBalaoStent {...(beat === "balao" ? estadoBalao(f) : estadoStent(f))} />;
+  return <CenaBalaoStent {...(beat === "balao" ? estadoBalao(f) : beat === "stent" ? estadoStent(f) : estadoMas(f))} />;
 };
