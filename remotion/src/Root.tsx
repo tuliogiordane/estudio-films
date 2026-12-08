@@ -17,6 +17,7 @@ import { EstudoArteria } from "./episodes/stent03/Arteria";
 import { EstudoInstrumentos } from "./episodes/stent03/Instrumentos";
 import { EstudoCoracao } from "./episodes/stent03/Coracao";
 import { EstudoModelos } from "./episodes/stent03/ModelosBlender";
+import { EstudoBraco } from "./episodes/stent03/Braco";
 import { EstudoPaciente } from "./episodes/catarata05/Paciente";
 import { Capa05 } from "./episodes/catarata05/Capa";
 import { Mergulho05, MERGULHO05_FRAMES } from "./episodes/catarata05/Mergulho";
@@ -103,6 +104,7 @@ export const RemotionRoot: React.FC = () => {
         <Still id="Instrumentos03-Estudo" component={EstudoInstrumentos} width={1080} height={1920} defaultProps={{}} />
         <Still id="Coracao03-Estudo" component={EstudoCoracao} width={1080} height={1920} defaultProps={{}} />
         <Still id="Modelos03-Estudo" component={EstudoModelos} width={1080} height={1920} defaultProps={{}} />
+        <Still id="Braco03-Estudo" component={EstudoBraco} width={1080} height={1920} defaultProps={{}} />
         <Still id="Arteria03-Estudo" component={EstudoArteria} width={1080} height={1920} defaultProps={{}} />
         <Still id="Elenco-ficha" component={CastSheet} width={2400} height={1000} />
         <Still id="Elenco-3D-ficha" component={Cast3DSheet} width={2400} height={1000} />

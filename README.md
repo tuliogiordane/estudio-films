@@ -1,4 +1,19 @@
-# Estúdio Films — projeto adaptado
+# Estúdio Films
+
+> **Vai usar este estúdio em um canal de outro nicho? Comece por [ParaoRicoler.md](ParaoRicoler.md).** Ele reúne os personagens, as modelagens 3D, os cenários, os sons, as vozes, o passo a passo de produção e todas as regras já decididas, com um prompt pronto para a IA.
+
+## O que já existe aqui
+
+- **Elenco 3D fixo:** Nico (o espectador), Lupa (a especialista que fala), Vó Nena, Pipo, Zeca, Pixel e As Mãos, em `remotion/public/cast3d/`.
+- **Modelagens:** olho e instrumentos da catarata, artéria/stent/balão/coração/corpo humano real do stent, cenários de sala e centro cirúrgico, órgãos com rig.
+- **Som e voz:** trilha e efeitos originais alegres (`remotion/scripts/sfx/`), vozes ElevenLabs v4 escolhidas (Lupa, Nico, Vó Nena).
+- **Método:** skill `/novo-video`, equipe de modelos, validação por plataforma, regras de fontes, anti-template e movimento humano.
+- **Episódios:** 05 catarata (aprovado), 03 stent (em modelagem), 04 vesícula (feito, não publicado).
+- **Licenças:** `docs/licencas-modelos.md` (corpo BodyParts3D, CC BY 4.0, exige crédito) e `docs/licencas-som.md`.
+
+---
+
+## Projeto adaptado
 
 Base de produção para os personagens de Films, priorizando Remotion e preservando o motor de Utilidades para eventual uso futuro. Cirurgia é o primeiro nicho; o mesmo estúdio pode receber novos nichos sem trocar a identidade do elenco.
 
