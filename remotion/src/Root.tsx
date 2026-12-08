@@ -1,4 +1,5 @@
-import { EstudoPuncao } from "./episodes/stent03/Puncao";
+import { PlanoCateter, EstudoPlanoCateter, FRAMES_CATETER } from "./episodes/stent03/PlanoCateter";
+import { EstudoPuncao, SequenciaPuncao, FRAMES_PUNCAO } from "./episodes/stent03/Puncao";
 import { EstudoAcesso } from "./episodes/stent03/Acesso";
 import { Composition, Folder, Still } from "remotion";
 import { Cast3DSheet } from "./brand/Cast3DSheet";
@@ -107,6 +108,9 @@ export const RemotionRoot: React.FC = () => {
         <Still id="Coracao03-Estudo" component={EstudoCoracao} width={1080} height={1920} defaultProps={{}} />
         <Still id="Modelos03-Estudo" component={EstudoModelos} width={1080} height={1920} defaultProps={{}} />
         <Still id="Puncao03-Estudo" component={EstudoPuncao} width={1080} height={1920} defaultProps={{}} />
+        <Composition id="Cateter03-Sequencia" component={PlanoCateter} width={1080} height={1920} fps={30} durationInFrames={FRAMES_CATETER} defaultProps={{}} />
+        <Still id="Cateter03-Estudo" component={EstudoPlanoCateter} width={1080} height={1920} defaultProps={{}} />
+        <Composition id="Puncao03-Sequencia" component={SequenciaPuncao} width={1080} height={1920} fps={30} durationInFrames={FRAMES_PUNCAO} defaultProps={{}} />
         <Still id="Acesso03-Estudo" component={EstudoAcesso} width={1080} height={1920} defaultProps={{}} />
         <Still id="Braco03-Estudo" component={EstudoBraco} width={1080} height={1920} defaultProps={{}} />
         <Still id="Arteria03-Estudo" component={EstudoArteria} width={1080} height={1920} defaultProps={{}} />

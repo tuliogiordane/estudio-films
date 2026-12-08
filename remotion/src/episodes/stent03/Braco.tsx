@@ -24,7 +24,7 @@ export const Glb: React.FC<{ nome: string; vis?: (n: THREE.Object3D) => void }> 
 
 /** progresso 0..1 do cateter ao longo do caminho. */
 export const Cateter: React.FC<{ progresso: number }> = ({ progresso }) => {
-  const geo = useMemo(() => new THREE.TubeGeometry(CURVA, SEG, 0.075, RAD, false), []);
+  const geo = useMemo(() => new THREE.TubeGeometry(CURVA, SEG, 0.05, RAD, false), []);
   const total = geo.index ? geo.index.count : 0;
   const mostrar = Math.floor((total * Math.max(0, Math.min(1, progresso))) / (RAD * 6)) * RAD * 6;
   geo.setDrawRange(0, mostrar);
@@ -36,7 +36,7 @@ export const Cateter: React.FC<{ progresso: number }> = ({ progresso }) => {
       </mesh>
       {progresso > 0.001 ? (
         <mesh position={ponta} renderOrder={11}>
-          <sphereGeometry args={[0.11, 16, 16]} />
+          <sphereGeometry args={[0.075, 16, 16]} />
           <meshStandardMaterial color="#7fe3c4" emissive="#7fe3c4" emissiveIntensity={1.2} depthTest={false} transparent />
         </mesh>
       ) : null}

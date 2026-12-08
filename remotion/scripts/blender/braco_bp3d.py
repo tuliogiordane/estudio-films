@@ -94,6 +94,15 @@ grupo("Coronarias", coro, "coronaria")
 grupo("VeiasCardiacas", nomes["coronary sinus tree"], "veia")
 
 # --- caminho do cateter: centro das artérias em ordem punho -> aorta
+def linha_z(f, passo=0.25):
+    """artérias do braço (descem na vertical): média dos vértices por fatia de altura, segue as curvas melhor que o eixo único."""
+    V = (np.vstack([ler(x)[0] for x in (f if isinstance(f, (set, list, tuple)) else [f]) if caminho(x)]) - CENTRO) * ESC
+    zs = np.arange(V[:, 2].min(), V[:, 2].max(), passo); pts = []
+    for a in zs:
+        m = (V[:, 2] >= a) & (V[:, 2] < a + passo)
+        if m.sum() > 3: pts.append(V[m].mean(0))
+    return np.array(pts)
+
 def linha(f, n=8, de_baixo=True):
     V = (np.vstack([ler(x)[0] for x in (f if isinstance(f, (set, list, tuple)) else [f]) if caminho(x)]) - CENTRO) * ESC
     c = V.mean(0); u, s, vt = np.linalg.svd(V - c, full_matrices=False); ax = vt[0]
@@ -102,7 +111,7 @@ def linha(f, n=8, de_baixo=True):
         m = (t >= a) & (t <= b)
         if m.any(): pts.append(V[m].mean(0))
     return np.array(pts)
-seg = [linha(sorted(nomes[n]), n=14 if n.endswith("radial artery") or n.endswith("brachial artery") else 8) for n in ("right radial artery", "right brachial artery", "right axillary artery", "right subclavian artery", "brachiocephalic artery", "ascending aorta")]
+seg = [linha_z(sorted(nomes[n])) if n.endswith("radial artery") or n.endswith("brachial artery") else linha(sorted(nomes[n])) for n in ("right radial artery", "right brachial artery", "right axillary artery", "right subclavian artery", "brachiocephalic artery", "ascending aorta")]
 ordem = [seg[0] if seg[0][0, 2] < seg[0][-1, 2] else seg[0][::-1]]
 for s_ in seg[1:]:
     fim = ordem[-1][-1]
@@ -114,9 +123,14 @@ z_cot = ordem[1][0][2]
 ordem[0] = ordem[0][ordem[0][:, 2] <= z_cot]
 pts = np.vstack(ordem)
 glb = [[round(float(p[0]), 4), round(float(p[2]), 4), round(float(-p[1]), 4)] for p in pts]
+# no braço o cateter só sobe: tira os pontos de sobreposição entre braquial e axilar que voltam para baixo
+_n = len(np.vstack(ordem[:-1])); _ult = -99; _novo = []; _nk = 0
+for _i, _p in enumerate(glb):
+    if _i >= _n or _p[1] > 1.6 or _p[1] > _ult: _novo.append(_p); _ult = _p[1] if _i < _n else _ult; _nk += 1 if _i < _n else 0
+glb = _novo
 # o tronco braquiocefálico do BP3D inclui a carótida (sobe ao pescoço): corta acima do arco e liga ao início da aorta ascendente
-n_ate = len(np.vstack(ordem[:-1])); topo = [i for i in range(n_ate) if glb[i][1] > 2.0]
-if topo: glb = glb[:topo[0]] + [[-1.6, 1.65, -0.2], [-0.8, 1.4, -0.05]] + glb[n_ate:]
+n_ate = _nk; topo = [i for i in range(n_ate) if glb[i][1] > 2.0]
+if topo: glb = glb[:topo[0]] + [[-1.6, 1.65, -0.2], [-0.95, 1.5, -0.1], [-0.5, 1.15, 0.0], [-0.3, 0.8, 0.05], [-0.2, 0.62, 0.04]]  # aorta ascendente do BP3D tem pontos em zigue-zague: usa pontos limpos do arco até a raiz (parada na altura dos seios coronários, onde o cateter encaixa)
 os.makedirs(SAIDA, exist_ok=True)
 json.dump({"unidade_mm": 57, "origem": "centro do coracao (BodyParts3D)", "pontos": glb}, open(os.path.join(SAIDA, "caminho-cateter.json"), "w"))
 print("caminho", len(glb), "pontos; inicio", pts[0].round(2), "fim", pts[-1].round(2))
