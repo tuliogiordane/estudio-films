@@ -13,6 +13,10 @@ import { CastSheet } from "./brand/CastSheet";
 import { LupaSheet } from "./brand/LupaSheet";
 import { Lab } from "./episodes/vesicula3d/Lab";
 import { EstudoOlho } from "./episodes/catarata05/Estudo";
+import { EstudoArteria } from "./episodes/stent03/Arteria";
+import { EstudoInstrumentos } from "./episodes/stent03/Instrumentos";
+import { EstudoCoracao } from "./episodes/stent03/Coracao";
+import { EstudoModelos } from "./episodes/stent03/ModelosBlender";
 import { EstudoPaciente } from "./episodes/catarata05/Paciente";
 import { Capa05 } from "./episodes/catarata05/Capa";
 import { Mergulho05, MERGULHO05_FRAMES } from "./episodes/catarata05/Mergulho";
@@ -96,6 +100,10 @@ export const RemotionRoot: React.FC = () => {
         <Composition id="Cataract-EN" component={CataractEpisode} durationInFrames={DURATION} fps={FPS} width={WIDTH} height={HEIGHT} defaultProps={{ lang: "en" as const }} />
       </Folder>
       <Folder name="Marca">
+        <Still id="Instrumentos03-Estudo" component={EstudoInstrumentos} width={1080} height={1920} defaultProps={{}} />
+        <Still id="Coracao03-Estudo" component={EstudoCoracao} width={1080} height={1920} defaultProps={{}} />
+        <Still id="Modelos03-Estudo" component={EstudoModelos} width={1080} height={1920} defaultProps={{}} />
+        <Still id="Arteria03-Estudo" component={EstudoArteria} width={1080} height={1920} defaultProps={{}} />
         <Still id="Elenco-ficha" component={CastSheet} width={2400} height={1000} />
         <Still id="Elenco-3D-ficha" component={Cast3DSheet} width={2400} height={1000} />
         <Still id="Elenco-3D-v2-ficha" component={Cast3DSheet} width={2400} height={1000} defaultProps={{ v2: true }} />
