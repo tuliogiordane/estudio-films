@@ -7,8 +7,8 @@ O Tulio ouviu o vídeo v3 e **reprovou**. Decisões dele:
 1. **Voz da ElevenLabs reprovada.** "Ficou como se fosse somente alguém lendo": sem entonação, sem graça nas piadas do Nico, e a **Lupa está "horrível, zero entonação"**. "As vozes do Fish ficaram bem melhores." "Assim está pior que antes."
 2. **A ambientação sonora precisa ser refeita.** Há um ruído "extremamente desagradável"; ouvir de fone é "desgastante para os ouvidos".
 3. **Trilha sonora:** procurar uma sem direitos autorais (uso comercial liberado).
-4. **Efeitos de zoom e câmera:** estão "bons", mas podem melhorar muito; falta **identidade** própria para os vídeos.
-5. **Ordem do trabalho na sessão nova:** (a) o Tulio abre a sessão e entrega o arquivo `.md` com os links úteis; (b) análise completa dos links e dos repositórios que eles incluem, para ver o que aproveitar; (c) **só então** o Claude sugere vozes novas que se adequem ao projeto; (d) refazer ambientação sonora e trilha; (e) melhorar câmera/zoom e criar identidade visual e sonora.
+4. **Efeitos de zoom e câmera:** **visualmente estão bons; NÃO mexer na imagem.** O que precisa melhorar muito são os **efeitos sonoros** que acompanham esses zooms e movimentos de câmera, e eles devem dar **identidade sonora** própria aos vídeos.
+5. **Ordem do trabalho na sessão nova:** (a) o Tulio abre a sessão e entrega o arquivo `.md` com os links úteis; (b) análise completa dos links e dos repositórios que eles incluem, para ver o que aproveitar; (c) **só então** o Claude sugere vozes novas que se adequem ao projeto; (d) refazer ambientação sonora, efeitos sonoros (com identidade) e trilha.
 
 Consequência: **o v3 (ElevenLabs) NÃO é o vídeo final e não deve ser publicado.** Fica só como registro. A referência de qualidade de interpretação são as falas do Fish (pt-ritmo), que porém **não têm direito comercial confirmado** (só servem de teste).
 
@@ -41,8 +41,8 @@ Consequência: **o v3 (ElevenLabs) NÃO é o vídeo final e não deve ser public
 - Plano: (1) diagnosticar o ruído; (2) trocar por ambiente suave ou remover; (3) trilha musical **livre de direitos** (conferir licença exata de cada arquivo, se exige crédito, e guardar link e licença num arquivo); (4) mistura com voz (trilha baixa quando há fala), alvo -14 LUFS e pico ≤ -1,5 dB; (5) o Tulio testa sempre **de fone** e aprova.
 - Fontes possíveis de música livre (a verificar, nada confirmado): YouTube Audio Library, Pixabay Music, Free Music Archive, Incompetech (CC-BY exige crédito). Ler a licença antes de usar.
 
-### Câmera e identidade
-- Zoom e câmera: "bons, mas podem melhorar muito". Falta identidade reconhecível (ideias a discutir: abertura curta, transição própria, som de marca, estilo de legenda, cartão final). Fazer análise prévia por escrito; não inventar sem o Tulio.
+### Câmera e identidade sonora
+- Zoom e câmera: **visualmente aprovados** pelo Tulio; não alterar a imagem. A melhoria pedida é nos **efeitos sonoros** (whoosh, zoom, transições, batidas, etc.): hoje são genéricos e/ou ruidosos, e devem virar uma **identidade sonora** reconhecível do canal (ex.: família de sons coerente, som de marca na abertura e no cartão final). Fazer análise prévia por escrito; não inventar sem o Tulio.
 - Regras fixas de animação: movimento só humano (nada de junta girando além do real; resolver com câmera), um único pulso de luz por vídeo, primeiro quadro = capa do feed, nada essencial abaixo de y1380.
 
 ### Outros
@@ -58,7 +58,7 @@ Consequência: **o v3 (ElevenLabs) NÃO é o vídeo final e não deve ser public
 2. Análise completa dos links **e dos repositórios que eles incluem**, em português simples (roteiro abaixo).
 3. **Sugerir vozes novas** adequadas ao projeto. Personagens: Lupa apresentadora curiosa e didática; Nico malandro e engraçado (piadas pedem timing e entonação); Vó Nena idosa carinhosa; Zeca; Pipo criança. Opções de motor, custo, licença comercial e teste **barato**. Critério decisivo: **entonação e humor em português do Brasil**. Testes curtos, com autorização expressa de gasto.
 4. Refazer ambientação sonora e escolher trilha livre de direitos.
-5. Melhorar câmera/zoom e definir identidade do canal.
+5. Refazer os efeitos sonoros de zoom/câmera/transições com identidade sonora do canal (a imagem fica como está).
 6. Reaplicar a voz nova nas cenas (scripts reaproveitáveis), renderizar e submeter à aprovação do Tulio.
 
 ### Roteiro de avaliação para cada link ou repositório
