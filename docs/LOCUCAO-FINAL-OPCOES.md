@@ -75,3 +75,15 @@ Fontes: https://elevenlabs.io/docs/overview/models, https://elevenlabs.io/docs/o
 - Chave da API: criada em https://elevenlabs.io/app/settings/api-keys, restrita ao Text to Speech e com cota de créditos; guardada na variável `ELEVENLABS_API_KEY` do Windows. Se o plano Starter dá acesso à API: não confirmado.
 - Tempos: o endpoint `/v1/text-to-speech/{voice_id}/with-timestamps` devolve tempo por caractere (não por palavra); as palavras saem do agrupamento.
 - Créditos: cada caractere conta (inclui espaços e pontuação).
+
+## Vozes escolhidas na ElevenLabs (2026-12-08, escolha do Tulio)
+
+| Personagem | ID da voz | Observação |
+|---|---|---|
+| Lupa | RGymW84CSmfVugnA5tvA | |
+| Nico | YU8EsJtXFMyKMxYtheDk | |
+| Vó Nena | FrCDCQwye0euHmliGxP9 | o Tulio não tem certeza se gostou |
+| Zeca | 0YziWIrqiRTHCxeg1lyc | não usado no ep. 05 |
+| Pipo | (nenhuma achada) | não usado no ep. 05; faltou voz de criança |
+
+Chave da API guardada na variável `ELEVENLABS_API_KEY` (51 caracteres, escopo restrito: leituras de assinatura e de modelos retornam `missing_permissions`, o que mostra que a chave é reconhecida). Nenhum áudio foi gerado ainda.
