@@ -10,10 +10,12 @@ import * as THREE from "three";
 import { ModeloBlender } from "./ModelosBlender";
 import { StentMalha } from "./Instrumentos";
 import { R_LUZ } from "./Arteria";
+import { AgulhaCroche, Croche, Novelo } from "./Humor";
 
 export const FRAMES_BALAO = 170;
 export const FRAMES_STENT = 160;
 export const FRAMES_MAS = 149;
+export const FRAMES_CROCHE = 135;
 
 const MENTA = "#5fe3b5";
 const COMP = 6.4; // comprimento do trecho de artéria (eixo local Z; depois gira para o eixo X do mundo)
@@ -208,9 +210,11 @@ export type EstadoCena = {
   elev?: number;
   /** 0..1 espessura do tecido novo dentro do stent */
   neo?: number;
+  /** piada do crochê: a malha vira crochê (com agulha e novelo) */
+  croche?: number;
 };
 
-export const CenaBalaoStent: React.FC<EstadoCena> = ({ x, infla, compressao, stentE, stentVisivel, balaoVisivel, pulso, brilho, largura, elev = 24, neo = 0 }) => {
+export const CenaBalaoStent: React.FC<EstadoCena> = ({ x, infla, compressao, stentE, stentVisivel, balaoVisivel, pulso, brilho, largura, elev = 24, neo = 0, croche = 0 }) => {
   const { width, height } = useVideoConfig();
   return (
     <AbsoluteFill style={{ background: "radial-gradient(ellipse 90% 55% at 50% 42%, #17686d 0%, #0b4a50 45%, #052a30 100%)" }}>
@@ -221,7 +225,14 @@ export const CenaBalaoStent: React.FC<EstadoCena> = ({ x, infla, compressao, ste
         <directionalLight position={[6, 2, 6]} intensity={0.55} color="#cfeee6" />
         <directionalLight position={[3, 5, -9]} intensity={0.8} color="#5fe3b5" />
         <ArteriaCorte compressao={compressao} />
-        {stentVisivel ? (
+        {croche > 0 ? (
+          <group scale={K * (1 + 0.04 * Math.max(0, 1 - croche))} rotation={[croche * 0.6, 0, 0]}>
+            <Croche comp={1.4} raio={0.6} />
+          </group>
+        ) : null}
+        {croche > 0 ? <group position={[-1.0, -2.1, 0.6]} rotation={[0, 0, 0.1]}><Novelo /></group> : null}
+        {croche > 0 ? <group position={[0.9, -2.35, 0.6]} rotation={[0, 0, 0.9 + 0.12 * Math.sin(croche * 14)]}><AgulhaCroche /></group> : null}
+        {stentVisivel && croche <= 0 ? (
           <group scale={K}>
             <StentMalha expande={stentE} comp={1.4} rMin={R_STENT_MIN} rMax={R_STENT_MAX} brilho={brilho} />
           </group>
@@ -259,12 +270,19 @@ export const estadoMas = (f: number): EstadoCena => ({
   largura: ent(f, 0, 149, 3.0, 5.2, Easing.inOut(Easing.cubic)), elev: ent(f, 0, 149, 24, 30, Easing.inOut(Easing.cubic)),
 });
 
+/** piada do crochê (135 quadros): stent parado, corta para a malha de crochê (30–82) e volta ao stent. A Nena entra na montagem. */
+export const estadoCroche = (f: number): EstadoCena => ({
+  ...estadoMas(0), compressao: 0.12, neo: 0, largura: 3.0, elev: 24,
+  croche: f >= 30 && f < 82 ? (f - 30) / 52 + 0.02 : 0,
+});
+
+export const SequenciaCroche: React.FC = () => <CenaBalaoStent {...estadoCroche(useCurrentFrame())} />;
 export const SequenciaBalao: React.FC = () => <CenaBalaoStent {...estadoBalao(useCurrentFrame())} />;
 export const SequenciaMas: React.FC = () => <CenaBalaoStent {...estadoMas(useCurrentFrame())} />;
 export const SequenciaStent: React.FC = () => <CenaBalaoStent {...estadoStent(useCurrentFrame())} />;
 
 /** Quadro de aprovação de qualquer ponto de qualquer um dos dois beats. */
-export const EstudoBalaoStent: React.FC<{ beat?: "balao" | "stent" | "mas"; quadro?: number }> = ({ beat = "balao", quadro = 100 }) => {
+export const EstudoBalaoStent: React.FC<{ beat?: "balao" | "stent" | "mas" | "croche"; quadro?: number }> = ({ beat = "balao", quadro = 100 }) => {
   const f = Math.max(0, quadro);
-  return <CenaBalaoStent {...(beat === "balao" ? estadoBalao(f) : beat === "stent" ? estadoStent(f) : estadoMas(f))} />;
+  return <CenaBalaoStent {...(beat === "balao" ? estadoBalao(f) : beat === "stent" ? estadoStent(f) : beat === "croche" ? estadoCroche(f) : estadoMas(f))} />;
 };

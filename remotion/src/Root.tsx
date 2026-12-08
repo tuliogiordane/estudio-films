@@ -1,4 +1,4 @@
-import { SequenciaBalao, SequenciaStent, SequenciaMas, EstudoBalaoStent, FRAMES_BALAO, FRAMES_STENT, FRAMES_MAS } from "./episodes/stent03/BalaoStent";
+import { SequenciaBalao, SequenciaStent, SequenciaMas, SequenciaCroche, EstudoBalaoStent, FRAMES_BALAO, FRAMES_STENT, FRAMES_MAS, FRAMES_CROCHE } from "./episodes/stent03/BalaoStent";
 import { PlanoCateter, EstudoPlanoCateter, FRAMES_CATETER } from "./episodes/stent03/PlanoCateter";
 import { EstudoPuncao, SequenciaPuncao, FRAMES_PUNCAO } from "./episodes/stent03/Puncao";
 import { EstudoAcesso } from "./episodes/stent03/Acesso";
@@ -15,6 +15,7 @@ import { CorpoTeste } from "./brand/CorpoTeste";
 import { ExpressionsSheet, OrgansSheet } from "./brand/Cast3DExtras";
 import { CastSheet } from "./brand/CastSheet";
 import { LupaSheet } from "./brand/LupaSheet";
+import { NicoEncanador, FRAMES_NICO_ENCANADOR } from "./episodes/stent03/NicoEncanador";
 import { Lab } from "./episodes/vesicula3d/Lab";
 import { EstudoOlho } from "./episodes/catarata05/Estudo";
 import { EstudoArteria } from "./episodes/stent03/Arteria";
@@ -111,6 +112,8 @@ export const RemotionRoot: React.FC = () => {
         <Still id="Puncao03-Estudo" component={EstudoPuncao} width={1080} height={1920} defaultProps={{}} />
         <Composition id="Balao03-Sequencia" component={SequenciaBalao} width={1080} height={1920} fps={30} durationInFrames={FRAMES_BALAO} defaultProps={{}} />
         <Composition id="Stent03-Sequencia" component={SequenciaStent} width={1080} height={1920} fps={30} durationInFrames={FRAMES_STENT} defaultProps={{}} />
+        <Composition id="Croche03-Sequencia" component={SequenciaCroche} width={1080} height={1920} fps={30} durationInFrames={FRAMES_CROCHE} defaultProps={{}} />
+        <Composition id="NicoEncanador03" component={NicoEncanador} width={1080} height={1920} fps={30} durationInFrames={FRAMES_NICO_ENCANADOR} defaultProps={{}} />
         <Composition id="Mas03-Sequencia" component={SequenciaMas} width={1080} height={1920} fps={30} durationInFrames={FRAMES_MAS} defaultProps={{}} />
         <Still id="BalaoStent03-Estudo" component={EstudoBalaoStent} width={1080} height={1920} defaultProps={{}} />
         <Composition id="Cateter03-Sequencia" component={PlanoCateter} width={1080} height={1920} fps={30} durationInFrames={FRAMES_CATETER} defaultProps={{}} />
