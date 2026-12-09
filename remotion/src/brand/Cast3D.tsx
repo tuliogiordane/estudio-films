@@ -91,15 +91,18 @@ export const Cast3D: React.FC<{
   opaque?: string[];
   /** Troca a cor de peças pelo prefixo do nome (ex.: { chest: "#e2ad83" } = sem camisa). */
   tint?: Record<string, string>;
+  /** Remove a textura (ex.: tricô) das peças com estes prefixos; a peça fica da cor lisa (ex.: avental hospitalar). */
+  liso?: string[];
   /** IK de 2 ossos por osso final (ex.: "hand.L", "foot.R"): leva a junta até `target` (metros, eixos do modelo:
    * x = esquerda do personagem, y = cima, z = frente) com o cotovelo/joelho virado para `pole`. Aplicado depois de `pose`;
    * `pose` do próprio osso final ainda vale para girar a mão. */
   ik?: Record<string, { target: V3; pole?: V3 }>;
   /** Chamado depois de posar (debug/medição: posição de mundo de uma peça). */
   onPosed?: (root: THREE.Object3D) => void;
-}> = ({ id, pose, expression, morphs, scale = CAST_SCALE, rotY = Math.PI, position = [0, 0, 0], hide, only, show, lift = 0.45, bodyOpacity = 1, opaque, tint, ik, onPosed }) => {
+}> = ({ id, pose, expression, morphs, scale = CAST_SCALE, rotY = Math.PI, position = [0, 0, 0], hide, only, show, lift = 0.45, bodyOpacity = 1, opaque, tint, liso, ik, onPosed }) => {
   const gltf = useLoader(GLTFLoader, staticFile(`cast3d/${id}.glb`));
   const tintKey = JSON.stringify(tint ?? {});
+  const lisoKey = JSON.stringify(liso ?? []);
   const { root, bones, meshes, variants } = useMemo(() => {
     const tints = Object.entries(JSON.parse(tintKey) as Record<string, string>);
     const r = clone(gltf.scene);
@@ -118,11 +121,13 @@ export const Cast3D: React.FC<{
         m.push(mesh);
         const mat = mesh.material as THREE.Material;
         const tc = tints.find(([p]) => mesh.name.startsWith(p))?.[1];
-        const key = `${mat.uuid}|${tc ?? ""}`;
+        const sem = (JSON.parse(lisoKey) as string[]).some((p) => mesh.name.startsWith(p));
+        const key = `${mat.uuid}|${tc ?? ""}|${sem ? 1 : 0}`;
         if (!seen.has(key)) {
           const c = mat.clone() as THREE.MeshStandardMaterial;
           // tricô (knit.py): o GLB perde a cor da peça (só leva a textura clara); a cor está no nome do material (m_<hex>)
           const hex = /^m_([0-9a-f]{6})/i.exec(mat.name)?.[1];
+          if (sem) c.map = null;
           if (c.map && hex && c.color) c.color.set(`#${hex}`);
           if (tc && c.color) c.color.set(tc);
           if (c.color && c.emissive) {
@@ -149,7 +154,7 @@ export const Cast3D: React.FC<{
       }
     });
     return { root: r, bones: b, meshes: m, variants: v };
-  }, [gltf, lift, tintKey]);
+  }, [gltf, lift, tintKey, lisoKey]);
 
   useLayoutEffect(() => {
     const e = new THREE.Euler();

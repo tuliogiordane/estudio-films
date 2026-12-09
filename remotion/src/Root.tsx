@@ -3,6 +3,7 @@ import { PlanoCateter, EstudoPlanoCateter, FRAMES_CATETER } from "./episodes/ste
 import { EstudoPuncao, SequenciaPuncao, FRAMES_PUNCAO } from "./episodes/stent03/Puncao";
 import { EstudoAcesso } from "./episodes/stent03/Acesso";
 import { Composition, Folder, Still } from "remotion";
+import { Consultorio } from "./episodes/stent03/Consultorio";
 import { CorpoCast, FaceCast } from "./brand/FacesCast";
 import { Cast3DSheet } from "./brand/Cast3DSheet";
 import { Cast3DSheetV3, MouthSheetV3 } from "./brand/CastV3Sheets";
@@ -116,6 +117,7 @@ export const RemotionRoot: React.FC = () => {
         <Composition id="Stent03-Sequencia" component={SequenciaStent} width={1080} height={1920} fps={30} durationInFrames={FRAMES_STENT} defaultProps={{}} />
         <Composition id="Croche03-Sequencia" component={SequenciaCroche} width={1080} height={1920} fps={30} durationInFrames={FRAMES_CROCHE} defaultProps={{}} />
         <Composition id="NicoEncanador03" component={NicoEncanador} width={1080} height={1920} fps={30} durationInFrames={FRAMES_NICO_ENCANADOR} defaultProps={{}} />
+        <Still id="Consultorio03-Teste" component={Consultorio} width={1080} height={1920} defaultProps={{ cam: { position: [-4.6, 3.1, 1.7], target: [0.8, 1.72, 1.2], fov: 34 } }} />
         <Still id="Corpo-Cast" component={CorpoCast} width={1000} height={1400} defaultProps={{ quem: "nico", vista: "frente" }} />
         <Still id="Face-Cast" component={FaceCast} width={1200} height={1200} defaultProps={{ quem: "nico" }} />
         <Composition id="Corte1-Stent03" component={Corte1Stent03} width={1080} height={1920} fps={30} durationInFrames={CORTE1_FRAMES} defaultProps={{}} />

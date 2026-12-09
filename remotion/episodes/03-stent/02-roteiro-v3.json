@@ -1,0 +1,30 @@
+{
+  "_nota": "Roteiro v3 (recomeço do ep. 03, stent). Falas em PT, sem campo en por ora. 'pt' traz as marcas de emoção v4 entre colchetes no início do trecho; o limite de voz conta o texto sem as marcas. Vozes: ElevenLabs eleven_v4 (decisão 2026-12-08). baseRate não se aplica ao v4 (ritmo vem do texto e das marcas).",
+  "voices": {
+    "model": "eleven_v4",
+    "lupa": { "nome": "Raquel", "id": "GDzHdQOi6jjf8zaXhCYD" },
+    "nena": { "nome": "Edna", "id": "FrCDCQwye0euHmliGxP9" },
+    "nico": { "nome": "Marcio", "id": "plASsyS7JE6GCAvx9uIc" }
+  },
+  "baseRate": "+0%",
+  "beats": [
+    { "id": "hook", "quem": "lupa", "scene": "lupa-gancho", "cena": "Lupa aparece com a lupa grande, ao lado de um desenho do coração.", "pt": "[curious] Dá pra reabrir uma artéria do coração sem abrir o peito?", "callout": { "pt": "REABRIR UMA ARTÉRIA DO CORAÇÃO\nSEM ABRIR O PEITO?" } },
+    { "id": "susto", "quem": "nena", "scene": "nena-poltrona", "cena": "Vó Nena, sentada numa poltrona, ergue as sobrancelhas e segura a bolsa no colo.", "pt": "[surprised] Ué! Meu médico falou em stent, e eu já fui rezar um terço!" },
+    { "id": "atalho", "quem": "nico", "scene": "nico-janela", "cena": "Nico aparece numa janela redonda de borda menta, com a mão sobre o pulso.", "pt": "[amused] E entra por onde? Pela orelha?" },
+    { "id": "coronaria", "quem": "lupa", "scene": "lupa-coracao", "cena": "Um coração de blocos, com as artérias coronárias contornando-o em verde-menta.", "pt": "Essas artérias são as coronárias. Elas levam sangue ao músculo do coração.", "callout": { "pt": "ARTÉRIA CORONÁRIA" } },
+    { "id": "placa", "quem": "lupa", "scene": "parede-placa", "cena": "Corte de uma artéria, com uma placa amarela crescendo na parede interna.", "pt": "Com os anos, gordura e colesterol se acumulam na parede delas: é a placa.", "callout": { "pt": "PLACA DE GORDURA" } },
+    { "id": "estreita", "quem": "lupa", "scene": "vaso-estreito", "cena": "A abertura da artéria encolhe, e os pontinhos claros passam cada vez mais devagar.", "pt": "A placa estreita o caminho, e chega menos sangue ao coração." },
+    { "id": "medo", "quem": "nena", "scene": "nena-preocupada", "cena": "Vó Nena franze a testa e encosta a mão no peito.", "pt": "[worried] Então a artéria pode fechar de vez?" },
+    { "id": "racha", "quem": "lupa", "scene": "placa-coagulo", "cena": "A placa racha, e um bloco cinza claro, sem líquido, tampa a passagem.", "pt": "Sim. Se a placa racha, forma-se um coágulo, e ele chega a bloquear o vaso.", "callout": { "pt": "COÁGULO" } },
+    { "id": "pulso", "quem": "lupa", "scene": "pulso-cateter", "cena": "Um braço de blocos, com um tubo fino entrando pelo pulso.", "pt": "Pelo pulso! Por ali, um cateter fino sobe pelo braço até o coração.", "callout": { "pt": "ACESSO RADIAL" } },
+    { "id": "balao", "quem": "lupa", "scene": "balao-placa", "cena": "Um balão de blocos infla dentro da artéria, e a placa encosta na parede.", "pt": "O médico infla um balão, que empurra a placa contra a parede.", "callout": { "pt": "BALÃO" } },
+    { "id": "stent", "quem": "lupa", "scene": "stent-malha", "cena": "O balão sai, e uma malha metálica de blocos fica aberta no lugar.", "pt": "Depois, fica no lugar um stent: um tubo de malha metálica que mantém a artéria aberta.", "callout": { "pt": "STENT" } },
+    { "id": "mola", "quem": "nico", "scene": "nico-malha-2d", "cena": "Um adesivo 2D de malha metálica aparece ao lado do Nico.", "pt": "[amused] Parece mola de caderno! Só falta a folha." },
+    { "id": "mas", "quem": "lupa", "scene": "placa-volta", "cena": "A passagem da artéria fica mais fina de novo, num tom mais apagado.", "pt": "Mas o stent não cura a causa. A artéria pode voltar a estreitar.", "callout": { "pt": "NÃO CURA A CAUSA" } },
+    { "id": "remedio", "quem": "nena", "scene": "nena-pensativa", "cena": "Vó Nena cruza os braços e olha para o lado.", "pt": "[worried] E depois, vou ter que tomar remédio?" },
+    { "id": "antiplaqueta", "quem": "lupa", "scene": "lupa-remedio", "cena": "Lupa aponta para um comprimido de blocos, ao lado de um stent desenhado.", "pt": "O médico vai receitar antiplaquetários, para evitar coágulo no stent. Não pare sozinho.", "callout": { "pt": "ANTIPLAQUETÁRIO" } },
+    { "id": "resposta", "quem": "lupa", "scene": "lupa-resposta", "cena": "A lupa volta ao quadro, e a artéria aparece com o acesso pelo pulso destacado.", "pt": "A resposta: dá para reabrir a artéria pelo pulso, sem abrir o peito.", "callout": { "pt": "SEM ABRIR O PEITO" } },
+    { "id": "comment", "quem": "nico", "scene": "nico-janela", "cena": "Nico volta à janela redonda e aponta para uma caixa de comentário em 2D.", "pt": "[warmly] Quer ver mais? Comenta PULSO aqui embaixo!", "callout": { "pt": "COMENTA: PULSO" } },
+    { "id": "share", "quem": "lupa", "scene": "lupa-final", "cena": "Lupa acena com a lupa, e um aviso aparece no rodapé da tela.", "pt": "[warmly] Isso não substitui consulta médica. Envie para quem precisa entender." }
+  ]
+}
