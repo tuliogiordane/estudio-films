@@ -29,10 +29,10 @@ export const MACA_SALA = { x: 0.504, topo: 0.805, zPe: 0.78 };
 const AVENTAL = "#a8d5cf"; // mesma cor do avental da Vó Nena no Ep. 05 (centro cirúrgico)
 const SEM_NENA = ["poncho", "glasses"]; // sem poncho e sem óculos (óculos fora para a cirurgia)
 
-export const BANCO = { x: 0.55, z: 1.3, topo: 0.52 };
+export const BANCO = { x: 0.55, z: 1.5, topo: 0.52 };
 
 /** Posição (sala) onde fica a origem de cada personagem sentado: o quadril assenta no assento. */
-const NENA_POS: V3 = [MACA_SALA.x, MACA_SALA.topo + 0.1 - 0.66, 0.4];
+const NENA_POS: V3 = [MACA_SALA.x, MACA_SALA.topo + 0.1 - 0.66, 0.62];
 const LUPA_POS: V3 = [BANCO.x, BANCO.topo + 0.09 - 0.88, BANCO.z];
 
 const SENTADA: Pose = {
@@ -52,7 +52,7 @@ const Banco: React.FC = () => (
 const PEGADA: Pegada = { torcao: 0, rolo: (-87.5 * Math.PI) / 180 };
 
 export type AjusteLupa = { centro: V3; normal: V3; polo: V3; lado: V3; torcao: number; esq: V3; poloEsq: V3 };
-export const AJUSTE: AjusteLupa = { centro: [0.42, 1.14, 0.88], normal: [-1, 0.1, 0.1], polo: [0.9, 0.9, 0], lado: [0, -0.28, 0], torcao: -0.8, esq: [0.186, 1.33, 0.62], poloEsq: [0.5, -0.5, -0.3] };
+export const AJUSTE: AjusteLupa = { centro: [0.42, 1.14, 1.0], normal: [-1, 0.1, 0.1], polo: [0.9, 0.9, 0], lado: [0, -0.28, 0], torcao: -0.8, esq: [0.186, 1.33, 0.74], poloEsq: [0.5, -0.5, -0.3] };
 
 export const NENA_MAO_ESTENDIDA: V3 = [-0.14, 0.8, 0.3];
 export const Consultorio: React.FC<{ lupaRotY?: number; lupaSolta?: boolean; nenaHide?: string[]; nenaPos?: V3; lupaPos?: V3; nenaMao?: V3; nenaRotY?: number; aj?: Partial<AjusteLupa>; cam: CamC; nena?: Morphs; lupa?: Morphs; nenaPose?: Pose; lupaPose?: Pose; extra?: React.ReactNode }> = ({ lupaRotY = Math.PI, lupaSolta = false, nenaHide = SEM_NENA, nenaPos = NENA_POS, lupaPos = LUPA_POS, nenaMao = NENA_MAO_ESTENDIDA, nenaRotY = 0, aj: ajIn, cam, nena, lupa, nenaPose, lupaPose, extra }) => {

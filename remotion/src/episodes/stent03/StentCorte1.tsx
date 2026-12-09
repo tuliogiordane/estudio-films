@@ -25,9 +25,9 @@ export const C1_CENA2 = 118;
 export const C1_CENA3 = 180;
 export const STENT_CORTE1_FRAMES = C1_CENA1 + C1_CENA2 + C1_CENA3;
 
-const CAM1: CamC = { position: [-4.6, 3.1, 1.7], target: [0.8, 1.72, 1.2], fov: 34 };
-const CAM2: CamC = { position: [-5.7, 3.2, 1.8], target: [0.8, 1.72, 1.15], fov: 34 };
-const ALVO3: V = [0.83, 2.12, 0.7];
+const CAM1: CamC = { position: [-4.6, 3.1, 1.95], target: [0.8, 1.72, 1.45], fov: 34 };
+const CAM2: CamC = { position: [-5.7, 3.2, 2.05], target: [0.8, 1.72, 1.4], fov: 34 };
+const ALVO3: V = [0.83, 2.12, 0.92];
 const CAM3: CamC = { position: [ALVO3[0] - 1.96, ALVO3[1] + 0.12, ALVO3[2] + 2.64], target: ALVO3, fov: 34 };
 
 /** Cena 1 (gancho): PM de perfil, nível do olhar, dolly in de 5%; quadro 0 = capa. */
@@ -58,7 +58,7 @@ export const Cena2: React.FC = () => {
   const solta = suave(f, 0, 18);
   const aj = {
     torcao: -0.8,
-    centro: mix([0.42, 1.14, 0.88], [0.5, 1.22, 0.7], k),
+    centro: mix([0.42, 1.14, 1.0], [0.5, 1.22, 0.92], k),
 
   };
   const mao = NENA_MAO_ESTENDIDA;
@@ -88,9 +88,9 @@ export const Cena3: React.FC = () => {
         cam={CAM3}
         nenaRotY={-0.5}
         nenaMao={mao}
-        aj={{ torcao: -0.8, centro: [0.62, 0.98, 1.0], esq: [0.1, 0.9, 0.34] }}
+        aj={{ torcao: -0.8, centro: [0.62, 0.98, 1.22], esq: [0.1, 0.9, 0.34] }}
         nena={falando(base, f, BOCA)}
-        extra={<Cast3D id="nico_v4" scale={1} position={[1.02, 0, 0.42]} rotY={-0.93} morphs={nico} pose={{ head: [4, 0, 0] }} />}
+        extra={<Cast3D id="nico_v4" scale={1} position={[1.02, 0, 0.64]} rotY={-0.93} morphs={nico} pose={{ head: [4, 0, 0] }} />}
       />
       <Audio src={staticFile("voice/stent/pt-v4/nena-reage.mp3")} />
       <Legenda texto={falaNena.text} palavras={falaNena.words} />

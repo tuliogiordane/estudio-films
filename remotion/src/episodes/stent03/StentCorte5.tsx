@@ -42,7 +42,7 @@ const Cena15: React.FC = () => {
   const tRelogio = Math.round(falaRemedio.words[6].t * FPS) - 4;
   return (
     <AbsoluteFill>
-      <Consultorio cam={cam} lupaSolta lupaRotY={LUPA_FRENTE} nenaPos={[0.504, 0.245, 0.62]} lupaPos={[0.55, -0.27, 1.6]} lupa={lupa} nena={{ smile: 0.15, browUp: 0.15, blink: autoBlink(f, FPS, 13) }} />
+      <Consultorio cam={cam} lupaSolta lupaRotY={LUPA_FRENTE} nenaPos={[0.504, 0.245, 0.62]} lupaPos={[0.55, -0.27, 1.5]} lupa={lupa} nena={{ smile: 0.15, browUp: 0.15, blink: autoBlink(f, FPS, 13) }} />
       <AdesivoComprimidos t={f - tCartela} x={300} y={400} />
       <AdesivoRelogio t={f - tRelogio} x={640} y={330} />
       <Rotulo texto={"REMÉDIO CONTRA\nCOÁGULO"} entra={tCartela + 6} ponto={[420, 560]} topo={160} />
@@ -68,7 +68,7 @@ const Cena16: React.FC = () => {
         lupaSolta
         lupaRotY={Math.PI}
         nenaPos={[0.504, 0.245, 0.62]}
-        lupaPos={[0.55, -0.27, 1.6]}
+        lupaPos={[0.55, -0.27, 1.5]}
         nena={nena}
         extra={
           <>
@@ -94,7 +94,7 @@ const Cena17: React.FC = () => {
   const lupa = falando({ ...EXPRESSIONS.happy, smile: 0.2, blink: autoBlink(f, FPS, 31) }, f, BOCA);
   return (
     <AbsoluteFill>
-      <Consultorio cam={cam} lupaSolta lupaRotY={LUPA_FRENTE} nenaPos={[0.504, 0.245, 0.62]} lupaPos={[0.55, -0.27, 1.6]} lupa={lupa} nena={{ smile: 0.3, blink: autoBlink(f, FPS, 13) }} />
+      <Consultorio cam={cam} lupaSolta lupaRotY={LUPA_FRENTE} nenaPos={[0.504, 0.245, 0.62]} lupaPos={[0.55, -0.27, 1.5]} lupa={lupa} nena={{ smile: 0.3, blink: autoBlink(f, FPS, 13) }} />
       <div style={{ position: "absolute", top: 250, left: 70, right: 70, textAlign: "center", fontFamily: FONT, fontWeight: 600, fontSize: 40, color: "#e8f4f2", textShadow: "0 3px 10px rgba(0,0,0,.8)", opacity: suave(f, 6, 20) }}>
         Informativo. Não substitui consulta médica.
       </div>
