@@ -68,11 +68,13 @@ const Cena16: React.FC = () => {
         cam={CAM16}
         lupaSolta
         lupaRotY={Math.PI}
+        nenaPos={[0.504, 0.245, 0.62]}
+        lupaPos={[0.55, -0.27, 1.6]}
         nena={nena}
         extra={
           <>
-            <AnelPulso f={f} />
-            <Cast3D id="nico_v4" scale={1} position={[1.15, 0, 0.55]} rotY={-1.4} morphs={nico} pose={{ head: [0, -8, 0] }} ik={{ "hand.L": { target: [0.45, 1.45, 0.3], pole: [0.6, 0.9, -0.2] } }} />
+            <AnelPulso f={f} dz={0.22} />
+            <Cast3D id="nico_v4" scale={1} position={[1.15, 0, 0.77]} rotY={-1.4} morphs={nico} pose={{ head: [0, -8, 0] }} />
           </>
         }
       />
