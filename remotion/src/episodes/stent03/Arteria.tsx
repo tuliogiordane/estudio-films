@@ -91,7 +91,7 @@ const Coagulo: React.FC<{ t: number }> = ({ t }) => {
       {BLOCOS.map(([x, y, r], i) => (
         <mesh key={i} position={[x * t, y * t, (i % 3) * 0.12 - 0.12]} scale={[Math.min(1, t * 1.3) * r * 2.1, Math.min(1, t * 1.3) * r * 2.1, 0.9 * r * 3]}>
           <icosahedronGeometry args={[0.5, 3]} />
-          <meshStandardMaterial color={i % 2 ? "#8c2f39" : "#7d2833"} roughness={1} />
+          <meshStandardMaterial color={i % 2 ? "#aa9fba" : "#9c90ad"} roughness={1} />
         </mesh>
       ))}
     </group>
