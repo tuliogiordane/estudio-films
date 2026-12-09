@@ -52,7 +52,7 @@ const Banco: React.FC = () => (
 const PEGADA: Pegada = { torcao: 0, rolo: (-87.5 * Math.PI) / 180 };
 
 export type AjusteLupa = { centro: V3; normal: V3; polo: V3; lado: V3; torcao: number; esq: V3; poloEsq: V3 };
-export const AJUSTE: AjusteLupa = { centro: [0.42, 1.14, 1.0], normal: [-1, 0.1, 0.1], polo: [0.9, 0.9, 0], lado: [0, -0.28, 0], torcao: -0.8, esq: [0.186, 1.2, 0.74], poloEsq: [0.5, -0.5, -0.3] };
+export const AJUSTE: AjusteLupa = { centro: [0.42, 1.14, 1.0], normal: [-1, 0.1, 0.1], polo: [0.9, 0.9, 0], lado: [0, -0.28, 0], torcao: -0.8, esq: [0.186, 1.24, 0.74], poloEsq: [0.5, -0.5, -0.3] };
 
 export const NENA_MAO_ESTENDIDA: V3 = [-0.14, 0.8, 0.3];
 export const Consultorio: React.FC<{ lupaRotY?: number; lupaSolta?: boolean; nenaHide?: string[]; nenaPos?: V3; lupaPos?: V3; nenaMao?: V3; nenaRotY?: number; aj?: Partial<AjusteLupa>; cam: CamC; nena?: Morphs; lupa?: Morphs; nenaPose?: Pose; lupaPose?: Pose; extra?: React.ReactNode }> = ({ lupaRotY = Math.PI, lupaSolta = false, nenaHide = SEM_NENA, nenaPos = NENA_POS, lupaPos = LUPA_POS, nenaMao = NENA_MAO_ESTENDIDA, nenaRotY = 0, aj: ajIn, cam, nena, lupa, nenaPose, lupaPose, extra }) => {
