@@ -11,8 +11,8 @@ Você começa sem contexto. Leia primeiro: `CLAUDE.md`, `brand/identidade.md`, `
 ## 2. Roteiro → `episodes/<NN-slug>/02-roteiro.json`
 - Formato idêntico a `src/reels/narration.json`: `voices`, `baseRate`, `beats[]` com `id`, `scene`, `pt`, `en`, `callout` (pt/en, opcional), `point` (opcional). Use nomes de `scene` já existentes ou proponha novos em um campo `cenasNovas` no topo.
 - Regras: gancho em segunda pessoa com a pergunta em até 3 s; cadeia problema → solução → "mas…"; ~4 s por beat; máx. ~20 palavras por beat; CTA (comentário de UMA palavra + enviar) **só nos 2 últimos beats**; sem sangue nem cena perturbadora; PT e EN sempre.
-- **Anti-template:** escreva para este tema. Proponha pelo menos um mecanismo de revelação e uma cena que não existiam nos episódios anteriores (veja `episodes/`).
-- Crew: indique em `cenasNovas` quais personagens atuam (de `brand/cast.json`). Não invente personagem novo.
+- **Anti-template e cada episódio é novo:** nunca tome um episódio anterior como molde; escreva para este tema. Proponha pelo menos um mecanismo de revelação e uma cena que não existiam nos episódios anteriores (veja `episodes/`).
+- Crew: escolha, **conforme o tema**, quais personagens atuam (de `brand/cast.json`); nem todos precisam aparecer. Não invente personagem novo. Roteiro sem redundância (não repetir palavra/ressalva em falas seguidas).
 - Saúde/finanças: nunca simule pessoa real; inclua o aviso "não substitui consulta" no beat final ou na legenda.
 
 ## 3. Autoverificação (anexe ao fim de 01-pesquisa.md)
