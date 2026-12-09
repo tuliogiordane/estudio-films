@@ -1,3 +1,4 @@
+import { APENDICITE_CENA1_FRAMES, ApendiciteCena1 } from "./episodes/apendicite06/Cena1";
 import { SequenciaBalao, SequenciaStent, SequenciaMas, SequenciaCroche, EstudoBalaoStent, FRAMES_BALAO, FRAMES_STENT, FRAMES_MAS, FRAMES_CROCHE } from "./episodes/stent03/BalaoStent";
 import { PlanoCateter, EstudoPlanoCateter, FRAMES_CATETER } from "./episodes/stent03/PlanoCateter";
 import { EstudoPuncao, SequenciaPuncao, FRAMES_PUNCAO } from "./episodes/stent03/Puncao";
@@ -109,6 +110,9 @@ const vertical: { folder: string; episode: EpisodeId; comps: { id: string; lang:
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Folder name="Ep06-Apendicite">
+        <Composition id="Apendicite-Cena1" component={ApendiciteCena1} width={1080} height={1920} fps={30} durationInFrames={APENDICITE_CENA1_FRAMES} defaultProps={{}} />
+      </Folder>
       <Folder name="Ep01-Catarata">
         <Composition id="Catarata-PT" component={CataractEpisode} durationInFrames={DURATION} fps={FPS} width={WIDTH} height={HEIGHT} defaultProps={{ lang: "pt" as const }} />
         <Composition id="Cataract-EN" component={CataractEpisode} durationInFrames={DURATION} fps={FPS} width={WIDTH} height={HEIGHT} defaultProps={{ lang: "en" as const }} />
