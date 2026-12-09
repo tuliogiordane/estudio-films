@@ -40,21 +40,30 @@ const Caixa: React.FC<{ a: V3; b: V3; c: string; e?: number; r?: number; sombra?
 const Parede: React.FC = () => {
   const z0 = -PORTA.esp;
   const LAMBRI = 1.05;
-  const segs: [number, number][] = [[PAREDE.x0, PORTA.x0], [PORTA.x1, PAREDE.x1]];
+  // Nenhuma face da parede pode cair no mesmo plano das faces do batente (x = PORTA.x0 / x1, y = PORTA.alt):
+  // faces coplanares de cores diferentes brigam na profundidade e cintilam quadro a quadro (o lambri petróleo
+  // "furava" o batente branco atrás da perna do Zeca na cena 2). Por isso a parede e o lambri terminam 5 cm DENTRO
+  // do batente (escondidos por ele), e a faixa e o rodapé, que ficam na frente da parede, encostam na guarnição.
+  const g = 0.11; // largura da guarnição (igual ao Batente)
+  const dentro = 0.05;
+  const segs: { a: number; b: number; fa: number; fb: number }[] = [
+    { a: PAREDE.x0, b: PORTA.x0 - dentro, fa: PAREDE.x0, fb: PORTA.x0 - g + 0.005 },
+    { a: PORTA.x1 + dentro, b: PAREDE.x1, fa: PORTA.x1 + g - 0.005, fb: PAREDE.x1 },
+  ];
   return (
     <group>
-      {segs.map(([a, b]) => (
+      {segs.map(({ a, b, fa, fb }) => (
         <group key={a}>
           <Caixa a={[a, LAMBRI, z0]} b={[b, PAREDE.alt, 0]} c={ENTRADA.paredeAlta} e={0.22} r={0.95} />
           <Caixa a={[a, 0, z0]} b={[b, LAMBRI, 0.005]} c={ENTRADA.paredeBaixa} e={0.18} />
           {/* faixa menta no topo do lambri (corrimão de corredor de clínica) */}
-          <Caixa a={[a, LAMBRI - 0.01, 0]} b={[b, LAMBRI + 0.07, 0.06]} c={ENTRADA.faixa} e={0.3} />
+          <Caixa a={[fa, LAMBRI - 0.01, 0]} b={[fb, LAMBRI + 0.07, 0.06]} c={ENTRADA.faixa} e={0.3} />
           {/* rodapé */}
-          <Caixa a={[a, 0, 0]} b={[b, 0.1, 0.025]} c="#27666b" e={0.15} />
+          <Caixa a={[fa, 0, 0]} b={[fb, 0.1, 0.025]} c="#27666b" e={0.15} />
         </group>
       ))}
-      {/* verga acima do vão */}
-      <Caixa a={[PORTA.x0, PORTA.alt, z0]} b={[PORTA.x1, PAREDE.alt, 0]} c={ENTRADA.paredeAlta} e={0.22} r={0.95} />
+      {/* verga acima do vão (começa 5 cm acima da face de baixo do batente, escondida por ele) */}
+      <Caixa a={[PORTA.x0 - dentro, PORTA.alt + dentro, z0]} b={[PORTA.x1 + dentro, PAREDE.alt, 0]} c={ENTRADA.paredeAlta} e={0.22} r={0.95} />
     </group>
   );
 };
@@ -79,9 +88,13 @@ const Folha: React.FC<{ angulo: number }> = ({ angulo }) => {
   const w = LARG - 0.02;
   const h = PORTA.alt - 0.02;
   const t = 0.06;
+  // A dobradiça fica no CANTO da folha (não no meio da espessura) e 5 mm para dentro do vão: assim, aberta, a folha
+  // inteira fica à direita do batente (x > PORTA.x0) e não atravessa a guarnição. Antes a borda da folha entrava 2 cm
+  // no batente e a linha de cruzamento cintilava atrás da perna do Zeca (quadros 6 a 20 da cena 2).
+  // A base fica 2 cm acima do chão para não encostar na soleira (0,012) enquanto gira.
   return (
-    <group position={[PORTA.x0 + 0.01, 0, -PORTA.esp + 0.04]} rotation={[0, (angulo * Math.PI) / 180, 0]}>
-      <group position={[w / 2, h / 2 + 0.01, 0]}>
+    <group position={[PORTA.x0 + 0.005, 0, -PORTA.esp + 0.01]} rotation={[0, (angulo * Math.PI) / 180, 0]}>
+      <group position={[w / 2, h / 2 + 0.02, t / 2]}>
         <mesh castShadow receiveShadow><boxGeometry args={[w, h, t]} /><M c={ENTRADA.folha} e={0.2} /></mesh>
         {/* almofadas (frisos) claras nas duas faces */}
         {[1, -1].map((s) => (
