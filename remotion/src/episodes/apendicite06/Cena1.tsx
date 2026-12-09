@@ -91,6 +91,32 @@ export const PIPO_NO_COLO = { pos: [-0.3, 0.69, 0.13] as V3, rotY: 0.6 };
 /** Mãos do Zeca em bandeja (espaço do Zeca): a direita sob o assento do Pipo, a esquerda sob as coxas. */
 export const MAOS_BANDEJA = { R: [-0.26, 1.14, 0.3] as V3, L: [-0.08, 1.19, 0.3] as V3 };
 
+/** Fala com a boca triste: o `frown` da base cede parte do lugar quando a boca abre (senão o lábio de baixo deforma),
+ * mas nunca some — entre as palavras o canto da boca volta para baixo. Local a esta cena. */
+const falandoTriste = (base: Morphs, f: number, cues: Parameters<typeof falando>[2]): Morphs => {
+  const m = falando({ ...base, frown: 0 }, f, cues);
+  const abertura = Math.min(1, ["open", "openSmall", "openWide", "oh", "oo", "ee", "small", "mbp"].reduce((a, k) => a + (m[k] ?? 0), 0));
+  return { ...m, frown: (base.frown ?? 0) * (1 - 0.3 * abertura) };
+};
+
+/** A boca do zeca_v3 tem o sorriso feliz ASSADO na forma base (blender/zeca_feliz.py: smile 1.75, open 0.62, openWide 0.2),
+ * então `frown` (≈ -smile) sozinho não chega à boca triste da ficha. Aqui, só nesta cena, desfazemos o assado com pesos
+ * negativos na malha da boca (o Cast3D limita a 0..1, por isso entra pelo `onPosed`, depois dele). Sem mexer no GLB.
+ * `abertura` (0..1) = quanto a fala está abrindo a boca: a boca só fecha entre as palavras; na fala abre como antes. */
+const bocaTriste = (abertura: number, tristeza: number) => (root: THREE.Object3D) => {
+  root.traverse((o) => {
+    const mesh = o as THREE.Mesh;
+    const dict = mesh.morphTargetDictionary;
+    const inf = mesh.morphTargetInfluences;
+    if (!mesh.isMesh || !dict || !inf || !("mbp" in dict)) return;
+    const fecha = 1 - abertura;
+    inf[dict.open] -= 0.62 * fecha;
+    inf[dict.openWide] -= 0.2 * fecha;
+    inf[dict.smile] -= 1.75 * tristeza; // tira o sorriso da base; o `frown` das morphs (0..1) abaixa os cantos por cima
+    inf[dict.frown] += 0.35 * tristeza * (0.5 + 0.5 * fecha); // um pouco além do limite 1 do frown (metade dele na fala)
+  });
+};
+
 const Pixel: React.FC<{ f: number }> = ({ f }) => {
   // trote: mais rápido que o passo do Zeca (patas curtas), diagonal: dianteira E com traseira D
   const fase = (f / 16) * 2 * Math.PI;
@@ -119,8 +145,13 @@ export const ApendiciteCena1: React.FC<{ debugCam?: { position: V3; target: V3; 
   const avanco = VEL * t;
 
   const BOCA = visemesFromWords(FALA_ESTIMADA.words, FPS);
-  const zecaBase: Morphs = { browUp: 0.9, wide: 0.75, blink: autoBlink(f, FPS, 13) };
-  const zeca = f === 0 ? { ...zecaBase, browUp: 1, wide: 1, oh: 0.75 } : falando(zecaBase, f, BOCA);
+  // Rosto "triste/preocupado" das fichas de expressão do Zeca (2026-12-09): ponta de dentro da sobrancelha levantada (browSad),
+  // canto da boca para baixo (frown) e pálpebra um pouco caída (squint leve). Sem lágrima e sem testa franzida: preocupação de irmão, não choro.
+  // browDown baixa a sobrancelha inteira para a inclinação do browSad não sumir sob a aba do boné.
+  const zecaBase: Morphs = { browSad: 1, browDown: 0.6, frown: 0.8, squint: 0.32, lookDown: 0.15, blink: autoBlink(f, FPS, 13) };
+  // capa: olhar de canto para o Pipo (no colo, à esquerda da tela) = preocupação com o irmão
+  const zeca = f === 0 ? { ...zecaBase, frown: 1, lookLeft: 0.55, lookDown: 0.25 } : falandoTriste(zecaBase, f, BOCA);
+  const aberturaZeca = Math.min(1, ["open", "openSmall", "openWide", "oh", "oo", "ee"].reduce((a, k) => a + (zeca[k] ?? 0), 0) / 0.75);
   const pipo: Morphs = { browSad: 0.75, small: 0.55, frown: 0.25, lookUp: 0.15, blink: autoBlink(f, FPS, 31) };
 
   // câmera: a 2,25 m na frente, 1,2 m de altura, olhando 5° para cima; um balanço mínimo de gimbal
@@ -146,6 +177,7 @@ export const ApendiciteCena1: React.FC<{ debugCam?: { position: V3; target: V3; 
             rotY={0}
             hide={SKATE}
             morphs={zeca}
+            onPosed={bocaTriste(aberturaZeca, 1)}
             pose={passada(fase)}
             ik={{ "hand.R": { target: MAOS_BANDEJA.R, pole: [-0.35, 0.9, -0.35] }, "hand.L": { target: MAOS_BANDEJA.L, pole: [0.4, 0.9, -0.3] } }}
           />
