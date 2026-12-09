@@ -15,8 +15,8 @@ import { autoBlink, visemesFromWords, type Morphs, type WordTiming } from "../..
 import { FONT } from "../../common/fonts";
 import { Sombra } from "../catarata05/Capa";
 import { Legenda } from "../catarata05/Legendas";
-import { falando } from "../catarata05/Mergulho";
 import { Parque, PARQUE } from "./Parque";
+import { bocaTriste, falandoTriste } from "./rostoZeca";
 
 const FPS = 30;
 export const APENDICITE_CENA1_FRAMES = 138;
@@ -91,31 +91,7 @@ export const PIPO_NO_COLO = { pos: [-0.3, 0.69, 0.13] as V3, rotY: 0.6 };
 /** Mãos do Zeca em bandeja (espaço do Zeca): a direita sob o assento do Pipo, a esquerda sob as coxas. */
 export const MAOS_BANDEJA = { R: [-0.26, 1.14, 0.3] as V3, L: [-0.08, 1.19, 0.3] as V3 };
 
-/** Fala com a boca triste: o `frown` da base cede parte do lugar quando a boca abre (senão o lábio de baixo deforma),
- * mas nunca some — entre as palavras o canto da boca volta para baixo. Local a esta cena. */
-const falandoTriste = (base: Morphs, f: number, cues: Parameters<typeof falando>[2]): Morphs => {
-  const m = falando({ ...base, frown: 0 }, f, cues);
-  const abertura = Math.min(1, ["open", "openSmall", "openWide", "oh", "oo", "ee", "small", "mbp"].reduce((a, k) => a + (m[k] ?? 0), 0));
-  return { ...m, frown: (base.frown ?? 0) * (1 - 0.3 * abertura) };
-};
-
-/** A boca do zeca_v3 tem o sorriso feliz ASSADO na forma base (blender/zeca_feliz.py: smile 1.75, open 0.62, openWide 0.2),
- * então `frown` (≈ -smile) sozinho não chega à boca triste da ficha. Aqui, só nesta cena, desfazemos o assado com pesos
- * negativos na malha da boca (o Cast3D limita a 0..1, por isso entra pelo `onPosed`, depois dele). Sem mexer no GLB.
- * `abertura` (0..1) = quanto a fala está abrindo a boca: a boca só fecha entre as palavras; na fala abre como antes. */
-const bocaTriste = (abertura: number, tristeza: number) => (root: THREE.Object3D) => {
-  root.traverse((o) => {
-    const mesh = o as THREE.Mesh;
-    const dict = mesh.morphTargetDictionary;
-    const inf = mesh.morphTargetInfluences;
-    if (!mesh.isMesh || !dict || !inf || !("mbp" in dict)) return;
-    const fecha = 1 - abertura;
-    inf[dict.open] -= 0.62 * fecha;
-    inf[dict.openWide] -= 0.2 * fecha;
-    inf[dict.smile] -= 1.75 * tristeza; // tira o sorriso da base; o `frown` das morphs (0..1) abaixa os cantos por cima
-    inf[dict.frown] += 0.35 * tristeza * (0.5 + 0.5 * fecha); // um pouco além do limite 1 do frown (metade dele na fala)
-  });
-};
+// falandoTriste e bocaTriste moram em ./rostoZeca (compartilhados com a cena 2).
 
 const Pixel: React.FC<{ f: number }> = ({ f }) => {
   // trote: mais rápido que o passo do Zeca (patas curtas), diagonal: dianteira E com traseira D
