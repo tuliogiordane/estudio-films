@@ -125,7 +125,10 @@ export const NaMaca: React.FC<{
   bodyOpacity?: number;
   hideExtra?: string[];
   children?: React.ReactNode;
-}> = ({ id, encostoGraus, expression, morphs, pose, bodyOpacity, hideExtra, children }) => {
+  /** Opcionais (Ep. 06): IK de mãos (alvos no espaço do modelo) e ajuste depois de posar. */
+  ik?: Record<string, { target: [number, number, number]; pole?: [number, number, number] }>;
+  onPosed?: (root: THREE.Object3D) => void;
+}> = ({ id, encostoGraus, expression, morphs, pose, bodyOpacity, hideExtra, children, ik, onPosed }) => {
   const m = OSSOS[id] ?? { pivo: 1.0, cabeca: 0.55, perna: 0.08, tronco: 0.1 };
   const g = encostoGraus ?? encostoPara(id);
   const { xp, yp } = posicao(m, (g * Math.PI) / 180);
@@ -134,7 +137,7 @@ export const NaMaca: React.FC<{
     <group position={[0.5, 0, -0.2]} rotation={[0, Math.PI / 2, 0]}>
       <group position={[xp - m.pivo, yp, 0]} rotation={[0, -Math.PI / 2, 0]}>
         <group rotation={[-Math.PI / 2, 0, 0]}>
-          <Cast3D id={id} scale={1} rotY={0} expression={expression} morphs={morphs} hide={hideExtra ? [...(m.esconde ?? []), ...hideExtra] : m.esconde} bodyOpacity={bodyOpacity} pose={{ spine: [g, 0, 0], head: [-g * 0.5, 0, 0], ...pose }} />
+          <Cast3D id={id} scale={1} rotY={0} expression={expression} morphs={morphs} hide={hideExtra ? [...(m.esconde ?? []), ...hideExtra] : m.esconde} bodyOpacity={bodyOpacity} pose={{ spine: [g, 0, 0], head: [-g * 0.5, 0, 0], ...pose }} ik={ik} onPosed={onPosed} />
           {children}
         </group>
       </group>
