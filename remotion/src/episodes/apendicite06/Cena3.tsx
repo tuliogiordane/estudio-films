@@ -72,7 +72,7 @@ const sstep = (a: number, b: number, x: number) => {
   return t * t * (3 - 2 * t);
 };
 /** Dobra os dedos (graus na ponta do dedo médio) e chega o polegar para a palma. `s` = +1 mão direita (palma para +x), -1 esquerda. */
-const dobrarDedos = (mesh: THREE.Mesh, s: 1 | -1, curl: number, polegar: number) => {
+export const dobrarDedos = (mesh: THREE.Mesh, s: 1 | -1, curl: number, polegar: number) => {
   const chave = `${curl}|${polegar}`;
   if (mesh.userData.dedos === chave) return;
   const orig: THREE.BufferGeometry = mesh.userData.geoOriginal ?? mesh.geometry;

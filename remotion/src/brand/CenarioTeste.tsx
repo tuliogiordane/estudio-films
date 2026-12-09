@@ -128,7 +128,9 @@ export const NaMaca: React.FC<{
   /** Opcionais (Ep. 06): IK de mãos (alvos no espaço do modelo) e ajuste depois de posar. */
   ik?: Record<string, { target: [number, number, number]; pole?: [number, number, number] }>;
   onPosed?: (root: THREE.Object3D) => void;
-}> = ({ id, encostoGraus, expression, morphs, pose, bodyOpacity, hideExtra, children, ik, onPosed }) => {
+  /** Opcional (Ep. 06, barriga de vidro): prefixos que ficam opacos com `bodyOpacity` (ex.: mãos). */
+  opaque?: string[];
+}> = ({ id, encostoGraus, expression, morphs, pose, bodyOpacity, hideExtra, children, ik, onPosed, opaque }) => {
   const m = OSSOS[id] ?? { pivo: 1.0, cabeca: 0.55, perna: 0.08, tronco: 0.1 };
   const g = encostoGraus ?? encostoPara(id);
   const { xp, yp } = posicao(m, (g * Math.PI) / 180);
@@ -137,12 +139,28 @@ export const NaMaca: React.FC<{
     <group position={[0.5, 0, -0.2]} rotation={[0, Math.PI / 2, 0]}>
       <group position={[xp - m.pivo, yp, 0]} rotation={[0, -Math.PI / 2, 0]}>
         <group rotation={[-Math.PI / 2, 0, 0]}>
-          <Cast3D id={id} scale={1} rotY={0} expression={expression} morphs={morphs} hide={hideExtra ? [...(m.esconde ?? []), ...hideExtra] : m.esconde} bodyOpacity={bodyOpacity} pose={{ spine: [g, 0, 0], head: [-g * 0.5, 0, 0], ...pose }} ik={ik} onPosed={onPosed} />
+          <Cast3D id={id} scale={1} rotY={0} expression={expression} morphs={morphs} hide={hideExtra ? [...(m.esconde ?? []), ...hideExtra] : m.esconde} bodyOpacity={bodyOpacity} opaque={opaque} pose={{ spine: [g, 0, 0], head: [-g * 0.5, 0, 0], ...pose }} ik={ik} onPosed={onPosed} />
           {children}
         </group>
       </group>
     </group>
   );
+};
+
+/** Ponto do espaço do modelo (em pé; x = esquerda, y = cima, z = frente) de quem está `NaMaca`, levado ao MUNDO (já com CAST_SCALE).
+ * Vale para pontos abaixo do osso `spine` (quadril e barriga baixa): não segue a inclinação do encosto. */
+export const naMacaMundo = (id: CastId, p: [number, number, number], encostoGraus?: number): [number, number, number] => {
+  const m = OSSOS[id] ?? { pivo: 1.0, cabeca: 0.55, perna: 0.08, tronco: 0.1 };
+  const g = encostoGraus ?? encostoPara(id);
+  const { xp, yp } = posicao(m, (g * Math.PI) / 180);
+  const M = new THREE.Matrix4()
+    .makeScale(CAST_SCALE, CAST_SCALE, CAST_SCALE)
+    .multiply(new THREE.Matrix4().makeTranslation(0.5, 0, -0.2))
+    .multiply(new THREE.Matrix4().makeRotationY(Math.PI / 2))
+    .multiply(new THREE.Matrix4().makeTranslation(xp - m.pivo, yp, 0))
+    .multiply(new THREE.Matrix4().makeRotationY(-Math.PI / 2))
+    .multiply(new THREE.Matrix4().makeRotationX(-Math.PI / 2));
+  return new THREE.Vector3(...p).applyMatrix4(M).toArray() as [number, number, number];
 };
 
 /** Balão do Pipo amarrado na grade da maca, flutuando como se fosse de gás hélio: o fio fica esticado para cima e o balão balança de leve. */
