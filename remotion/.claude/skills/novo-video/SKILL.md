@@ -95,6 +95,7 @@ Escolha do caminho: perguntar ao Tulio quando houver dúvida; modelo novo de per
 - O Haiku pesquisa: não confie nos fatos dele sem o Portão 1 (a auditoria do Opus).
 
 ## Histórico
+- 2026-12-09: regras dos cortes 1 a 5 do Stent v3 (contato entre personagens, pose simplificada, pernas na maca, humor, entrega e junção).
 - 2026-12-09: regras do corte 1 do Stent v3 (contato entre personagens, pose simplificada, avental liso).
 - 2026-12-09: v2 — fotografia exclusiva, protocolo de aprovação do Plano de Decupagem e Direção, entrega em cortes por blocos, elenco por tema, regras aprendidas, voz ElevenLabs, manutenção viva. Base: `docs/proposta-skill-novo-video-v2.md` + ressalvas do Tulio.
 
@@ -103,9 +104,15 @@ Escolha do caminho: perguntar ao Tulio quando houver dúvida; modelo novo de per
 ## Decisões pendentes de registrar
 - (vazio)
 
-## Regras aprendidas no Ep. 03 (Stent v3, corte 1; aprovadas pelo Tulio em 2026-12-09)
-- **Contato entre personagens:** antes de renderizar o corte, testar a pose em quadro isolado e dar zoom nas mãos. Braço atravessando outro braço ou mão torta no cabo reprova o quadro; a capa (quadro 0) é a primeira a conferir.
-- **Se a pose complexa não resolver:** simplificar (braço do paciente apoiado na coxa, objeto encostado) em vez de insistir. Escolha do Tulio.
+## Regras aprendidas no Ep. 03 (Stent v3, cortes 1 a 5; aprovadas pelo Tulio em 2026-12-09)
+- **Contato entre personagens:** antes de renderizar o corte, testar a pose em quadro isolado e dar zoom nas mãos. Braço atravessando outro braço, perna dentro da maca ou mão torta no cabo reprova o quadro; a capa (quadro 0) é a primeira a conferir.
+- **Se a pose complexa não resolver:** simplificar em vez de insistir. Exemplo aprovado: a mão da Lupa embaixo do pulso da paciente (como apoio), em vez de segurar o pulso por cima. Em IK de braço, se a mão não alcança, aproximar o personagem do alvo antes de forçar a pose.
+- **Personagem sentado na maca:** o quadril vai na beirada, para as pernas penduradas ficarem fora da maca. Conferir as pernas em todos os planos (capa, meio e fim).
+- **Se mudar a posição de um personagem:** recalcular os alvos relativos a ele (mão, lupa, popups, câmera) e re-renderizar todos os cortes que usam a mesma cena.
+- **Marcador solto no corpo (anel no pulso):** o Tulio mandou apagar; adereço gráfico preso a um osso só entra se for testado em todos os ângulos. Não reintroduzir sem pedir.
+- **Humor:** o popup é de quem faz a piada; ninguém mais aparece nele (Nico fora da piada da Nena). Gesto extra de um personagem (braço levantado) só se tiver motivo claro.
+- **Efeito de saúde tem que ser visível:** estreitamento da artéria precisa ser claramente visível no final, com câmera mais perto, não só "leve".
 - **Roupa lisa (avental):** usar a prop `liso` do `Cast3D` para tirar a textura de tricô.
-- **Elementos de marca presos a uma parte do corpo (anel no pulso):** reposicionar sempre que a pose mudar.
-- **Voz:** se as falas do roteiro escolhido já existem em `public/voice/<ep>/pt-v4/`, reaproveitar antes de gerar de novo.
+- **Texto na tela:** a legenda ocupa y≈1240 a 1350; aviso escrito e chamadas ficam no alto (y 150 a 300), sem tapar rosto.
+- **Voz:** o script `scripts/voice/stent-corte1-gerar.py` gera só as falas que faltam (lista em `episodes/<ep>/03-locucao-v4-corte1.json`); o episódio inteiro custou ~1.150 caracteres. Reaproveitar a voz de falas iguais.
+- **Entrega:** um render por corte (`Stent-CorteN`), conferir quadros, enviar cada um; no fim juntar com ffmpeg (concat) e normalizar o áudio em −14 LUFS (`loudnorm=I=-14:TP=-1.5`).
