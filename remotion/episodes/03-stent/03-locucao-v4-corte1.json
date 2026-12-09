@@ -45,6 +45,16 @@
    "id": "coagulo",
    "quem": "lupa",
    "texto_v4": "Se a placa rompe, pode se formar um coágulo que fecha a artéria."
+  },
+  {
+   "id": "acesso",
+   "quem": "lupa",
+   "texto_v4": "Para reabrir, o médico entra por uma artéria do pulso, a radial."
+  },
+  {
+   "id": "cateter",
+   "quem": "lupa",
+   "texto_v4": "Um cateter fino sobe pelas artérias do braço até o coração."
   }
  ]
 }
