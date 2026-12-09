@@ -76,12 +76,8 @@ const Cena16: React.FC = () => {
           </>
         }
       />
-      <div style={{ position: "absolute", top: 190, left: 40, right: 40, textAlign: "center", fontFamily: FONT, fontWeight: 900, color: "#fff", fontSize: 92, lineHeight: 1, textTransform: "uppercase", opacity: suave(f, 50, 64), textShadow: "0 6px 22px rgba(0,0,0,.85), 0 2px 4px rgba(0,0,0,.9)" }}>
-        sem abrir <span style={{ color: "#ffd84a" }}>o peito</span>
-      </div>
       <Audio src={staticFile("voice/stent/pt-v4/entendi.mp3")} />
       <Legenda texto={falaEntendi.text} palavras={falaEntendi.words} />
-      <Sequence from={50} layout="none"><Audio src={staticFile("sfx/identidade/pulso.wav")} volume={0.04} /></Sequence>
     </AbsoluteFill>
   );
 };
