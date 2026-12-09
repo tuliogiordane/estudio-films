@@ -81,6 +81,12 @@ Lembre o Tulio dos 3 números: continuaram assistindo (meta 75%), duração méd
 - **Pergunte ao Tulio "devemos atualizar a skill?"** (opções: Atualizar agora / Depois / Não registrar): ao fim de cada corte comentado; depois de qualquer rejeição ("está péssimo", "refaz"); ao fim de cada episódio; e se passarem ~10 trocas com decisões novas sem registro. Nada entra sem o sim dele.
 - Cada alteração = um commit próprio ("skill novo-video: ...") + uma linha em "Histórico".
 
+## Modelagem 3D: três caminhos
+1. **Código direto** (R3F/three.js): padrão para cenários, órgãos simples, props e adesivos.
+2. **Blender** (`blender/*.py`, `blender/export_glb.py`): personagens e rigs completos.
+3. **Reconstrução GLB → three.js** (novo, 2026-12-09): o Tulio traz um **GLB + imagem de referência** (a imagem pode vir de uma ferramenta tipo img2three) e a equipe reconstrói do zero em código, usando o GLB só como régua de medição. Método e checklist em `docs/reconstruir-glb-em-three.md`; medição com `node scripts/glb/analisar-glb.mjs <arquivo.glb> --json out/<nome>.json`. Regras: medir em espaço mundo, escolher primitiva pela tabela do doc, pivôs nas juntas, mesmos nomes de nós e de morphs do GLB, conferir original × reconstrução em ângulos iguais, listar honestamente o que não bate. Se o GLB tiver skin/animação e o pedido não disser o que fazer, perguntar. O papel de **modelagem é do Opus** (`papeis/opus-modelagem-direcao.md`).
+Escolha do caminho: perguntar ao Tulio quando houver dúvida; modelo novo de personagem ou órgão entra primeiro em `brand/cast.json`/`modelosNovos[]`.
+
 ## Limites
 - **Elenco 3D (a partir de 2026-11-24):** todo episódio novo usa os modelos do Blender via `<Cast3D id="nico_v2|lupa_v2|pipo_v2|nena_v2|zeca_v2|pixel|maos" pose={...} />` (`src/brand/Cast3D.tsx`, GLB em `public/cast3d/`, guia em `blender/README.md`). Ver "Elenco, popups e humor" (ids atuais v3/v4). Não use `Crew.tsx`/`Guide.tsx` em episódio novo; os episódios já feitos ficam como estão. Personagens em `brand/cast.json`; nunca pessoa real simulada. Personagem novo entra primeiro em `cast.json`.
 - Anti-template: cada episódio precisa de roteiro, cena, fotografia e mecanismo de revelação novos. Código de tentativas rejeitadas (ex.: `Humor.tsx`, `NicoEncanador.tsx`, beat do crochê 3D) não se reutiliza; mover para `_to_delete/` quando o Tulio autorizar.
@@ -90,6 +96,8 @@ Lembre o Tulio dos 3 números: continuaram assistindo (meta 75%), duração méd
 
 ## Histórico
 - 2026-12-09: v2 — fotografia exclusiva, protocolo de aprovação do Plano de Decupagem e Direção, entrega em cortes por blocos, elenco por tema, regras aprendidas, voz ElevenLabs, manutenção viva. Base: `docs/proposta-skill-novo-video-v2.md` + ressalvas do Tulio.
+
+- 2026-12-09: modelagem 3D por três caminhos; reconstrução GLB → three.js (doc + analisador).
 
 ## Decisões pendentes de registrar
 - (vazio)

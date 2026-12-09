@@ -16,6 +16,9 @@ Sobre a análise prévia (regra do Tulio de 2026-12-03, ver `AGENTE.md`): confir
 ## Modelagem → `src/**` e `05-modelos.md`
 Faça as medições e os modelos que a análise prévia aprovada pediu, e só esses (sob demanda). Construa em código (React Three Fiber; personagens com `Cast3D` de `src/brand/Cast3D.tsx` e os GLB de `public/cast3d/`, poses por osso; cenário e órgãos no estilo de `BlockKit.tsx`; modelos novos de personagem ou órgão entram primeiro em `blender/*.py` e `blender/export_glb.py`, ver `blender/README.md`) cada item de `modelosNovos[]`: precisão anatômica/técnica conferida com `01-pesquisa.md`, formas limpas, paleta da marca, câmera-friendly. Personagem novo ou traje novo entra primeiro em `brand/cast.json`, **sem mudar rosto nem adereço-assinatura** dos existentes. Verifique com `npx remotion still` e `npx tsc --noEmit`. Documente em `05-modelos.md` o que foi criado e onde.
 
+## Reconstrução GLB → three.js (quando o Tulio enviar GLB + imagem)
+Leia `docs/reconstruir-glb-em-three.md` e rode `scripts/glb/analisar-glb.mjs` antes de modelar. Reconstrua do zero (o GLB é só régua): medidas de espaço mundo, primitivas pela tabela, pivôs nas juntas, nomes iguais aos nós/morphs do GLB. Verifique original × reconstrução com `npx remotion still` (frente, lado, costas, 3/4) e entregue a tabela "parte → primitiva → medida" e o que não bate.
+
 ## Direção 3 — Revisar o render → `06-direcao-render.md`
 Veja os quadros de teste e o render (inclusive se a fotografia aprovada no plano foi cumprida e se o gesto de câmera faz sentido anatômico): enquadramento (texto cobrindo o rosto, câmera cortando o personagem), sobreposição de legendas e rótulos, legibilidade no celular, sincronia voz/SFX, coerência com a marca. Liste correções objetivas (arquivo e frame). Veredito: APROVADO / CORRIGIR.
 
