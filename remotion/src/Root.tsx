@@ -3,6 +3,7 @@ import { PlanoCateter, EstudoPlanoCateter, FRAMES_CATETER } from "./episodes/ste
 import { EstudoPuncao, SequenciaPuncao, FRAMES_PUNCAO } from "./episodes/stent03/Puncao";
 import { EstudoAcesso } from "./episodes/stent03/Acesso";
 import { Composition, Folder, Still } from "remotion";
+import { STENT_CORTE5_FRAMES, StentCorte5 } from "./episodes/stent03/StentCorte5";
 import { STENT_CORTE4_FRAMES, StentCorte4 } from "./episodes/stent03/StentCorte4";
 import { STENT_CORTE3_FRAMES, StentCorte3 } from "./episodes/stent03/StentCorte3";
 import { STENT_CORTE2_FRAMES, StentCorte2 } from "./episodes/stent03/StentCorte2";
@@ -124,6 +125,7 @@ export const RemotionRoot: React.FC = () => {
         <Still id="Consultorio03-Teste" component={Consultorio} width={1080} height={1920} defaultProps={{ cam: { position: [-4.6, 3.1, 1.7], target: [0.8, 1.72, 1.2], fov: 34 } }} />
         <Still id="Corpo-Cast" component={CorpoCast} width={1000} height={1400} defaultProps={{ quem: "nico", vista: "frente" }} />
         <Still id="Face-Cast" component={FaceCast} width={1200} height={1200} defaultProps={{ quem: "nico" }} />
+        <Composition id="Stent-Corte5" component={StentCorte5} width={1080} height={1920} fps={30} durationInFrames={STENT_CORTE5_FRAMES} defaultProps={{}} />
         <Composition id="Stent-Corte4" component={StentCorte4} width={1080} height={1920} fps={30} durationInFrames={STENT_CORTE4_FRAMES} defaultProps={{}} />
         <Composition id="Stent-Corte3" component={StentCorte3} width={1080} height={1920} fps={30} durationInFrames={STENT_CORTE3_FRAMES} defaultProps={{}} />
         <Composition id="Stent-Corte2" component={StentCorte2} width={1080} height={1920} fps={30} durationInFrames={STENT_CORTE2_FRAMES} defaultProps={{}} />

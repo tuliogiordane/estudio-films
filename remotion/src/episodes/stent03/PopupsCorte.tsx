@@ -158,3 +158,32 @@ export const AdesivoCroche: React.FC<{ t: number; x: number; y: number; w?: numb
     <path d="M128 126 Q150 118 152 96" fill="none" stroke="#e9739b" strokeWidth={6} strokeLinecap="round" />
   </Adesivo>
 );
+
+/** Adesivo 2D: cartela de comprimidos (sem marca, sem nome). */
+export const AdesivoComprimidos: React.FC<{ t: number; x: number; y: number; w?: number }> = ({ t, x, y, w = 250 }) => (
+  <Adesivo t={t} x={x} y={y} w={w} giro={-8} balanco={5}>
+    <rect x={30} y={40} width={140} height={120} rx={18} fill="#fff" stroke="#fff" strokeWidth={22} />
+    <rect x={30} y={40} width={140} height={120} rx={18} fill="#d9e4e6" stroke={CONTORNO} strokeWidth={6} />
+    {[0, 1, 2].map((c) => [0, 1].map((r) => (
+      <g key={`${c}${r}`}>
+        <ellipse cx={62 + c * 38} cy={78 + r * 46} rx={15} ry={19} fill="#fff" stroke={CONTORNO} strokeWidth={5} />
+        <path d={`M${54 + c * 38} ${68 + r * 46} Q${58 + c * 38} ${62 + r * 46} ${64 + c * 38} ${62 + r * 46}`} fill="none" stroke={MENTA} strokeWidth={5} strokeLinecap="round" />
+      </g>
+    )))}
+  </Adesivo>
+);
+
+/** Adesivo 2D: relógio (horário do remédio). */
+export const AdesivoRelogio: React.FC<{ t: number; x: number; y: number; w?: number }> = ({ t, x, y, w = 220 }) => {
+  const min = t * 6, hora = t * 0.5;
+  return (
+    <Adesivo t={t} x={x} y={y} w={w} giro={9} balanco={5}>
+      <circle cx={100} cy={100} r={72} fill="#fff" stroke="#fff" strokeWidth={22} />
+      <circle cx={100} cy={100} r={72} fill="#f6fbfa" stroke={CONTORNO} strokeWidth={8} />
+      {Array.from({ length: 12 }).map((_, i) => <line key={i} x1={100} y1={38} x2={100} y2={i % 3 ? 46 : 52} stroke={CONTORNO} strokeWidth={i % 3 ? 4 : 6} strokeLinecap="round" transform={`rotate(${i * 30} 100 100)`} />)}
+      <line x1={100} y1={100} x2={100} y2={58} stroke={CONTORNO} strokeWidth={8} strokeLinecap="round" transform={`rotate(${min} 100 100)`} />
+      <line x1={100} y1={100} x2={100} y2={72} stroke={MENTA} strokeWidth={10} strokeLinecap="round" transform={`rotate(${90 + hora} 100 100)`} />
+      <circle cx={100} cy={100} r={7} fill={CONTORNO} />
+    </Adesivo>
+  );
+};

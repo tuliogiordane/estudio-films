@@ -75,6 +75,31 @@
    "id": "mas",
    "quem": "lupa",
    "texto_v4": "Mas o stent não cura a causa: a artéria pode voltar a estreitar."
+  },
+  {
+   "id": "remedio",
+   "quem": "lupa",
+   "texto_v4": "Por isso o médico receita remédio contra coágulo no stent. Não pare sozinho."
+  },
+  {
+   "id": "entendi",
+   "quem": "nena",
+   "texto_v4": "[warmly] Entendi tudo! Vou tomar no horário, sem esquecer."
+  },
+  {
+   "id": "aviso",
+   "quem": "lupa",
+   "texto_v4": "Este vídeo é informativo e não substitui consulta com o seu médico."
+  },
+  {
+   "id": "cta",
+   "quem": "lupa",
+   "texto_v4": "Se quiser entender melhor, comente com a palavra CORAÇÃO."
+  },
+  {
+   "id": "marca",
+   "quem": "lupa",
+   "texto_v4": "Sutura em Pixel."
   }
  ]
 }

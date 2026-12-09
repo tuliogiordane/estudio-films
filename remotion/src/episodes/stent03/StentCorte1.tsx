@@ -26,7 +26,7 @@ export const C1_CENA3 = 180;
 export const STENT_CORTE1_FRAMES = C1_CENA1 + C1_CENA2 + C1_CENA3;
 
 /** Anel menta no pulso da Nena (marca do "fio do pulso", ponto da pergunta). */
-const AnelPulso: React.FC<{ f: number }> = ({ f }) => {
+export const AnelPulso: React.FC<{ f: number }> = ({ f }) => {
   const k = 1 + 0.06 * Math.sin((f / FPS) * Math.PI * 2 * 1.1);
   return (
     <mesh position={[0.364, 1.05, 0.74]} scale={k}>

@@ -55,7 +55,7 @@ export type AjusteLupa = { centro: V3; normal: V3; polo: V3; lado: V3; torcao: n
 export const AJUSTE: AjusteLupa = { centro: [0.42, 1.14, 0.88], normal: [-1, 0.1, 0.1], polo: [0.9, 0.9, 0], lado: [0, -0.28, 0], torcao: -0.8, esq: [0.186, 1.33, 0.62], poloEsq: [0.5, -0.5, -0.3] };
 
 export const NENA_MAO_ESTENDIDA: V3 = [-0.14, 0.8, 0.3];
-export const Consultorio: React.FC<{ nenaMao?: V3; nenaRotY?: number; aj?: Partial<AjusteLupa>; cam: CamC; nena?: Morphs; lupa?: Morphs; nenaPose?: Pose; lupaPose?: Pose; extra?: React.ReactNode }> = ({ nenaMao = NENA_MAO_ESTENDIDA, nenaRotY = 0, aj: ajIn, cam, nena, lupa, nenaPose, lupaPose, extra }) => {
+export const Consultorio: React.FC<{ lupaRotY?: number; lupaSolta?: boolean; nenaHide?: string[]; nenaPos?: V3; lupaPos?: V3; nenaMao?: V3; nenaRotY?: number; aj?: Partial<AjusteLupa>; cam: CamC; nena?: Morphs; lupa?: Morphs; nenaPose?: Pose; lupaPose?: Pose; extra?: React.ReactNode }> = ({ lupaRotY = Math.PI, lupaSolta = false, nenaHide = SEM_NENA, nenaPos = NENA_POS, lupaPos = LUPA_POS, nenaMao = NENA_MAO_ESTENDIDA, nenaRotY = 0, aj: ajIn, cam, nena, lupa, nenaPose, lupaPose, extra }) => {
   const aj = { ...AJUSTE, ...ajIn };
   const { width, height } = useVideoConfig();
   const wrist = new THREE.Vector3(...NENA_POS).add(new THREE.Vector3(0, 0, 0));
@@ -74,11 +74,11 @@ export const Consultorio: React.FC<{ nenaMao?: V3; nenaRotY?: number; aj?: Parti
         <Cenario3D id="cenario_sala_v1" hide={["Ceiling", "CeilPanel", "Body", "Bezel", "Mattress_Back", "BackFrame", "Pillow", "Rail", "IV", "Cable", "Pole", "WallLeft", "TileLeft", "BaseLeft", "Cork"]} />
         <group scale={CAST_SCALE}>
           <Banco />
-          <group position={NENA_POS}>
-            <Cast3D id="nena_v4" scale={1} rotY={nenaRotY} hide={SEM_NENA} tint={{ shirt: AVENTAL, cuff: AVENTAL, pants: AVENTAL }} liso={["shirt", "cuff", "pants"]} morphs={nena} pose={{ ...SENTADA, "head": [-4, 0, 0], ...nenaPose }} ik={{ "hand.R": { target: nenaMao, pole: [-0.4, 0.7, 0.1] } }} />
+          <group position={nenaPos}>
+            <Cast3D id="nena_v4" scale={1} rotY={nenaRotY} hide={nenaHide} tint={{ shirt: AVENTAL, cuff: AVENTAL, pants: AVENTAL }} liso={["shirt", "cuff", "pants"]} morphs={nena} pose={{ ...SENTADA, "head": [-4, 0, 0], ...nenaPose }} ik={{ "hand.R": { target: nenaMao, pole: [-0.4, 0.7, 0.1] } }} />
           </group>
-          <group position={LUPA_POS}>
-            <Cast3D id="lupa_v3" scale={1} rotY={Math.PI} morphs={lupa} pose={{ ...SENTADA, ...lupaPose }} ik={{ "hand.L": { target: aj.esq, pole: aj.poloEsq } }} onPosed={posar} />
+          <group position={lupaPos}>
+            <Cast3D id="lupa_v3" scale={1} rotY={lupaRotY} morphs={lupa} pose={{ ...SENTADA, ...lupaPose }} hide={lupaSolta ? ["mag"] : undefined} ik={lupaSolta ? undefined : { "hand.L": { target: aj.esq, pole: aj.poloEsq } }} onPosed={lupaSolta ? undefined : posar} />
           </group>
           {extra}
         </group>
