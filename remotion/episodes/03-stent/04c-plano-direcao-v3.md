@@ -354,3 +354,6 @@ O Nico fala só na cena 6 (popup). Posso aplicar os três, só alguns, ou nenhum
 6. **Duração:** aceitar até ~92 s. O corte 2 vai em UM bloco só (decisão do Claude; o Tulio deixou as duas opções).
 7. **Cena 1 reescrita pelo Tulio:** Nena sentada na maca com roupa de paciente pré-cirúrgica; Lupa sentada em banco à frente, segurando o braço da Nena com a mão esquerda e a lupa com a mão direita; anel menta no pulso. A Lupa agora aparece em cena já no quadro 0.
 **Novos itens de modelagem:** roupa de paciente pré-cirúrgica da Nena, maca, banco, pose da Lupa sentada segurando braço + lupa. Risco: alcance do braço da Lupa até o pulso da Nena (testar em quadro isolado antes de tudo).
+
+## 9. DECISÃO DO TULIO (2026-12-09, depois dos cortes)
+- **Anel menta do pulso removido** de todo o vídeo (capa, cena 16 e demais); o componente foi apagado do código. Ignorar as menções ao anel nas seções acima.

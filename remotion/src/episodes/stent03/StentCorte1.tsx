@@ -25,17 +25,6 @@ export const C1_CENA2 = 118;
 export const C1_CENA3 = 180;
 export const STENT_CORTE1_FRAMES = C1_CENA1 + C1_CENA2 + C1_CENA3;
 
-/** Anel menta no pulso da Nena (marca do "fio do pulso", ponto da pergunta). */
-export const AnelPulso: React.FC<{ f: number; dz?: number }> = ({ f, dz = 0 }) => {
-  const k = 1 + 0.06 * Math.sin((f / FPS) * Math.PI * 2 * 1.1);
-  return (
-    <mesh position={[0.364, 1.05, 0.74 + dz]} scale={k}>
-      <torusGeometry args={[0.055, 0.0085, 16, 48]} />
-      <meshStandardMaterial color="#5fe3b5" emissive="#5fe3b5" emissiveIntensity={0.9} />
-    </mesh>
-  );
-};
-
 const CAM1: CamC = { position: [-4.6, 3.1, 1.7], target: [0.8, 1.72, 1.2], fov: 34 };
 const CAM2: CamC = { position: [-5.7, 3.2, 1.8], target: [0.8, 1.72, 1.15], fov: 34 };
 const ALVO3: V = [0.83, 2.12, 0.7];
@@ -49,7 +38,7 @@ export const Cena1: React.FC = () => {
   const apaga = 1 - tween(f, C1_CENA1 - 14, C1_CENA1 - 2, 0, 1);
   return (
     <AbsoluteFill>
-      <Consultorio cam={cam} nena={{ browUp: 0.45, wide: 0.25, smile: 0.15, blink: autoBlink(f, FPS, 17) }} extra={<AnelPulso f={f} />} />
+      <Consultorio cam={cam} nena={{ browUp: 0.45, wide: 0.25, smile: 0.15, blink: autoBlink(f, FPS, 17) }} />
       <Sombra css={SOMBRA_CAPA} />
       <div style={{ position: "absolute", top: 150, left: 40, right: 40, textAlign: "center", fontFamily: FONT, fontWeight: 900, color: "#fff", lineHeight: 0.98, textTransform: "uppercase", opacity: apaga, textShadow: "0 6px 22px rgba(0,0,0,.85), 0 2px 4px rgba(0,0,0,.9)" }}>
         <div style={{ fontSize: 70 }}>desentupir uma artéria do coração</div>

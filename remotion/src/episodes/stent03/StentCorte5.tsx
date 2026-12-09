@@ -14,7 +14,6 @@ import { Rotulo, Legenda } from "../catarata05/Legendas";
 import { falando } from "../catarata05/Mergulho";
 import { Consultorio, type CamC } from "./Consultorio";
 import { AdesivoComprimidos, AdesivoRelogio, FundoCoracao } from "./PopupsCorte";
-import { AnelPulso } from "./StentCorte1";
 
 const FPS = 30;
 type V = [number, number, number];
@@ -43,10 +42,10 @@ const Cena15: React.FC = () => {
   const tRelogio = Math.round(falaRemedio.words[6].t * FPS) - 4;
   return (
     <AbsoluteFill>
-      <Consultorio cam={cam} lupaSolta lupaRotY={LUPA_FRENTE} lupa={lupa} nena={{ smile: 0.15, browUp: 0.15, blink: autoBlink(f, FPS, 13) }} />
-      <AdesivoComprimidos t={f - tCartela} x={90} y={430} />
+      <Consultorio cam={cam} lupaSolta lupaRotY={LUPA_FRENTE} nenaPos={[0.504, 0.245, 0.62]} lupaPos={[0.55, -0.27, 1.6]} lupa={lupa} nena={{ smile: 0.15, browUp: 0.15, blink: autoBlink(f, FPS, 13) }} />
+      <AdesivoComprimidos t={f - tCartela} x={300} y={400} />
       <AdesivoRelogio t={f - tRelogio} x={640} y={330} />
-      <Rotulo texto={"REMÉDIO CONTRA\nCOÁGULO"} entra={tCartela + 6} ponto={[300, 620]} topo={160} />
+      <Rotulo texto={"REMÉDIO CONTRA\nCOÁGULO"} entra={tCartela + 6} ponto={[420, 560]} topo={160} />
       <Audio src={staticFile("voice/stent/pt-v4/remedio.mp3")} />
       <Legenda texto={falaRemedio.text} palavras={falaRemedio.words} />
       <Sequence from={tCartela} layout="none"><Audio src={staticFile("sfx/identidade/marca.wav")} volume={0.05} /></Sequence>
@@ -73,7 +72,6 @@ const Cena16: React.FC = () => {
         nena={nena}
         extra={
           <>
-            <AnelPulso f={f} dz={0.22} />
             <Cast3D id="nico_v4" scale={1} position={[1.15, 0, 0.77]} rotY={-1.4} morphs={nico} pose={{ head: [0, -8, 0] }} />
           </>
         }
@@ -96,7 +94,7 @@ const Cena17: React.FC = () => {
   const lupa = falando({ ...EXPRESSIONS.happy, smile: 0.2, blink: autoBlink(f, FPS, 31) }, f, BOCA);
   return (
     <AbsoluteFill>
-      <Consultorio cam={cam} lupaSolta lupaRotY={LUPA_FRENTE} lupa={lupa} nena={{ smile: 0.3, blink: autoBlink(f, FPS, 13) }} />
+      <Consultorio cam={cam} lupaSolta lupaRotY={LUPA_FRENTE} nenaPos={[0.504, 0.245, 0.62]} lupaPos={[0.55, -0.27, 1.6]} lupa={lupa} nena={{ smile: 0.3, blink: autoBlink(f, FPS, 13) }} />
       <div style={{ position: "absolute", top: 250, left: 70, right: 70, textAlign: "center", fontFamily: FONT, fontWeight: 600, fontSize: 40, color: "#e8f4f2", textShadow: "0 3px 10px rgba(0,0,0,.8)", opacity: suave(f, 6, 20) }}>
         Informativo. Não substitui consulta médica.
       </div>
