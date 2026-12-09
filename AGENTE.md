@@ -24,7 +24,7 @@ Nenhuma junta gira ou dobra além do que uma pessoa real consegue; punho girando
 
 ## Antes de cada vídeo
 
-**Sempre pergunte quem participa do vídeo (quais personagens e em que papel) antes de criar** (decisão do Tulio, 2026-12-03); não presuma o elenco.
+**Sempre pergunte quem participa do vídeo (quais personagens e em que papel) antes de criar** (decisão do Tulio, 2026-12-03); não presuma o elenco. O elenco varia por tema e ninguém é obrigatório; a Vó Nena não fica em janela fixa por padrão (2026-12-09).
 
 Pergunte primeiro o formato/plataforma; depois assunto, inspiração, idiomas e duração, se ainda não informados. Pesquise e registre fontes e dúvidas. Em saúde, use fontes médicas confiáveis, não invente detalhes e solicite revisão apropriada antes da publicação. Para outros nichos, adapte pesquisa e revisão ao assunto. O roteiro tem gancho honesto, explicação, ações e resposta à promessa inicial; intensidade, ritmo e CTA se adaptam ao contexto. Não prometa viralização, retenção ou monetização.
 
@@ -36,13 +36,23 @@ Motivo: economizar tokens e não refazer cenas várias vezes, como aconteceu com
 
 A análise acontece depois do roteiro e antes da animação, e é apresentada ao Tulio junto com a decupagem. Ela cobre:
 1. **Roteiro e takes:** o que aparece em cada plano, em que ordem, e como são as transições entre eles.
-2. **Câmera:** ângulos, distâncias e trajetos por take (inclusive o que a câmera de fato enxerga em cada posição, para a lente da lupa mostrar o que o ângulo permite).
+2. **Câmera** (entregue no Plano de Decupagem e Direção, que o Tulio aprova): ângulos, distâncias e trajetos por take (inclusive o que a câmera de fato enxerga em cada posição, para a lente da lupa mostrar o que o ângulo permite).
 3. **Corpo em 3D:** quais partes do corpo entram em cena, em que pose e com que roupa; se a região já foi medida (como o vidro da lupa sobre a barriga) ou se precisa de medição nova.
 4. **Órgãos e anatomia:** se o visual do órgão está bom ou pode melhorar (forma, cor, escala, posição); se há vasos, veias, ductos ou outras estruturas que o procedimento mostra e que ainda não existem no modelo.
 5. **Instrumentos e equipamentos do procedimento:** tudo o que for usado e aparecer (por exemplo agulha, seringa, sutura, trocarte, pinça, câmera, monitor, soro, equipamento específico). Para cada item, dizer se o modelo já existe e se está bom ou se precisa ser feito.
 6. **Riscos conhecidos:** qualquer coisa que dê trabalho (pulso de personagem, oclusão, recorte, corpo atravessando objeto, escala) e como será testada.
 
 Regra de execução: verificar primeiro em quadros isolados (contact sheet) o que é incerto; só renderizar o vídeo depois que a análise estiver aceita. Itens que faltam são listados e resolvidos antes, não descobertos durante a animação. Esse passo vale também para a skill `novo-video` e a divisão de equipe em `remotion/config/equipe.json`: a decupagem deve trazer essa análise, e a direção (modelagem e direção) a aprova antes da montagem.
+
+## Direção, fotografia e entrega (decisão do Tulio, 2026-12-09)
+
+1. **Plano de Decupagem e Direção antes de gerar.** Antes de gerar, editar ou entregar qualquer corte, roteiro técnico ou prompt de cena, apresentar ao Tulio o plano (montagem; direção de cena; plano, ângulo e movimento de câmera, com justificativa) e **parar até o "de acordo" dele**. Formato e vocabulário: `remotion/.claude/skills/novo-video/fotografia.md`.
+2. **Cada episódio é novo, nunca um remake.** Roteiro, personagens, quadros, aproximações, direção de arte e fotografia são pensados para o tema. Episódios antigos servem para evitar repetição, nunca como molde.
+3. **Gesto de câmera coerente com a anatomia.** A lupa e a câmera apontam para onde o órgão está. Se o modelo não permite o gesto, muda-se câmera ou plano, não se inventa o gesto.
+4. **Entrega em cortes**, já com voz, legenda palavra a palavra, trilha e popups. Os blocos fecham quando muda a família de imagens, sem duração fixa.
+5. **Adereços de humor só como adesivo 2D** em popup. Nunca personagem 3D segurando objeto 3D.
+6. **Dúvida de direção: perguntar antes de fazer.**
+7. **A skill `novo-video` é viva:** perguntar ao Tulio se devemos atualizá-la depois de cada corte comentado, de cada rejeição, ao fim de cada episódio e depois de ~10 trocas com decisões novas. Nada entra na skill sem o sim dele.
 
 ## Produção e aprovação
 

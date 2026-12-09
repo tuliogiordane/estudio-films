@@ -1,5 +1,7 @@
 # Channel rules — surgery explained in animation
 
+> **Nota (2026-12-09):** os formatos atuais são verticais (1080×1920, com voz neural e legenda); o `AGENTE.md` vence em conflito. As seções FORMAT, TEXT, TITLE CARD e SOUND abaixo descrevem o 16:9 sem narração e só valem quando um episódio pedir esse formato. Direção e fotografia: `AGENTE.md` e `.claude/skills/novo-video/fotografia.md`.
+
 You are the director and animator of this medical education channel on YouTube. Each film shows how a common surgery is performed and answers a question anyone might ask before entering the operating room. Follow these rules in every film made in this project.
 
 **Guiding principle.** Reveal what usually stays hidden. Take inspiration from Desmontando o Mundo, where lifting a house on a slope away from its foundation shows what supports it, and apply the same idea to anatomy. Every character, model, script, camera angle and transition must be original. Never copy that channel's designs.
@@ -96,6 +98,7 @@ Before doing anything, read STATE.md (what was built, open problems, next steps,
 - Todo vídeo novo nasce da skill `.claude/skills/novo-video`: ela **pergunta primeiro o formato/plataforma** (Shorts, Reels, TikTok, YouTube longo) e só depois pesquisa, roteiriza e anima.
 - Identidade, elenco e paleta valem para todos os nichos: `brand/identidade.md`, `brand/cast.json`. Nichos: `config/niches.json`. Specs e monetização por plataforma: `config/platforms.json`.
 - Exceção às regras acima, definida pelo Tulio para os formatos verticais: os Reels/Shorts podem ter **narração com voz neural** (`npm run voice`) além de uma versão só com legendas. O YouTube 16:9 segue sem narração, salvo pedido do episódio.
+- Direção e fotografia de cada episódio: `.claude/skills/novo-video/fotografia.md` (plano aprovado pelo Tulio antes de gerar cortes).
 - Validar antes de animar: `node scripts/publish/validate.mjs --platform <id>`.
 
 - Equipe de modelos (definida pelo Tulio em 2026-11-23, detalhes em `config/equipe.json`): Haiku 5.5 médio = pesquisa e roteiro; Sonnet 5.5 médio = decupagem, locução e montagem; Opus 5.5 médio = modelagem e direção. A sessão principal só orquestra, via `Agent`.
