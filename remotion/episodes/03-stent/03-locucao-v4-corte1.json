@@ -55,6 +55,26 @@
    "id": "cateter",
    "quem": "lupa",
    "texto_v4": "Um cateter fino sobe pelas artérias do braço até o coração."
+  },
+  {
+   "id": "balao",
+   "quem": "lupa",
+   "texto_v4": "No ponto entupido, um balão é inflado e empurra a placa contra a parede."
+  },
+  {
+   "id": "stent",
+   "quem": "lupa",
+   "texto_v4": "Depois, fica o stent: uma malha metálica que mantém a artéria aberta."
+  },
+  {
+   "id": "croche",
+   "quem": "nena",
+   "texto_v4": "[amused] Mas gente! Isso que eu chamo de ter crochê até nas veias!"
+  },
+  {
+   "id": "mas",
+   "quem": "lupa",
+   "texto_v4": "Mas o stent não cura a causa: a artéria pode voltar a estreitar."
   }
  ]
 }

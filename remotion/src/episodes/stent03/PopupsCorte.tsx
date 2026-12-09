@@ -146,3 +146,15 @@ const CamAtlas: React.FC<{ largura: number }> = ({ largura }) => {
   }, [camera, largura, width, height]);
   return null;
 };
+
+/** Adesivo 2D do crochê (novelo e agulha), desenho plano. */
+export const AdesivoCroche: React.FC<{ t: number; x: number; y: number; w?: number }> = ({ t, x, y, w = 260 }) => (
+  <Adesivo t={t} x={x} y={y} w={w} giro={-10} balanco={6}>
+    <circle cx={86} cy={116} r={56} fill="#fff" stroke="#fff" strokeWidth={22} />
+    <rect x={150} y={20} width={14} height={160} rx={7} transform="rotate(32 157 100)" fill="#fff" stroke="#fff" strokeWidth={22} />
+    <circle cx={86} cy={116} r={56} fill="#e9739b" stroke={CONTORNO} strokeWidth={6} />
+    <path d="M38 100 Q86 74 134 104 M32 124 Q86 96 140 130 M46 152 Q88 126 130 154" fill="none" stroke="#ffd0e0" strokeWidth={6} strokeLinecap="round" />
+    <rect x={150} y={20} width={14} height={160} rx={7} transform="rotate(32 157 100)" fill="#c99a63" stroke={CONTORNO} strokeWidth={6} />
+    <path d="M128 126 Q150 118 152 96" fill="none" stroke="#e9739b" strokeWidth={6} strokeLinecap="round" />
+  </Adesivo>
+);
