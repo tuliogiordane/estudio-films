@@ -3,9 +3,10 @@
 //  - <PipoVidro>: o Pipo deitado na maca, vista por cima. Dentro de um QUADRADO (centro + meio-lado, em metros do mundo) o corpo
 //    vira vidro menta translúcido e mostra os órgãos; fora do quadrado ele continua opaco. O quadrado cresce do aro da lupa até o
 //    corpo todo (corte por planos de recorte verticais: a câmera zenital olha reto para baixo, então o recorte vira um quadrado na tela).
-//    Só a cabeça e as mãos ficam opacas.
+//    Só a cabeça fica opaca (as mãos viram vidro junto com o corpo: opacas, pareciam soltas ao lado do tronco).
 //  - <OrgaosApendice>: intestino grosso e apêndice do BodyParts3D (public/modelos/apendicite06/orgaos-apendice.glb, CC BY 4.0,
-//    © DBCLS; crédito na descrição), em escala de criança de 6 anos (0,6 do adulto), no espaço do modelo do Pipo.
+//    © DBCLS; crédito na descrição), os PROTAGONISTAS, em escala de criança de 6 anos, no espaço do modelo do Pipo.
+//  - <OrgaosTronco>: os demais órgãos do tronco (orgaos-abdomen.glb, mesmo sistema), coadjuvantes discretos que enchem o tronco.
 //  - <LupaDeitada>: a lupa quadrada da Lupa (malhas mag_* do lupa_v3, aro menta), deitada sobre a barriga, cabo saindo pela direita.
 //  - <PontoDor>: ponto menta de brilho FIXO (não pisca) sobre a barriga.
 //  - <MiniSilhueta>: Pipo 2D de frente no canto superior direito, com o ponto aceso (D/E para ler o lado do paciente).
@@ -62,14 +63,34 @@ const aplicaRecorte = (root: THREE.Object3D, planos: THREE.Plane[], dentro: bool
 };
 
 /* ───────────────────────── Órgãos (BodyParts3D) ─────────────────────────
- * Eixos do GLB (medidos): x = esquerda do paciente, y = para trás (posterior), z = para cima (cranial); 1 unidade = 57 mm de adulto.
- * No modelo do Pipo (x = esquerda, y = cima, z = frente): (x, y, z)_pipo = s·(gx, gz, −gy) + O  → rotação −90° em X.
- * Escala: 0,6 do adulto = 0,6 × 0,057 m = 0,0342 m por unidade (o Pipo mede ~1,15 m: um menino de 6 anos).
- * Moldura do cólon centrada no meio do corpo (x), ceco na altura do quadril (y 0,47; o umbigo está em 0,545).
- * Profundidade: a pele do Pipo vai de z −0,057 a +0,057; o cólon (sem o reto) vai de −0,040 a +0,040 (folga de ~1,7 cm na frente e atrás).
+ * Dois GLBs no MESMO sistema (origem no centro do ceco, 1 unidade = 57 mm de adulto):
+ *  - orgaos-apendice.glb (scripts/blender/apendice_bp3d.py): cólon e apêndice, os PROTAGONISTAS;
+ *  - orgaos-abdomen.glb (scripts/blender/abdomen_bp3d.py): o resto do tronco (delgado, estômago, fígado, vesícula, pâncreas, baço,
+ *    rins, bexiga, esôfago, pulmões, coração), mais discretos.
+ * Eixos do GLB (medidos): x = esquerda do paciente, y = para trás (posterior), z = para cima (cranial).
+ * No modelo do Pipo (x = esquerda, y = cima, z = frente): (x, y, z)_pipo = (s·gx, s·gz, −sProf·gy) + O  → rotação −90° em X.
+ * Escala NÃO uniforme, de propósito:
+ *  - largura e altura: 0,68 do adulto (s = 0,68 × 0,057 m por unidade). É a proporção de um menino de 6 anos (1,15 m) para o adulto
+ *    do BodyParts3D, e é o máximo que cabe: com 0,75 os pulmões e o fígado passavam da lateral do peito (o tronco do Pipo tem só
+ *    ~0,085 de meia-largura no peito) e a ponta dos pulmões subia para o pescoço;
+ *  - profundidade: 0,46 do adulto. O Pipo é um boneco achatado (tronco com 11 cm de espessura no modelo; um adulto tem ~22): com a
+ *    mesma escala da largura, fígado e pulmões furavam a pele da frente e das costas. Pela câmera de cima isso não aparece.
+ * Posição: x = linha média do corpo do BodyParts3D (centro da caixa torácica, gx 1,14); o umbigo do adulto fica ~1,1 unidade acima do
+ * centro do ceco (entre L3 e L4), então o ceco vai para y = 0,545 − 1,1·s (o umbigo do Pipo, 0,545, não muda).
  * O RETO fica oculto: é pélvico e posterior, passava da pele das costas e não ajuda a história. */
-export const ORGAOS = { s: 0.6 * 0.057, centroX: 1.28, ceco: 0.47, profundidade: -0.002 };
+const S_ORG = 0.68 * 0.057;
+export const ORGAOS = { s: S_ORG, sProf: 0.46 * 0.057, centroX: 1.14, ceco: 0.545 - 1.1 * S_ORG, profundidade: 0.004 };
 const ORGAOS_VISIVEIS = ["Ceco", "Colon_Ascendente", "Colon_Transverso", "Colon_Descendente", "Apendice"];
+
+/** Grupo que leva o espaço do GLB (BodyParts3D) para o espaço do modelo do Pipo. */
+const EspacoOrgaos: React.FC<{ children: React.ReactNode }> = ({ children }) => {
+  const { s, sProf, centroX, ceco, profundidade } = ORGAOS;
+  return (
+    <group position={[-s * centroX, ceco, profundidade]} rotation={[-Math.PI / 2, 0, 0]} scale={[s, sProf, s]}>
+      {children}
+    </group>
+  );
+};
 
 export const OrgaosApendice: React.FC<{ planos?: THREE.Plane[]; inflamado?: boolean; brilho?: number; esconde?: string[] }> = ({ planos, inflamado = false, brilho = 0.45, esconde = [] }) => {
   const gltf = useLoader(GLTFLoader, staticFile("modelos/apendicite06/orgaos-apendice.glb"));
@@ -109,11 +130,121 @@ export const OrgaosApendice: React.FC<{ planos?: THREE.Plane[]; inflamado?: bool
     });
     if (planos) aplicaRecorte(cena, planos, true);
   });
-  const { s, centroX, ceco, profundidade } = ORGAOS;
   return (
-    <group position={[-s * centroX, ceco, profundidade]} rotation={[-Math.PI / 2, 0, 0]} scale={s}>
+    <EspacoOrgaos>
       <primitive object={cena} />
-    </group>
+    </EspacoOrgaos>
+  );
+};
+
+/** Aparência dos coadjuvantes: cores de tecido suaves (sem vermelho-sangue), brilho menor que o do cólon.
+ * `ordem` = ordem de desenho (de trás para a frente, câmera de cima): fixa e sem empates, para nada piscar. O cólon e o apêndice são desenhados
+ * depois (30). `veu` = translúcido SEM escrita de profundidade: não tapa o que vem depois (o cólon aparece através dele). */
+type Look = { cor: string; opacidade: number; ordem: number; veu?: boolean; brilho?: number };
+export const LOOK_TRONCO: Record<string, Look> = {
+  Rim_D: { cor: "#b48468", opacidade: 1, ordem: 21 },
+  Rim_E: { cor: "#b48468", opacidade: 1, ordem: 21.1 },
+  Baco: { cor: "#a8737f", opacidade: 1, ordem: 21.2 },
+  Esofago: { cor: "#e2b4a9", opacidade: 1, ordem: 21.3 },
+  Pancreas: { cor: "#e9d2a2", opacidade: 1, ordem: 22 },
+  Duodeno: { cor: "#efc6ba", opacidade: 1, ordem: 22.1 },
+  Coracao: { cor: "#c98a8a", opacidade: 1, ordem: 23 },
+  Figado: { cor: "#b97a80", opacidade: 1, ordem: 24 },
+  Estomago: { cor: "#e8aca6", opacidade: 1, ordem: 23.5 },
+  Vesicula: { cor: "#a9c79c", opacidade: 1, ordem: 25 },
+  Bexiga: { cor: "#f1e5cf", opacidade: 1, ordem: 25.1 },
+  Delgado: { cor: "#f0c3b6", opacidade: 1, ordem: 26 },
+  // alças do íleo que, vistas de cima, passam na frente do ceco e do apêndice: só um véu claro
+  Delgado_SobreCeco: { cor: "#f0c3b6", opacidade: 0.3, ordem: 27, veu: true },
+  // pulmões: véu por cima das bordas do coração e do alto do fígado (como na anatomia vista de frente)
+  Pulmao_D: { cor: "#f2d3d3", opacidade: 0.55, ordem: 28, veu: true },
+  Pulmao_E: { cor: "#f2d3d3", opacidade: 0.55, ordem: 28.1, veu: true },
+};
+
+/** Ajustes ao corpo do Pipo, medidos contra a malha da pele (nada sai da pele, nem de frente, nem de lado, nem pelas costas):
+ *  - TÓRAX (pulmões, coração, esôfago): o peito do Pipo é mais estreito e mais curto que o do adulto em proporção; o tórax encolhe
+ *    para 85% na largura e na altura (a partir da base dos pulmões, gz 3,7) e 80% na profundidade. Sem isso, a ponta dos pulmões
+ *    entrava no pescoço e a lateral passava da pele do peito.
+ *  - PELVE (delgado e bexiga): abaixo do ceco (gz < 0) a altura vai a 75%, senão a bexiga e as alças mais baixas desciam para
+ *    entre as pernas (a virilha do Pipo fica em y 0,44). O ceco, o apêndice e o cólon não mudam. */
+const TORAX = { centro: [1.14, 0.45, 3.7], escala: [0.85, 0.8, 0.85], nomes: ["Pulmao_D", "Pulmao_E", "Coracao", "Esofago"] };
+const PELVE = { fator: 0.75, nomes: ["Delgado", "Delgado_SobreCeco", "Bexiga"] };
+const ajustaAoPipo = (nome: string, g: THREE.BufferGeometry) => {
+  if (TORAX.nomes.includes(nome)) {
+    const [cx, cy, cz] = TORAX.centro;
+    const [ex, ey, ez] = TORAX.escala;
+    g.applyMatrix4(new THREE.Matrix4().makeTranslation(cx, cy, cz).multiply(new THREE.Matrix4().makeScale(ex, ey, ez)).multiply(new THREE.Matrix4().makeTranslation(-cx, -cy, -cz)));
+  }
+  if (PELVE.nomes.includes(nome)) {
+    const p = g.attributes.position as THREE.BufferAttribute;
+    for (let i = 0; i < p.count; i++) {
+      const z = p.getZ(i);
+      if (z < 0) p.setZ(i, z * PELVE.fator);
+    }
+    p.needsUpdate = true;
+    g.computeVertexNormals();
+  }
+};
+
+/** Os demais órgãos do tronco (BodyParts3D), no mesmo espaço do <OrgaosApendice>. `discreto` (0..1) apaga tudo junto (cena 5: foco no
+ * apêndice); `esconde` = nomes que não aparecem. */
+export const OrgaosTronco: React.FC<{ planos?: THREE.Plane[]; discreto?: number; esconde?: string[]; brilho?: number }> = ({ planos, discreto = 1, esconde = [], brilho = 0.3 }) => {
+  const gltf = useLoader(GLTFLoader, staticFile("modelos/apendicite06/orgaos-abdomen.glb"));
+  const cena = useMemo(() => {
+    const r = gltf.scene.clone(true);
+    r.updateMatrixWorld(true);
+    r.traverse((o) => {
+      const m = o as THREE.Mesh;
+      if (!m.isMesh) return;
+      const nome = m.name.replace(/_\d+$/, "");
+      // geometria própria já no espaço do GLB (assa a transformação do nó) e ajustada ao tronco do Pipo
+      const g = m.geometry.clone();
+      g.applyMatrix4(m.matrixWorld);
+      ajustaAoPipo(nome, g);
+      m.geometry = g;
+      m.position.set(0, 0, 0);
+      m.quaternion.identity();
+      m.scale.set(1, 1, 1);
+      const look = LOOK_TRONCO[nome] ?? { cor: "#e8c4b8", opacidade: 1, ordem: 26 };
+      const c = (m.material as THREE.MeshStandardMaterial).clone();
+      c.color.set(look.cor);
+      c.emissive.set(look.cor);
+      c.emissiveIntensity = brilho;
+      c.roughness = 0.6;
+      c.side = THREE.FrontSide;
+      c.transparent = true; // fila dos transparentes (depois do vidro do corpo), na ordem fixa de LOOK_TRONCO
+      c.depthWrite = !look.veu;
+      // o estômago passa um pouco por dentro do fígado (malhas de adulto achatadas na profundidade): empurra a profundidade dele
+      // para trás, senão a linha de encontro com o fígado fica serrilhada
+      if (nome === "Estomago") {
+        c.polygonOffset = true;
+        c.polygonOffsetFactor = 2;
+        c.polygonOffsetUnits = 4;
+      }
+      c.userData.opacidade = look.opacidade;
+      m.material = c;
+      m.userData.nome = nome;
+      m.castShadow = false;
+      m.receiveShadow = false;
+      m.frustumCulled = false;
+      m.renderOrder = look.ordem;
+    });
+    return r;
+  }, [gltf, brilho]);
+  useLayoutEffect(() => {
+    cena.traverse((o) => {
+      const m = o as THREE.Mesh;
+      if (!m.isMesh) return;
+      const mat = m.material as THREE.MeshStandardMaterial;
+      mat.opacity = mat.userData.opacidade * discreto;
+      m.visible = discreto > 0.01 && !esconde.includes(m.userData.nome);
+    });
+    if (planos) aplicaRecorte(cena, planos, true);
+  });
+  return (
+    <EspacoOrgaos>
+      <primitive object={cena} />
+    </EspacoOrgaos>
   );
 };
 
@@ -158,9 +289,11 @@ export const PipoVidro: React.FC<{
   pose?: Pose;
   opacidade?: number;
   inflamado?: boolean;
+  /** Demais órgãos do tronco (0 = só cólon e apêndice; 1 = tronco cheio). */
+  tronco?: number;
   /** Filhos no espaço do modelo do Pipo (ponto da dor, rastro...), desenhados por cima. */
   children?: React.ReactNode;
-}> = ({ centro, meio, morphs, pose, opacidade = 0.24, inflamado, children }) => {
+}> = ({ centro, meio, morphs, pose, opacidade = 0.24, inflamado, tronco = 1, children }) => {
   const g = ENCOSTO_PIPO;
   const [cx, cz] = centro;
   const h = Math.max(0, meio);
@@ -191,9 +324,10 @@ export const PipoVidro: React.FC<{
       <NaMaca id="pipo_v3" encostoGraus={g} morphs={morphs} pose={poseFinal} ik={IK_BRACOS} onPosed={posarFora}>
         {children}
       </NaMaca>
-      {/* B: corpo de vidro (cabeça e mãos opacas) + órgãos, recortados DENTRO do quadrado */}
+      {/* B: corpo de vidro (só a cabeça opaca) + órgãos, recortados DENTRO do quadrado */}
       {h > 0 ? (
-        <NaMaca id="pipo_v3" encostoGraus={g} morphs={morphs} pose={poseFinal} ik={IK_BRACOS} onPosed={posarDentro} bodyOpacity={opacidade} opaque={["hand"]} hideExtra={ROUPA}>
+        <NaMaca id="pipo_v3" encostoGraus={g} morphs={morphs} pose={poseFinal} ik={IK_BRACOS} onPosed={posarDentro} bodyOpacity={opacidade} hideExtra={ROUPA}>
+          <OrgaosTronco planos={dentro} discreto={tronco} />
           <OrgaosApendice planos={dentro} inflamado={inflamado} />
         </NaMaca>
       ) : null}

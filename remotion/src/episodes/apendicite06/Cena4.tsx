@@ -2,8 +2,8 @@
 // Fala da Lupa (fora de quadro): "A dor costuma começar perto do umbigo." (~3,2 s).
 // Primeiro uso da BARRIGA DE VIDRO (BarrigaVidro.tsx): corte seco para PD ZENITAL (câmera por cima, olhando reto para baixo,
 // cabeça do Pipo no topo do quadro). A lupa quadrada da Lupa entra pela direita e pousa sobre o umbigo; o quadrado de vidro se
-// espalha do aro da lupa para o corpo (sem mergulho: a câmera não atravessa a lente). O corpo vira vidro menta, só a cabeça e as mãos
-// ficam opacas, e aparecem o intestino grosso e o apêndice (BodyParts3D, escala de criança). A lupa sai, o ponto menta acende no
+// espalha do aro da lupa para o corpo (sem mergulho: a câmera não atravessa a lente). O corpo vira vidro menta (só a cabeça fica
+// opaca) e aparece o tronco cheio (BodyParts3D, escala de criança): cólon e apêndice em destaque, os outros órgãos discretos. A lupa sai, o ponto menta acende no
 // umbigo (brilho fixo). Câmera estática por 1 s, depois pan/tilt leve para centralizar o umbigo.
 // Braços ao lado do corpo (a mão no umbigo taparia o ponto). A Lupa fica fora de quadro: de pé ao lado da maca o braço dela não
 // alcança a barriga com a lupa deitada; só a lupa entra, com o cabo saindo pela direita (a mão está fora do quadro).
