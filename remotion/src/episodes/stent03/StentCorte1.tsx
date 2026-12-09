@@ -29,7 +29,7 @@ export const STENT_CORTE1_FRAMES = C1_CENA1 + C1_CENA2 + C1_CENA3;
 const AnelPulso: React.FC<{ f: number }> = ({ f }) => {
   const k = 1 + 0.06 * Math.sin((f / FPS) * Math.PI * 2 * 1.1);
   return (
-    <mesh position={[0.404, 1.245, 0.8]} scale={k}>
+    <mesh position={[0.364, 1.05, 0.74]} scale={k}>
       <torusGeometry args={[0.055, 0.0085, 16, 48]} />
       <meshStandardMaterial color="#5fe3b5" emissive="#5fe3b5" emissiveIntensity={0.9} />
     </mesh>
@@ -69,10 +69,10 @@ export const Cena2: React.FC = () => {
   const solta = suave(f, 0, 18);
   const aj = {
     torcao: -0.8,
-    centro: mix([0.62, 1.36, 0.88], [0.5, 1.22, 0.7], k),
-    esq: mix([0.146, 1.515, 0.44], [0.1, 0.9, 0.34], solta),
+    centro: mix([0.42, 1.14, 0.88], [0.5, 1.22, 0.7], k),
+
   };
-  const mao = mix(NENA_MAO_ESTENDIDA, [-0.1, 0.78, 0.12], solta);
+  const mao = NENA_MAO_ESTENDIDA;
   return (
     <AbsoluteFill>
       <Consultorio cam={CAM2} aj={aj} nenaMao={mao} nena={{ browUp: 0.25, smile: 0.3, blink: autoBlink(f, FPS, 9) }} />
@@ -90,7 +90,7 @@ export const Cena3: React.FC = () => {
   const susto = 1 - suave(f, 45, 75);
   const base: Morphs = { browUp: 0.4 + 0.6 * susto, wide: 0.7 * susto, smile: 0.5 * (1 - susto), blink: autoBlink(f, FPS, 21) };
   const peito = suave(f, 50, 80);
-  const mao = mix(NENA_MAO_ESTENDIDA, [-0.06, 0.9, 0.16], suave(f, 0, 14) * (1 - 0) );
+  const mao = mix(NENA_MAO_ESTENDIDA, [-0.06, 0.9, 0.16], suave(f, 0, 14));
   void peito;
   const nico: Morphs = { open: 0.45 * susto, browUp: 0.8 * susto, wide: 0.6 * susto, smile: 0.7 * (1 - susto), blink: autoBlink(f, FPS, 3) };
   return (

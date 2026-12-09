@@ -52,9 +52,9 @@ const Banco: React.FC = () => (
 const PEGADA: Pegada = { torcao: 0, rolo: (-87.5 * Math.PI) / 180 };
 
 export type AjusteLupa = { centro: V3; normal: V3; polo: V3; lado: V3; torcao: number; esq: V3; poloEsq: V3 };
-export const AJUSTE: AjusteLupa = { centro: [0.62, 1.36, 0.88], normal: [-1, 0.1, 0.1], polo: [0.9, 0.9, 0], lado: [0, -0.28, 0], torcao: 0.8, esq: [0.146, 1.515, 0.44], poloEsq: [0.5, -0.5, -0.3] };
+export const AJUSTE: AjusteLupa = { centro: [0.42, 1.14, 0.88], normal: [-1, 0.1, 0.1], polo: [0.9, 0.9, 0], lado: [0, -0.28, 0], torcao: -0.8, esq: [0.186, 1.33, 0.62], poloEsq: [0.5, -0.5, -0.3] };
 
-export const NENA_MAO_ESTENDIDA: V3 = [-0.1, 1.0, 0.46];
+export const NENA_MAO_ESTENDIDA: V3 = [-0.14, 0.8, 0.3];
 export const Consultorio: React.FC<{ nenaMao?: V3; nenaRotY?: number; aj?: Partial<AjusteLupa>; cam: CamC; nena?: Morphs; lupa?: Morphs; nenaPose?: Pose; lupaPose?: Pose; extra?: React.ReactNode }> = ({ nenaMao = NENA_MAO_ESTENDIDA, nenaRotY = 0, aj: ajIn, cam, nena, lupa, nenaPose, lupaPose, extra }) => {
   const aj = { ...AJUSTE, ...ajIn };
   const { width, height } = useVideoConfig();
