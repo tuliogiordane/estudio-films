@@ -11,7 +11,7 @@ import { useThree } from "@react-three/fiber";
 import React, { useLayoutEffect } from "react";
 import { AbsoluteFill, Audio, Sequence, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import * as THREE from "three";
-import { CAST_SCALE, type Pose } from "../../brand/Cast3D";
+import { CAST_SCALE, solveTwoBone, type Pose } from "../../brand/Cast3D";
 import { camRosto, Cenario3D, encostoPara, NaMaca } from "../../brand/CenarioTeste";
 import { autoBlink, visemesFromWords, type Morphs, type WordTiming } from "../../brand/expressions";
 import { Sombra } from "../catarata05/Capa";
@@ -54,13 +54,151 @@ const Cam: React.FC<{ position: V3; target: V3; fov: number }> = ({ position, ta
 
 /** Umbigo do pipo_v3 no espaço do modelo (em pé): logo acima do cós do macacão (y 0,50), frente da barriga em z ≈ 0,085. */
 export const UMBIGO_PIPO: V3 = [0, 0.545, 0.085];
-/** Alvo do PULSO direito (espaço do modelo): com o punho dobrado, a palma cobre o umbigo e os dedos encostam no bolso do macacão. */
-const PULSO_R: V3 = [-0.045, 0.55, 0.095];
-const COTOVELO_R: V3 = [-0.4, 0.6, -0.05]; // cotovelo para fora, apoiado no colchão ao lado do corpo
-/** Punho dobrado para a barriga: o antebraço sobe do colchão e a mão deita sobre o macacão (conferido de lado). */
-const PUNHO_R: V3 = [35, 0, 0];
 
-export const ApendiciteCena3: React.FC<{ debugCam?: { position: V3; target: V3; fov: number }; marca?: boolean; maoRot?: V3; pulso?: V3; cotovelo?: V3 }> = ({ debugCam, marca, maoRot = PUNHO_R, pulso = PULSO_R, cotovelo = COTOVELO_R }) => {
+// ---------------------------------------------------------------------------------------------------------------
+// MÃOS. O pipo_v3 não tem ossos de dedo nem morphs: cada mão é uma peça rígida presa ao osso hand.L/R, com os dedos
+// esticados (pose de repouso, braço caído: dedos para -y, palma para o corpo, polegar para a frente +z).
+// Para a mão parecer relaxada, os dedos são dobrados AQUI, só nesta cena, numa cópia da geometria (o GLB não muda):
+// curvatura constante a partir dos nós dos dedos, mais no mindinho que no indicador, e o polegar chega um pouco para a palma.
+// A mão direita é posta pela palma: o centro da palma vai para `palma` (espaço do modelo) com a palma virada para `normal`,
+// os dedos seguem a linha do antebraço (punho reto), com um leve desvio para o lado do mindinho e um leve dobrar do punho.
+// ---------------------------------------------------------------------------------------------------------------
+const nomeOsso = (n: string) => n.replace(/[.\s_]/g, "");
+const GRAU = Math.PI / 180;
+/** Medidas da mão do pipo_v3 (espaço de repouso do GLB). */
+const MAO = { noDedos: 0.403, ponta: 0.377, eixoDedos: 0.14, eixoPalma: 0.147, polegarZ: 0.012, polegarTopo: 0.44, separaPolegar: 0.021 };
+const sstep = (a: number, b: number, x: number) => {
+  const t = Math.min(1, Math.max(0, (x - a) / (b - a)));
+  return t * t * (3 - 2 * t);
+};
+/** Dobra os dedos (graus na ponta do dedo médio) e chega o polegar para a palma. `s` = +1 mão direita (palma para +x), -1 esquerda. */
+const dobrarDedos = (mesh: THREE.Mesh, s: 1 | -1, curl: number, polegar: number) => {
+  const chave = `${curl}|${polegar}`;
+  if (mesh.userData.dedos === chave) return;
+  const orig: THREE.BufferGeometry = mesh.userData.geoOriginal ?? mesh.geometry;
+  mesh.userData.geoOriginal = orig;
+  const g = orig.clone();
+  const P = g.attributes.position as THREE.BufferAttribute;
+  const Nn = g.attributes.normal as THREE.BufferAttribute;
+  const L = MAO.noDedos - MAO.ponta;
+  const x0 = -s * MAO.eixoDedos;
+  const xp = -s * MAO.eixoPalma;
+  for (let i = 0; i < P.count; i++) {
+    let x = P.getX(i);
+    let y = P.getY(i);
+    let z = P.getZ(i);
+    let nx = Nn.getX(i);
+    let ny = Nn.getY(i);
+    let nz = Nn.getZ(i);
+    // polegar (lado +z, acima dos nós dos dedos): gira em torno de um eixo vertical na base, para o lado da palma
+    if (polegar && y > MAO.noDedos - 0.004 && y < MAO.polegarTopo && z > MAO.polegarZ) {
+      const a = polegar * GRAU * sstep(MAO.polegarZ, MAO.polegarZ + 0.01, z) * sstep(MAO.polegarTopo, MAO.polegarTopo - 0.01, y);
+      const u = s * (x - xp);
+      const w = z - MAO.polegarZ;
+      const c = Math.cos(a);
+      const sn = Math.sin(a);
+      x = xp + s * (u * c + w * sn);
+      z = MAO.polegarZ - u * sn + w * c;
+      const nu = s * nx;
+      nx = s * (nu * c + nz * sn);
+      nz = -nu * sn + nz * c;
+    }
+    // dedos: dobra com curvatura constante a partir dos nós (y < noDedos), para o lado da palma
+    if (y < MAO.noDedos && z < MAO.separaPolegar) {
+      const cascata = 1 + 0.35 * Math.min(1, Math.max(-1, -z / 0.017)); // mindinho (−z) dobra mais que o indicador
+      const R = L / (curl * GRAU * cascata);
+      const d = MAO.noDedos - y;
+      const phi = d / R;
+      const u = s * (x - x0);
+      const r = R - u;
+      x = x0 + s * (R - r * Math.cos(phi));
+      y = MAO.noDedos - r * Math.sin(phi);
+      const nu = s * nx;
+      const nd = -ny;
+      const c = Math.cos(phi);
+      const sn = Math.sin(phi);
+      nx = s * (nu * c + nd * sn);
+      ny = -(-nu * sn + nd * c);
+    }
+    P.setXYZ(i, x, y, z);
+    Nn.setXYZ(i, nx, ny, nz);
+  }
+  P.needsUpdate = true;
+  Nn.needsUpdate = true;
+  g.computeBoundingSphere();
+  mesh.geometry = g;
+  mesh.userData.dedos = chave;
+};
+
+type MaoNaBarriga = {
+  /** Centro da palma (espaço do modelo). */
+  palma: V3;
+  /** Para onde a palma olha (espaço do modelo): para dentro da barriga. */
+  normal: V3;
+  /** Desvio do punho para o lado do mindinho (graus, natural 5–15). */
+  desvio: number;
+  /** Dobra do punho para o lado da palma (graus; negativo levanta os dedos). */
+  flexao: number;
+  cotovelo: V3;
+};
+/** Centro da palma da mão direita no espaço do osso hand.R (repouso: x = palma, y = dedos). */
+const PALMA_LOCAL = new THREE.Vector3(0.012, 0.024, -0.003);
+
+const posarMaoDireita = (root: THREE.Object3D, m: MaoNaBarriga, log?: boolean) => {
+  let hand: THREE.Object3D | undefined;
+  root.traverse((o) => {
+    if (!hand && (o as THREE.Bone).isBone && nomeOsso(o.name) === "handR") hand = o;
+  });
+  const fore = hand?.parent;
+  const upper = fore?.parent;
+  if (!hand || !fore || !upper) return;
+  const rootQ = root.getWorldQuaternion(new THREE.Quaternion());
+  const N = new THREE.Vector3(...m.normal).normalize();
+  const Q = new THREE.Quaternion();
+  const quadro = () => {
+    root.updateMatrixWorld(true);
+    const e = root.worldToLocal(fore.getWorldPosition(new THREE.Vector3()));
+    const w = root.worldToLocal(hand!.getWorldPosition(new THREE.Vector3()));
+    const ante = w.clone().sub(e).normalize();
+    const F = ante.clone().sub(N.clone().multiplyScalar(ante.dot(N))).normalize().applyAxisAngle(N, m.desvio * GRAU);
+    F.multiplyScalar(Math.cos(m.flexao * GRAU)).add(N.clone().multiplyScalar(Math.sin(m.flexao * GRAU))).normalize();
+    const X = N.clone().sub(F.clone().multiplyScalar(N.dot(F))).normalize();
+    const Z = X.clone().cross(F);
+    Q.setFromRotationMatrix(new THREE.Matrix4().makeBasis(X, F, Z));
+    return { ante, X, F, Z, e, w };
+  };
+  for (let i = 0; i < 5; i++) {
+    quadro();
+    const alvo = new THREE.Vector3(...m.palma).sub(PALMA_LOCAL.clone().applyQuaternion(Q));
+    solveTwoBone(root, upper, fore, hand, alvo.toArray() as V3, m.cotovelo);
+  }
+  const k = quadro();
+  const pq = fore.getWorldQuaternion(new THREE.Quaternion());
+  hand.quaternion.copy(pq.invert().multiply(rootQ.clone().multiply(Q)));
+  hand.updateMatrixWorld(true);
+  if (log) {
+    // ângulos do punho: antebraço visto no quadro da mão
+    const fl = Math.asin(Math.max(-1, Math.min(1, k.ante.dot(k.X)))) / GRAU;
+    const dv = Math.asin(Math.max(-1, Math.min(1, k.ante.dot(k.Z)))) / GRAU;
+    const ombro = root.worldToLocal(upper.getWorldPosition(new THREE.Vector3()));
+    console.log(`[maoMundo] ${hand.getWorldPosition(new THREE.Vector3()).toArray().map((v) => v.toFixed(3))}`);
+    console.log(`[mao] ombro ${ombro.toArray().map((v) => v.toFixed(3))} cotovelo ${k.e.toArray().map((v) => v.toFixed(3))} pulso ${k.w.toArray().map((v) => v.toFixed(3))} flexao-punho ${fl.toFixed(1)} desvio ${dv.toFixed(1)} dedos ${k.F.toArray().map((v) => v.toFixed(2))}`);
+  }
+};
+
+/** Mão direita sobre o umbigo: palma um pouco à direita do umbigo (lado dele), deitada no macacão. */
+// Palma um pouco virada para o meio do corpo (abraça o lado direito da barriga); cotovelo encostado no flanco.
+// O Pipo tem barriga alta e antebraço curto: com o cotovelo no colchão o antebraço ficaria em pé e o punho dobrado demais.
+const MAO_R: MaoNaBarriga = { palma: [-0.012, 0.548, 0.087], normal: [0.4, 0.05, -1], desvio: 6, flexao: 2, cotovelo: [-0.35, 0.6, -0.2] };
+const CURL_R = 42;
+const CURL_L = 55;
+/** Braço esquerdo largado ao lado do corpo: o pulso desce até o colchão (o braço de repouso fica no ar) e o cotovelo dobra um pouco. */
+const PULSO_L: V3 = [0.165, 0.455, -0.04];
+const COTOVELO_L: V3 = [0.4, 0.62, -0.1];
+/** Mão esquerda meio virada para baixo (pronação de 70°): dorso para cima, dedos dobrados encostando no colchão. */
+const MAO_L: V3 = [0, 70, 0];
+
+export const ApendiciteCena3: React.FC<{ debugCam?: { position: V3; target: V3; fov: number }; marca?: boolean; mao?: Partial<MaoNaBarriga>; curl?: number; curlL?: number; polegar?: number; maoL?: V3; pulsoL?: V3; log?: boolean }> = ({ debugCam, marca, mao, curl = CURL_R, curlL = CURL_L, polegar = 22, maoL = MAO_L, pulsoL = PULSO_L, log }) => {
   const f = useCurrentFrame();
   const { width, height } = useVideoConfig();
   const g = encostoPara("pipo_v3");
@@ -70,7 +208,17 @@ export const ApendiciteCena3: React.FC<{ debugCam?: { position: V3; target: V3; 
   const pose: Pose = {
     spine: [g + 0.8 * resp, 0, 0],
     head: [-g * 0.5 + 32, 0, -5], // queixo um pouco para baixo (olha a barriga) e cabeça inclinada para o lado dele
-    "hand.R": maoRot,
+    "hand.L": maoL,
+  };
+  const m: MaoNaBarriga = { ...MAO_R, ...mao };
+  const posar = (root: THREE.Object3D) => {
+    root.traverse((o) => {
+      const mesh = o as THREE.Mesh;
+      if (!mesh.isMesh) return;
+      if (o.name === "hand_R") dobrarDedos(mesh, 1, curl, polegar);
+      if (o.name === "hand_L") dobrarDedos(mesh, -1, curlL, polegar * 0.6);
+    });
+    posarMaoDireita(root, m, log);
   };
 
   // dor leve: ponta de dentro da sobrancelha levantada, olhos um pouco baixos e meio fechados, boca pequena
@@ -81,6 +229,7 @@ export const ApendiciteCena3: React.FC<{ debugCam?: { position: V3; target: V3; 
   const cab = camRosto("pipo_v3").target; // centro da cabeça (mundo)
   const CAM_ALVO: V3 = [cab[0], cab[1], cab[2] + 0.47];
   const CAM_POS: V3 = [CAM_ALVO[0] + 0.32, CAM_ALVO[1] + 1.7, CAM_ALVO[2] + 1.48];
+  if (log) console.log(`[cam] alvo ${CAM_ALVO.map((v) => v.toFixed(3))} pos ${CAM_POS.map((v) => v.toFixed(3))}`);
 
   return (
     <AbsoluteFill style={{ background: "#0b4a50" }}>
@@ -99,7 +248,8 @@ export const ApendiciteCena3: React.FC<{ debugCam?: { position: V3; target: V3; 
             encostoGraus={g}
             morphs={rosto}
             pose={pose}
-            ik={{ "hand.R": { target: pulso, pole: cotovelo } }}
+            ik={{ "hand.L": { target: pulsoL, pole: COTOVELO_L } }}
+            onPosed={posar}
           >
             {marca ? (
               <mesh position={UMBIGO_PIPO}><sphereGeometry args={[0.012, 12, 8]} /><meshBasicMaterial color="#ff00ff" depthTest={false} /></mesh>
