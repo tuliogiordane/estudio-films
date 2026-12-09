@@ -138,7 +138,7 @@ const CateterBalao: React.FC<{ infla: number }> = ({ infla }) => {
 };
 
 /** Tecido novo (neoíntima): camada fina rosada que cresce por dentro do stent, cobrindo as hastes e estreitando de leve o vaso. t 0..1. */
-const NEO_MAX = 0.11; // raio perdido no ponto máximo (~14% do lúmen)
+const NEO_MAX = 0.34; // raio perdido no ponto máximo (~45% do lúmen): o estreitamento precisa ser visível
 const Neointima: React.FC<{ t: number }> = ({ t }) => {
   const geo = useMemo(() => {
     const nz = 100, na = 28, esp = NEO_MAX * t;
@@ -266,8 +266,8 @@ export const estadoStent = (f: number): EstadoCena => ({
 /** beat "mas" (149 quadros): stent já no lugar; tecido novo cresce por dentro (20–110) enquanto a câmera recua e sobe de leve. */
 export const estadoMas = (f: number): EstadoCena => ({
   x: 0, infla: 0, compressao: 0.12, stentE: 1, stentVisivel: true, balaoVisivel: false, pulso: 0, brilho: 0,
-  neo: ent(f, 20, 110, 0, 1, Easing.inOut(Easing.quad)),
-  largura: ent(f, 0, 149, 3.0, 5.2, Easing.inOut(Easing.cubic)), elev: ent(f, 0, 149, 24, 30, Easing.inOut(Easing.cubic)),
+  neo: ent(f, 20, 125, 0, 1, Easing.inOut(Easing.quad)),
+  largura: ent(f, 0, 149, 3.0, 3.8, Easing.inOut(Easing.cubic)), elev: ent(f, 0, 149, 24, 28, Easing.inOut(Easing.cubic)),
 });
 
 /** piada do crochê (135 quadros): stent parado, corta para a malha de crochê (30–82) e volta ao stent. A Nena entra na montagem. */

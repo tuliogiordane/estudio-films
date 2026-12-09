@@ -12,7 +12,7 @@ import { JanelaLupa } from "../catarata05/JanelaLupa";
 import { Etapa, Legenda, Rotulo } from "../catarata05/Legendas";
 import { falando } from "../catarata05/Mergulho";
 import { CenaBalaoStent, estadoStent, FRAMES_BALAO, FRAMES_MAS, FRAMES_STENT, SequenciaBalao, SequenciaMas, SequenciaStent } from "./BalaoStent";
-import { AdesivoCroche, JanelaNena, JanelaNico } from "./PopupsCorte";
+import { AdesivoCroche, JanelaNena } from "./PopupsCorte";
 
 const FPS = 30;
 const suave = (f: number, a: number, b: number) => tween(f, a, b, 0, 1, Easing.inOut(Easing.sin));
@@ -58,13 +58,11 @@ const Cena13: React.FC = () => {
   const cues = visemesFromWords(falaCroche.words, FPS);
   const ri = suave(f, 70, 90);
   const nena = (t: number): Morphs => falando({ browUp: 0.35 * (1 - ri), smile: 0.3 + 0.7 * ri, squint: 0.6 * ri }, t, cues);
-  const nico = (t: number): Morphs => ({ smile: 0.4 + 0.5 * suave(t, 60, 90), browUp: 0.3, squint: 0.4 * suave(t, 70, 95) });
   return (
     <AbsoluteFill>
       <CenaBalaoStent {...estadoStent(159)} />
       <Etapa texto="3/4 · Reparo" entra={-20} />
       <JanelaNena de={-100} ate={9999} reacao={(t) => nena(t - 100)} cabeca={(t) => [0, 3 * Math.sin((t - 100) / 6) * ri, 0]} />
-      <JanelaNico de={0} cues={[]} base={nico} cabeca={() => [0, 0, 0]} />
       <AdesivoCroche t={f - tCroche} x={420} y={760} />
       <Audio src={staticFile("voice/stent/pt-v4/croche.mp3")} />
       <Legenda texto={falaCroche.text} palavras={falaCroche.words} />
