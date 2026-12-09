@@ -1,0 +1,230 @@
+{
+  "_nota": "Roteiro do episódio 06 (apendicite e apendicectomia em criança). Episódio novo, escrito para este tema (anti-template). Falas em PT-BR, sem campo en (roteiro só PT aceito pelo validador desde 2026-12-03). 'pt' traz marcas de emoção entre colchetes no início do trecho; o limite de voz conta o texto sem as marcas. Vozes: ElevenLabs eleven_v4. Zeca e Pipo ainda não têm voz v4 aprovada (ver 01-pesquisa.md, pendências). Fatos e fontes: 01-pesquisa.md. Validar com --platform tiktok (faixa ideal 61-120 s, alvo deste episódio 75-90 s). [2026-12-09] Aplicadas as correções do Portão 1 (03-direcao-roteiro.md) e a piada nº 12 do Tulio (fala do Pipo). Vozes: Zeca=Andre Luiz, Pipo=Nandinha.",
+  "voices": {
+    "model": "eleven_v4",
+    "lupa": {
+      "nome": "Raquel",
+      "id": "GDzHdQOi6jjf8zaXhCYD"
+    },
+    "zeca": {
+      "nome": "Andre Luiz",
+      "id": "71UaF1rBHO8vXlliAqQg"
+    },
+    "pipo": {
+      "nome": "Nandinha - Sweet Brazilian Youth",
+      "id": "2X9Z76WMMBAwEqPIZQjd",
+      "nota": "aprovada pelo Tulio em 2026-12-09; voz de criança nova bloqueada pela ElevenLabs"
+    }
+  },
+  "baseRate": "+0%",
+  "cenasNovas": [
+    "passeio-corrida: Zeca correndo num caminho de parque com o Pipo no colo; Pixel pode aparecer atrás (passeio).",
+    "consultorio-lupa: consultório da Lupa, com maca de blocos.",
+    "pipo-barriga: Pipo deitado na maca, com a mão na barriga.",
+    "barriga-umbigo: corpo de bloco visto de frente, com um ponto menta no umbigo e a dor descendo para o lado direito de baixo.",
+    "apendice-corte: corte do intestino grosso com o apêndice pequeno preso nele, do lado direito de baixo.",
+    "zeca-rindo: Zeca com a mão na nuca, sorrindo, ao lado do apêndice em 2D.",
+    "apendice-inflamado: apêndice em corte, com a parede mais espessa e um tom amarelo-claro.",
+    "antibiotico-leve: comprimido de blocos ao lado do apêndice em corte, com seta de volta da inflamação.",
+    "cirurgia-cortes: barriga de bloco com três furos pequenos e uma câmera fina entrando.",
+    "escola-volta: porta de escola de blocos, com Pipo acenando.",
+    "pronto-socorro: entrada de pronto-socorro de blocos, com cruz menta.",
+    "zeca-tela: Zeca com o dedo apontando para uma caixa de comentário em 2D.",
+    "lupa-final: Lupa acena com a lupa, e o aviso aparece no rodapé."
+  ],
+  "beats": [
+    {
+      "id": "gancho",
+      "estrutura": "gancho",
+      "quem": "zeca",
+      "scene": "passeio-corrida",
+      "cena": "Zeca corre num caminho de parque com o Pipo no colo. Pixel vem atrás.",
+      "pt": "[surprised] Mãe, o Pipo tá com dor de barriga! Será apendicite?",
+      "callout": {
+        "pt": "SERÁ APENDICITE?"
+      }
+    },
+    {
+      "id": "acolhe",
+      "estrutura": "desenvolvimento",
+      "quem": "lupa",
+      "scene": "consultorio-lupa",
+      "cena": "Lupa abre a porta do consultório, com a lupa na mão e o Zeca ao lado.",
+      "pt": "[warm] Fez bem em trazer seu irmão logo, filho."
+    },
+    {
+      "id": "dor",
+      "estrutura": "desenvolvimento",
+      "quem": "pipo",
+      "scene": "pipo-barriga",
+      "cena": "Pipo deitado na maca, com a mão na barriga.",
+      "pt": "[sad] Dói bem aqui."
+    },
+    {
+      "id": "surpresa1a",
+      "estrutura": "surpresa 1",
+      "quem": "lupa",
+      "scene": "barriga-umbigo",
+      "cena": "Corpo de bloco visto de frente. Um ponto menta marca o umbigo.",
+      "pt": "[calm] A dor costuma começar perto do umbigo.",
+      "callout": {
+        "pt": "A DOR COMEÇA NO UMBIGO"
+      }
+    },
+    {
+      "id": "surpresa1b",
+      "estrutura": "surpresa 1",
+      "quem": "lupa",
+      "scene": "barriga-umbigo",
+      "cena": "A dor desce, em seta, para o lado direito de baixo.",
+      "pt": "Depois, ela desce para o lado direito de baixo."
+    },
+    {
+      "id": "confirma",
+      "estrutura": "desenvolvimento",
+      "quem": "lupa",
+      "scene": "consultorio-lupa",
+      "cena": "Lupa de jaleco com a lupa sobre a barriga do Pipo; ícone 2D de ultrassom em popup.",
+      "pt": "Mas quem confirma é o médico, com exames.",
+      "callout": {
+        "pt": "SÓ O MÉDICO CONFIRMA"
+      }
+    },
+    {
+      "id": "pergunta",
+      "estrutura": "desenvolvimento",
+      "quem": "pipo",
+      "scene": "pipo-barriga",
+      "cena": "Pipo levanta a cabeça, curioso.",
+      "pt": "[curious] E o que é apêndice?"
+    },
+    {
+      "id": "surpresa2a",
+      "estrutura": "surpresa 2",
+      "quem": "lupa",
+      "scene": "apendice-corte",
+      "cena": "Corte do intestino grosso. O apêndice, um tubo pequeno, aparece preso nele, do lado direito de baixo.",
+      "pt": "[calm] Um tubinho preso ao intestino grosso, bem onde a dor chega.",
+      "callout": {
+        "pt": "APÊNDICE: TUBINHO PRESO AO INTESTINO"
+      }
+    },
+    {
+      "id": "surpresa2b",
+      "estrutura": "surpresa 2",
+      "quem": "lupa",
+      "scene": "apendice-corte",
+      "cena": "Um selo menta aparece sobre o apêndice, com um ponto de interrogação.",
+      "pt": "Ele não tem função essencial conhecida.",
+      "callout": {
+        "pt": "SEM FUNÇÃO ESSENCIAL CONHECIDA"
+      }
+    },
+    {
+      "id": "piada",
+      "estrutura": "piada",
+      "quem": "pipo",
+      "scene": "pipo-barriga",
+      "cena": "Pipo deitado na maca, olhando a própria barriga de olhos arregalados, com o apêndice em 2D pequeno ao lado.",
+      "pt": "[amazed] Tem um tubinho dentro de mim e eu nem sabia? Posso dar nome pra ele?"
+    },
+    {
+      "id": "inflamado1",
+      "estrutura": "desenvolvimento",
+      "quem": "lupa",
+      "scene": "apendice-inflamado",
+      "cena": "Apêndice em corte, com a parede mais espessa e um tom amarelo-claro.",
+      "pt": "[calm] Quando ele inflama, às vezes com infecção, é apendicite.",
+      "callout": {
+        "pt": "APENDICITE"
+      }
+    },
+    {
+      "id": "inflamado2",
+      "estrutura": "desenvolvimento",
+      "quem": "lupa",
+      "scene": "apendice-inflamado",
+      "cena": "A parede do apêndice aparece mais grossa, e a cor muda.",
+      "pt": "Sem cuidado, ele pode estourar, e isso é grave."
+    },
+    {
+      "id": "surpresa3a",
+      "estrutura": "surpresa 3",
+      "quem": "lupa",
+      "scene": "cirurgia-cortes",
+      "cena": "Título na tela: apendicectomia.",
+      "pt": "[calm] O tratamento padrão é tirar o apêndice: a apendicectomia.",
+      "callout": {
+        "pt": "APENDICECTOMIA"
+      }
+    },
+    {
+      "id": "leve",
+      "estrutura": "desenvolvimento",
+      "quem": "lupa",
+      "scene": "antibiotico-leve",
+      "cena": "Comprimido de blocos ao lado do apêndice, com uma seta que volta.",
+      "pt": "Em alguns casos leves, o médico tenta só antibiótico. Mas a inflamação pode voltar.",
+      "callout": {
+        "pt": "QUEM DECIDE É O MÉDICO"
+      }
+    },
+    {
+      "id": "surpresa3b",
+      "estrutura": "surpresa 3",
+      "quem": "lupa",
+      "scene": "cirurgia-cortes",
+      "cena": "Barriga de bloco com três furos pequenos.",
+      "pt": "Na cirurgia, em geral, bastam poucos cortes pequenos.",
+      "callout": {
+        "pt": "POUCOS CORTES PEQUENOS"
+      }
+    },
+    {
+      "id": "surpresa3c",
+      "estrutura": "surpresa 3",
+      "quem": "lupa",
+      "scene": "cirurgia-cortes",
+      "cena": "Uma câmera fina entra pelos cortes.",
+      "pt": "Por um deles entra uma câmera fina, que mostra lá dentro."
+    },
+    {
+      "id": "escola",
+      "estrutura": "desenvolvimento",
+      "quem": "lupa",
+      "scene": "escola-volta",
+      "cena": "Porta de escola de blocos, com Pipo acenando.",
+      "pt": "[warm] Muitas crianças voltam à escola em até uma semana. Esporte, só mais tarde."
+    },
+    {
+      "id": "socorro",
+      "estrutura": "desenvolvimento",
+      "quem": "lupa",
+      "scene": "pronto-socorro",
+      "cena": "Entrada de pronto-socorro de blocos, com cruz menta.",
+      "pt": "[calm] Dor de barriga forte, ou que vai piorando? Procure o pronto-socorro na hora.",
+      "callout": {
+        "pt": "PRONTO-SOCORRO NA HORA"
+      }
+    },
+    {
+      "id": "cta",
+      "estrutura": "fecho (CTA)",
+      "quem": "zeca",
+      "scene": "zeca-tela",
+      "cena": "Zeca aponta para uma caixa de comentário em 2D.",
+      "pt": "[excited] Comente BARRIGA e mande pra quem cuida de criança!",
+      "callout": {
+        "pt": "COMENTE: BARRIGA"
+      }
+    },
+    {
+      "id": "fecho",
+      "estrutura": "fecho",
+      "quem": "lupa",
+      "scene": "lupa-final",
+      "cena": "Lupa acena com a lupa, e um aviso aparece no rodapé da tela.",
+      "pt": "[warm] Este vídeo não substitui consulta médica. Sutura em Pixel."
+    }
+  ]
+}
