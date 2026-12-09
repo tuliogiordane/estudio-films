@@ -95,9 +95,17 @@ Escolha do caminho: perguntar ao Tulio quando houver dúvida; modelo novo de per
 - O Haiku pesquisa: não confie nos fatos dele sem o Portão 1 (a auditoria do Opus).
 
 ## Histórico
+- 2026-12-09: regras do corte 1 do Stent v3 (contato entre personagens, pose simplificada, avental liso).
 - 2026-12-09: v2 — fotografia exclusiva, protocolo de aprovação do Plano de Decupagem e Direção, entrega em cortes por blocos, elenco por tema, regras aprendidas, voz ElevenLabs, manutenção viva. Base: `docs/proposta-skill-novo-video-v2.md` + ressalvas do Tulio.
 
 - 2026-12-09: modelagem 3D por três caminhos; reconstrução GLB → three.js (doc + analisador).
 
 ## Decisões pendentes de registrar
 - (vazio)
+
+## Regras aprendidas no Ep. 03 (Stent v3, corte 1; aprovadas pelo Tulio em 2026-12-09)
+- **Contato entre personagens:** antes de renderizar o corte, testar a pose em quadro isolado e dar zoom nas mãos. Braço atravessando outro braço ou mão torta no cabo reprova o quadro; a capa (quadro 0) é a primeira a conferir.
+- **Se a pose complexa não resolver:** simplificar (braço do paciente apoiado na coxa, objeto encostado) em vez de insistir. Escolha do Tulio.
+- **Roupa lisa (avental):** usar a prop `liso` do `Cast3D` para tirar a textura de tricô.
+- **Elementos de marca presos a uma parte do corpo (anel no pulso):** reposicionar sempre que a pose mudar.
+- **Voz:** se as falas do roteiro escolhido já existem em `public/voice/<ep>/pt-v4/`, reaproveitar antes de gerar de novo.
