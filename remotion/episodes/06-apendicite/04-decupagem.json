@@ -1,0 +1,1438 @@
+{
+ "_nota": "Decupagem do Ep. 06 (apendicite em criança), vertical 1080x1920, 30 fps, PT. Gerada em 2026-12-09 a partir do roteiro aprovado com ajustes (20 beats). Tempos são ESTIMADOS (voz v4 ~15,5 caracteres por segundo + respiro); os reais vêm do manifest de voz. Plano legível em 04c-plano-direcao.md. Nada foi renderizado.",
+ "formato": {
+  "plataformas": [
+   "youtube-shorts",
+   "instagram-reels",
+   "tiktok"
+  ],
+  "largura": 1080,
+  "altura": 1920,
+  "fps": 30,
+  "idioma_render": "pt"
+ },
+ "regras": {
+  "safeZone": "nada essencial abaixo de y 1380",
+  "legenda": "palavra a palavra, y 1240-1350",
+  "chamadasEAvisos": "alto, y 150-300",
+  "pulsoDeLuz": "um só, no beat inflamado1 (apêndice inflama)",
+  "sangue": "nenhum",
+  "adereços": "só adesivo/popup 2D",
+  "movimento": "só humano; problemas resolvidos com câmera",
+  "trilha": "A (public/sfx/identidade/trilha-a.wav) + efeitos originais; sem ambiente"
+ },
+ "elenco": {
+  "lupa": "lupa_v3, Raquel, mãe do Zeca e do Pipo, médica-chefe",
+  "zeca": "zeca_v3, Andre Luiz, irreverente, nunca sério",
+  "pipo": "pipo_v3, Nandinha, 6 anos, paciente",
+  "pixel": "pixel_v2, cachorro, cameo no passeio e no CTA",
+  "maos": "maos.glb, luvas lilás, só na cirurgia"
+ },
+ "mecanismoDeRevelacao": {
+  "nome": "Barriga de vidro e o pontinho que desce",
+  "resumo": "A lupa da Lupa pousa sobre o umbigo do Pipo e o corpo vira vidro a partir do quadrado da lupa, sem a câmera mergulhar. Um ponto menta nasce no umbigo, desce em curva e para no lado direito de baixo, no ponto onde o apêndice está. O ponto vira o contorno do apêndice (match cut). O interior é mostrado só como órgão isolado (intestino grosso em moldura, apêndice em foco). Cirurgia é um esquema de vidro com 3 furos, mão de luva e monitor em popup.",
+  "diferencaDoStent": "Stent: subida pulso a coração, túnel dentro da artéria, grua subindo, anel no pulso. Aqui: descida do umbigo ao lado direito de baixo, vista de fora (zenital e plongée), órgão isolado em plano detalhe, sem túnel, sem mergulho de lupa, sem anel."
+ },
+ "cortes": [
+  {
+   "id": "C1",
+   "nome": "A dor",
+   "beats": [
+    "gancho",
+    "acolhe",
+    "dor",
+    "surpresa1a",
+    "surpresa1b",
+    "confirma"
+   ],
+   "descricao": "Parque, corrida, consultório e barriga de vidro (a dor desce do umbigo)",
+   "cenarios": [
+    "cenario-parque (novo)",
+    "cenario_sala_v1 (porta e maca)",
+    "barriga de vidro (pipo_v3 + organs.glb)"
+   ],
+   "inicio_s": 0.0,
+   "fim_s": 19.1,
+   "duracao_s": 19.1,
+   "frames": 573
+  },
+  {
+   "id": "C2",
+   "nome": "O tubinho",
+   "beats": [
+    "pergunta",
+    "surpresa2a",
+    "surpresa2b",
+    "piada"
+   ],
+   "descricao": "Pipo pergunta, intestino grosso e apêndice, piada do Pipo",
+   "cenarios": [
+    "consultório (maca)",
+    "intestino grosso isolado (organs.glb)"
+   ],
+   "inicio_s": 19.1,
+   "fim_s": 33.8,
+   "duracao_s": 14.7,
+   "frames": 441
+  },
+  {
+   "id": "C3",
+   "nome": "Quando inflama",
+   "beats": [
+    "inflamado1",
+    "inflamado2",
+    "surpresa3a",
+    "leve"
+   ],
+   "descricao": "Apêndice inflamado, perigo, título apendicectomia e antibiótico leve",
+   "cenarios": [
+    "apêndice em corte (organs.glb + anel novo)",
+    "cartão título 2D"
+   ],
+   "inicio_s": 33.8,
+   "fim_s": 52.1,
+   "duracao_s": 18.3,
+   "frames": 549
+  },
+  {
+   "id": "C4",
+   "nome": "A cirurgia pequena",
+   "beats": [
+    "surpresa3b",
+    "surpresa3c",
+    "escola"
+   ],
+   "descricao": "Barriga com furos, câmera fina, volta à escola",
+   "cenarios": [
+    "esquema de cirurgia (novo)",
+    "porta de escola de blocos (novo)"
+   ],
+   "inicio_s": 52.1,
+   "fim_s": 65.9,
+   "duracao_s": 13.8,
+   "frames": 414
+  },
+  {
+   "id": "C5",
+   "nome": "Segurança e CTA",
+   "beats": [
+    "socorro",
+    "cta",
+    "fecho"
+   ],
+   "descricao": "Pronto-socorro, comentário e despedida da Lupa",
+   "cenarios": [
+    "entrada de pronto-socorro (novo)",
+    "fundo liso com Zeca",
+    "consultório ou fundo liso com Lupa"
+   ],
+   "inicio_s": 65.9,
+   "fim_s": 79.9,
+   "duracao_s": 14.0,
+   "frames": 420
+  }
+ ],
+ "totalEstimado": {
+  "segundos": 79.9,
+  "frames": 2397,
+  "nota": "alvo 75 a 90 s; se passar de 90 s depois da voz, cortar o beat 'leve' (-6 s)"
+ },
+ "beats": [
+  {
+   "id": "gancho",
+   "corte": 1,
+   "slot": {
+    "inicio_s": 0.0,
+    "fim_s": 3.8,
+    "inicio_frame": 0,
+    "fim_frame": 114,
+    "duracao_frames": 114
+   },
+   "cena": "passeio-corrida (cenario-parque)",
+   "plano": "Plano americano (PA), chega a PM",
+   "angulo": "Nível do olhar (um pouco abaixo: contra-plongée leve, 5 graus)",
+   "movimentoCamera": "Travelling de frente, câmera recua na mesma velocidade do Zeca; quadro 0 já com ele em movimento",
+   "lente": "normal (~35 mm), profundidade rasa no fundo do parque",
+   "emCena": [
+    {
+     "quem": "zeca_v3",
+     "pose": "anda apressado, Pipo no colo (braços em bandeja)",
+     "expressao": "surpreso, boca aberta"
+    },
+    {
+     "quem": "pipo_v3",
+     "pose": "no colo do Zeca, mão na barriga",
+     "expressao": "desconforto leve"
+    },
+    {
+     "quem": "pixel_v2",
+     "pose": "trota atrás, pequeno, orelhas ao vento (só quique)",
+     "expressao": "normal"
+    }
+   ],
+   "popups": [],
+   "callout": {
+    "texto_pt": "SERÁ APENDICITE?",
+    "posicao": "topo, 2 linhas, y 170-300; inteiro no quadro 0",
+    "aparece_em_frame_relativo": 0
+   },
+   "hud": "nenhum",
+   "sfx": [
+    {
+     "nome": "identidade/zoom-sai",
+     "frame": 0,
+     "volume": 0.25,
+     "obs": "baixo, sem música alta no frame 0"
+    },
+    {
+     "nome": "tap",
+     "frames": [
+      10,
+      25,
+      40,
+      55,
+      70,
+      85,
+      100
+     ],
+     "volume": 0.2,
+     "obs": "passos do Zeca, 1 por passo"
+    }
+   ],
+   "transicaoEntrada": "quadro 0 = capa (sem fade)",
+   "transicaoSaida": "whip pan para a direita (chicote) que cai na porta do consultório",
+   "momentoNarrativo": "Gancho (0 a 3,8 s)",
+   "obs": "GANCHO: pergunta inteira na tela junto da imagem que a provoca. Mãe é chamada pela fala, a Lupa só aparece no beat seguinte."
+  },
+  {
+   "id": "acolhe",
+   "corte": 1,
+   "slot": {
+    "inicio_s": 3.8,
+    "fim_s": 7.0,
+    "inicio_frame": 114,
+    "fim_frame": 210,
+    "duracao_frames": 96
+   },
+   "cena": "consultorio-lupa, porta",
+   "plano": "Plano médio (PM), two-shot",
+   "angulo": "Nível do olhar",
+   "movimentoCamera": "Estático; depois dolly in bem leve (4%) quando a Lupa fala",
+   "lente": "normal (~35 mm)",
+   "emCena": [
+    {
+     "quem": "lupa_v3",
+     "pose": "de jaleco, abre a porta com a mão esquerda, lupa na direita, olha o Zeca com carinho",
+     "expressao": "calma, sorriso"
+    },
+    {
+     "quem": "zeca_v3",
+     "pose": "ofegante, Pipo no colo",
+     "expressao": "preocupado engraçado"
+    },
+    {
+     "quem": "pipo_v3",
+     "pose": "no colo, mão na barriga",
+     "expressao": "triste"
+    }
+   ],
+   "popups": [],
+   "callout": null,
+   "hud": "nenhum",
+   "sfx": [
+    {
+     "nome": "whoosh",
+     "frame": 0,
+     "volume": 0.35,
+     "obs": "whip pan"
+    },
+    {
+     "nome": "tap",
+     "frame": 14,
+     "volume": 0.2,
+     "obs": "porta abrindo"
+    }
+   ],
+   "transicaoEntrada": "whip pan vindo do passeio",
+   "transicaoSaida": "corte seco para o Pipo na maca",
+   "momentoNarrativo": "",
+   "obs": "Mostra de uma vez que a Lupa é a mãe (olhar e o 'filho')."
+  },
+  {
+   "id": "dor",
+   "corte": 1,
+   "slot": {
+    "inicio_s": 7.0,
+    "fim_s": 8.9,
+    "inicio_frame": 210,
+    "fim_frame": 267,
+    "duracao_frames": 57
+   },
+   "cena": "consultorio-lupa, maca (pipo-barriga)",
+   "plano": "Primeiro plano (PP) do Pipo, corpo até o peito",
+   "angulo": "Plongée leve (câmera um pouco acima, olhando para baixo: vulnerabilidade, criança pequena)",
+   "movimentoCamera": "Estático (a atuação do rosto fala)",
+   "lente": "normal (~35 mm)",
+   "emCena": [
+    {
+     "quem": "pipo_v3",
+     "pose": "deitado na maca, mão direita sobre o umbigo (a mesma mão do próximo plano)",
+     "expressao": "triste"
+    }
+   ],
+   "popups": [],
+   "callout": null,
+   "hud": "nenhum",
+   "sfx": [
+    {
+     "nome": "tick",
+     "frame": 3,
+     "volume": 0.2
+    }
+   ],
+   "transicaoEntrada": "corte seco",
+   "transicaoSaida": "corte seco para a barriga de vidro (a mão fica no umbigo, match de posição)",
+   "momentoNarrativo": "",
+   "obs": "A mão no umbigo prepara a surpresa 1; fala curta, 1,9 s."
+  },
+  {
+   "id": "surpresa1a",
+   "corte": 1,
+   "slot": {
+    "inicio_s": 8.9,
+    "fim_s": 12.1,
+    "inicio_frame": 267,
+    "fim_frame": 363,
+    "duracao_frames": 96
+   },
+   "cena": "barriga-umbigo (barriga de vidro)",
+   "plano": "Plano detalhe (PD) do tronco do Pipo",
+   "angulo": "Zenital (câmera sobre a maca, olhando reto para baixo, cabeça do Pipo no topo do quadro)",
+   "movimentoCamera": "Estático por 1 s; a lupa da Lupa entra pelo lado e pousa sobre o umbigo; o vidro se espalha do quadrado da lupa para o tronco inteiro (transição lente-lupa sem mergulho); depois tilt leve para centralizar o umbigo",
+   "lente": "normal (~35 mm), sem zoom",
+   "emCena": [
+    {
+     "quem": "pipo_v3",
+     "pose": "deitado, mãos ao lado do corpo, corpo vira vidro (bodyOpacity), cabeça opaca",
+     "expressao": "neutra"
+    },
+    {
+     "quem": "lupa_v3",
+     "pose": "só o braço e a lupa entram no quadro (lupa deitada sobre o umbigo)",
+     "expressao": "fora de quadro"
+    }
+   ],
+   "popups": [
+    {
+     "tipo": "mini-silhueta do Pipo",
+     "posicao": "canto superior direito, y 330-620",
+     "conteudo": "silhueta com o ponto da dor aceso (ajuda a entender o lado direito do Pipo)"
+    }
+   ],
+   "callout": {
+    "texto_pt": "A DOR COMEÇA NO UMBIGO",
+    "posicao": "topo, y 180-300",
+    "aparece_em_frame_relativo": 14
+   },
+   "hud": "ponto menta no umbigo (brilho constante)",
+   "sfx": [
+    {
+     "nome": "identidade/zoom-entra",
+     "frame": 0,
+     "volume": 0.4
+    },
+    {
+     "nome": "shimmer",
+     "frame": 8,
+     "volume": 0.35,
+     "obs": "vidro se espalhando"
+    },
+    {
+     "nome": "identidade/rotulo",
+     "frame": 14,
+     "volume": 0.4
+    },
+    {
+     "nome": "identidade/marca",
+     "frame": 26,
+     "volume": 0.4,
+     "obs": "ponto menta aceso no umbigo (brilho fixo, não pulsa)"
+    }
+   ],
+   "transicaoEntrada": "corte seco",
+   "transicaoSaida": "continuidade (mesma cena, o ponto começa a se mover)",
+   "momentoNarrativo": "",
+   "obs": "SURPRESA 1 (parte 1). O gesto da lupa aponta para onde está a anatomia: a barriga."
+  },
+  {
+   "id": "surpresa1b",
+   "corte": 1,
+   "slot": {
+    "inicio_s": 12.1,
+    "fim_s": 15.7,
+    "inicio_frame": 363,
+    "fim_frame": 471,
+    "duracao_frames": 108
+   },
+   "cena": "barriga-umbigo (barriga de vidro)",
+   "plano": "Plano detalhe (PD) do tronco, abrindo para plano do abdômen inteiro",
+   "angulo": "Zenital, ligeira inclinação para plongée no final",
+   "movimentoCamera": "Mesma câmera; o pontinho menta desce em curva do umbigo até o lado direito de baixo, deixando um rastro fino; a câmera acompanha com um tilt muito lento (3 s) e para junto com o ponto",
+   "lente": "normal (~35 mm)",
+   "emCena": [
+    {
+     "quem": "pipo_v3",
+     "pose": "igual ao beat anterior",
+     "expressao": "neutra"
+    }
+   ],
+   "popups": [
+    {
+     "tipo": "mini-silhueta",
+     "posicao": "canto superior direito",
+     "conteudo": "ponto acompanha o trajeto também na silhueta"
+    },
+    {
+     "tipo": "seta 2D",
+     "posicao": "sobre o abdômen",
+     "conteudo": "seta fina menta na direção do trajeto (aparece por último, no ponto de chegada)"
+    }
+   ],
+   "callout": null,
+   "hud": "trajeto do ponto (rastro cresce com a fala)",
+   "sfx": [
+    {
+     "nome": "whoosh-low",
+     "frame": 6,
+     "volume": 0.25,
+     "obs": "deslize lento do ponto, 2 s"
+    },
+    {
+     "nome": "tick",
+     "frame": 78,
+     "volume": 0.35,
+     "obs": "chegada do ponto no lado direito de baixo"
+    }
+   ],
+   "transicaoEntrada": "continuidade",
+   "transicaoSaida": "continuidade (o ponto fica parado, no lugar do apêndice)",
+   "momentoNarrativo": "",
+   "obs": "SURPRESA 1 (parte 2). Caminho de CIMA para BAIXO (descida), oposto ao Stent (subida)."
+  },
+  {
+   "id": "confirma",
+   "corte": 1,
+   "slot": {
+    "inicio_s": 15.7,
+    "fim_s": 19.1,
+    "inicio_frame": 471,
+    "fim_frame": 573,
+    "duracao_frames": 102
+   },
+   "cena": "consultorio-lupa, maca",
+   "plano": "Plano médio (PM), two-shot",
+   "angulo": "Nível do olhar, levemente lateral",
+   "movimentoCamera": "Corte seco; dolly out muito leve (3%) enquanto a Lupa fala",
+   "lente": "normal (~35 mm)",
+   "emCena": [
+    {
+     "quem": "lupa_v3",
+     "pose": "de jaleco, de pé ao lado da maca, lupa sobre a barriga do Pipo (pegada fixa), olha o Pipo",
+     "expressao": "calma"
+    },
+    {
+     "quem": "pipo_v3",
+     "pose": "deitado, corpo opaco de volta, mão repousando",
+     "expressao": "curioso"
+    }
+   ],
+   "popups": [
+    {
+     "tipo": "popup ícone de ultrassom",
+     "posicao": "canto superior direito, y 330-620",
+     "conteudo": "sonda de ultrassom 2D com ondas menta (sem sangue, sem agulha)"
+    }
+   ],
+   "callout": {
+    "texto_pt": "SÓ O MÉDICO CONFIRMA",
+    "posicao": "topo, y 180-300",
+    "aparece_em_frame_relativo": 10
+   },
+   "hud": "nenhum",
+   "sfx": [
+    {
+     "nome": "pop",
+     "frame": 10,
+     "volume": 0.5
+    },
+    {
+     "nome": "chime",
+     "frame": 30,
+     "volume": 0.2,
+     "obs": "popup do ultrassom"
+    }
+   ],
+   "transicaoEntrada": "corte seco (o corpo volta opaco)",
+   "transicaoSaida": "corte seco",
+   "momentoNarrativo": "",
+   "obs": "Frase de segurança. Câmera calma e firme."
+  },
+  {
+   "id": "pergunta",
+   "corte": 2,
+   "slot": {
+    "inicio_s": 19.1,
+    "fim_s": 21.1,
+    "inicio_frame": 573,
+    "fim_frame": 633,
+    "duracao_frames": 60
+   },
+   "cena": "consultorio-lupa, maca (pipo-barriga)",
+   "plano": "Primeiro plano (PP)",
+   "angulo": "Nível do olhar",
+   "movimentoCamera": "Estático",
+   "lente": "normal (~35 mm)",
+   "emCena": [
+    {
+     "quem": "pipo_v3",
+     "pose": "deitado, levanta a cabeça do travesseiro (rotação normal do pescoço)",
+     "expressao": "curioso, sobrancelhas altas"
+    }
+   ],
+   "popups": [],
+   "callout": null,
+   "hud": "nenhum",
+   "sfx": [
+    {
+     "nome": "tick",
+     "frame": 3,
+     "volume": 0.2
+    }
+   ],
+   "transicaoEntrada": "corte seco",
+   "transicaoSaida": "corte seco para o apêndice (a lupa leva ao interior)",
+   "momentoNarrativo": "",
+   "obs": "Rápido, 2 s."
+  },
+  {
+   "id": "surpresa2a",
+   "corte": 2,
+   "slot": {
+    "inicio_s": 21.1,
+    "fim_s": 25.6,
+    "inicio_frame": 633,
+    "fim_frame": 768,
+    "duracao_frames": 135
+   },
+   "cena": "apendice-corte (intestino grosso)",
+   "plano": "Plano detalhe (PD) do ceco e do apêndice",
+   "angulo": "Nível do olhar (de frente para o órgão, sem plongée)",
+   "movimentoCamera": "Dolly in suave, 5 s, do intestino grosso inteiro (moldura) até o apêndice, que fica no terço inferior do quadro (y~850-1050)",
+   "lente": "normal para tele curta (~50 mm), fundo desfocado",
+   "emCena": [
+    {
+     "quem": "organs (LI, Cecum, App)",
+     "pose": "intestino grosso em moldura, ceco embaixo, apêndice pequeno saindo dele; intestino delgado muito claro, de fundo",
+     "expressao": "-"
+    }
+   ],
+   "popups": [
+    {
+     "tipo": "popup Lupa",
+     "posicao": "canto superior esquerdo",
+     "conteudo": "cabeça 3D ao vivo da Lupa falando"
+    }
+   ],
+   "callout": {
+    "texto_pt": "APÊNDICE: TUBINHO PRESO AO INTESTINO",
+    "posicao": "topo, 2 linhas, y 180-310",
+    "aparece_em_frame_relativo": 12
+   },
+   "hud": "nenhum",
+   "sfx": [
+    {
+     "nome": "identidade/zoom-entra",
+     "frame": 0,
+     "volume": 0.4,
+     "obs": "a lupa leva ao interior; o ponto da dor do beat 1b vira o apêndice (match cut)"
+    },
+    {
+     "nome": "identidade/rotulo",
+     "frame": 12,
+     "volume": 0.4
+    },
+    {
+     "nome": "pop",
+     "frame": 40,
+     "volume": 0.3,
+     "obs": "apêndice se destaca com contorno menta fixo"
+    }
+   ],
+   "transicaoEntrada": "lente-lupa curta (0,5 s) a partir da barriga do Pipo; o ponto menta reaparece sobre o ceco e vira o contorno do apêndice (eco do beat 1b)",
+   "transicaoSaida": "continuidade",
+   "momentoNarrativo": "",
+   "obs": "SURPRESA 2 (parte 1). 'Corte' = o órgão isolado, sem cortar nada na tela."
+  },
+  {
+   "id": "surpresa2b",
+   "corte": 2,
+   "slot": {
+    "inicio_s": 25.6,
+    "fim_s": 28.8,
+    "inicio_frame": 768,
+    "fim_frame": 864,
+    "duracao_frames": 96
+   },
+   "cena": "apendice-corte",
+   "plano": "Plano detalhe (PD) fechado no apêndice",
+   "angulo": "Nível do olhar",
+   "movimentoCamera": "Dolly in continua mais devagar; para em 2 s (câmera parada para ler o selo)",
+   "lente": "tele curta (~50 mm)",
+   "emCena": [
+    {
+     "quem": "organs (App)",
+     "pose": "apêndice cor rosa-claro, quieto",
+     "expressao": "-"
+    }
+   ],
+   "popups": [
+    {
+     "tipo": "selo 2D",
+     "posicao": "sobre o apêndice, y ~700",
+     "conteudo": "selo menta com '?' grande (sem outro texto)"
+    }
+   ],
+   "callout": {
+    "texto_pt": "SEM FUNÇÃO ESSENCIAL CONHECIDA",
+    "posicao": "topo, 2 linhas, y 180-310",
+    "aparece_em_frame_relativo": 8
+   },
+   "hud": "nenhum",
+   "sfx": [
+    {
+     "nome": "pop",
+     "frame": 8,
+     "volume": 0.45
+    },
+    {
+     "nome": "marca",
+     "frame": 28,
+     "volume": 0.3,
+     "obs": "selo '?' entra"
+    }
+   ],
+   "transicaoEntrada": "continuidade",
+   "transicaoSaida": "corte seco para o Pipo",
+   "momentoNarrativo": "",
+   "obs": "SURPRESA 2 (parte 2). '?' e não 'inútil': respeita a fonte."
+  },
+  {
+   "id": "piada",
+   "corte": 2,
+   "slot": {
+    "inicio_s": 28.8,
+    "fim_s": 33.8,
+    "inicio_frame": 864,
+    "fim_frame": 1014,
+    "duracao_frames": 150
+   },
+   "cena": "consultorio-lupa, maca (pipo-barriga)",
+   "plano": "Plano médio (PM) do Pipo, barriga e rosto no quadro",
+   "angulo": "Plongée leve",
+   "movimentoCamera": "Estático; dolly in lento de 4% só no final da fala",
+   "lente": "normal (~35 mm)",
+   "emCena": [
+    {
+     "quem": "pipo_v3",
+     "pose": "deitado, apoiado nos cotovelos de leve, olha a própria barriga",
+     "expressao": "olhos arregalados, espantado"
+    }
+   ],
+   "popups": [
+    {
+     "tipo": "adesivo 2D",
+     "posicao": "ao lado direito do Pipo, y ~600-900",
+     "conteudo": "apêndice 2D pequeno com crachá 'MEU NOME É ___' (em branco) e olhinhos; quica 2 vezes"
+    }
+   ],
+   "callout": null,
+   "hud": "nenhum",
+   "sfx": [
+    {
+     "nome": "pop",
+     "frame": 50,
+     "volume": 0.45,
+     "obs": "adesivo entra no 'tubinho'"
+    },
+    {
+     "nome": "chime",
+     "frame": 95,
+     "volume": 0.25,
+     "obs": "crachá no 'dar nome'"
+    }
+   ],
+   "transicaoEntrada": "corte seco",
+   "transicaoSaida": "corte seco para o apêndice em corte (volta ao sério)",
+   "momentoNarrativo": "",
+   "obs": "PIADA DO PIPO (única do vídeo). Só o Pipo e o adesivo; ninguém reage na tela."
+  },
+  {
+   "id": "inflamado1",
+   "corte": 3,
+   "slot": {
+    "inicio_s": 33.8,
+    "fim_s": 38.1,
+    "inicio_frame": 1014,
+    "fim_frame": 1143,
+    "duracao_frames": 129
+   },
+   "cena": "apendice-inflamado",
+   "plano": "Plano detalhe (PD), apêndice grande no centro; ao lado, anel de corte (fatia do apêndice) no canto inferior do vidro de apoio",
+   "angulo": "Nível do olhar",
+   "movimentoCamera": "Câmera estável (o espectador acompanha a mudança); push-in muito leve de 3%",
+   "lente": "tele curta (~50 mm)",
+   "emCena": [
+    {
+     "quem": "organs (App) + anel de corte novo",
+     "pose": "no 1o segundo: apêndice e anel normais; um único pulso de luz menta; a cor vira amarelo-claro e a parede do anel engrossa",
+     "expressao": "-"
+    }
+   ],
+   "popups": [
+    {
+     "tipo": "popup Lupa",
+     "posicao": "canto superior esquerdo",
+     "conteudo": "cabeça 3D ao vivo da Lupa"
+    }
+   ],
+   "callout": {
+    "texto_pt": "APENDICITE",
+    "posicao": "topo, y 180-300, amarelo #ffd84a",
+    "aparece_em_frame_relativo": 14
+   },
+   "hud": "nenhum",
+   "sfx": [
+    {
+     "nome": "identidade/pulso",
+     "frame": 10,
+     "volume": 0.5,
+     "obs": "ÚNICO pulso de luz do vídeo"
+    },
+    {
+     "nome": "gel",
+     "frame": 16,
+     "volume": 0.25,
+     "obs": "parede engrossando"
+    },
+    {
+     "nome": "identidade/rotulo",
+     "frame": 14,
+     "volume": 0.4
+    }
+   ],
+   "transicaoEntrada": "corte seco",
+   "transicaoSaida": "continuidade",
+   "momentoNarrativo": "",
+   "obs": "MUDANÇA DECISIVA = apêndice inflama. Aqui entra o único pulso de luz."
+  },
+  {
+   "id": "inflamado2",
+   "corte": 3,
+   "slot": {
+    "inicio_s": 38.1,
+    "fim_s": 41.8,
+    "inicio_frame": 1143,
+    "fim_frame": 1254,
+    "duracao_frames": 111
+   },
+   "cena": "apendice-inflamado",
+   "plano": "Plano detalhe (PD) do anel de corte (parede), depois abre para o apêndice inteiro",
+   "angulo": "Nível do olhar",
+   "movimentoCamera": "Estável; sem tremor",
+   "lente": "tele curta (~50 mm)",
+   "emCena": [
+    {
+     "quem": "organs (App) + anel",
+     "pose": "parede ainda mais grossa; uma linha fina de rachadura aparece num ponto do anel (sem líquido, sem pus, sem explosão)",
+     "expressao": "-"
+    }
+   ],
+   "popups": [
+    {
+     "tipo": "ícone 2D de alerta",
+     "posicao": "sobre o anel, y ~650",
+     "conteudo": "triângulo amarelo com '!' que entra com um quique"
+    }
+   ],
+   "callout": null,
+   "hud": "nenhum",
+   "sfx": [
+    {
+     "nome": "error",
+     "frame": 20,
+     "volume": 0.2,
+     "obs": "bem baixo, só um aviso suave; se soar duro, trocar por 'tick'"
+    },
+    {
+     "nome": "pop",
+     "frame": 20,
+     "volume": 0.35
+    }
+   ],
+   "transicaoEntrada": "continuidade",
+   "transicaoSaida": "corte seco para o título",
+   "momentoNarrativo": "",
+   "obs": "Evitar susto ou imagem forte: 'estourar' é só uma rachadura e um alerta."
+  },
+  {
+   "id": "surpresa3a",
+   "corte": 3,
+   "slot": {
+    "inicio_s": 41.8,
+    "fim_s": 46.1,
+    "inicio_frame": 1254,
+    "fim_frame": 1383,
+    "duracao_frames": 129
+   },
+   "cena": "cirurgia-cortes (título)",
+   "plano": "Plano médio (PM) do cartão/título; fundo é o apêndice desfocado",
+   "angulo": "Nível do olhar",
+   "movimentoCamera": "Estático; a palavra aparece letra por letra (type) e a câmera fica parada",
+   "lente": "normal",
+   "emCena": [
+    {
+     "quem": "lupa_v3",
+     "pose": "no canto inferior esquerdo do quadro, de jaleco, aponta a lupa para o título",
+     "expressao": "calma"
+    }
+   ],
+   "popups": [],
+   "callout": {
+    "texto_pt": "APENDICECTOMIA",
+    "posicao": "centro-alto, y 450-700, letra grande, 2 linhas se precisar (APENDI-/CECTOMIA)",
+    "aparece_em_frame_relativo": 4
+   },
+   "hud": "nenhum",
+   "sfx": [
+    {
+     "nome": "type",
+     "frames": [
+      4,
+      7,
+      10,
+      13,
+      16,
+      19,
+      22,
+      25,
+      28,
+      31,
+      34,
+      37
+     ],
+     "volume": 0.3
+    },
+    {
+     "nome": "identidade/rotulo",
+     "frame": 40,
+     "volume": 0.35
+    }
+   ],
+   "transicaoEntrada": "corte seco",
+   "transicaoSaida": "corte seco para o comprimido",
+   "momentoNarrativo": "",
+   "obs": "SURPRESA 3 (parte 1). Palavra difícil que a criança vai guardar."
+  },
+  {
+   "id": "leve",
+   "corte": 3,
+   "slot": {
+    "inicio_s": 46.1,
+    "fim_s": 52.1,
+    "inicio_frame": 1383,
+    "fim_frame": 1563,
+    "duracao_frames": 180
+   },
+   "cena": "antibiotico-leve",
+   "plano": "Plano detalhe (PD) do apêndice em corte com o comprimido ao lado",
+   "angulo": "Nível do olhar",
+   "movimentoCamera": "Estático; seta curva de volta anima no 'mas'",
+   "lente": "normal",
+   "emCena": [
+    {
+     "quem": "organs (App) + adesivo comprimido",
+     "pose": "apêndice normalizado (amarelo some), comprimido 2D ao lado; no 'mas' a seta curva volta e o amarelo reaparece de leve",
+     "expressao": "-"
+    }
+   ],
+   "popups": [
+    {
+     "tipo": "adesivo comprimido 2D",
+     "posicao": "esquerda do apêndice, y ~800",
+     "conteudo": "comprimido de blocos (já existe AdesivoComprimidos no Stent)"
+    },
+    {
+     "tipo": "seta",
+     "posicao": "curva sobre o apêndice",
+     "conteudo": "seta menta que volta"
+    }
+   ],
+   "callout": {
+    "texto_pt": "QUEM DECIDE É O MÉDICO",
+    "posicao": "topo, y 180-300",
+    "aparece_em_frame_relativo": 50
+   },
+   "hud": "nenhum",
+   "sfx": [
+    {
+     "nome": "pop",
+     "frame": 10,
+     "volume": 0.4
+    },
+    {
+     "nome": "rewind",
+     "frame": 110,
+     "volume": 0.2,
+     "obs": "curto, na seta que volta"
+    },
+    {
+     "nome": "identidade/rotulo",
+     "frame": 50,
+     "volume": 0.35
+    }
+   ],
+   "transicaoEntrada": "corte seco",
+   "transicaoSaida": "corte seco para a barriga com furos",
+   "momentoNarrativo": "",
+   "obs": "Se a voz passar de 90 s, este beat é o primeiro a ser cortado ou encurtado."
+  },
+  {
+   "id": "surpresa3b",
+   "corte": 4,
+   "slot": {
+    "inicio_s": 52.1,
+    "fim_s": 56.2,
+    "inicio_frame": 1563,
+    "fim_frame": 1686,
+    "duracao_frames": 123
+   },
+   "cena": "cirurgia-cortes (esquema)",
+   "plano": "Plano detalhe (PD) do abdômen de vidro (tronco, sem rosto)",
+   "angulo": "Zenital",
+   "movimentoCamera": "Estático; 3 furos menta aparecem um a um na pele de vidro; depois dolly in leve (4%)",
+   "lente": "normal (~35 mm)",
+   "emCena": [
+    {
+     "quem": "pipo_v3",
+     "pose": "deitado, rosto fora de quadro (corte abaixo do queixo), tronco de vidro com campo cirúrgico azul-claro em volta",
+     "expressao": "fora de quadro"
+    }
+   ],
+   "popups": [],
+   "callout": {
+    "texto_pt": "POUCOS CORTES PEQUENOS",
+    "posicao": "topo, y 180-300",
+    "aparece_em_frame_relativo": 12
+   },
+   "hud": "nenhum",
+   "sfx": [
+    {
+     "nome": "tick",
+     "frames": [
+      30,
+      48,
+      66
+     ],
+     "volume": 0.4,
+     "obs": "um por furo"
+    },
+    {
+     "nome": "identidade/rotulo",
+     "frame": 12,
+     "volume": 0.4
+    }
+   ],
+   "transicaoEntrada": "corte seco",
+   "transicaoSaida": "continuidade",
+   "momentoNarrativo": "",
+   "obs": "SURPRESA 3 (parte 2). Rosto fora de quadro para não assustar."
+  },
+  {
+   "id": "surpresa3c",
+   "corte": 4,
+   "slot": {
+    "inicio_s": 56.2,
+    "fim_s": 60.5,
+    "inicio_frame": 1686,
+    "fim_frame": 1815,
+    "duracao_frames": 129
+   },
+   "cena": "cirurgia-cortes (esquema)",
+   "plano": "Plano detalhe (PD) do abdômen; depois plano detalhe do popup do monitor",
+   "angulo": "Zenital, depois sem mudança",
+   "movimentoCamera": "Estático; uma mão enluvada lilás entra pelo alto com um tubo fino e o desliza pelo furo do meio; ao entrar, o popup do monitor abre no canto",
+   "lente": "normal (~35 mm)",
+   "emCena": [
+    {
+     "quem": "maos",
+     "pose": "mão enluvada (lilás), pegada fixa no tubo fino, movimento linear de empurrar (sem giro de pulso)",
+     "expressao": "-"
+    }
+   ],
+   "popups": [
+    {
+     "tipo": "popup monitor",
+     "posicao": "canto superior direito, y 330-700",
+     "conteudo": "tela quadrada com o apêndice visto de perto (render ao vivo do mesmo órgão), borda menta"
+    }
+   ],
+   "callout": null,
+   "hud": "nenhum",
+   "sfx": [
+    {
+     "nome": "identidade/camera",
+     "frame": 50,
+     "volume": 0.45,
+     "obs": "câmera fina entra e o monitor liga"
+    },
+    {
+     "nome": "tap",
+     "frame": 40,
+     "volume": 0.25
+    }
+   ],
+   "transicaoEntrada": "continuidade",
+   "transicaoSaida": "corte seco para a escola",
+   "momentoNarrativo": "",
+   "obs": "SURPRESA 3 (parte 3). A câmera fina mostra por dentro: o popup é o 'olho' dela."
+  },
+  {
+   "id": "escola",
+   "corte": 4,
+   "slot": {
+    "inicio_s": 60.5,
+    "fim_s": 65.9,
+    "inicio_frame": 1815,
+    "fim_frame": 1977,
+    "duracao_frames": 162
+   },
+   "cena": "escola-volta",
+   "plano": "Plano geral (PG), porta da escola de blocos e Pipo em PI",
+   "angulo": "Nível do olhar",
+   "movimentoCamera": "Estático; dolly out lento de 3% revelando a porta",
+   "lente": "normal (~35 mm)",
+   "emCena": [
+    {
+     "quem": "pipo_v3",
+     "pose": "de pé diante da porta da escola, acena com a mão direita (balanço do punho, sem giro)",
+     "expressao": "sorriso"
+    }
+   ],
+   "popups": [
+    {
+     "tipo": "adesivo relógio 2D",
+     "posicao": "canto superior direito",
+     "conteudo": "relógio/'mais tarde' ao lado de uma bola 2D (esporte depois)"
+    }
+   ],
+   "callout": {
+    "texto_pt": "ESCOLA EM ATÉ UMA SEMANA",
+    "posicao": "topo, 2 linhas, y 180-310",
+    "aparece_em_frame_relativo": 10
+   },
+   "hud": "nenhum",
+   "sfx": [
+    {
+     "nome": "chime",
+     "frame": 8,
+     "volume": 0.35,
+     "obs": "alegre, 'tudo bem agora'"
+    },
+    {
+     "nome": "pop",
+     "frame": 90,
+     "volume": 0.3,
+     "obs": "adesivo da bola"
+    }
+   ],
+   "transicaoEntrada": "corte seco",
+   "transicaoSaida": "corte seco para o pronto-socorro",
+   "momentoNarrativo": "",
+   "obs": "Calor e alívio depois da cirurgia. Uma única fala cobre escola e esporte."
+  },
+  {
+   "id": "socorro",
+   "corte": 5,
+   "slot": {
+    "inicio_s": 65.9,
+    "fim_s": 71.5,
+    "inicio_frame": 1977,
+    "fim_frame": 2145,
+    "duracao_frames": 168
+   },
+   "cena": "pronto-socorro",
+   "plano": "Plano geral (PG), entrada do pronto-socorro, Lupa em PI no canto",
+   "angulo": "Contra-plongée leve (porta imponente, ponto de ajuda)",
+   "movimentoCamera": "Dolly in muito lento (4%) em direção à cruz",
+   "lente": "grande-angular suave (~28 mm)",
+   "emCena": [
+    {
+     "quem": "lupa_v3",
+     "pose": "de pé ao lado da entrada, mão esquerda aponta a porta, lupa na direita",
+     "expressao": "séria carinhosa"
+    }
+   ],
+   "popups": [],
+   "callout": {
+    "texto_pt": "PRONTO-SOCORRO NA HORA",
+    "posicao": "topo, y 180-300",
+    "aparece_em_frame_relativo": 10
+   },
+   "hud": "nenhum",
+   "sfx": [
+    {
+     "nome": "identidade/rotulo",
+     "frame": 10,
+     "volume": 0.45
+    },
+    {
+     "nome": "ding",
+     "frame": 60,
+     "volume": 0.2,
+     "obs": "cruz menta acende (brilho fixo)"
+    }
+   ],
+   "transicaoEntrada": "corte seco",
+   "transicaoSaida": "corte seco para o Zeca",
+   "momentoNarrativo": "",
+   "obs": "Mensagem de segurança; câmera firme, sem trepidar."
+  },
+  {
+   "id": "cta",
+   "corte": 5,
+   "slot": {
+    "inicio_s": 71.5,
+    "fim_s": 75.4,
+    "inicio_frame": 2145,
+    "fim_frame": 2262,
+    "duracao_frames": 117
+   },
+   "cena": "zeca-tela",
+   "plano": "Plano médio (PM)",
+   "angulo": "Nível do olhar",
+   "movimentoCamera": "Estático",
+   "lente": "normal (~35 mm)",
+   "emCena": [
+    {
+     "quem": "zeca_v3",
+     "pose": "aponta com o dedo para a caixa de comentário (braço do ombro, dedo reto)",
+     "expressao": "animado, irreverente"
+    },
+    {
+     "quem": "pixel_v2",
+     "pose": "entra pelo canto inferior, abana o rabo (cameo)",
+     "expressao": "feliz"
+    }
+   ],
+   "popups": [
+    {
+     "tipo": "caixa de comentário 2D",
+     "posicao": "canto superior direito, y 330-620",
+     "conteudo": "balão de comentário com 'BARRIGA'"
+    }
+   ],
+   "callout": {
+    "texto_pt": "COMENTE: BARRIGA",
+    "posicao": "topo, y 180-300",
+    "aparece_em_frame_relativo": 8
+   },
+   "hud": "nenhum",
+   "sfx": [
+    {
+     "nome": "pop",
+     "frame": 8,
+     "volume": 0.5
+    },
+    {
+     "nome": "ding",
+     "frame": 40,
+     "volume": 0.2
+    }
+   ],
+   "transicaoEntrada": "corte seco",
+   "transicaoSaida": "corte seco para a Lupa",
+   "momentoNarrativo": "",
+   "obs": "Quem fez o gancho fecha o CTA (simetria)."
+  },
+  {
+   "id": "fecho",
+   "corte": 5,
+   "slot": {
+    "inicio_s": 75.4,
+    "fim_s": 79.9,
+    "inicio_frame": 2262,
+    "fim_frame": 2397,
+    "duracao_frames": 135
+   },
+   "cena": "lupa-final",
+   "plano": "Plano médio (PM)",
+   "angulo": "Nível do olhar",
+   "movimentoCamera": "Estático; dolly out leve no fim",
+   "lente": "normal (~35 mm)",
+   "emCena": [
+    {
+     "quem": "lupa_v3",
+     "pose": "acena com a lupa (balanço do cotovelo, sem girar a lupa)",
+     "expressao": "calma, sorriso"
+    },
+    {
+     "quem": "pipo_v3 e zeca_v3",
+     "pose": "pequenos ao fundo, acenando (opcional)",
+     "expressao": "sorriso"
+    }
+   ],
+   "popups": [],
+   "callout": {
+    "texto_pt": "Este vídeo não substitui consulta médica.",
+    "posicao": "aviso no alto, y 150-260, texto menor, branco sobre faixa translúcida",
+    "aparece_em_frame_relativo": 14
+   },
+   "hud": "nenhum",
+   "sfx": [
+    {
+     "nome": "identidade/marca",
+     "frame": 20,
+     "volume": 0.3
+    }
+   ],
+   "transicaoEntrada": "corte seco",
+   "transicaoSaida": "fade curto para o final",
+   "momentoNarrativo": "",
+   "obs": "O aviso escrito fica no alto (regra do Ep. 03) e a fala diz o nome do canal. Decisão pendente do Tulio: o roteiro diz 'rodapé'."
+  }
+ ],
+ "modelosNovos": [
+  {
+   "nome": "cenario-parque",
+   "paraBeat": [
+    "gancho"
+   ],
+   "existe": "não (só cenario_sala_v1 e cenario_centro_v1 em public/cast3d)",
+   "descricao": "caminho de blocos, grama, 3 árvores de bloco, banco, céu liso; palette do canal",
+   "referencia": "estilo cenario_sala_v1 (blocos, cores do canal)"
+  },
+  {
+   "nome": "pose zeca carregando pipo",
+   "paraBeat": [
+    "gancho",
+    "acolhe"
+   ],
+   "existe": "modelos existem (zeca_v3, pipo_v3); a pose é nova",
+   "descricao": "Zeca com os dois braços em bandeja, Pipo deitado no colo, mão na barriga; testar contato e dedos em quadro isolado",
+   "referencia": "regra 'Contato entre personagens' do SKILL.md (Ep. 03)"
+  },
+  {
+   "nome": "pose andar apressado do Zeca e trote do Pixel",
+   "paraBeat": [
+    "gancho",
+    "cta"
+   ],
+   "existe": "modelos existem; poses novas",
+   "descricao": "ciclo de 2 poses alternadas (passos), sem juntas além do real; Pixel só quica e abana o rabo",
+   "referencia": "-"
+  },
+  {
+   "nome": "pipo_v3 na maca",
+   "paraBeat": [
+    "dor",
+    "pergunta",
+    "piada",
+    "confirma"
+   ],
+   "existe": "parcial: NaMaca já tem medidas do pipo_v3 (CenarioTeste.tsx, OSSOS)",
+   "descricao": "falta a pose mão sobre o umbigo, apoio nos cotovelos e levantar a cabeça",
+   "referencia": "NaMaca de src/brand/CenarioTeste.tsx"
+  },
+  {
+   "nome": "lupa_v3 de jaleco",
+   "paraBeat": [
+    "acolhe",
+    "confirma",
+    "surpresa3a",
+    "socorro",
+    "fecho"
+   ],
+   "existe": "conferir se o traje jaleco já está em lupa_v3 (o Ep. 03 usou avental); sem traje novo se já estiver",
+   "descricao": "mesma Lupa; só o jaleco",
+   "referencia": "cast.json (trajes)"
+  },
+  {
+   "nome": "corpo de vidro do Pipo com órgãos no tamanho dele",
+   "paraBeat": [
+    "surpresa1a",
+    "surpresa1b",
+    "surpresa3b"
+   ],
+   "existe": "parcial: organs.glb (inclui BodyGhost_Abdomen) e bodyOpacity do Cast3D existem; o modelo de órgãos foi feito para o Nico adulto",
+   "descricao": "medir e escalar Org_* para o tronco do Pipo (menor); definir o quadrado de vidro da lupa sobre o umbigo",
+   "referencia": "src/brand/MergulhoLupa.tsx (medição do vidro) e Cast3D bodyOpacity"
+  },
+  {
+   "nome": "ponto da dor com rastro",
+   "paraBeat": [
+    "surpresa1a",
+    "surpresa1b"
+   ],
+   "existe": "parcial: Glow existe em src/episodes/vesicula3d/rig.tsx; o rastro em curva é novo",
+   "descricao": "esfera menta de brilho fixo + fita fina que cresce ao longo da curva umbigo - lado direito de baixo",
+   "referencia": "-"
+  },
+  {
+   "nome": "intestino grosso, ceco e apêndice",
+   "paraBeat": [
+    "surpresa2a",
+    "surpresa2b",
+    "inflamado1",
+    "leve"
+   ],
+   "existe": "sim, em public/cast3d/organs.glb (LI_0..LI_6, Cecum, App_0, App_1)",
+   "descricao": "usar só LI + Cecum + App (e SI bem claro); sem modelagem nova, só enquadrar",
+   "referencia": "organs.glb, via Cast3D only=[...]"
+  },
+  {
+   "nome": "apêndice inflamado em amarelo-claro",
+   "paraBeat": [
+    "inflamado1",
+    "inflamado2",
+    "leve"
+   ],
+   "existe": "parcial: Hid_Org_AppendixInflamed existe em organs.glb, mas é vermelho (#c4403a)",
+   "descricao": "recolorir para amarelo-claro e rosa, nunca vermelho; engrossar via escala do osso App_*",
+   "referencia": "blender/organs.py (linha do AppendixInflamed) ou prop tint do Cast3D"
+  },
+  {
+   "nome": "anel de corte do apêndice (fatia)",
+   "paraBeat": [
+    "inflamado1",
+    "inflamado2"
+   ],
+   "existe": "não",
+   "descricao": "anel simples (dois cilindros) com parede fina e grossa; mostra a parede engrossando e uma rachadura fina",
+   "referencia": "-"
+  },
+  {
+   "nome": "ícone de ultrassom 2D",
+   "paraBeat": [
+    "confirma"
+   ],
+   "existe": "não",
+   "descricao": "sonda quadrada de blocos com 3 ondas menta, borda do popup menta",
+   "referencia": "estilo dos adesivos de src/episodes/stent03/PopupsCorte.tsx"
+  },
+  {
+   "nome": "selo menta com ponto de interrogação",
+   "paraBeat": [
+    "surpresa2b"
+   ],
+   "existe": "não",
+   "descricao": "círculo menta com '?' branco",
+   "referencia": "-"
+  },
+  {
+   "nome": "adesivo 'apêndice com crachá'",
+   "paraBeat": [
+    "piada"
+   ],
+   "existe": "não",
+   "descricao": "apêndice 2D com olhinhos e crachá 'MEU NOME É ___'",
+   "referencia": "AdesivoCroche e AdesivoChave (PopupsCorte.tsx)"
+  },
+  {
+   "nome": "ícone de alerta 2D",
+   "paraBeat": [
+    "inflamado2"
+   ],
+   "existe": "não",
+   "descricao": "triângulo amarelo com '!'",
+   "referencia": "-"
+  },
+  {
+   "nome": "comprimido e seta de volta",
+   "paraBeat": [
+    "leve"
+   ],
+   "existe": "parcial: AdesivoComprimidos existe (PopupsCorte.tsx); a seta curva de volta é nova",
+   "descricao": "reusar o comprimido; seta curva menta",
+   "referencia": "src/episodes/stent03/PopupsCorte.tsx"
+  },
+  {
+   "nome": "esquema da barriga com 3 furos e tubo fino",
+   "paraBeat": [
+    "surpresa3b",
+    "surpresa3c"
+   ],
+   "existe": "não",
+   "descricao": "campo cirúrgico azul-claro ao redor do tronco de vidro; 3 anéis menta; 3 trocartes curtos e tubo fino com ponta quadrada; sem sangue",
+   "referencia": "cenario_centro_v1 tem cenário cirúrgico (AnScreen, ArmBoard), mas a cena é um esquema e não usa a sala"
+  },
+  {
+   "nome": "mão enluvada segurando o tubo",
+   "paraBeat": [
+    "surpresa3c"
+   ],
+   "existe": "parcial: public/cast3d/maos.glb existe; a pose de segurar o tubo é nova",
+   "descricao": "pegada fixa, empurrão linear",
+   "referencia": "maos.glb"
+  },
+  {
+   "nome": "popup monitor (câmera fina)",
+   "paraBeat": [
+    "surpresa3c"
+   ],
+   "existe": "não (o popup circular de cabeça existe; um quadrado com vista de órgão é novo)",
+   "descricao": "quadrado menta com render ao vivo do apêndice",
+   "referencia": "JanelaNena em PopupsCorte.tsx"
+  },
+  {
+   "nome": "porta de escola de blocos",
+   "paraBeat": [
+    "escola"
+   ],
+   "existe": "não",
+   "descricao": "porta larga, placa 'ESCOLA' e janela; cor do canal",
+   "referencia": "-"
+  },
+  {
+   "nome": "adesivo relógio/bola",
+   "paraBeat": [
+    "escola"
+   ],
+   "existe": "parcial: AdesivoRelogio existe; a bola é nova",
+   "descricao": "relógio e bola 2D",
+   "referencia": "PopupsCorte.tsx"
+  },
+  {
+   "nome": "entrada de pronto-socorro de blocos",
+   "paraBeat": [
+    "socorro"
+   ],
+   "existe": "não",
+   "descricao": "porta dupla de vidro, cruz menta no alto, brilho fixo",
+   "referencia": "cenario_centro_v1 tem portas de vidro (DoorGlass0/1), mas a cena é nova"
+  },
+  {
+   "nome": "caixa de comentário 2D",
+   "paraBeat": [
+    "cta"
+   ],
+   "existe": "parcial: StentCorte5.tsx tem o texto 'comente'; conferir se dá para reaproveitar",
+   "descricao": "balão com 'BARRIGA'",
+   "referencia": "src/episodes/stent03/StentCorte5.tsx"
+  }
+ ],
+ "voz": {
+  "estado": "v4 do Ep. 06 ainda não gerada (public/voice/apendicite não existe)",
+  "vozes": "Lupa=Raquel, Zeca=Andre Luiz, Pipo=Nandinha (aprovada 2026-12-09)",
+  "caracteresFalados": 1026
+ }
+}

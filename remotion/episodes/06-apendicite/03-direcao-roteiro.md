@@ -99,7 +99,7 @@ Resultado: 1.028 caracteres em 20 beats, na mesma proporção do validador (1.17
 
 **A1 · `gancho` (Zeca)**
 - De: `[excited] Pipo passou mal no passeio. Será apendicite?`
-- Para: `[surprised] Mãe, o Pipo tá com dor de barriga! Será apendicite?`
+- Para: `[surprised] Mãe, o Pipo está reclamando de uma dor estranha na barriga. Será apendicite?`
 - Callout: `SERÁ APENDICITE?` (inteiro no quadro 0).
 
 **A2 · `acolhe` (Lupa)**
@@ -157,7 +157,7 @@ Nota para a decupagem: o Pipo acenando na porta da escola mostra que ele melhoro
 
 | # | id | Quem | Fala | Callout |
 |---|---|---|---|---|
-| 1 | gancho | Zeca | [surprised] Mãe, o Pipo tá com dor de barriga! Será apendicite? | SERÁ APENDICITE? |
+| 1 | gancho | Zeca | [surprised] Mãe, o Pipo está reclamando de uma dor estranha na barriga. Será apendicite? | SERÁ APENDICITE? |
 | 2 | acolhe | Lupa | [warm] Fez bem em trazer seu irmão logo, filho. | |
 | 3 | dor | Pipo | [sad] Dói bem aqui. | |
 | 4 | surpresa1a | Lupa | [calm] A dor costuma começar perto do umbigo. | A DOR COMEÇA NO UMBIGO |
