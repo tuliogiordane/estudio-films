@@ -70,7 +70,7 @@ Lembre o Tulio dos 3 números: continuaram assistindo (meta 75%), duração méd
 - **Adereços de humor só como adesivo 2D** que "pipoca" na palavra certa. Nunca personagem 3D segurando objeto 3D (rejeitado no Ep. 03).
 
 ## Voz
-- Padrão atual: ElevenLabs `eleven_v4` (Lupa = Raquel, Nico = Marcio, Nena = Edna; demais vozes a definir por episódio). Marcas de emoção entre colchetes (`[curious]`, `[amused]`...). Endpoint com timestamps → `words.json` sem as marcas, para legenda e boca. Normalizar cada fala a −18 LUFS.
+- Padrão atual: ElevenLabs `eleven_v4` (Lupa = Raquel, Nico = Marcio, Nena = Edna; Zeca = Andre Luiz `71UaF1rBHO8vXlliAqQg`, Pipo = Nandinha `2X9Z76WMMBAwEqPIZQjd`; demais a definir por episódio). A ElevenLabs bloqueia desenho de voz infantil: usar voz de biblioteca, sem contornar. Marcas de emoção entre colchetes (`[curious]`, `[amused]`...). Endpoint com timestamps → `words.json` sem as marcas, para legenda e boca. Normalizar cada fala a −18 LUFS.
 - A chave `ELEVENLABS_API_KEY` é variável de usuário do Windows: ler no PowerShell e **nunca imprimir**. Gerar só o necessário, dentro do teto de créditos, pulando falas já existentes.
 
 ## Regras aprendidas (valem para todos os papéis)
@@ -100,6 +100,7 @@ Escolha do caminho: perguntar ao Tulio quando houver dúvida; modelo novo de per
 - 2026-12-09: v2 — fotografia exclusiva, protocolo de aprovação do Plano de Decupagem e Direção, entrega em cortes por blocos, elenco por tema, regras aprendidas, voz ElevenLabs, manutenção viva. Base: `docs/proposta-skill-novo-video-v2.md` + ressalvas do Tulio.
 
 - 2026-12-09: modelagem 3D por três caminhos; reconstrução GLB → three.js (doc + analisador).
+- 2026-12-10: regras do Ep. 06 (apendicite) e produção em lote com revisão no fim (pedido do Tulio).
 
 ## Decisões pendentes de registrar
 - (vazio)
@@ -116,3 +117,19 @@ Escolha do caminho: perguntar ao Tulio quando houver dúvida; modelo novo de per
 - **Texto na tela:** a legenda ocupa y≈1240 a 1350; aviso escrito e chamadas ficam no alto (y 150 a 300), sem tapar rosto.
 - **Voz:** o script `scripts/voice/stent-corte1-gerar.py` gera só as falas que faltam (lista em `episodes/<ep>/03-locucao-v4-corte1.json`); o episódio inteiro custou ~1.150 caracteres. Reaproveitar a voz de falas iguais.
 - **Entrega:** um render por corte (`Stent-CorteN`), conferir quadros, enviar cada um; no fim juntar com ffmpeg (concat) e normalizar o áudio em −14 LUFS (`loudnorm=I=-14:TP=-1.5`).
+
+## Produção em lote (pedido do Tulio em 2026-12-09)
+- Quando ele pedir o episódio ou o lote inteiro "e reviso no final", não parar nos portões de aprovação: seguir o plano, anotar dúvidas e pontos fracos em `08-revisao-do-tulio.md` (cena a cena, com o minuto no vídeo). Fora de um lote, os portões continuam valendo. Publicar nunca entra no lote.
+- Para planejar vários episódios: um arquivo único de revisão (`episodes/revisao-N-cirurgias.md`).
+
+## Regras aprendidas no Ep. 06 (apendicite)
+- **Voz primeiro:** gerar todas as falas antes de animar (`scripts/voice/apendicite-gerar.py` é o modelo, lê o `02-roteiro.json`). Duração da cena = fala + 0,3 s; eventos presos às palavras. Nada de tempo estimado.
+- **Enviar vídeo**, não só quadros, a cada cena ou bloco.
+- **Modelar quando a cena chegar**, não tudo antes.
+- **Blocos em paralelo:** cada agente tem arquivos próprios e um `entry-blocoN.tsx` próprio, sem tocar no `Root.tsx`; no máximo 2 ou 3 de uma vez (limite de uso). Agente que parar por limite é retomado com mensagem, não recriado. Montagem final: `Completo.tsx`, uma trilha só, loudnorm −14 LUFS.
+- **Corpo de vidro:** o tronco tem que estar cheio de órgãos (um órgão sozinho "fica vazio"); o protagonista em destaque e os outros discretos, apagando quando o foco estreita.
+- **Anatomia realista:** BodyParts3D (CC BY 4.0, conferido em 2026-12-10), adaptado ao boneco; créditos em `docs/licencas-modelos.md`.
+- **Mãos do Pipo:** malha rígida; dobrar dedos numa cópia local. **Sorriso do Zeca** é da boca base: usar morph negativo (`rostoZeca.ts`).
+- **Cintilação:** superfícies no mesmo plano (parede e batente) tremem; afastar. Transparências sobrepostas: cuidar da ordem de desenho.
+- **Fatos:** o Haiku citou norma do CFM revogada; na auditoria, conferir se a norma citada está em vigor.
+- **Elenco por idade:** conferir se o procedimento combina com o paciente (adulto, mulher, etc.).
