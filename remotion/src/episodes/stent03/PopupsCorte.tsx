@@ -63,7 +63,7 @@ export const JanelaNico: React.FC<{ de: number; cues: import("../../brand/expres
 };
 
 /** Adesivo 2D: surge com "pop" (escala com folga) e balança. `t` = quadro local desde que apareceu (negativo = ainda não). */
-const Adesivo: React.FC<{ t: number; x: number; y: number; w: number; giro: number; balanco: number; children: React.ReactNode }> = ({ t, x, y, w, giro, balanco, children }) => {
+export const Adesivo: React.FC<{ t: number; x: number; y: number; w: number; giro: number; balanco: number; children: React.ReactNode }> = ({ t, x, y, w, giro, balanco, children }) => {
   if (t < 0) return null;
   const s = tween(t, 0, 12, 0, 1, Easing.out(Easing.back(2.2)));
   const r = giro + Math.sin(t / 5) * balanco * Math.min(1, t / 20);

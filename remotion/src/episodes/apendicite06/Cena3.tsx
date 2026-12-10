@@ -130,7 +130,7 @@ export const dobrarDedos = (mesh: THREE.Mesh, s: 1 | -1, curl: number, polegar: 
   mesh.userData.dedos = chave;
 };
 
-type MaoNaBarriga = {
+export type MaoNaBarriga = {
   /** Centro da palma (espaço do modelo). */
   palma: V3;
   /** Para onde a palma olha (espaço do modelo): para dentro da barriga. */
@@ -144,7 +144,7 @@ type MaoNaBarriga = {
 /** Centro da palma da mão direita no espaço do osso hand.R (repouso: x = palma, y = dedos). */
 const PALMA_LOCAL = new THREE.Vector3(0.012, 0.024, -0.003);
 
-const posarMaoDireita = (root: THREE.Object3D, m: MaoNaBarriga, log?: boolean) => {
+export const posarMaoDireita = (root: THREE.Object3D, m: MaoNaBarriga, log?: boolean) => {
   let hand: THREE.Object3D | undefined;
   root.traverse((o) => {
     if (!hand && (o as THREE.Bone).isBone && nomeOsso(o.name) === "handR") hand = o;
@@ -189,14 +189,14 @@ const posarMaoDireita = (root: THREE.Object3D, m: MaoNaBarriga, log?: boolean) =
 /** Mão direita sobre o umbigo: palma um pouco à direita do umbigo (lado dele), deitada no macacão. */
 // Palma um pouco virada para o meio do corpo (abraça o lado direito da barriga); cotovelo encostado no flanco.
 // O Pipo tem barriga alta e antebraço curto: com o cotovelo no colchão o antebraço ficaria em pé e o punho dobrado demais.
-const MAO_R: MaoNaBarriga = { palma: [-0.012, 0.548, 0.087], normal: [0.4, 0.05, -1], desvio: 6, flexao: 2, cotovelo: [-0.35, 0.6, -0.2] };
-const CURL_R = 42;
-const CURL_L = 55;
+export const MAO_R: MaoNaBarriga = { palma: [-0.012, 0.548, 0.087], normal: [0.4, 0.05, -1], desvio: 6, flexao: 2, cotovelo: [-0.35, 0.6, -0.2] };
+export const CURL_R = 42;
+export const CURL_L = 55;
 /** Braço esquerdo largado ao lado do corpo: o pulso desce até o colchão (o braço de repouso fica no ar) e o cotovelo dobra um pouco. */
-const PULSO_L: V3 = [0.165, 0.455, -0.04];
-const COTOVELO_L: V3 = [0.4, 0.62, -0.1];
+export const PULSO_L: V3 = [0.165, 0.455, -0.04];
+export const COTOVELO_L: V3 = [0.4, 0.62, -0.1];
 /** Mão esquerda meio virada para baixo (pronação de 70°): dorso para cima, dedos dobrados encostando no colchão. */
-const MAO_L: V3 = [0, 70, 0];
+export const MAO_L: V3 = [0, 70, 0];
 
 export const ApendiciteCena3: React.FC<{ debugCam?: { position: V3; target: V3; fov: number }; marca?: boolean; mao?: Partial<MaoNaBarriga>; curl?: number; curlL?: number; polegar?: number; maoL?: V3; pulsoL?: V3; log?: boolean }> = ({ debugCam, marca, mao, curl = CURL_R, curlL = CURL_L, polegar = 22, maoL = MAO_L, pulsoL = PULSO_L, log }) => {
   const f = useCurrentFrame();

@@ -3,6 +3,7 @@ import { APENDICITE_CENA2_FRAMES, ApendiciteCena2 } from "./episodes/apendicite0
 import { APENDICITE_CENA3_FRAMES, ApendiciteCena3 } from "./episodes/apendicite06/Cena3";
 import { APENDICITE_CENA4_FRAMES, ApendiciteCena4 } from "./episodes/apendicite06/Cena4";
 import { APENDICITE_CENA5_FRAMES, ApendiciteCena5 } from "./episodes/apendicite06/Cena5";
+import { APENDICITE_CENA6_FRAMES, ApendiciteCena6 } from "./episodes/apendicite06/Cena6";
 import { SequenciaBalao, SequenciaStent, SequenciaMas, SequenciaCroche, EstudoBalaoStent, FRAMES_BALAO, FRAMES_STENT, FRAMES_MAS, FRAMES_CROCHE } from "./episodes/stent03/BalaoStent";
 import { PlanoCateter, EstudoPlanoCateter, FRAMES_CATETER } from "./episodes/stent03/PlanoCateter";
 import { EstudoPuncao, SequenciaPuncao, FRAMES_PUNCAO } from "./episodes/stent03/Puncao";
@@ -120,6 +121,7 @@ export const RemotionRoot: React.FC = () => {
         <Composition id="Apendicite-Cena3" component={ApendiciteCena3} width={1080} height={1920} fps={30} durationInFrames={APENDICITE_CENA3_FRAMES} defaultProps={{}} />
         <Composition id="Apendicite-Cena4" component={ApendiciteCena4} width={1080} height={1920} fps={30} durationInFrames={APENDICITE_CENA4_FRAMES} defaultProps={{}} />
         <Composition id="Apendicite-Cena5" component={ApendiciteCena5} width={1080} height={1920} fps={30} durationInFrames={APENDICITE_CENA5_FRAMES} defaultProps={{}} />
+        <Composition id="Apendicite-Cena6" component={ApendiciteCena6} width={1080} height={1920} fps={30} durationInFrames={APENDICITE_CENA6_FRAMES} defaultProps={{}} />
       </Folder>
       <Folder name="Ep01-Catarata">
         <Composition id="Catarata-PT" component={CataractEpisode} durationInFrames={DURATION} fps={FPS} width={WIDTH} height={HEIGHT} defaultProps={{ lang: "pt" as const }} />
