@@ -1,3 +1,4 @@
+import { APENDICITE_BLOCO1_FRAMES, ApendiciteBloco1 } from "./episodes/apendicite06/Bloco1";
 import { APENDICITE_CENA1_FRAMES, ApendiciteCena1 } from "./episodes/apendicite06/Cena1";
 import { APENDICITE_CENA2_FRAMES, ApendiciteCena2 } from "./episodes/apendicite06/Cena2";
 import { APENDICITE_CENA3_FRAMES, ApendiciteCena3 } from "./episodes/apendicite06/Cena3";
@@ -116,6 +117,7 @@ export const RemotionRoot: React.FC = () => {
   return (
     <>
       <Folder name="Ep06-Apendicite">
+        <Composition id="Apendicite-Bloco1" component={ApendiciteBloco1} width={1080} height={1920} fps={30} durationInFrames={APENDICITE_BLOCO1_FRAMES} defaultProps={{ trilha: true }} />
         <Composition id="Apendicite-Cena1" component={ApendiciteCena1} width={1080} height={1920} fps={30} durationInFrames={APENDICITE_CENA1_FRAMES} defaultProps={{}} />
         <Composition id="Apendicite-Cena2" component={ApendiciteCena2} width={1080} height={1920} fps={30} durationInFrames={APENDICITE_CENA2_FRAMES} defaultProps={{}} />
         <Composition id="Apendicite-Cena3" component={ApendiciteCena3} width={1080} height={1920} fps={30} durationInFrames={APENDICITE_CENA3_FRAMES} defaultProps={{}} />

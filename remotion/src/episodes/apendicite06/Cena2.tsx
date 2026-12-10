@@ -5,17 +5,17 @@
 // (hide "mag", como o `lupaSolta` do Stent): o rig só prende a lupa na mão direita, e com ela a mão não pousa no ombro.
 // Escala: a Lupa entra a 1,3 (no GLB ela é menor que o Zeca); usar a mesma relação nas próximas cenas com os dois.
 //   npx remotion still src/index.ts Apendicite-Cena2 out/ep06/cena2-f0.png --frame=0
-// TODO(voz): a fala da Lupa ainda não foi gerada. A legenda e a boca usam uma temporização estimada (3,2 s).
-//   Quando houver public/voice/apendicite/pt-v4/acolhe.mp3 + .words.json, trocar FALA_ESTIMADA pelo JSON e ligar o <Audio>.
+// Voz real: public/voice/apendicite/pt-v4/acolhe.mp3 + .words.json (legenda e boca pelos tempos reais; duração = fala + 0,3 s).
 // TODO(montagem): o whip pan vem do fim da cena 1. Aqui só a chegada: a câmera entra girando rápido da esquerda e assenta
 //   no quadro 6 (sem desfoque). Se a montagem pedir, somar um desfoque de movimento nos quadros 0 a 4.
 import { ThreeCanvas } from "@remotion/three";
+import fala from "../../../public/voice/apendicite/pt-v4/acolhe.words.json";
 import { useThree } from "@react-three/fiber";
 import React, { useLayoutEffect } from "react";
 import { AbsoluteFill, Audio, Easing, Sequence, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import * as THREE from "three";
 import { Cast3D, type Pose } from "../../brand/Cast3D";
-import { autoBlink, visemesFromWords, type Morphs, type WordTiming } from "../../brand/expressions";
+import { autoBlink, visemesFromWords, type Morphs } from "../../brand/expressions";
 import { tween } from "../../common/anim";
 import { Sombra } from "../catarata05/Capa";
 import { Legenda } from "../catarata05/Legendas";
@@ -25,33 +25,13 @@ import { Entrada } from "./Entrada";
 import { aberturaDaBoca, bocaTriste, ZECA_PREOCUPADO } from "./rostoZeca";
 
 const FPS = 30;
-export const APENDICITE_CENA2_FRAMES = 96;
+export const APENDICITE_CENA2_FRAMES = Math.ceil((fala.duration + 0.3) * FPS);
 type V3 = [number, number, number];
 const suave = (f: number, a: number, b: number) => tween(f, a, b, 0, 1, Easing.inOut(Easing.sin));
 const mix = (a: V3, b: V3, t: number): V3 => [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t, a[2] + (b[2] - a[2]) * t];
 
-const TEXTO = "Fez bem em trazer seu irmão logo, filho.";
-/** Temporização estimada (sem voz ainda): mesma regra da cena 1 (peso pelas letras, pausa depois da vírgula). */
-const FALA_ESTIMADA: { text: string; words: WordTiming[] } = (() => {
-  const ws = TEXTO.split(" ");
-  const ini = 0.25;
-  const fim = 3.0;
-  const peso = ws.map((w) => w.replace(/[^\p{L}]/gu, "").length + 1.5 + (/[,.]$/.test(w) ? 3 : 0));
-  const tot = peso.reduce((a, b) => a + b, 0);
-  let t = ini;
-  return {
-    text: TEXTO,
-    words: ws.map((w, i) => {
-      const d = ((fim - ini) * peso[i]) / tot;
-      const pausa = /[,.]$/.test(w) ? 0.22 : 0.02;
-      const out = { t, d: d - pausa, text: w.replace(/[,.?]/g, "") };
-      t += d;
-      return out;
-    }),
-  };
-})();
 /** Quadro em que ela diz "filho" (para o olhar/cabeça acompanharem). */
-const F_FILHO = Math.round(FALA_ESTIMADA.words[FALA_ESTIMADA.words.length - 1].t * FPS);
+const F_FILHO = Math.round(fala.words[fala.words.length - 1].t * FPS);
 
 const Cam: React.FC<{ position: V3; target: V3; fov: number }> = ({ position, target, fov }) => {
   const camera = useThree((s) => s.camera) as THREE.PerspectiveCamera;
@@ -125,7 +105,7 @@ export const ApendiciteCena2: React.FC<{ debugCam?: { position: V3; target: V3; 
   const pipo: Morphs = { browSad: 0.75, small: 0.55, frown: 0.25, lookUp: 0.25, lookRight: 0.35, blink: autoBlink(f, FPS, 31) };
 
   // --- Lupa: calorosa e aliviada; cabeça inclinada para o Zeca, olhar para baixo nele; fala com a boca sorrindo
-  const BOCA = visemesFromWords(FALA_ESTIMADA.words, FPS);
+  const BOCA = visemesFromWords(fala.words, FPS);
   const lupaBase: Morphs = { smile: 0.6 + 0.2 * alivio, browUp: 0.25, browSad: 0.25, lookDown: 0.35, lookLeft: 0.25, blink: autoBlink(f, FPS, 23) };
   const lupa = falando(lupaBase, f, BOCA);
   const entra = suave(f, 0, 16); // termina o passo para a soleira
@@ -195,7 +175,8 @@ export const ApendiciteCena2: React.FC<{ debugCam?: { position: V3; target: V3; 
         </group>
       </ThreeCanvas>
       <Sombra css="linear-gradient(180deg, rgba(3,40,44,.35) 0%, rgba(3,40,44,0) 14%, rgba(3,40,44,0) 72%, rgba(3,40,44,.5) 100%)" />
-      <Legenda texto={FALA_ESTIMADA.text} palavras={FALA_ESTIMADA.words} />
+      <Legenda texto={fala.text} palavras={fala.words} />
+      <Audio src={staticFile("voice/apendicite/pt-v4/acolhe.mp3")} />
       <Sequence from={0} layout="none"><Audio src={staticFile("sfx/whoosh.wav")} volume={0.35} /></Sequence>
       <Sequence from={14} layout="none"><Audio src={staticFile("sfx/tap.wav")} volume={0.2} /></Sequence>
     </AbsoluteFill>

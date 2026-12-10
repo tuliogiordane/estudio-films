@@ -3,15 +3,15 @@
 // PA/PM, nível do olhar com contra-plongée de ~5°, travelling de frente (a câmera recua junto com o Zeca), lente ~35 mm.
 // Quadro 0 = capa ("SERÁ APENDICITE?" inteiro no alto).
 //   npx remotion still src/index.ts Apendicite-Cena1 out/ep06/cena1-f0.png --frame=0
-// TODO(voz): a fala do Zeca ainda não foi gerada. A legenda e a boca usam uma temporização estimada (4,6 s).
-//   Quando houver public/voice/apendicite/pt-v4/gancho.mp3 + .words.json, trocar FALA_ESTIMADA pelo JSON e ligar o <Audio>.
+// Voz real: public/voice/apendicite/pt-v4/gancho.mp3 + .words.json (legenda e boca pelos tempos reais; duração = fala + 0,3 s).
 import { ThreeCanvas } from "@remotion/three";
+import fala from "../../../public/voice/apendicite/pt-v4/gancho.words.json";
 import { useThree } from "@react-three/fiber";
 import React, { useLayoutEffect } from "react";
 import { AbsoluteFill, Sequence, Audio, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import * as THREE from "three";
 import { Cast3D, type Pose } from "../../brand/Cast3D";
-import { autoBlink, visemesFromWords, type Morphs, type WordTiming } from "../../brand/expressions";
+import { autoBlink, visemesFromWords, type Morphs } from "../../brand/expressions";
 import { FONT } from "../../common/fonts";
 import { Sombra } from "../catarata05/Capa";
 import { Legenda } from "../catarata05/Legendas";
@@ -19,33 +19,16 @@ import { Parque, PARQUE } from "./Parque";
 import { bocaTriste, falandoTriste } from "./rostoZeca";
 
 const FPS = 30;
-export const APENDICITE_CENA1_FRAMES = 138;
+export const APENDICITE_CENA1_FRAMES = Math.ceil((fala.duration + 0.3) * FPS);
 type V3 = [number, number, number];
 
 /** Andar depressa (não correr): ~2 passos por segundo, ~0,55 m por passo. */
 const VEL = 1.1; // m/s
 const CICLO = 30; // quadros por ciclo (2 passos)
 
-const TEXTO = "Mãe, o Pipo está reclamando de uma dor estranha na barriga. Será apendicite?";
-/** Temporização estimada (sem voz ainda): palavras distribuídas pelo número de letras, com pausa depois da vírgula e do ponto. */
-const FALA_ESTIMADA: { text: string; words: WordTiming[] } = (() => {
-  const ws = TEXTO.split(" ");
-  const ini = 0.12;
-  const fim = 4.45;
-  const peso = ws.map((w) => w.replace(/[^\p{L}]/gu, "").length + 1.5 + (/[,.]$/.test(w) ? 3 : 0));
-  const tot = peso.reduce((a, b) => a + b, 0);
-  let t = ini;
-  return {
-    text: TEXTO,
-    words: ws.map((w, i) => {
-      const d = ((fim - ini) * peso[i]) / tot;
-      const pausa = /[,.]$/.test(w) ? 0.22 : 0.02;
-      const out = { t, d: d - pausa, text: w.replace(/[,.?]/g, "") };
-      t += d;
-      return out;
-    }),
-  };
-})();
+/** Só para a boca: palavras seguidas de silêncio no áudio terminam onde o som acaba. */
+const FIM_DO_SOM: Record<number, number> = { 10: 3.5, 12: 4.9 };
+const PALAVRAS_BOCA = fala.words.map((w, i) => (FIM_DO_SOM[i] ? { ...w, d: FIM_DO_SOM[i] - w.t } : w));
 
 const Cam: React.FC<{ position: V3; target: V3; fov: number }> = ({ position, target, fov }) => {
   const camera = useThree((s) => s.camera) as THREE.PerspectiveCamera;
@@ -120,7 +103,7 @@ export const ApendiciteCena1: React.FC<{ debugCam?: { position: V3; target: V3; 
   const quique = 0.022 * Math.abs(Math.cos(fase * 2 * Math.PI)); // sobe no meio de cada passo
   const avanco = VEL * t;
 
-  const BOCA = visemesFromWords(FALA_ESTIMADA.words, FPS);
+  const BOCA = visemesFromWords(PALAVRAS_BOCA, FPS);
   // Rosto "triste/preocupado" das fichas de expressão do Zeca (2026-12-09): ponta de dentro da sobrancelha levantada (browSad),
   // canto da boca para baixo (frown) e pálpebra um pouco caída (squint leve). Sem lágrima e sem testa franzida: preocupação de irmão, não choro.
   // browDown baixa a sobrancelha inteira para a inclinação do browSad não sumir sob a aba do boné.
@@ -176,7 +159,8 @@ export const ApendiciteCena1: React.FC<{ debugCam?: { position: V3; target: V3; 
         <div style={{ fontSize: 104 }}>será</div>
         <div style={{ fontSize: 132, color: "#ffd84a", letterSpacing: -3 }}>apendicite?</div>
       </div>
-      {f > 0 ? <Legenda texto={FALA_ESTIMADA.text} palavras={FALA_ESTIMADA.words} /> : null}
+      {f > 0 ? <Legenda texto={fala.text} palavras={fala.words} /> : null}
+      <Audio src={staticFile("voice/apendicite/pt-v4/gancho.mp3")} />
       <Sequence from={3} layout="none"><Audio src={staticFile("sfx/identidade/zoom-sai.wav")} volume={0.05} /></Sequence>
       {Array.from({ length: 10 }, (_, i) => {
         // um "tap" bem baixo a cada pouso de pé (meio ciclo)

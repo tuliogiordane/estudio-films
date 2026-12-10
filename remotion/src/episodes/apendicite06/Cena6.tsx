@@ -1,21 +1,21 @@
 // Ep. 06 (Apendicite), CENA 6 = "confirma" (plano 04c, "C1 · A dor", cena 6; decupagem beat "confirma").
-// Fala da Lupa: "Mas quem confirma é o médico, com exames." (~3,4 s).
+// Fala da Lupa: "Mas quem confirma é o médico, com exames." (3,2 s).
 // Corte seco da barriga de vidro: o corpo do Pipo volta OPACO, no consultório (mesma maca e mesma pose da cena 3).
 // Lupa de jaleco, de pé do outro lado da maca (de frente para a câmera), calma e segura, fala olhando o Pipo e segura a lupa
 // sobre a barriga dele. O Pipo, deitado, com o mesmo desconforto leve e a mão no umbigo, olha para a mãe.
 // PM two-shot, nível do olhar, dolly out leve de 3%. Lente ~35 mm.
 // Título "SÓ O MÉDICO CONFIRMA" no alto (como nas cenas 1 e 4) e popup 2D de ULTRASSOM no "exames". `pop` e `chime`.
 //   npx remotion still src/index.ts Apendicite-Cena6 out/ep06/cena6-f0.png --frame=0
-// TODO(voz): a fala da Lupa ainda não foi gerada. A legenda, a boca e o popup usam uma temporização estimada (3,4 s).
-//   Quando houver public/voice/apendicite/pt-v4/confirma.mp3 + .words.json, trocar FALA_ESTIMADA pelo JSON e ligar o <Audio>.
+// Voz real: public/voice/apendicite/pt-v4/confirma.mp3 + .words.json (legenda e boca pelos tempos reais; duração = fala + 0,3 s).
 import { ThreeCanvas } from "@remotion/three";
+import fala from "../../../public/voice/apendicite/pt-v4/confirma.words.json";
 import { useThree } from "@react-three/fiber";
 import React, { useLayoutEffect } from "react";
 import { AbsoluteFill, Audio, Easing, interpolate, Sequence, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import * as THREE from "three";
 import { Cast3D, CAST_SCALE, type Pose } from "../../brand/Cast3D";
 import { Cenario3D, encostoPara, NaMaca, naMacaMundo } from "../../brand/CenarioTeste";
-import { autoBlink, visemesFromWords, type Morphs, type WordTiming } from "../../brand/expressions";
+import { autoBlink, visemesFromWords, type Morphs } from "../../brand/expressions";
 import { FONT } from "../../common/fonts";
 import { Sombra } from "../catarata05/Capa";
 import { Legenda } from "../catarata05/Legendas";
@@ -26,32 +26,15 @@ import { COTOVELO_L, CURL_L, CURL_R, dobrarDedos, MAO_L, MAO_R, posarMaoDireita,
 import { AdesivoUltrassom } from "./PopupUltrassom";
 
 const FPS = 30;
-export const APENDICITE_CENA6_FRAMES = 102;
+export const APENDICITE_CENA6_FRAMES = Math.ceil((fala.duration + 0.3) * FPS);
 type V3 = [number, number, number];
 
-const TEXTO = "Mas quem confirma é o médico, com exames.";
-/** Temporização estimada (sem voz ainda): mesma regra das cenas 1 a 5. */
-const FALA_ESTIMADA: { text: string; words: WordTiming[] } = (() => {
-  const ws = TEXTO.split(" ");
-  const ini = 0.2;
-  const fim = 3.15;
-  const peso = ws.map((w) => w.replace(/[^\p{L}]/gu, "").length + 1.5 + (/[,.]$/.test(w) ? 3 : 0));
-  const tot = peso.reduce((a, b) => a + b, 0);
-  let t = ini;
-  return {
-    text: TEXTO,
-    words: ws.map((w, i) => {
-      const d = ((fim - ini) * peso[i]) / tot;
-      const pausa = /[,.]$/.test(w) ? 0.22 : 0.04;
-      const out = { t, d: d - pausa, text: w.replace(/[,.?]/g, "") };
-      t += d;
-      return out;
-    }),
-  };
-})();
+/** Só para a boca: palavras seguidas de silêncio no áudio terminam onde o som acaba. */
+const FIM_DO_SOM: Record<number, number> = { 5: 2.05 };
+const PALAVRAS_BOCA = fala.words.map((w, i) => (FIM_DO_SOM[i] ? { ...w, d: FIM_DO_SOM[i] - w.t } : w));
 /** Quadro em que ela diz "exames" (o popup do ultrassom surge aqui). */
-export const F_EXAMES = Math.round(FALA_ESTIMADA.words[FALA_ESTIMADA.words.length - 1].t * FPS);
-const F_TITULO = 10;
+export const F_EXAMES = Math.round(fala.words[fala.words.length - 1].t * FPS);
+const F_TITULO = Math.round(fala.words[2].t * FPS); // "confirma"
 
 const ease = Easing.bezier(0.45, 0, 0.2, 1);
 const lerp = (f: number, a: number, b: number, v0: number, v1: number, e: (t: number) => number = ease) =>
@@ -109,12 +92,12 @@ export const ApendiciteCena6: React.FC<{ debugCam?: { position: V3; target: V3; 
   const pipo: Morphs = { browSad: 0.8, small: 0.5, frown: 0.4, squint: 0.2, lookUp: 0.55, lookLeft: 0.25, blink: autoBlink(f, FPS, 47) };
 
   // --- Lupa: calma e segura; fala olhando o Pipo
-  const BOCA = visemesFromWords(FALA_ESTIMADA.words, FPS);
+  const BOCA = visemesFromWords(PALAVRAS_BOCA, FPS);
   const lupaBase: Morphs = { smile: 0.45, browUp: 0.15, lookDown: 0.6, lookLeft: 0.5, blink: autoBlink(f, FPS, 29) };
   const lupa = falando(lupaBase, f, BOCA);
   // aceno curto e firme com a cabeça em "médico" e em "exames" (segurança); a lupa fica parada (pegada fixa)
   const aceno = [5, 7].reduce((a, i) => {
-    const t0 = FALA_ESTIMADA.words[i].t * FPS;
+    const t0 = fala.words[i].t * FPS;
     const u = (f - t0 + 2) / 10;
     return a + (u > 0 && u < 1 ? Math.sin(u * Math.PI) : 0);
   }, 0);
@@ -161,7 +144,8 @@ export const ApendiciteCena6: React.FC<{ debugCam?: { position: V3; target: V3; 
         <div style={{ fontSize: 124, letterSpacing: -2 }}>confirma</div>
       </div>
       <AdesivoUltrassom t={f - F_EXAMES} x={760} y={360} w={260} />
-      <Legenda texto={FALA_ESTIMADA.text} palavras={FALA_ESTIMADA.words} />
+      <Legenda texto={fala.text} palavras={fala.words} />
+      <Audio src={staticFile("voice/apendicite/pt-v4/confirma.mp3")} />
       <Sequence from={F_TITULO} layout="none"><Audio src={staticFile("sfx/pop.wav")} volume={0.5} /></Sequence>
       <Sequence from={F_EXAMES} layout="none"><Audio src={staticFile("sfx/pop.wav")} volume={0.35} /></Sequence>
       <Sequence from={F_EXAMES + 2} layout="none"><Audio src={staticFile("sfx/chime.wav")} volume={0.2} /></Sequence>

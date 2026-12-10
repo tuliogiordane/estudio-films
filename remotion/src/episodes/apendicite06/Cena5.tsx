@@ -1,5 +1,5 @@
 // Ep. 06 (Apendicite), CENA 5 = "surpresa1b" (plano 04c, "C1 · A dor", cena 5; decupagem beat "surpresa1b").
-// Fala da Lupa (fora de quadro): "Depois, ela desce para o lado direito de baixo." (~3,6 s).
+// Fala da Lupa (fora de quadro): "Depois, ela desce para o lado direito de baixo." (3,28 s).
 // CONTINUIDADE DIRETA da cena 4 (sem corte): o quadro 0 é o último quadro da cena 4 (mesma câmera, vidro, órgãos, ponto no umbigo,
 // mini-silhueta), só a legenda muda. O título "A DOR COMEÇA NO UMBIGO" some nos primeiros quadros (a dor agora sai do umbigo:
 // manter o título contradiria a imagem). O ponto menta desce em curva do umbigo até o apêndice (lado DIREITO de baixo do Pipo =
@@ -8,14 +8,14 @@
 // Câmera: PD zenital, tilt + aproximação muito lenta acompanhando o ponto, parando junto com ele (apêndice sobe para y≈1000).
 // Nada de pulso de luz (o único é na cena 11).
 //   npx remotion still src/index.ts Apendicite-Cena5 out/ep06/cena5-f0.png --frame=0
-// TODO(voz): a fala da Lupa ainda não foi gerada. A legenda usa uma temporização estimada (3,6 s).
-//   Quando houver public/voice/apendicite/pt-v4/surpresa1b.mp3 + .words.json, trocar FALA_ESTIMADA pelo JSON e ligar o <Audio>.
+// Voz real: public/voice/apendicite/pt-v4/surpresa1b.mp3 + .words.json (legenda e boca pelos tempos reais; duração = fala + 0,3 s).
 import { ThreeCanvas } from "@remotion/three";
+import fala from "../../../public/voice/apendicite/pt-v4/surpresa1b.words.json";
 import React, { useMemo } from "react";
 import { AbsoluteFill, Audio, Easing, interpolate, Sequence, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import * as THREE from "three";
 import { Cenario3D, naMacaMundo } from "../../brand/CenarioTeste";
-import { autoBlink, type Morphs, type WordTiming } from "../../brand/expressions";
+import { autoBlink, type Morphs } from "../../brand/expressions";
 import { FONT } from "../../common/fonts";
 import { Sombra } from "../catarata05/Capa";
 import { Legenda } from "../catarata05/Legendas";
@@ -24,39 +24,22 @@ import { UMBIGO_PIPO } from "./Cena3";
 import { ALT, ALVO_FIM, APENDICITE_CENA4_FRAMES, CAM_POS, FOV, PX_M } from "./Cena4";
 
 const FPS = 30;
-export const APENDICITE_CENA5_FRAMES = 108;
+export const APENDICITE_CENA5_FRAMES = Math.ceil((fala.duration + 0.3) * FPS);
 type V3 = [number, number, number];
 
-const TEXTO = "Depois, ela desce para o lado direito de baixo.";
-/** Temporização estimada (sem voz ainda): mesma regra das cenas 1 a 4. */
-const FALA_ESTIMADA: { text: string; words: WordTiming[] } = (() => {
-  const ws = TEXTO.split(" ");
-  const ini = 0.15;
-  const fim = 3.35;
-  const peso = ws.map((w) => w.replace(/[^\p{L}]/gu, "").length + 1.5 + (/[,.]$/.test(w) ? 3 : 0));
-  const tot = peso.reduce((a, b) => a + b, 0);
-  let t = ini;
-  return {
-    text: TEXTO,
-    words: ws.map((w, i) => {
-      const d = ((fim - ini) * peso[i]) / tot;
-      const pausa = /[,.]$/.test(w) ? 0.22 : 0.04;
-      const out = { t, d: d - pausa, text: w.replace(/[,.?]/g, "") };
-      t += d;
-      return out;
-    }),
-  };
-})();
 
-/** Tempos (quadros). */
+/** Tempos (quadros), presos às palavras da voz: o ponto sai antes do "desce" e para no "baixo". */
+const q = (i: number) => Math.round(fala.words[i].t * FPS);
+const SAI = q(1); // "ela"
+const CHEGA = q(8); // "baixo"
 export const T5 = {
-  titulo: [0, 12] as [number, number], // título da cena 4 some
-  desce: [8, 72] as [number, number], // o ponto desce
-  apaga: [10, 58] as [number, number], // os outros órgãos apagam
-  camera: [6, 78] as [number, number], // tilt + aproximação, para junto com o ponto
-  anel: [68, 80] as [number, number], // o ponto vira anel em volta do apêndice
-  tick: 72,
-  seta: [82, 92] as [number, number],
+  titulo: [0, 12] as [number, number], // título da cena 4 some (durante o "Depois,")
+  desce: [SAI, CHEGA] as [number, number], // o ponto desce
+  apaga: [SAI + 2, CHEGA - 12] as [number, number], // os outros órgãos apagam
+  camera: [SAI - 4, CHEGA + 6] as [number, number], // tilt + aproximação, para junto com o ponto
+  anel: [CHEGA - 4, CHEGA + 8] as [number, number], // o ponto vira anel em volta do apêndice
+  tick: CHEGA,
+  seta: [CHEGA + 10, CHEGA + 20] as [number, number],
 };
 
 const ease = Easing.bezier(0.45, 0, 0.2, 1);
@@ -206,7 +189,8 @@ export const ApendiciteCena5: React.FC<{ debugCam?: { position: V3; target: V3; 
       ) : null}
       <Sombra css="linear-gradient(180deg, rgba(3,40,44,0) 74%, rgba(3,40,44,.45) 100%)" />
       <MiniSilhueta entra={-100} ponto={silPt(u)} rastro={silRastro} />
-      <Legenda texto={FALA_ESTIMADA.text} palavras={FALA_ESTIMADA.words} />
+      <Legenda texto={fala.text} palavras={fala.words} />
+      <Audio src={staticFile("voice/apendicite/pt-v4/surpresa1b.mp3")} />
       <Sequence from={T5.desce[0]} layout="none"><Audio src={staticFile("sfx/whoosh-low.wav")} volume={0.25} /></Sequence>
       <Sequence from={T5.tick} layout="none"><Audio src={staticFile("sfx/tick.wav")} volume={0.35} /></Sequence>
     </AbsoluteFill>

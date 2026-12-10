@@ -1,5 +1,5 @@
 // Ep. 06 (Apendicite), CENA 4 = "surpresa1a" (plano 04c, "C1 · A dor", cena 4; decupagem beat "surpresa1a").
-// Fala da Lupa (fora de quadro): "A dor costuma começar perto do umbigo." (~3,2 s).
+// Fala da Lupa (fora de quadro): "A dor costuma começar perto do umbigo." (2,88 s).
 // Primeiro uso da BARRIGA DE VIDRO (BarrigaVidro.tsx): corte seco para PD ZENITAL (câmera por cima, olhando reto para baixo,
 // cabeça do Pipo no topo do quadro). A lupa quadrada da Lupa entra pela direita e pousa sobre o umbigo; o quadrado de vidro se
 // espalha do aro da lupa para o corpo (sem mergulho: a câmera não atravessa a lente). O corpo vira vidro menta (só a cabeça fica
@@ -8,13 +8,13 @@
 // Braços ao lado do corpo (a mão no umbigo taparia o ponto). A Lupa fica fora de quadro: de pé ao lado da maca o braço dela não
 // alcança a barriga com a lupa deitada; só a lupa entra, com o cabo saindo pela direita (a mão está fora do quadro).
 //   npx remotion still src/index.ts Apendicite-Cena4 out/ep06/cena4-f0.png --frame=0
-// TODO(voz): a fala da Lupa ainda não foi gerada. A legenda usa uma temporização estimada (3,2 s).
-//   Quando houver public/voice/apendicite/pt-v4/surpresa1a.mp3 + .words.json, trocar FALA_ESTIMADA pelo JSON e ligar o <Audio>.
+// Voz real: public/voice/apendicite/pt-v4/surpresa1a.mp3 + .words.json (legenda e boca pelos tempos reais; duração = fala + 0,3 s).
 import { ThreeCanvas } from "@remotion/three";
+import fala from "../../../public/voice/apendicite/pt-v4/surpresa1a.words.json";
 import React from "react";
 import { AbsoluteFill, Audio, Easing, interpolate, Sequence, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { Cenario3D } from "../../brand/CenarioTeste";
-import { autoBlink, type Morphs, type WordTiming } from "../../brand/expressions";
+import { autoBlink, type Morphs } from "../../brand/expressions";
 import { FONT } from "../../common/fonts";
 import { Sombra } from "../catarata05/Capa";
 import { Legenda } from "../catarata05/Legendas";
@@ -22,38 +22,19 @@ import { BordaVidro, CamZenital, ENCOSTO_PIPO, LigaRecorte, LupaDeitada, MEIO_VI
 import { UMBIGO_PIPO } from "./Cena3";
 
 const FPS = 30;
-export const APENDICITE_CENA4_FRAMES = 96;
+export const APENDICITE_CENA4_FRAMES = Math.ceil((fala.duration + 0.3) * FPS);
 type V3 = [number, number, number];
 
-const TEXTO = "A dor costuma começar perto do umbigo.";
-/** Temporização estimada (sem voz ainda): mesma regra das cenas 1 a 3. */
-const FALA_ESTIMADA: { text: string; words: WordTiming[] } = (() => {
-  const ws = TEXTO.split(" ");
-  const ini = 0.15;
-  const fim = 2.95;
-  const peso = ws.map((w) => w.replace(/[^\p{L}]/gu, "").length + 1.5 + (/[,.]$/.test(w) ? 3 : 0));
-  const tot = peso.reduce((a, b) => a + b, 0);
-  let t = ini;
-  return {
-    text: TEXTO,
-    words: ws.map((w, i) => {
-      const d = ((fim - ini) * peso[i]) / tot;
-      const pausa = /[,.]$/.test(w) ? 0.22 : 0.04;
-      const out = { t, d: d - pausa, text: w.replace(/[,.?]/g, "") };
-      t += d;
-      return out;
-    }),
-  };
-})();
 
-/** Tempos (quadros). */
+/** Tempos (quadros), presos às palavras da voz. */
+const q = (i: number) => Math.round(fala.words[i].t * FPS);
 export const T4 = {
-  lupaPousa: 12, // a lupa entra pela direita (0 → 12) e pousa
-  vidroEnche: 16, // o vidro aparece dentro do aro (12 → 16)
-  vidroEspalha: 38, // e se espalha para o corpo (16 → 38)
-  titulo: 14,
-  lupaSai: [36, 48] as [number, number],
-  ponto: 46,
+  lupaPousa: 12, // a lupa entra pela direita (0 → 12, no "A dor") e pousa
+  vidroEnche: q(2), // "costuma": o vidro aparece dentro do aro
+  vidroEspalha: q(4), // e se espalha para o corpo até o "perto"
+  titulo: q(3), // "começar"
+  lupaSai: [q(4), q(6) - 2] as [number, number], // sai no "perto do", antes do "umbigo"
+  ponto: q(6), // "umbigo"
   camera: [30, 74] as [number, number], // estática 1 s, depois pan/tilt leve
 };
 
@@ -131,7 +112,8 @@ export const ApendiciteCena4: React.FC<{ debugCam?: { position: V3; target: V3; 
         </div>
       </div>
       <MiniSilhueta entra={T4.titulo} />
-      <Legenda texto={FALA_ESTIMADA.text} palavras={FALA_ESTIMADA.words} />
+      <Legenda texto={fala.text} palavras={fala.words} />
+      <Audio src={staticFile("voice/apendicite/pt-v4/surpresa1a.mp3")} />
       <Sequence from={0} layout="none"><Audio src={staticFile("sfx/identidade/zoom-entra.wav")} volume={0.3} /></Sequence>
       <Sequence from={T4.lupaPousa} layout="none"><Audio src={staticFile("sfx/shimmer.wav")} volume={0.28} /></Sequence>
       <Sequence from={T4.titulo} layout="none"><Audio src={staticFile("sfx/identidade/rotulo.wav")} volume={0.32} /></Sequence>
