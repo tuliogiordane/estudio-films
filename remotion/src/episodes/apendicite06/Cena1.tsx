@@ -8,13 +8,14 @@ import { ThreeCanvas } from "@remotion/three";
 import fala from "../../../public/voice/apendicite/pt-v4/gancho.words.json";
 import { useThree } from "@react-three/fiber";
 import React, { useLayoutEffect } from "react";
-import { AbsoluteFill, Sequence, Audio, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
+import { AbsoluteFill, Easing, interpolate, Sequence, Audio, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import * as THREE from "three";
 import { Cast3D, type Pose } from "../../brand/Cast3D";
 import { autoBlink, visemesFromWords, type Morphs } from "../../brand/expressions";
 import { FONT } from "../../common/fonts";
 import { Sombra } from "../catarata05/Capa";
 import { Legenda } from "../catarata05/Legendas";
+import { Chicote } from "./Chicote";
 import { Parque, PARQUE } from "./Parque";
 import { bocaTriste, falandoTriste } from "./rostoZeca";
 
@@ -116,10 +117,13 @@ export const ApendiciteCena1: React.FC<{ debugCam?: { position: V3; target: V3; 
   // câmera: a 2,25 m na frente, 1,2 m de altura, olhando 5° para cima; um balanço mínimo de gimbal
   const sway = 0.02 * Math.sin((f / 90) * 2 * Math.PI);
   const camPos: V3 = [-0.05 + sway, 1.2, 2.25];
-  const camAlvo: V3 = [-0.12, 1.2 + 2.25 * Math.tan((5 * Math.PI) / 180), 0];
+  // saída: WHIP PAN para a direita nos últimos 7 quadros (plano 04c); a cena 2 chega no mesmo sentido
+  const chicote = interpolate(f, [APENDICITE_CENA1_FRAMES - 7, APENDICITE_CENA1_FRAMES - 1], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: Easing.in(Easing.quad) });
+  const camAlvo: V3 = [-0.12 + 1.9 * chicote, 1.2 + 2.25 * Math.tan((5 * Math.PI) / 180), 0];
 
   return (
     <AbsoluteFill style={{ background: PARQUE.ceu }}>
+      <Chicote forca={70 * chicote}>
       <ThreeCanvas width={width} height={height} shadows>
         <color attach="background" args={[PARQUE.ceu]} />
         <fog attach="fog" args={[PARQUE.ceu, 9, 34]} />
@@ -154,6 +158,7 @@ export const ApendiciteCena1: React.FC<{ debugCam?: { position: V3; target: V3; 
         </group>
         <Pixel f={f} />
       </ThreeCanvas>
+      </Chicote>
       <Sombra css="linear-gradient(180deg, rgba(3,40,44,.78) 0%, rgba(3,40,44,.55) 17%, rgba(3,40,44,0) 30%, rgba(3,40,44,0) 72%, rgba(3,40,44,.55) 100%)" />
       <div style={{ position: "absolute", top: 140, left: 30, right: 30, textAlign: "center", fontFamily: FONT, fontWeight: 900, color: "#fff", lineHeight: 0.98, textTransform: "uppercase", textShadow: "0 6px 22px rgba(0,0,0,.85), 0 2px 4px rgba(0,0,0,.9)" }}>
         <div style={{ fontSize: 104 }}>será</div>

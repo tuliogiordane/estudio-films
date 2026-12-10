@@ -6,8 +6,7 @@
 // Escala: a Lupa entra a 1,3 (no GLB ela é menor que o Zeca); usar a mesma relação nas próximas cenas com os dois.
 //   npx remotion still src/index.ts Apendicite-Cena2 out/ep06/cena2-f0.png --frame=0
 // Voz real: public/voice/apendicite/pt-v4/acolhe.mp3 + .words.json (legenda e boca pelos tempos reais; duração = fala + 0,3 s).
-// TODO(montagem): o whip pan vem do fim da cena 1. Aqui só a chegada: a câmera entra girando rápido da esquerda e assenta
-//   no quadro 6 (sem desfoque). Se a montagem pedir, somar um desfoque de movimento nos quadros 0 a 4.
+// Whip pan: sai no fim da cena 1 e chega aqui (a câmera entra girando da esquerda e assenta no quadro 6, com desfoque horizontal).
 import { ThreeCanvas } from "@remotion/three";
 import fala from "../../../public/voice/apendicite/pt-v4/acolhe.words.json";
 import { useThree } from "@react-three/fiber";
@@ -21,6 +20,7 @@ import { Sombra } from "../catarata05/Capa";
 import { Legenda } from "../catarata05/Legendas";
 import { falando } from "../catarata05/Mergulho";
 import { MAOS_BANDEJA, PIPO_NO_COLO } from "./Cena1";
+import { Chicote } from "./Chicote";
 import { Entrada } from "./Entrada";
 import { aberturaDaBoca, bocaTriste, ZECA_PREOCUPADO } from "./rostoZeca";
 
@@ -137,6 +137,7 @@ export const ApendiciteCena2: React.FC<{ debugCam?: { position: V3; target: V3; 
 
   return (
     <AbsoluteFill style={{ background: "#0b4a50" }}>
+      <Chicote forca={60 * chicote}>
       <ThreeCanvas width={width} height={height} shadows>
         <color attach="background" args={["#0b4a50"]} />
         {debugCam ? <Cam {...debugCam} /> : <Cam position={camPos} target={alvo} fov={36} />}
@@ -174,6 +175,7 @@ export const ApendiciteCena2: React.FC<{ debugCam?: { position: V3; target: V3; 
           </group>
         </group>
       </ThreeCanvas>
+      </Chicote>
       <Sombra css="linear-gradient(180deg, rgba(3,40,44,.35) 0%, rgba(3,40,44,0) 14%, rgba(3,40,44,0) 72%, rgba(3,40,44,.5) 100%)" />
       <Legenda texto={fala.text} palavras={fala.words} />
       <Audio src={staticFile("voice/apendicite/pt-v4/acolhe.mp3")} />
