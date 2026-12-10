@@ -1,0 +1,917 @@
+{
+ "_nota": "Decupagem do Ep. 08 (pedra no rim), vertical 1080x1920, 30 fps, PT. Gerada pela Direção (Opus) em 2026-12-10 a partir do roteiro v2 (16 beats). Tempos ESTIMADOS (voz v4 ~15,5 caracteres/s + 0,35 s + pausas de imagem). Plano legível em 04c-plano-direcao.md. Nada foi renderizado.",
+ "formato": {
+  "plataformas": [
+   "tiktok"
+  ],
+  "largura": 1080,
+  "altura": 1920,
+  "fps": 30,
+  "idioma_render": "pt"
+ },
+ "regras": {
+  "safeZone": "nada essencial abaixo de y 1380",
+  "legenda": "palavra a palavra, y 1240-1350",
+  "chamadasEAvisos": "alto, y 150-300",
+  "pulsoDeLuz": "um só, no beat surpresa3b (pedra quebrando)",
+  "sangue": "nenhum; sem urina realista (bolinhas menta)",
+  "adereços": "só adesivo/popup 2D",
+  "movimento": "só humano; problemas resolvidos com câmera",
+  "trilha": "A (public/sfx/identidade/trilha-a.wav) + efeitos originais; sem ambiente"
+ },
+ "elenco": {
+  "nico": "nico_v4, Marcio (plASsyS7JE6GCAvx9uIc), paciente adulto",
+  "lupa": "lupa_v3, Raquel",
+  "zeca": "zeca_v3, Andre Luiz, amigo do Nico, piada e CTA",
+  "pixel": "pixel_v2, opcional no CTA",
+  "fora": "Pipo, Nena, Bel"
+ },
+ "mecanismoDeRevelacao": {
+  "nome": "Escotilha nas costas e o encanamento",
+  "resumo": "A câmera dá a volta e fica ATRÁS do Nico. A Lupa encosta a lupa no flanco; a moldura vira uma tampa com dobradiça no alto que se abre para cima, como levantar uma peça para ver o que tem embaixo. Dentro, o rim sob as costelas vira uma maquete transparente de encanamento (rim, ureter, bexiga) com bolinhas menta de urina correndo. A pedra trava, as bolinhas param, o tubo aperta em ondas. Na solução, as ondas de choque chegam pelas costas e o tubo fino SOBE pelo caminho da urina.",
+  "diferencaDoStent": "Stent: de frente, raio-X, cateter que sobe do pulso num túnel. Aqui: de costas, tampa que abre, encanamento com fluxo visto de fora (sem túnel, sem câmera dentro).",
+  "diferencaDaApendicite": "Apendicite: vidro zenital na barriga e ponto que desce. Aqui: costas, abertura mecânica (não vidro), fluxo de partículas e plano holandês na dor.",
+  "diferencaDaCesarea": "Cesárea (Ep. 07): lente vertical de perfil sobre camadas paradas e POV da mãe. Aqui: tampa que abre por trás e um sistema em movimento."
+ },
+ "cortes": [
+  {
+   "id": "C1",
+   "nome": "A pedra",
+   "beats": [
+    "gancho",
+    "onde",
+    "formacao",
+    "trava"
+   ],
+   "descricao": "Dor no sofá, escotilha nas costas, encanamento, a pedra trava",
+   "cenarios": [
+    "sala de estar (nova)",
+    "maquete encanamento (organs.glb)"
+   ],
+   "inicio_s": 0,
+   "fim_s": 19.4,
+   "duracao_s": 19.4,
+   "frames": 582
+  },
+  {
+   "id": "C2",
+   "nome": "As ondas",
+   "beats": [
+    "surpresa1a",
+    "surpresa1b",
+    "silencio",
+    "pergunta-nico",
+    "surpresa2",
+    "piada"
+   ],
+   "descricao": "Ondas de dor, pedras que nem doem, a pequena sai sozinha, piada",
+   "cenarios": [
+    "maquete",
+    "sala de estar"
+   ],
+   "inicio_s": 19.4,
+   "fim_s": 44.2,
+   "duracao_s": 24.8,
+   "frames": 744
+  },
+  {
+   "id": "C3",
+   "nome": "Sem corte grande",
+   "beats": [
+    "surpresa3a",
+    "surpresa3b",
+    "surpresa3c"
+   ],
+   "descricao": "Ondas de choque por fora (pulso), tubo que sobe",
+   "cenarios": [
+    "maca (cenario_sala_v1)",
+    "maquete"
+   ],
+   "inicio_s": 44.2,
+   "fim_s": 58.5,
+   "duracao_s": 14.3,
+   "frames": 429
+  },
+  {
+   "id": "C4",
+   "nome": "Alerta e CTA",
+   "beats": [
+    "alerta",
+    "cta",
+    "fecho"
+   ],
+   "descricao": "Febre e calafrio, comentário, fecho",
+   "cenarios": [
+    "sala de estar",
+    "fundo da Lupa"
+   ],
+   "inicio_s": 58.5,
+   "fim_s": 71.6,
+   "duracao_s": 13.1,
+   "frames": 393
+  }
+ ],
+ "totalEstimado": {
+  "segundos": 71.6,
+  "frames": 2148,
+  "nota": "alvo 70 a 88 s; se passar de 88 s, cortar 'silencio' (-4,5 s)"
+ },
+ "beats": [
+  {
+   "id": "gancho",
+   "corte": 1,
+   "slot": {
+    "inicio_s": 0,
+    "fim_s": 3.6,
+    "inicio_frame": 0,
+    "fim_frame": 108,
+    "duracao_frames": 108
+   },
+   "cena": "sofa-dor (sala de estar da casa da Lupa, nova)",
+   "plano": "PM do Nico no sofá, Zeca desfocado ao fundo",
+   "angulo": "Plano holandês leve (8°) + nível do olhar",
+   "movimentoCamera": "Estático no quadro 0; push-in de 3%",
+   "lente": "normal ~35 mm",
+   "emCena": [
+    {
+     "quem": "nico_v4",
+     "pose": "sentado curvado, mão direita no flanco direito (lateral das costas)",
+     "expressao": "careta de dor (browTilt alto, boca pequena)"
+    },
+    {
+     "quem": "zeca_v3",
+     "pose": "de pé ao fundo com balde de pipoca parado no ar",
+     "expressao": "surpreso"
+    }
+   ],
+   "popups": [],
+   "callout": {
+    "texto_pt": "POR QUE DÓI TANTO?",
+    "posicao": "topo, y 170-300; inteiro no quadro 0",
+    "aparece_em_frame_relativo": 0
+   },
+   "hud": "nenhum",
+   "sfx": [
+    {
+     "nome": "identidade/zoom-sai",
+     "frame": 0,
+     "volume": 0.25
+    }
+   ],
+   "transicaoEntrada": "quadro 0 = capa (sem fade)",
+   "transicaoSaida": "corte seco",
+   "momentoNarrativo": "Gancho",
+   "obs": "Horizonte torto = a dor desequilibra. A mão fica NAS COSTAS (flanco), não na barriga: prepara o mecanismo."
+  },
+  {
+   "id": "onde",
+   "corte": 1,
+   "slot": {
+    "inicio_s": 3.6,
+    "fim_s": 9.1,
+    "inicio_frame": 108,
+    "fim_frame": 273,
+    "duracao_frames": 165
+   },
+   "cena": "escotilha-costas (mecanismo)",
+   "plano": "PM das costas do Nico (câmera atrás), depois PD do flanco",
+   "angulo": "Nível do olhar, câmera atrás do sofá",
+   "movimentoCamera": "Arco de 180° em volta do Nico (steadicam) em 1,2 s, sai do holandês e endireita; a Lupa encosta a lupa no flanco; a moldura vira uma tampa com dobradiça no alto e ABRE PARA CIMA (0,6 s); dolly in de 10% para dentro da abertura",
+   "lente": "normal ~35 mm",
+   "emCena": [
+    {
+     "quem": "lupa_v3",
+     "pose": "atrás do sofá, encosta a lupa no flanco direito do Nico (braço reto, pulso neutro)",
+     "expressao": "calma"
+    },
+    {
+     "quem": "nico_v4",
+     "pose": "curvado, de costas",
+     "expressao": "-"
+    }
+   ],
+   "popups": [],
+   "callout": null,
+   "hud": "mini-silhueta do Nico DE COSTAS no canto superior direito, rim aceso",
+   "sfx": [
+    {
+     "nome": "whoosh",
+     "frame": 0,
+     "volume": 0.3
+    },
+    {
+     "nome": "identidade/zoom-entra",
+     "frame": 70,
+     "volume": 0.4
+    },
+    {
+     "nome": "tap",
+     "frame": 60,
+     "volume": 0.3
+    }
+   ],
+   "transicaoEntrada": "corte seco",
+   "transicaoSaida": "continuidade (a câmera entra pela tampa)",
+   "momentoNarrativo": "Mecanismo de revelação",
+   "obs": "Pela tampa aparecem as costelas de baixo (contorno claro) e o rim. Coerência: rim direito do Nico = lado direito do quadro, porque a câmera está atrás dele."
+  },
+  {
+   "id": "formacao",
+   "corte": 1,
+   "slot": {
+    "inicio_s": 9.1,
+    "fim_s": 14.2,
+    "inicio_frame": 273,
+    "fim_frame": 426,
+    "duracao_frames": 153
+   },
+   "cena": "encanamento (maquete de perfil, organs.glb: Kidney_R, Ureter_R, Bladder)",
+   "plano": "PD da maquete inteira, rim no alto e bexiga embaixo",
+   "angulo": "Nível do olhar, perfil 3/4",
+   "movimentoCamera": "Estático; a pedra (cristal amarelo, Hid_Org_KidneyStone) nasce no rim; travelling lateral lento acompanhando a pedra começar a descer",
+   "lente": "tele curta ~50 mm",
+   "emCena": [],
+   "popups": [],
+   "callout": {
+    "texto_pt": "URETER: O TUBO DA URINA",
+    "posicao": "topo, y 170-300",
+    "aparece_em_frame_relativo": 60
+   },
+   "hud": "rótulos finos: RIM, URETER, BEXIGA (um por vez)",
+   "sfx": [
+    {
+     "nome": "identidade/rotulo",
+     "frame": 60,
+     "volume": 0.4
+    },
+    {
+     "nome": "gel",
+     "frame": 20,
+     "volume": 0.2
+    }
+   ],
+   "transicaoEntrada": "match cut (a abertura da tampa vira o contorno do rim)",
+   "transicaoSaida": "continuidade",
+   "momentoNarrativo": "Desenvolvimento",
+   "obs": "Bolinhas menta = urina, correm rim → bexiga sem parar."
+  },
+  {
+   "id": "trava",
+   "corte": 1,
+   "slot": {
+    "inicio_s": 14.2,
+    "fim_s": 19.4,
+    "inicio_frame": 426,
+    "fim_frame": 582,
+    "duracao_frames": 156
+   },
+   "cena": "encanamento",
+   "plano": "PD do ureter com a pedra",
+   "angulo": "Nível do olhar",
+   "movimentoCamera": "Travelling lateral para quando a pedra trava; câmera fica parada; as bolinhas se acumulam atrás",
+   "lente": "tele ~60 mm",
+   "emCena": [],
+   "popups": [],
+   "callout": null,
+   "hud": "nenhum",
+   "sfx": [
+    {
+     "nome": "tick",
+     "frame": 30,
+     "volume": 0.3
+    },
+    {
+     "nome": "error",
+     "frame": 60,
+     "volume": 0.12
+    }
+   ],
+   "transicaoEntrada": "continuidade",
+   "transicaoSaida": "corte seco",
+   "momentoNarrativo": "Desenvolvimento",
+   "obs": "Acúmulo atrás da pedra visível (não só 'leve'), regra do Stent v3."
+  },
+  {
+   "id": "surpresa1a",
+   "corte": 2,
+   "slot": {
+    "inicio_s": 19.4,
+    "fim_s": 23.4,
+    "inicio_frame": 582,
+    "fim_frame": 702,
+    "duracao_frames": 120
+   },
+   "cena": "ondas-dor",
+   "plano": "PD do ureter apertando em ondas atrás da pedra",
+   "angulo": "Plano holandês (10°), volta a cada onda",
+   "movimentoCamera": "Estático; HUD de ondas desenha 3 picos",
+   "lente": "tele ~60 mm",
+   "emCena": [],
+   "popups": [],
+   "callout": {
+    "texto_pt": "A DOR VEM EM ONDAS",
+    "posicao": "topo, y 170-300",
+    "aparece_em_frame_relativo": 15
+   },
+   "hud": "HUD de ondas no alto (abaixo do callout), linha menta",
+   "sfx": [
+    {
+     "nome": "whoosh-low",
+     "frames": [
+      20,
+      60,
+      100
+     ],
+     "volume": 0.2
+    },
+    {
+     "nome": "identidade/rotulo",
+     "frame": 15,
+     "volume": 0.4
+    }
+   ],
+   "transicaoEntrada": "corte seco",
+   "transicaoSaida": "continuidade",
+   "momentoNarrativo": "Surpresa 1",
+   "obs": "As ondas são aperto do tubo (ilustração), sem cor de alarme vermelha forte; usar o alerta #c94b4b só no contorno."
+  },
+  {
+   "id": "surpresa1b",
+   "corte": 2,
+   "slot": {
+    "inicio_s": 23.4,
+    "fim_s": 28.6,
+    "inicio_frame": 702,
+    "fim_frame": 858,
+    "duracao_frames": 156
+   },
+   "cena": "ondas-dor + sofa-dor",
+   "plano": "Split: em cima PD do HUD; embaixo PM do Nico no sofá",
+   "angulo": "Nível do olhar",
+   "movimentoCamera": "Estático; o HUD marca '20 a 60 min' em cada onda; Nico se curva a cada pico",
+   "lente": "normal",
+   "emCena": [
+    {
+     "quem": "nico_v4",
+     "pose": "curva e endireita no ritmo das ondas",
+     "expressao": "dor / alívio"
+    }
+   ],
+   "popups": [
+    {
+     "tipo": "adesivo 2D",
+     "conteudo": "ícone de enjoo (espiral) e seta fina até a virilha",
+     "posicao": "lado direito, y 600-900"
+    }
+   ],
+   "callout": null,
+   "hud": "HUD '20 a 60 min'",
+   "sfx": [
+    {
+     "nome": "pop",
+     "frame": 80,
+     "volume": 0.25
+    }
+   ],
+   "transicaoEntrada": "continuidade",
+   "transicaoSaida": "corte seco",
+   "momentoNarrativo": "Surpresa 1",
+   "obs": "A seta até a virilha mostra a irradiação sem dizer a palavra."
+  },
+  {
+   "id": "silencio",
+   "corte": 2,
+   "slot": {
+    "inicio_s": 28.6,
+    "fim_s": 33.1,
+    "inicio_frame": 858,
+    "fim_frame": 993,
+    "duracao_frames": 135
+   },
+   "cena": "encanamento",
+   "plano": "PD do rim com uma pedrinha parada",
+   "angulo": "Nível do olhar, perfil",
+   "movimentoCamera": "Estático, câmera calma (contraste com o holandês)",
+   "lente": "tele curta ~50 mm",
+   "emCena": [],
+   "popups": [
+    {
+     "tipo": "adesivo 2D",
+     "conteudo": "ícone de exame de imagem com a pedrinha em destaque",
+     "posicao": "canto superior direito"
+    }
+   ],
+   "callout": null,
+   "hud": "HUD de ondas fica reto (sem dor)",
+   "sfx": [
+    {
+     "nome": "chime",
+     "frame": 60,
+     "volume": 0.2
+    }
+   ],
+   "transicaoEntrada": "corte seco",
+   "transicaoSaida": "corte seco",
+   "momentoNarrativo": "Desenvolvimento",
+   "obs": ""
+  },
+  {
+   "id": "pergunta-nico",
+   "corte": 2,
+   "slot": {
+    "inicio_s": 33.1,
+    "fim_s": 35.4,
+    "inicio_frame": 993,
+    "fim_frame": 1062,
+    "duracao_frames": 69
+   },
+   "cena": "sofa-dor",
+   "plano": "PP do Nico",
+   "angulo": "Nível do olhar",
+   "movimentoCamera": "Estático",
+   "lente": "normal ~50 mm",
+   "emCena": [
+    {
+     "quem": "nico_v4",
+     "pose": "olha para a Lupa",
+     "expressao": "preocupado"
+    }
+   ],
+   "popups": [],
+   "callout": null,
+   "hud": "nenhum",
+   "sfx": [
+    {
+     "nome": "tick",
+     "frame": 10,
+     "volume": 0.25
+    }
+   ],
+   "transicaoEntrada": "corte seco",
+   "transicaoSaida": "corte seco",
+   "momentoNarrativo": "Desenvolvimento",
+   "obs": ""
+  },
+  {
+   "id": "surpresa2",
+   "corte": 2,
+   "slot": {
+    "inicio_s": 35.4,
+    "fim_s": 39.6,
+    "inicio_frame": 1062,
+    "fim_frame": 1188,
+    "duracao_frames": 126
+   },
+   "cena": "pedra-sai (encanamento)",
+   "plano": "PD do ureter até a bexiga",
+   "angulo": "Nível do olhar, perfil",
+   "movimentoCamera": "Tilt down lento acompanhando a pedrinha até a bexiga, para junto",
+   "lente": "tele curta ~50 mm",
+   "emCena": [],
+   "popups": [],
+   "callout": {
+    "texto_pt": "PEDRA PEQUENA COSTUMA SAIR SOZINHA",
+    "posicao": "topo, y 170-300, 2 linhas",
+    "aparece_em_frame_relativo": 30
+   },
+   "hud": "nenhum",
+   "sfx": [
+    {
+     "nome": "identidade/rotulo",
+     "frame": 30,
+     "volume": 0.4
+    },
+    {
+     "nome": "pop",
+     "frame": 110,
+     "volume": 0.25
+    }
+   ],
+   "transicaoEntrada": "corte seco",
+   "transicaoSaida": "corte seco",
+   "momentoNarrativo": "Surpresa 2",
+   "obs": "Pedrinha pequena (metade da do 'trava'), as bolinhas voltam a correr."
+  },
+  {
+   "id": "piada",
+   "corte": 2,
+   "slot": {
+    "inicio_s": 39.6,
+    "fim_s": 44.2,
+    "inicio_frame": 1188,
+    "fim_frame": 1326,
+    "duracao_frames": 138
+   },
+   "cena": "sofa-dor + popup visita-indireta",
+   "plano": "PM do Zeca + popup 2D",
+   "angulo": "Nível do olhar",
+   "movimentoCamera": "Estático; dolly in de 4% no fim",
+   "lente": "normal ~35 mm",
+   "emCena": [
+    {
+     "quem": "zeca_v3",
+     "pose": "aponta o popup com a pipoca",
+     "expressao": "sorriso enorme"
+    }
+   ],
+   "popups": [
+    {
+     "tipo": "popup 2D",
+     "conteudo": "visita de bloco pega o chapéu e sai pela porta",
+     "posicao": "canto superior direito, y 180-600"
+    }
+   ],
+   "callout": null,
+   "hud": "nenhum",
+   "sfx": [
+    {
+     "nome": "pop",
+     "frame": 20,
+     "volume": 0.35
+    },
+    {
+     "nome": "chime",
+     "frame": 95,
+     "volume": 0.2
+    }
+   ],
+   "transicaoEntrada": "corte seco",
+   "transicaoSaida": "corte seco",
+   "momentoNarrativo": "Piada",
+   "obs": "Só o Zeca no quadro da piada; ninguém responde."
+  },
+  {
+   "id": "surpresa3a",
+   "corte": 3,
+   "slot": {
+    "inicio_s": 44.2,
+    "fim_s": 47.5,
+    "inicio_frame": 1326,
+    "fim_frame": 1425,
+    "duracao_frames": 99
+   },
+   "cena": "choque-fora",
+   "plano": "PM das costas do Nico, agora deitado de bruços numa maca simples",
+   "angulo": "Contra-plongée leve (do nível da maca)",
+   "movimentoCamera": "Estático; a pedra maior aparece pela tampa",
+   "lente": "normal ~35 mm",
+   "emCena": [
+    {
+     "quem": "nico_v4",
+     "pose": "deitado de bruços, braços sob o queixo",
+     "expressao": "calmo"
+    }
+   ],
+   "popups": [],
+   "callout": null,
+   "hud": "nenhum",
+   "sfx": [
+    {
+     "nome": "whoosh",
+     "frame": 0,
+     "volume": 0.3
+    }
+   ],
+   "transicaoEntrada": "corte seco",
+   "transicaoSaida": "continuidade",
+   "momentoNarrativo": "Surpresa 3",
+   "obs": "Maca do cenario_sala_v1 (Nico deitado: conferir pernas dentro do volume, regra do Stent v3)."
+  },
+  {
+   "id": "surpresa3b",
+   "corte": 3,
+   "slot": {
+    "inicio_s": 47.5,
+    "fim_s": 53.8,
+    "inicio_frame": 1425,
+    "fim_frame": 1614,
+    "duracao_frames": 189
+   },
+   "cena": "choque-fora",
+   "plano": "PM → PD: almofada encostada nas costas; anéis concêntricos",
+   "angulo": "Contra-plongée leve",
+   "movimentoCamera": "Estático; push-in de 6% enquanto os anéis convergem; a pedra trinca e vira pedacinhos",
+   "lente": "normal ~35 mm",
+   "emCena": [
+    {
+     "quem": "nico_v4",
+     "pose": "igual",
+     "expressao": "calmo"
+    }
+   ],
+   "popups": [],
+   "callout": {
+    "texto_pt": "ONDAS DE CHOQUE POR FORA",
+    "posicao": "topo, y 170-300",
+    "aparece_em_frame_relativo": 20
+   },
+   "hud": "nenhum",
+   "sfx": [
+    {
+     "nome": "identidade/rotulo",
+     "frame": 20,
+     "volume": 0.4
+    },
+    {
+     "nome": "identidade/pulso",
+     "frame": 120,
+     "volume": 0.5
+    }
+   ],
+   "transicaoEntrada": "continuidade",
+   "transicaoSaida": "corte seco",
+   "momentoNarrativo": "Surpresa 3 (único pulso de luz)",
+   "obs": "ÚNICO pulso de luz: a pedra quebrando. Sem som de quebra realista: pulso + brilho."
+  },
+  {
+   "id": "surpresa3c",
+   "corte": 3,
+   "slot": {
+    "inicio_s": 53.8,
+    "fim_s": 58.5,
+    "inicio_frame": 1614,
+    "fim_frame": 1755,
+    "duracao_frames": 141
+   },
+   "cena": "tubo-sobe (encanamento)",
+   "plano": "PD da maquete, da bexiga ao ureter",
+   "angulo": "Nível do olhar, perfil",
+   "movimentoCamera": "Tilt UP acompanhando o tubo fino que sobe contra o fluxo, até tocar a pedra; câmera para junto",
+   "lente": "tele curta ~50 mm",
+   "emCena": [],
+   "popups": [],
+   "callout": {
+    "texto_pt": "URETEROSCOPIA",
+    "posicao": "topo, y 170-300",
+    "aparece_em_frame_relativo": 20
+   },
+   "hud": "mini-silhueta: caminho da urina aceso",
+   "sfx": [
+    {
+     "nome": "identidade/rotulo",
+     "frame": 20,
+     "volume": 0.4
+    },
+    {
+     "nome": "tap",
+     "frame": 130,
+     "volume": 0.3
+    }
+   ],
+   "transicaoEntrada": "corte seco",
+   "transicaoSaida": "corte seco",
+   "momentoNarrativo": "Surpresa 3",
+   "obs": "O tubo sobe (oposto da pedra que desceu). A entrada pela uretra não é mostrada: o quadro começa na bexiga."
+  },
+  {
+   "id": "alerta",
+   "corte": 4,
+   "slot": {
+    "inicio_s": 58.5,
+    "fim_s": 63.1,
+    "inicio_frame": 1755,
+    "fim_frame": 1893,
+    "duracao_frames": 138
+   },
+   "cena": "termometro (sala de estar)",
+   "plano": "PM do Nico com manta",
+   "angulo": "Nível do olhar",
+   "movimentoCamera": "Estático; seta 2D para a porta",
+   "lente": "normal ~35 mm",
+   "emCena": [
+    {
+     "quem": "nico_v4",
+     "pose": "enrolado numa manta, tremor leve (pequeno, só ombros)",
+     "expressao": "desconforto"
+    }
+   ],
+   "popups": [
+    {
+     "tipo": "adesivo 2D",
+     "conteudo": "termômetro subindo",
+     "posicao": "canto superior esquerdo"
+    }
+   ],
+   "callout": {
+    "texto_pt": "FEBRE + DOR = URGÊNCIA",
+    "posicao": "topo, y 170-300",
+    "aparece_em_frame_relativo": 15
+   },
+   "hud": "nenhum",
+   "sfx": [
+    {
+     "nome": "identidade/rotulo",
+     "frame": 15,
+     "volume": 0.4
+    },
+    {
+     "nome": "ding",
+     "frame": 90,
+     "volume": 0.25
+    }
+   ],
+   "transicaoEntrada": "corte seco",
+   "transicaoSaida": "corte seco",
+   "momentoNarrativo": "Mas (segurança)",
+   "obs": "Firme, sem pânico."
+  },
+  {
+   "id": "cta",
+   "corte": 4,
+   "slot": {
+    "inicio_s": 63.1,
+    "fim_s": 66.9,
+    "inicio_frame": 1893,
+    "fim_frame": 2007,
+    "duracao_frames": 114
+   },
+   "cena": "zeca-cta",
+   "plano": "PM do Zeca, Nico melhor ao fundo",
+   "angulo": "Nível do olhar",
+   "movimentoCamera": "Estático",
+   "lente": "normal ~35 mm",
+   "emCena": [
+    {
+     "quem": "zeca_v3",
+     "pose": "aponta a caixa de comentário",
+     "expressao": "animado"
+    },
+    {
+     "quem": "pixel_v2",
+     "pose": "no sofá, abana o rabo (opcional)",
+     "expressao": "-"
+    }
+   ],
+   "popups": [
+    {
+     "tipo": "caixa de comentário 2D",
+     "conteudo": "PEDRINHA",
+     "posicao": "canto superior direito"
+    }
+   ],
+   "callout": {
+    "texto_pt": "COMENTE: PEDRINHA",
+    "posicao": "topo, y 170-300",
+    "aparece_em_frame_relativo": 10
+   },
+   "hud": "nenhum",
+   "sfx": [
+    {
+     "nome": "pop",
+     "frame": 10,
+     "volume": 0.3
+    },
+    {
+     "nome": "ding",
+     "frame": 45,
+     "volume": 0.3
+    }
+   ],
+   "transicaoEntrada": "corte seco",
+   "transicaoSaida": "corte seco",
+   "momentoNarrativo": "CTA",
+   "obs": ""
+  },
+  {
+   "id": "fecho",
+   "corte": 4,
+   "slot": {
+    "inicio_s": 66.9,
+    "fim_s": 71.6,
+    "inicio_frame": 2007,
+    "fim_frame": 2148,
+    "duracao_frames": 141
+   },
+   "cena": "lupa-final",
+   "plano": "PM da Lupa",
+   "angulo": "Nível do olhar",
+   "movimentoCamera": "Dolly out leve de 4%; fade curto",
+   "lente": "normal ~35 mm",
+   "emCena": [
+    {
+     "quem": "lupa_v3",
+     "pose": "acena com a lupa",
+     "expressao": "sorriso"
+    }
+   ],
+   "popups": [],
+   "callout": null,
+   "hud": "aviso escrito 'Este vídeo não substitui consulta médica.' no alto (y 150-260)",
+   "sfx": [
+    {
+     "nome": "identidade/marca",
+     "frame": 90,
+     "volume": 0.35
+    }
+   ],
+   "transicaoEntrada": "corte seco",
+   "transicaoSaida": "fade curto",
+   "momentoNarrativo": "Fecho",
+   "obs": ""
+  }
+ ],
+ "modelosNovos": [
+  {
+   "nome": "sala de estar da Lupa (sofá, porta)",
+   "beats": [
+    "gancho",
+    "pergunta-nico",
+    "piada",
+    "alerta",
+    "cta"
+   ],
+   "origem": "código (BlockKit)",
+   "referencia": "-"
+  },
+  {
+   "nome": "tampa articulada na moldura da lupa (escotilha)",
+   "beats": [
+    "onde"
+   ],
+   "origem": "código (R3F: moldura da lupa_v3 + plano com pivô no alto + recorte da pele)",
+   "referencia": "lupa_v3.glb"
+  },
+  {
+   "nome": "costelas inferiores (contorno claro)",
+   "beats": [
+    "onde"
+   ],
+   "origem": "BodyParts3D CC BY 4.0 (costelas 10 a 12) simplificadas, ou modelagem própria em blocos; crédito na descrição se usar BodyParts3D",
+   "referencia": "NIDDK (rim logo abaixo das costelas)"
+  },
+  {
+   "nome": "maquete de encanamento (rim, ureter e bexiga transparentes)",
+   "beats": [
+    "formacao",
+    "trava",
+    "ondas",
+    "silencio",
+    "surpresa2",
+    "surpresa3c"
+   ],
+   "origem": "JÁ EXISTE em organs.glb (Org_Kidney_R, Org_Ureter_R, Org_Bladder, Hid_Org_KidneyStone, origem BodyParts3D CC BY 4.0): só material transparente e escala; ureter precisa de animação de aperto (morph ou escala por anel em código)",
+   "referencia": "MSD, NIDDK"
+  },
+  {
+   "nome": "partículas de urina (bolinhas menta) e acúmulo",
+   "beats": [
+    "formacao",
+    "trava",
+    "surpresa2"
+   ],
+   "origem": "código (instanced mesh ao longo da curva do ureter)",
+   "referencia": "-"
+  },
+  {
+   "nome": "pedra quebrando em pedacinhos",
+   "beats": [
+    "surpresa3b"
+   ],
+   "origem": "código (fragmentos pré-cortados da Hid_Org_KidneyStone)",
+   "referencia": "MSD, NIDDK, NHS"
+  },
+  {
+   "nome": "almofada do aparelho de ondas de choque + anéis",
+   "beats": [
+    "surpresa3a",
+    "surpresa3b"
+   ],
+   "origem": "código (BlockKit; aparelho genérico, sem marca)",
+   "referencia": "-"
+  },
+  {
+   "nome": "tubo fino (ureteroscópio estilizado)",
+   "beats": [
+    "surpresa3c"
+   ],
+   "origem": "código (TubeGeometry sobre a curva do ureter, revelada por progresso)",
+   "referencia": "MSD"
+  },
+  {
+   "nome": "HUD de ondas '20 a 60 min'",
+   "beats": [
+    "surpresa1a",
+    "surpresa1b",
+    "silencio"
+   ],
+   "origem": "código 2D",
+   "referencia": "SBN, MSD"
+  },
+  {
+   "nome": "adesivos 2D: enjoo, seta até a virilha, exame de imagem, visita saindo, termômetro, caixa de comentário, mini-silhueta de costas",
+   "beats": [
+    "vários"
+   ],
+   "origem": "código 2D",
+   "referencia": "-"
+  },
+  {
+   "nome": "poses: Nico curvado com a mão no flanco; Nico de bruços na maca; Nico com manta; Lupa encostando a lupa nas costas; Zeca com pipoca",
+   "beats": [
+    "vários"
+   ],
+   "origem": "poses por osso no Cast3D",
+   "referencia": "regras do Stent v3"
+  }
+ ]
+}

@@ -1,0 +1,212 @@
+{
+  "_nota": "Roteiro do episódio 09 (implante dentário), v2 revisada pela Direção (Opus) em 2026-12-10: fatos auditados e corrigidos (ver 03-direcao-roteiro.md). Só PT-BR. Paciente: Nico (adulto, o 'você' do canal), com um dente faltando. Lupa explica. Vó Nena faz a pergunta da idade. Pixel aparece sem fala (reage à palavra 'osso'). Fontes: 01-pesquisa.md e sources/implante-dentario.md. Alvo 70 a 88 s. Vozes ElevenLabs eleven_v4. Validar com --platform tiktok.",
+  "titulo": "Por que o IMPLANTE demora meses?",
+  "voices": {
+    "model": "eleven_v4",
+    "lupa": {
+      "nome": "Raquel",
+      "id": "GDzHdQOi6jjf8zaXhCYD"
+    },
+    "nico": {
+      "nome": "Marcio",
+      "id": "plASsyS7JE6GCAvx9uIc"
+    },
+    "nena": {
+      "nome": "Edna",
+      "id": "FrCDCQwye0euHmliGxP9"
+    }
+  },
+  "baseRate": "+0%",
+  "cenasNovas": [
+    "consultorio-dentista: cadeira de dentista de blocos, luz do refletor; Nico sentado, sorrindo com um dente faltando.",
+    "terreno-boca: corte lateral da arcada como um 'corte de terreno' (gengiva em cima, osso em camadas embaixo), visto de lado; a coroa e a gengiva sobem como uma casa levantada do alicerce e revelam o que fica embaixo.",
+    "parafuso-entra: o implante de titânio desce girando devagar até o lugar da raiz (rosca visível).",
+    "osso-abraca: time-lapse do osso: a luz da cena passa de dia para noite várias vezes e fios menta de osso novo sobem pela rosca até fechar.",
+    "coroa-desce: a coroa sob medida desce de cima e encaixa; a gengiva volta ao lugar.",
+    "sorriso-final: Nico sorri completo; Vó Nena ao lado.",
+    "cta-tela: Nico aponta para uma caixa de comentário em 2D."
+  ],
+  "beats": [
+    {
+      "id": "gancho",
+      "estrutura": "gancho",
+      "quem": "nico",
+      "scene": "consultorio-dentista",
+      "cena": "Quadro 0 = capa: Nico em close, sorriso com um buraco onde falta um dente, sobrancelhas levantadas.",
+      "pt": "[surprised] Lupa, por que o dente do implante demora meses?",
+      "callout": {
+        "pt": "POR QUE DEMORA MESES?"
+      }
+    },
+    {
+      "id": "acolhe",
+      "estrutura": "desenvolvimento",
+      "quem": "lupa",
+      "scene": "consultorio-dentista",
+      "cena": "Lupa ao lado da cadeira aponta a lupa para a boca do Nico.",
+      "pt": "[warm] Porque ele começa por baixo da gengiva, onde ninguém vê."
+    },
+    {
+      "id": "surpresa1a",
+      "estrutura": "surpresa 1",
+      "quem": "lupa",
+      "scene": "terreno-boca",
+      "cena": "A gengiva sobe como a casa levantada do alicerce; o parafuso desce até o lugar da raiz.",
+      "pt": "[calm] Primeiro, o dentista coloca um parafuso no osso, no lugar da raiz.",
+      "callout": {
+        "pt": "IMPLANTE: PARAFUSO NO OSSO"
+      },
+      "slotExtra": 1
+    },
+    {
+      "id": "surpresa1b",
+      "estrutura": "surpresa 1",
+      "quem": "lupa",
+      "scene": "terreno-boca",
+      "cena": "Plano detalhe do parafuso cinza já no osso; o rótulo liga ao metal.",
+      "pt": "Quase sempre é de titânio, um metal que o corpo aceita bem.",
+      "callout": {
+        "pt": "TITÂNIO"
+      }
+    },
+    {
+      "id": "piada",
+      "estrutura": "piada",
+      "quem": "nico",
+      "scene": "consultorio-dentista",
+      "cena": "Nico arregala os olhos; adesivo 2D de um folheto de 'manual de montagem' com o desenho de um dente pipoca ao lado dele.",
+      "pt": "[amazed] Parafuso? Então meu sorriso vem com manual de montagem!",
+      "slotExtra": 0.8
+    },
+    {
+      "id": "surpresa2a",
+      "estrutura": "surpresa 2",
+      "quem": "lupa",
+      "scene": "osso-abraca",
+      "cena": "Time-lapse: a luz passa de dia para noite; fios menta de osso novo sobem pela rosca. Pixel levanta as orelhas na palavra 'osso' (popup 2D de um ossinho).",
+      "pt": "[calm] Agora vem a parte lenta: o osso cresce e abraça a rosca.",
+      "callout": {
+        "pt": "O OSSO ABRAÇA A ROSCA"
+      },
+      "slotExtra": 1
+    },
+    {
+      "id": "surpresa2b",
+      "estrutura": "surpresa 2",
+      "quem": "lupa",
+      "scene": "osso-abraca",
+      "cena": "Os fios menta continuam subindo; o rótulo da palavra técnica aparece ao lado.",
+      "pt": "Esse abraço se chama osseointegração.",
+      "callout": {
+        "pt": "OSSEOINTEGRAÇÃO"
+      }
+    },
+    {
+      "id": "resposta",
+      "estrutura": "surpresa 2",
+      "quem": "lupa",
+      "scene": "osso-abraca",
+      "cena": "Calendário 2D vira páginas; no 'Só então', o osso fecha em volta da rosca: ÚNICO pulso de luz.",
+      "pt": "Em geral, leva de quatro a seis meses. Só então a coroa pode entrar.",
+      "callout": {
+        "pt": "EM GERAL, 4 A 6 MESES"
+      },
+      "slotExtra": 0.8
+    },
+    {
+      "id": "nico_entende",
+      "estrutura": "desenvolvimento",
+      "quem": "nico",
+      "scene": "consultorio-dentista",
+      "cena": "Nico, de volta à cadeira, faz um sinal de \"entendi\" com o dedo; o buraco no sorriso continua lá.",
+      "pt": "[amused] Então a espera é o osso trabalhando!"
+    },
+    {
+      "id": "fumo_pergunta",
+      "estrutura": "desenvolvimento",
+      "quem": "nico",
+      "scene": "consultorio-dentista",
+      "cena": "Nico levanta a mão, em dúvida.",
+      "pt": "[curious] E se eu fumar nesse tempo?"
+    },
+    {
+      "id": "fumo_resposta",
+      "estrutura": "desenvolvimento",
+      "quem": "lupa",
+      "scene": "terreno-boca",
+      "cena": "Os fios menta param de crescer e ficam cinza; selo amarelo de alerta ao lado.",
+      "pt": "[serious] Atrapalha. Cigarro e diabetes sem controle prejudicam a cicatrização.",
+      "callout": {
+        "pt": "CIGARRO ATRAPALHA"
+      }
+    },
+    {
+      "id": "surpresa3",
+      "estrutura": "surpresa 3",
+      "quem": "lupa",
+      "scene": "coroa-desce",
+      "cena": "A coroa desce de cima e encaixa; a gengiva volta ao lugar e o parafuso some de vista.",
+      "pt": "[calm] No fim, vem a coroa, feita sob medida, encaixada por cima.",
+      "callout": {
+        "pt": "COROA SOB MEDIDA"
+      }
+    },
+    {
+      "id": "sorriso",
+      "estrutura": "surpresa 3",
+      "quem": "nico",
+      "scene": "sorriso-final",
+      "cena": "Nico no espelho de mão 2D, sorriso completo; a câmera fica de frente para ele.",
+      "pt": "[happy] Sorriso completo, e o parafuso fica escondido!"
+    },
+    {
+      "id": "nena_pergunta",
+      "estrutura": "desenvolvimento",
+      "quem": "nena",
+      "scene": "sorriso-final",
+      "cena": "Vó Nena, sentada na cadeira ao lado, leva a mão ao queixo.",
+      "pt": "[curious] Ai, meu querido... e com a minha idade, eu posso?"
+    },
+    {
+      "id": "candidato",
+      "estrutura": "desenvolvimento",
+      "quem": "lupa",
+      "scene": "sorriso-final",
+      "cena": "Lupa sorri para a Nena; dois ícones 2D aparecem: coração (saúde) e osso.",
+      "pt": "[warm] A idade sozinha não decide, Vó. Pesam mais a saúde e o osso.",
+      "callout": {
+        "pt": "SAÚDE E OSSO PESAM MAIS"
+      }
+    },
+    {
+      "id": "enxerto",
+      "estrutura": "desenvolvimento",
+      "quem": "lupa",
+      "scene": "terreno-boca",
+      "cena": "Corte de terreno com pouco osso (camada fina); blocos menta de enxerto preenchem o espaço antes do parafuso.",
+      "pt": "[calm] E se a base for fina, às vezes dá pra reforçar com um enxerto antes.",
+      "callout": {
+        "pt": "POUCO OSSO? ENXERTO"
+      }
+    },
+    {
+      "id": "cta",
+      "estrutura": "fecho (CTA)",
+      "quem": "nico",
+      "scene": "cta-tela",
+      "cena": "Nico, sorriso completo, aponta para a caixa de comentário em 2D.",
+      "pt": "[excited] Comente RAIZ e mande pra quem tá sem um dente!",
+      "callout": {
+        "pt": "COMENTE: RAIZ"
+      }
+    },
+    {
+      "id": "fecho",
+      "estrutura": "fecho",
+      "quem": "lupa",
+      "scene": "escudo-consulta",
+      "cena": "Lupa acena com a lupa; o aviso escrito aparece no alto da tela.",
+      "pt": "[warm] Este vídeo não substitui consulta com dentista. Sutura em Pixel."
+    }
+  ]
+}

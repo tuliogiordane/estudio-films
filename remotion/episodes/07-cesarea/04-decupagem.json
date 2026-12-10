@@ -1,0 +1,937 @@
+{
+ "_nota": "Decupagem do Ep. 07 (cesárea), vertical 1080x1920, 30 fps, PT. Gerada pela Direção (Opus) em 2026-12-10 a partir do roteiro v2 (16 beats). Tempos ESTIMADOS (voz v4 ~15,5 caracteres/s + 0,35 s + pausas de imagem); os reais vêm do manifest de voz. Plano legível em 04c-plano-direcao.md. Nada foi renderizado. Depende do sim do Tulio para a personagem nova (Tia Bel).",
+ "formato": {
+  "plataformas": [
+   "tiktok"
+  ],
+  "largura": 1080,
+  "altura": 1920,
+  "fps": 30,
+  "idioma_render": "pt"
+ },
+ "regras": {
+  "safeZone": "nada essencial abaixo de y 1380",
+  "legenda": "palavra a palavra, y 1240-1350",
+  "chamadasEAvisos": "alto, y 150-300",
+  "pulsoDeLuz": "um só, no beat nascimento (bebê acima do pano)",
+  "sangue": "nenhum; sem bisturi, sem sutura, sem agulha em close",
+  "adereços": "só adesivo/popup 2D",
+  "movimento": "só humano; problemas resolvidos com câmera",
+  "trilha": "A (public/sfx/identidade/trilha-a.wav) + efeitos originais; sem ambiente",
+  "flashForward": "cenas no centro cirúrgico levam selo 'COMO VAI SER' e borda clara arredondada"
+ },
+ "elenco": {
+  "lupa": "lupa_v3, Raquel, médica, mãe do Zeca, irmã da Bel",
+  "zeca": "zeca_v3, Andre Luiz, sobrinho curioso",
+  "bel": "bel_v1 (NOVA, a aprovar), voz a definir, gestante adulta",
+  "maos": "maos.glb, só no nascimento",
+  "fora": "Pipo, Nena, Nico e Pixel"
+ },
+ "mecanismoDeRevelacao": {
+  "nome": "A lente de perfil (scanner de lado)",
+  "resumo": "A Lupa encosta a lupa NA VERTICAL, de lado, na barriga da Bel. Só dentro da moldura da lente aparece a fatia de perfil (pele, gordura, músculo, útero, bebê); o corpo em volta continua opaco. A lupa desliza do umbigo para baixo como um scanner e as linhas menta acendem onde ficam os cortes. Depois, a maquete de perfil inteira mostra as duas aberturas na parte de baixo. Toda a explicação anatômica é DE PERFIL (90°), nunca de cima.",
+  "diferencaDoStent": "Stent: lente cresce e vira raio-X do corpo de frente; cateter viaja num túnel do pulso ao coração; grua subindo.",
+  "diferencaDaApendicite": "Apendicite: vidro se espalha pelo tronco todo, câmera zenital, ponto que desce. Aqui o vidro fica preso à moldura (janela que se move), a câmera é de perfil e o que se move é a lente.",
+  "diferencaDaPedra": "Pedra (Ep. 08): vista de costas, tampa que se abre e encanamento com fluxo. Aqui: perfil, camadas paradas, e o clímax é um plano subjetivo (POV) da mãe."
+ },
+ "cortes": [
+  {
+   "id": "C1",
+   "nome": "A pergunta",
+   "beats": [
+    "gancho",
+    "bel-passa",
+    "definicao",
+    "surpresa1a",
+    "surpresa1b"
+   ],
+   "descricao": "Gancho, Bel, mecanismo da lente de perfil, cortes baixos",
+   "cenarios": [
+    "consultório pré-natal (cenario_sala_v1 + poltrona reclinada nova)",
+    "fatia de perfil (nova)"
+   ],
+   "inicio_s": 0,
+   "fim_s": 22.4,
+   "duracao_s": 22.4,
+   "frames": 672
+  },
+  {
+   "id": "C2",
+   "nome": "Acordada",
+   "beats": [
+    "pergunta-bel",
+    "surpresa2a",
+    "surpresa2b",
+    "piada"
+   ],
+   "descricao": "Pergunta da Bel, anestesia nas costas (como vai ser), puxões, piada",
+   "cenarios": [
+    "consultório",
+    "centro cirúrgico (cenario_centro_v1)"
+   ],
+   "inicio_s": 22.4,
+   "fim_s": 37.8,
+   "duracao_s": 15.4,
+   "frames": 462
+  },
+  {
+   "id": "C3",
+   "nome": "O nascimento e a regra",
+   "beats": [
+    "nascimento",
+    "duracao",
+    "surpresa3a",
+    "surpresa3b"
+   ],
+   "descricao": "POV do bebê (pulso), uma hora, pedido e 39 semanas",
+   "cenarios": [
+    "centro cirúrgico (POV)",
+    "fatia de perfil",
+    "consultório",
+    "calendário 2D/3D"
+   ],
+   "inicio_s": 37.8,
+   "fim_s": 59.7,
+   "duracao_s": 21.9,
+   "frames": 657
+  },
+  {
+   "id": "C4",
+   "nome": "Decisão e CTA",
+   "beats": [
+    "decisao",
+    "cta",
+    "fecho"
+   ],
+   "descricao": "Decisão com o obstetra, comentário, fecho",
+   "cenarios": [
+    "consultório"
+   ],
+   "inicio_s": 59.7,
+   "fim_s": 72.2,
+   "duracao_s": 12.5,
+   "frames": 375
+  }
+ ],
+ "totalEstimado": {
+  "segundos": 72.2,
+  "frames": 2166,
+  "nota": "alvo 70 a 88 s; se passar de 88 s depois da voz, cortar o beat 'duracao' (-2,9 s)"
+ },
+ "beats": [
+  {
+   "id": "gancho",
+   "corte": 1,
+   "slot": {
+    "inicio_s": 0,
+    "fim_s": 4.2,
+    "inicio_frame": 0,
+    "fim_frame": 126,
+    "duracao_frames": 126
+   },
+   "cena": "consultorio-prenatal (cenario_sala_v1 + poltrona reclinada nova)",
+   "plano": "PM two-shot (Zeca em primeiro plano à esquerda, barriga da Bel no terço direito)",
+   "angulo": "Nível do olhar do Zeca, levemente baixo (contra-plongée 5°) para a barriga dominar o quadro",
+   "movimentoCamera": "Estático no quadro 0; push-in de 4% a partir de 0,5 s",
+   "lente": "normal ~35 mm",
+   "emCena": [
+    {
+     "quem": "zeca_v3",
+     "pose": "inclinado para a barriga, mãos abertas no ar",
+     "expressao": "olhos arregalados, boca aberta"
+    },
+    {
+     "quem": "bel_v1 (NOVA)",
+     "pose": "sentada reclinada, mão sobre a barriga",
+     "expressao": "sorriso de canto"
+    }
+   ],
+   "popups": [],
+   "callout": {
+    "texto_pt": "POR ONDE O BEBÊ SAI?",
+    "posicao": "topo, y 170-300, 2 linhas; inteiro no quadro 0",
+    "aparece_em_frame_relativo": 0
+   },
+   "hud": "nenhum",
+   "sfx": [
+    {
+     "nome": "identidade/zoom-sai",
+     "frame": 0,
+     "volume": 0.25
+    }
+   ],
+   "transicaoEntrada": "quadro 0 = capa (sem fade)",
+   "transicaoSaida": "corte seco",
+   "momentoNarrativo": "Gancho",
+   "obs": "A barriga é o assunto do quadro 0: grande, nítida, ao lado do rosto surpreso do Zeca."
+  },
+  {
+   "id": "bel-passa",
+   "corte": 1,
+   "slot": {
+    "inicio_s": 4.2,
+    "fim_s": 6.9,
+    "inicio_frame": 126,
+    "fim_frame": 207,
+    "duracao_frames": 81
+   },
+   "cena": "consultorio-prenatal",
+   "plano": "PM, Bel sozinha",
+   "angulo": "Nível do olhar",
+   "movimentoCamera": "Estático",
+   "lente": "normal ~35 mm",
+   "emCena": [
+    {
+     "quem": "bel_v1",
+     "pose": "ri e aponta a Lupa com o queixo",
+     "expressao": "divertida"
+    }
+   ],
+   "popups": [],
+   "callout": null,
+   "hud": "nenhum",
+   "sfx": [
+    {
+     "nome": "pop",
+     "frame": 20,
+     "volume": 0.2
+    }
+   ],
+   "transicaoEntrada": "corte seco",
+   "transicaoSaida": "whip pan curto para a direita, cai na Lupa",
+   "momentoNarrativo": "Desenvolvimento",
+   "obs": "Primeira vez que o público vê a Bel de frente: o rosto apresenta a personagem nova."
+  },
+  {
+   "id": "definicao",
+   "corte": 1,
+   "slot": {
+    "inicio_s": 6.9,
+    "fim_s": 12.3,
+    "inicio_frame": 207,
+    "fim_frame": 369,
+    "duracao_frames": 162
+   },
+   "cena": "lupa-perfil (mecanismo)",
+   "plano": "PM de perfil da Bel reclinada; a lente ocupa o centro",
+   "angulo": "Nível do olhar, câmera a 90° da Bel (perfil puro)",
+   "movimentoCamera": "Estático por 0,8 s; a Lupa encosta a lupa de lado na barriga; dentro da lente surge a fatia de perfil; dolly in de 8% até a lente encher 60% do quadro",
+   "lente": "normal ~40 mm",
+   "emCena": [
+    {
+     "quem": "lupa_v3",
+     "pose": "de pé atrás da Bel, segura a lupa na vertical, colada ao lado da barriga (mão no cabo, pulso reto)",
+     "expressao": "calma"
+    },
+    {
+     "quem": "bel_v1",
+     "pose": "reclinada, mãos no colo",
+     "expressao": "curiosa"
+    }
+   ],
+   "popups": [],
+   "callout": null,
+   "hud": "mini-silhueta da Bel no canto superior direito, com o plano de corte de perfil",
+   "sfx": [
+    {
+     "nome": "identidade/zoom-entra",
+     "frame": 24,
+     "volume": 0.4
+    },
+    {
+     "nome": "shimmer",
+     "frame": 30,
+     "volume": 0.3
+    }
+   ],
+   "transicaoEntrada": "whip pan",
+   "transicaoSaida": "continuidade",
+   "momentoNarrativo": "Mecanismo de revelação",
+   "obs": "A fatia aparece SÓ dentro da moldura da lente (janela), o corpo em volta continua opaco: não há vidro se espalhando (Ep. 06) nem mergulho (Ep. 05)."
+  },
+  {
+   "id": "surpresa1a",
+   "corte": 1,
+   "slot": {
+    "inicio_s": 12.3,
+    "fim_s": 18.1,
+    "inicio_frame": 369,
+    "fim_frame": 543,
+    "duracao_frames": 174
+   },
+   "cena": "lupa-perfil → fatia-perfil",
+   "plano": "PD da lente sobre o pé da barriga",
+   "angulo": "Nível do olhar, perfil",
+   "movimentoCamera": "A lupa desliza para baixo (do umbigo ao púbis) como um scanner; a câmera acompanha com pedestal para baixo (desce sem inclinar); na pele, uma linha menta curta e deitada acende bem embaixo",
+   "lente": "normal ~40 mm",
+   "emCena": [
+    {
+     "quem": "lupa_v3 (mão e lupa)",
+     "pose": "desliza a lupa para baixo, braço reto",
+     "expressao": "-"
+    }
+   ],
+   "popups": [],
+   "callout": {
+    "texto_pt": "CORTE BAIXO E DEITADO",
+    "posicao": "topo, y 170-300",
+    "aparece_em_frame_relativo": 40
+   },
+   "hud": "mini-silhueta com a linha menta acesa",
+   "sfx": [
+    {
+     "nome": "identidade/rotulo",
+     "frame": 40,
+     "volume": 0.4
+    },
+    {
+     "nome": "tick",
+     "frame": 70,
+     "volume": 0.3
+    }
+   ],
+   "transicaoEntrada": "continuidade",
+   "transicaoSaida": "dissolve curto (8 frames) para a fatia completa",
+   "momentoNarrativo": "Surpresa 1",
+   "obs": "Linha do corte da pele vista de frente num popup redondo pequeno (canto superior esquerdo), para o público ver que é 'deitado'; na fatia de perfil ela é só um ponto."
+  },
+  {
+   "id": "surpresa1b",
+   "corte": 1,
+   "slot": {
+    "inicio_s": 18.1,
+    "fim_s": 22.4,
+    "inicio_frame": 543,
+    "fim_frame": 672,
+    "duracao_frames": 129
+   },
+   "cena": "fatia-perfil",
+   "plano": "PD da maquete de perfil inteira (pele → útero → bebê)",
+   "angulo": "Nível do olhar, perfil",
+   "movimentoCamera": "Estático; a linha menta acende na parte de baixo do útero",
+   "lente": "tele curta ~50 mm",
+   "emCena": [],
+   "popups": [],
+   "callout": {
+    "texto_pt": "ÚTERO ABERTO EMBAIXO",
+    "posicao": "topo, y 170-300",
+    "aparece_em_frame_relativo": 20
+   },
+   "hud": "rótulos finos: PELE, ÚTERO (um por vez, ligados por linha)",
+   "sfx": [
+    {
+     "nome": "identidade/rotulo",
+     "frame": 20,
+     "volume": 0.4
+    },
+    {
+     "nome": "identidade/marca",
+     "frame": 60,
+     "volume": 0.3
+    }
+   ],
+   "transicaoEntrada": "dissolve",
+   "transicaoSaida": "corte seco",
+   "momentoNarrativo": "Surpresa 1",
+   "obs": "Bebê de blocos de cabeça para baixo, pele lisa, sem cordão detalhado; camadas em cores da paleta (pele #e2ad83, gordura creme, músculo rosado claro, útero coral claro)."
+  },
+  {
+   "id": "pergunta-bel",
+   "corte": 2,
+   "slot": {
+    "inicio_s": 22.4,
+    "fim_s": 24.3,
+    "inicio_frame": 672,
+    "fim_frame": 729,
+    "duracao_frames": 57
+   },
+   "cena": "consultorio-prenatal",
+   "plano": "PP da Bel",
+   "angulo": "Nível do olhar",
+   "movimentoCamera": "Estático",
+   "lente": "normal ~50 mm",
+   "emCena": [
+    {
+     "quem": "bel_v1",
+     "pose": "mão na barriga",
+     "expressao": "sobrancelhas levantadas, curiosa"
+    }
+   ],
+   "popups": [],
+   "callout": null,
+   "hud": "nenhum",
+   "sfx": [
+    {
+     "nome": "tick",
+     "frame": 10,
+     "volume": 0.25
+    }
+   ],
+   "transicaoEntrada": "corte seco",
+   "transicaoSaida": "corte seco",
+   "momentoNarrativo": "Desenvolvimento",
+   "obs": ""
+  },
+  {
+   "id": "surpresa2a",
+   "corte": 2,
+   "slot": {
+    "inicio_s": 24.3,
+    "fim_s": 30.4,
+    "inicio_frame": 729,
+    "fim_frame": 912,
+    "duracao_frames": 183
+   },
+   "cena": "costas-anestesia (cenario_centro_v1, 'como vai ser')",
+   "plano": "PM da Bel de costas, sentada na beirada da mesa, curvada",
+   "angulo": "Plongée leve (15°), câmera atrás e acima do ombro da Lupa (OTS invertido)",
+   "movimentoCamera": "Estático; 2 tomadas: (a) 0-2,8 s ponto menta na parte baixa das costas; (b) 2,8-6,1 s corte para PI lateral: uma cor fria azul-clara desce da cintura até os pés",
+   "lente": "normal ~35 mm",
+   "emCena": [
+    {
+     "quem": "bel_v1",
+     "pose": "sentada curvada, queixo no peito, braços apoiados nas coxas (avental cirúrgico liso)",
+     "expressao": "tranquila"
+    },
+    {
+     "quem": "lupa_v3",
+     "pose": "ao lado, mão no ombro da Bel por baixo (apoio)",
+     "expressao": "calma"
+    }
+   ],
+   "popups": [],
+   "callout": {
+    "texto_pt": "ANESTESIA NAS COSTAS",
+    "posicao": "topo, y 170-300",
+    "aparece_em_frame_relativo": 15
+   },
+   "hud": "selo 'COMO VAI SER' no canto superior esquerdo e bordas arredondadas em tom mais claro (flash-forward)",
+   "sfx": [
+    {
+     "nome": "whoosh-low",
+     "frame": 0,
+     "volume": 0.25
+    },
+    {
+     "nome": "identidade/rotulo",
+     "frame": 15,
+     "volume": 0.4
+    },
+    {
+     "nome": "gel",
+     "frame": 95,
+     "volume": 0.25
+    }
+   ],
+   "transicaoEntrada": "corte seco com borda 'como vai ser'",
+   "transicaoSaida": "corte seco",
+   "momentoNarrativo": "Surpresa 2",
+   "obs": "Sem agulha em close: o ponto menta substitui a agulha. Mão da Lupa POR BAIXO (regra do Stent v3)."
+  },
+  {
+   "id": "surpresa2b",
+   "corte": 2,
+   "slot": {
+    "inicio_s": 30.4,
+    "fim_s": 33.3,
+    "inicio_frame": 912,
+    "fim_frame": 999,
+    "duracao_frames": 87
+   },
+   "cena": "puxao (centro cirúrgico)",
+   "plano": "PM da Bel deitada, pano azul na altura do peito",
+   "angulo": "Nível do olhar, do lado da cabeça dela",
+   "movimentoCamera": "Estático",
+   "lente": "normal ~35 mm",
+   "emCena": [
+    {
+     "quem": "bel_v1",
+     "pose": "deitada, braços abertos nas tábuas",
+     "expressao": "calma, leve surpresa"
+    }
+   ],
+   "popups": [
+    {
+     "tipo": "adesivo 2D",
+     "conteudo": "setinhas de 'puxão' sobre o pano, sem raio de dor",
+     "posicao": "canto superior direito"
+    }
+   ],
+   "callout": {
+    "texto_pt": "PUXÃO, SIM. DOR, NÃO.",
+    "posicao": "topo, y 170-300",
+    "aparece_em_frame_relativo": 10
+   },
+   "hud": "selo 'COMO VAI SER'",
+   "sfx": [
+    {
+     "nome": "pop",
+     "frame": 12,
+     "volume": 0.3
+    }
+   ],
+   "transicaoEntrada": "corte seco",
+   "transicaoSaida": "corte seco",
+   "momentoNarrativo": "Surpresa 2",
+   "obs": "Nada do que acontece atrás do pano aparece."
+  },
+  {
+   "id": "piada",
+   "corte": 2,
+   "slot": {
+    "inicio_s": 33.3,
+    "fim_s": 37.8,
+    "inicio_frame": 999,
+    "fim_frame": 1134,
+    "duracao_frames": 135
+   },
+   "cena": "consultorio-prenatal + popup zeca-cama",
+   "plano": "PP do Zeca + popup 2D",
+   "angulo": "Nível do olhar",
+   "movimentoCamera": "Estático; dolly in de 4% no fim da frase",
+   "lente": "normal ~50 mm",
+   "emCena": [
+    {
+     "quem": "zeca_v3",
+     "pose": "mão no queixo, depois aponta o popup",
+     "expressao": "sorriso enorme"
+    }
+   ],
+   "popups": [
+    {
+     "tipo": "popup 2D",
+     "conteudo": "Lupa puxando o cobertor de um Zeca dorminhoco",
+     "posicao": "canto superior direito, y 180-600"
+    }
+   ],
+   "callout": null,
+   "hud": "nenhum",
+   "sfx": [
+    {
+     "nome": "pop",
+     "frame": 20,
+     "volume": 0.35
+    },
+    {
+     "nome": "chime",
+     "frame": 90,
+     "volume": 0.2
+    }
+   ],
+   "transicaoEntrada": "corte seco",
+   "transicaoSaida": "corte seco",
+   "momentoNarrativo": "Piada",
+   "obs": "Popup da piada só com o Zeca (e a mão da Lupa no cobertor); a Lupa real não reage com fala."
+  },
+  {
+   "id": "nascimento",
+   "corte": 3,
+   "slot": {
+    "inicio_s": 37.8,
+    "fim_s": 43.8,
+    "inicio_frame": 1134,
+    "fim_frame": 1314,
+    "duracao_frames": 180
+   },
+   "cena": "pov-bebe (centro cirúrgico, 'como vai ser')",
+   "plano": "PM subjetivo (POV da Bel)",
+   "angulo": "Contra-plongée leve: olhos da Bel deitada, olhando para cima e à frente, por cima do pano",
+   "movimentoCamera": "Estático por 1 s; as mãos enluvadas levantam o bebê acima do pano; micro tilt up de 3° acompanhando a subida; para",
+   "lente": "grande-angular suave ~28 mm (sensação de 'estar ali')",
+   "emCena": [
+    {
+     "quem": "maos (maos.glb)",
+     "pose": "duas mãos sob as axilas do bebê, levantando em linha reta",
+     "expressao": "-"
+    },
+    {
+     "quem": "bebe_bloco (NOVO)",
+     "pose": "braços abertos, limpo",
+     "expressao": "olhos fechados, boca aberta (chorinho)"
+    }
+   ],
+   "popups": [],
+   "callout": null,
+   "hud": "selo 'COMO VAI SER'",
+   "sfx": [
+    {
+     "nome": "identidade/pulso",
+     "frame": 60,
+     "volume": 0.5
+    },
+    {
+     "nome": "chime",
+     "frame": 75,
+     "volume": 0.3
+    }
+   ],
+   "transicaoEntrada": "corte seco",
+   "transicaoSaida": "corte seco para o relógio",
+   "momentoNarrativo": "Decisão (único pulso de luz)",
+   "obs": "ÚNICO pulso de luz do vídeo: quando o bebê passa acima do pano. Bebê limpo, sem sangue, sem cordão aparente. Tela inteira em tons quentes."
+  },
+  {
+   "id": "duracao",
+   "corte": 3,
+   "slot": {
+    "inicio_s": 43.8,
+    "fim_s": 46.7,
+    "inicio_frame": 1314,
+    "fim_frame": 1401,
+    "duracao_frames": 87
+   },
+   "cena": "fatia-perfil + relogio-hora",
+   "plano": "PD da fatia de perfil (camadas se fechando) com relógio 2D no canto",
+   "angulo": "Nível do olhar, perfil",
+   "movimentoCamera": "Estático",
+   "lente": "tele curta ~50 mm",
+   "emCena": [],
+   "popups": [
+    {
+     "tipo": "adesivo 2D",
+     "conteudo": "relógio de blocos dando uma volta",
+     "posicao": "canto superior direito"
+    }
+   ],
+   "callout": null,
+   "hud": "nenhum",
+   "sfx": [
+    {
+     "nome": "tick",
+     "frames": [
+      10,
+      40,
+      70
+     ],
+     "volume": 0.2
+    }
+   ],
+   "transicaoEntrada": "corte seco",
+   "transicaoSaida": "corte seco",
+   "momentoNarrativo": "Desenvolvimento",
+   "obs": "As linhas menta se apagam de dentro para fora (útero, depois pele): 'fechar' sem mostrar sutura."
+  },
+  {
+   "id": "surpresa3a",
+   "corte": 3,
+   "slot": {
+    "inicio_s": 46.7,
+    "fim_s": 52.5,
+    "inicio_frame": 1401,
+    "fim_frame": 1575,
+    "duracao_frames": 174
+   },
+   "cena": "conversa-obstetra (consultório)",
+   "plano": "PM two-shot, Bel e Lupa frente a frente",
+   "angulo": "Nível do olhar, OTS sobre o ombro da Lupa",
+   "movimentoCamera": "Estático; prancheta 2D entra",
+   "lente": "normal ~35 mm",
+   "emCena": [
+    {
+     "quem": "bel_v1",
+     "pose": "sentada, roupa de gestante, mãos na barriga",
+     "expressao": "atenta"
+    },
+    {
+     "quem": "lupa_v3",
+     "pose": "sentada, de costas para a câmera (ombro)",
+     "expressao": "-"
+    }
+   ],
+   "popups": [
+    {
+     "tipo": "popup 2D",
+     "conteudo": "prancheta com dois caminhos de peso igual e um selo 'bem informada'",
+     "posicao": "alto, centro"
+    }
+   ],
+   "callout": null,
+   "hud": "nenhum",
+   "sfx": [
+    {
+     "nome": "pop",
+     "frame": 20,
+     "volume": 0.3
+    }
+   ],
+   "transicaoEntrada": "corte seco (volta ao presente: borda 'como vai ser' some)",
+   "transicaoSaida": "corte seco",
+   "momentoNarrativo": "Surpresa 3",
+   "obs": ""
+  },
+  {
+   "id": "surpresa3b",
+   "corte": 3,
+   "slot": {
+    "inicio_s": 52.5,
+    "fim_s": 59.7,
+    "inicio_frame": 1575,
+    "fim_frame": 1791,
+    "duracao_frames": 216
+   },
+   "cena": "calendario-39",
+   "plano": "PD do calendário de blocos",
+   "angulo": "Nível do olhar",
+   "movimentoCamera": "Estático por 4 s enquanto as semanas se enchem; push-in de 5% quando a 39ª acende",
+   "lente": "tele curta ~50 mm",
+   "emCena": [],
+   "popups": [],
+   "callout": {
+    "texto_pt": "A PEDIDO: SÓ COM 39 SEMANAS",
+    "posicao": "topo, y 170-300",
+    "aparece_em_frame_relativo": 30
+   },
+   "hud": "selo pequeno 'CFM' no canto (sem logotipo oficial)",
+   "sfx": [
+    {
+     "nome": "tick",
+     "frames": [
+      10,
+      25,
+      40,
+      55,
+      70,
+      85
+     ],
+     "volume": 0.15
+    },
+    {
+     "nome": "identidade/marca",
+     "frame": 130,
+     "volume": 0.35
+    }
+   ],
+   "transicaoEntrada": "corte seco",
+   "transicaoSaida": "corte seco",
+   "momentoNarrativo": "Surpresa 3",
+   "obs": "Sem usar logotipo do CFM: só a sigla em texto."
+  },
+  {
+   "id": "decisao",
+   "corte": 4,
+   "slot": {
+    "inicio_s": 59.7,
+    "fim_s": 64.1,
+    "inicio_frame": 1791,
+    "fim_frame": 1923,
+    "duracao_frames": 132
+   },
+   "cena": "conversa-obstetra",
+   "plano": "PM two-shot, agora de frente para as duas",
+   "angulo": "Nível do olhar",
+   "movimentoCamera": "Dolly out lento de 4%",
+   "lente": "normal ~35 mm",
+   "emCena": [
+    {
+     "quem": "bel_v1",
+     "pose": "sorri, mão na barriga",
+     "expressao": "tranquila"
+    },
+    {
+     "quem": "lupa_v3",
+     "pose": "mão no braço da Bel (por baixo)",
+     "expressao": "carinhosa"
+    }
+   ],
+   "popups": [],
+   "callout": {
+    "texto_pt": "DECIDA COM O OBSTETRA",
+    "posicao": "topo, y 170-300",
+    "aparece_em_frame_relativo": 20
+   },
+   "hud": "nenhum",
+   "sfx": [
+    {
+     "nome": "identidade/rotulo",
+     "frame": 20,
+     "volume": 0.35
+    }
+   ],
+   "transicaoEntrada": "corte seco",
+   "transicaoSaida": "corte seco",
+   "momentoNarrativo": "Desenvolvimento",
+   "obs": "Neutro: as duas opções com o mesmo peso visual."
+  },
+  {
+   "id": "cta",
+   "corte": 4,
+   "slot": {
+    "inicio_s": 64.1,
+    "fim_s": 67.5,
+    "inicio_frame": 1923,
+    "fim_frame": 2025,
+    "duracao_frames": 102
+   },
+   "cena": "zeca-cta (consultório)",
+   "plano": "PM do Zeca, Bel desfocada ao fundo",
+   "angulo": "Nível do olhar",
+   "movimentoCamera": "Estático",
+   "lente": "normal ~35 mm",
+   "emCena": [
+    {
+     "quem": "zeca_v3",
+     "pose": "aponta a caixa de comentário",
+     "expressao": "animado"
+    }
+   ],
+   "popups": [
+    {
+     "tipo": "caixa de comentário 2D",
+     "conteudo": "BEBÊ",
+     "posicao": "canto superior direito"
+    }
+   ],
+   "callout": {
+    "texto_pt": "COMENTE: BEBÊ",
+    "posicao": "topo, y 170-300",
+    "aparece_em_frame_relativo": 10
+   },
+   "hud": "nenhum",
+   "sfx": [
+    {
+     "nome": "pop",
+     "frame": 10,
+     "volume": 0.3
+    },
+    {
+     "nome": "ding",
+     "frame": 40,
+     "volume": 0.3
+    }
+   ],
+   "transicaoEntrada": "corte seco",
+   "transicaoSaida": "corte seco",
+   "momentoNarrativo": "CTA",
+   "obs": ""
+  },
+  {
+   "id": "fecho",
+   "corte": 4,
+   "slot": {
+    "inicio_s": 67.5,
+    "fim_s": 72.2,
+    "inicio_frame": 2025,
+    "fim_frame": 2166,
+    "duracao_frames": 141
+   },
+   "cena": "lupa-final",
+   "plano": "PM da Lupa, Bel e Zeca pequenos ao fundo",
+   "angulo": "Nível do olhar",
+   "movimentoCamera": "Dolly out leve de 4%; fade curto no fim",
+   "lente": "normal ~35 mm",
+   "emCena": [
+    {
+     "quem": "lupa_v3",
+     "pose": "acena com a lupa",
+     "expressao": "sorriso"
+    }
+   ],
+   "popups": [],
+   "callout": null,
+   "hud": "aviso escrito 'Este vídeo não substitui consulta médica.' no alto (y 150-260)",
+   "sfx": [
+    {
+     "nome": "identidade/marca",
+     "frame": 90,
+     "volume": 0.35
+    }
+   ],
+   "transicaoEntrada": "corte seco",
+   "transicaoSaida": "fade curto",
+   "momentoNarrativo": "Fecho",
+   "obs": ""
+  }
+ ],
+ "modelosNovos": [
+  {
+   "nome": "bel_v1 (Tia Bel, gestante)",
+   "beats": [
+    "todos com Bel"
+   ],
+   "origem": "modelagem própria (Blender, blender/*.py + export_glb.py), mesmas proporções do elenco; barriga de grávida como shape key; trajes: bata de gestante coral e avental cirúrgico liso",
+   "referencia": "cast.json (entra antes, se o Tulio aprovar)",
+   "bloqueia": "todo o episódio"
+  },
+  {
+   "nome": "fatia de perfil em camadas (parede abdominal + útero gravídico + bebê)",
+   "beats": [
+    "definicao",
+    "surpresa1a",
+    "surpresa1b",
+    "duracao"
+   ],
+   "origem": "modelagem própria (útero gravídico e feto não existem no BodyParts3D nem no organs.glb, que tem só o útero não grávido). Camadas como placas curvas em código (R3F) no estilo BlockKit",
+   "referencia": "MSD PT, Cleveland, NHS (posição das incisões)"
+  },
+  {
+   "nome": "janela da lente (recorte da fatia só dentro da moldura da lupa)",
+   "beats": [
+    "definicao",
+    "surpresa1a"
+   ],
+   "origem": "código (stencil/clip do R3F dentro da moldura da lupa_v3)",
+   "referencia": "lupa_v3.glb"
+  },
+  {
+   "nome": "bebê de blocos (bebe_bloco)",
+   "beats": [
+    "surpresa1b",
+    "nascimento"
+   ],
+   "origem": "modelagem própria (Blender ou primitivas); limpo, olhos fechados",
+   "referencia": "proporções de recém-nascido estilizado"
+  },
+  {
+   "nome": "poltrona reclinada de pré-natal",
+   "beats": [
+    "gancho",
+    "bel-passa",
+    "definicao",
+    "pergunta-bel"
+   ],
+   "origem": "código (BlockKit)",
+   "referencia": "cenario_sala_v1"
+  },
+  {
+   "nome": "pano azul de campo (anteparo no peito)",
+   "beats": [
+    "surpresa2b",
+    "nascimento"
+   ],
+   "origem": "código; o cenario_centro_v1 já tem CartDrape, mas não o anteparo",
+   "referencia": "NHS (pano na frente)"
+  },
+  {
+   "nome": "cor fria descendo (shader de 'dormência')",
+   "beats": [
+    "surpresa2a"
+   ],
+   "origem": "código (gradiente no material do bel_v1)",
+   "referencia": "-"
+  },
+  {
+   "nome": "calendário de blocos com 39 semanas",
+   "beats": [
+    "surpresa3b"
+   ],
+   "origem": "código (BlockKit) ou adesivo 2D",
+   "referencia": "-"
+  },
+  {
+   "nome": "adesivos 2D: puxão, relógio, prancheta de dois caminhos, cama do Zeca, caixa de comentário, selo 'COMO VAI SER', mini-silhueta de perfil",
+   "beats": [
+    "vários"
+   ],
+   "origem": "código 2D",
+   "referencia": "-"
+  },
+  {
+   "nome": "poses: Lupa segurando a lupa na vertical de lado; Bel reclinada; Bel sentada curvada (anestesia); Bel deitada com braços abertos; mãos levantando o bebê",
+   "beats": [
+    "vários"
+   ],
+   "origem": "poses por osso no Cast3D",
+   "referencia": "regras do Stent v3 (mão por baixo, testar em quadro isolado)"
+  }
+ ]
+}

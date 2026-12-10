@@ -1,0 +1,208 @@
+{
+  "_nota": "Roteiro do episódio 10 (cirurgia de miopia a laser), v2 revisada pela Direção (Opus) em 2026-12-10: fatos auditados e corrigidos (ver 03-direcao-roteiro.md). Só PT-BR. PACIENTE TROCADO: Nico (adulto) no lugar do Zeca, porque o cast não define o Zeca como maior de idade (ele é filho da Lupa e irmão mais velho do Pipo, de 6 anos) e a cirurgia exige 18 anos ou mais e grau estável há pelo menos 1 ano. O Zeca entra só no beat da idade, como alívio cômico. Mecanismo: 'olho-cinema' (córnea = janela da frente, retina = tela) + 'mapa da córnea' (curvas de nível que o laser aplana). A lente natural não é trocada (diferente da catarata, ep. 05). Fontes: 01-pesquisa.md e sources/miopia-laser.md. Alvo 70 a 88 s. Vozes ElevenLabs eleven_v4. Validar com --platform tiktok.",
+  "titulo": "Dá pra tirar o grau com LASER?",
+  "voices": {
+    "model": "eleven_v4",
+    "lupa": {
+      "nome": "Raquel",
+      "id": "GDzHdQOi6jjf8zaXhCYD"
+    },
+    "nico": {
+      "nome": "Marcio",
+      "id": "plASsyS7JE6GCAvx9uIc"
+    },
+    "zeca": {
+      "nome": "Andre Luiz",
+      "id": "71UaF1rBHO8vXlliAqQg",
+      "nota": "voz do Zeca pendente de aprovação do Tulio (ver ep. 06)"
+    }
+  },
+  "baseRate": "+0%",
+  "cenasNovas": [
+    "pov-placa: visão subjetiva do Nico: rua de blocos com uma placa de ônibus ao longe, embaçada.",
+    "olho-cinema: o olho como uma sala de cinema vista de lado: a córnea é a janela curva da frente, a retina é a tela no fundo; um feixe de luz menta atravessa a sala.",
+    "mapa-cornea: a córnea vista de cima, como um mapa de relevo com curvas de nível coloridas; o laser apaga o centro e as curvas se afastam (centro mais plano).",
+    "lasik-tampa: a córnea de lado; uma tampinha fina abre como a capa de um livro, o laser age embaixo, a tampinha volta.",
+    "prk-superficie: a córnea de lado, sem tampinha; a camada de cima sai e o laser age na superfície.",
+    "alerta-olho: gota de colírio 2D e uma lâmpada com halo, ao lado do Nico.",
+    "selo-18: Zeca entra no consultório; selo menta '18+' e um calendário de 1 ano.",
+    "cta-tela: Nico sem óculos aponta para uma caixa de comentário em 2D."
+  ],
+  "beats": [
+    {
+      "id": "gancho",
+      "estrutura": "gancho",
+      "quem": "nico",
+      "scene": "pov-placa",
+      "cena": "Quadro 0 = capa: visão do Nico, placa de ônibus ao longe toda borrada; a borda dos óculos aparece no quadro. Depois a câmera sai do olho e mostra o rosto dele apertando os olhos.",
+      "pt": "[surprised] Lupa, dá pra tirar o grau dos óculos com laser?",
+      "callout": {
+        "pt": "TIRAR O GRAU COM LASER?"
+      }
+    },
+    {
+      "id": "acolhe",
+      "estrutura": "desenvolvimento",
+      "quem": "lupa",
+      "scene": "consultorio-lupa",
+      "cena": "Lupa ao lado do Nico, levanta a lupa à altura do olho dele (de frente, sem mergulhar).",
+      "pt": "[warm] Em muitos casos, dá. E nada é trocado dentro do olho."
+    },
+    {
+      "id": "surpresa1a",
+      "estrutura": "surpresa 1",
+      "quem": "lupa",
+      "scene": "olho-cinema",
+      "cena": "O olho vira uma sala de cinema vista de lado: janela curva na frente, tela no fundo, feixe menta atravessando.",
+      "pt": "[calm] Pensa no olho como um cinema: a córnea é a janela, a retina é a tela.",
+      "callout": {
+        "pt": "CÓRNEA = JANELA · RETINA = TELA"
+      }
+    },
+    {
+      "id": "surpresa1b",
+      "estrutura": "surpresa 1",
+      "quem": "lupa",
+      "scene": "olho-cinema",
+      "cena": "O feixe se junta num ponto no meio da sala, antes da tela; na tela, a placa aparece borrada.",
+      "pt": "Na miopia, a imagem fica nítida antes de chegar na tela.",
+      "callout": {
+        "pt": "MIOPIA: FOCO ANTES DA RETINA"
+      }
+    },
+    {
+      "id": "surpresa1c",
+      "estrutura": "surpresa 1",
+      "quem": "lupa",
+      "scene": "olho-cinema",
+      "cena": "A sala estica um pouco (olho comprido) e volta; depois a janela fica mais curva (córnea curva demais).",
+      "pt": "A causa pode ser um olho comprido demais ou uma córnea curva demais."
+    },
+    {
+      "id": "surpresa2a",
+      "estrutura": "surpresa 2",
+      "quem": "lupa",
+      "scene": "mapa-cornea",
+      "cena": "Corte para a córnea vista de cima, como mapa de relevo com curvas de nível. O laser varre o centro e as curvas do meio se afastam.",
+      "pt": "[calm] O laser tira camadas microscópicas e deixa o centro dela mais plano.",
+      "callout": {
+        "pt": "LASER APLANA O CENTRO"
+      },
+      "slotExtra": 0.8
+    },
+    {
+      "id": "piada",
+      "estrutura": "piada",
+      "quem": "nico",
+      "scene": "mapa-cornea",
+      "cena": "Popup do Nico (só ele) sobre o mapa; adesivo 2D de um alfinete vermelho de mapa pipoca no centro.",
+      "pt": "[amused] Meu olho tem mapa? Cadê o 'você está aqui'?",
+      "slotExtra": 0.6
+    },
+    {
+      "id": "surpresa2b",
+      "estrutura": "surpresa 2",
+      "quem": "lupa",
+      "scene": "olho-cinema",
+      "cena": "De volta ao cinema: a janela está menos curva, o feixe se junta exatamente na tela; a placa fica nítida. ÚNICO pulso de luz.",
+      "pt": "Com a curva nova, o foco cai certinho na retina.",
+      "callout": {
+        "pt": "FOCO NA RETINA"
+      },
+      "slotExtra": 0.6
+    },
+    {
+      "id": "surpresa3a",
+      "estrutura": "surpresa 3",
+      "quem": "lupa",
+      "scene": "lasik-tampa",
+      "cena": "Córnea de lado: uma tampinha fina abre como capa de livro, o laser age embaixo, a tampinha volta.",
+      "pt": "[calm] No LASIK, abre-se uma tampinha fina na córnea, o laser age embaixo, e ela volta.",
+      "callout": {
+        "pt": "LASIK: RETALHO FINO"
+      }
+    },
+    {
+      "id": "surpresa3b",
+      "estrutura": "surpresa 3",
+      "quem": "lupa",
+      "scene": "prk-superficie",
+      "cena": "Mesma córnea, nada se abre: a camada de cima sai e o laser age na superfície.",
+      "pt": "Na PRK, nada se abre: o laser age direto na superfície.",
+      "callout": {
+        "pt": "PRK: SEM RETALHO"
+      }
+    },
+    {
+      "id": "recuperacao",
+      "estrutura": "desenvolvimento",
+      "quem": "lupa",
+      "scene": "consultorio-lupa",
+      "cena": "Nico sem óculos, piscando; calendário 2D vira dias e depois meses.",
+      "pt": "[calm] A visão melhora em poucos dias, mas pode levar meses para firmar.",
+      "callout": {
+        "pt": "FIRMA EM MESES"
+      }
+    },
+    {
+      "id": "riscos1",
+      "estrutura": "desenvolvimento",
+      "quem": "lupa",
+      "scene": "alerta-olho",
+      "cena": "Gota de colírio 2D ao lado do olho; uma lâmpada ganha um halo.",
+      "pt": "Olho seco e halos nas luzes são comuns, e costumam passar.",
+      "callout": {
+        "pt": "OLHO SECO E HALOS"
+      }
+    },
+    {
+      "id": "riscos2",
+      "estrutura": "desenvolvimento",
+      "quem": "lupa",
+      "scene": "alerta-olho",
+      "cena": "O feixe volta ao cinema e para um pouco antes da tela; uma seta curta indica 'ajuste'.",
+      "pt": "[serious] E, se o grau não sair no ponto, pode ser preciso outra cirurgia.",
+      "callout": {
+        "pt": "ÀS VEZES PRECISA RETOCAR"
+      }
+    },
+    {
+      "id": "zeca",
+      "estrutura": "piada",
+      "quem": "zeca",
+      "scene": "selo-18",
+      "cena": "Zeca entra no consultório de supetão, apontando para o próprio olho.",
+      "pt": "[excited] Mãe, eu também quero laser no olho!"
+    },
+    {
+      "id": "candidato",
+      "estrutura": "desenvolvimento",
+      "quem": "lupa",
+      "scene": "selo-18",
+      "cena": "Lupa ergue a mão com calma; selo menta '18+' e calendário de 1 ano aparecem.",
+      "pt": "[amused] Calma, filho: precisa ter 18 anos ou mais e o grau parado há um ano.",
+      "callout": {
+        "pt": "18+ E GRAU ESTÁVEL HÁ 1 ANO"
+      }
+    },
+    {
+      "id": "cta",
+      "estrutura": "fecho (CTA)",
+      "quem": "nico",
+      "scene": "cta-tela",
+      "cena": "Nico sem óculos aponta para a caixa de comentário em 2D.",
+      "pt": "[excited] Comente FOCO e mande pra quem vive de óculos!",
+      "callout": {
+        "pt": "COMENTE: FOCO"
+      }
+    },
+    {
+      "id": "fecho",
+      "estrutura": "fecho",
+      "quem": "lupa",
+      "scene": "escudo-consulta",
+      "cena": "Lupa acena com a lupa; o aviso escrito aparece no alto da tela.",
+      "pt": "[warm] Este vídeo não substitui consulta com oftalmologista. Sutura em Pixel."
+    }
+  ]
+}

@@ -2,6 +2,10 @@
 
 Leia este arquivo e o `CLAUDE.md`. Abra arquivos de episódio, `brand/` e handoffs antigos (`archive/handoffs/`) **só quando a tarefa pedir**. Para listar ou buscar dentro de JSON grande (roteiro, decupagem, cast), use `grep`/`jq`/trechos, não leia o arquivo inteiro.
 
+## Atualização 2026-12-10
+- Ep. 06 (apendicite): vídeo completo em `out/entrega/ep06-pt/`; revisão do Tulio em `episodes/06-apendicite/08-revisao-do-tulio.md`. Não publicado (falta cirurgião pediátrico).
+- Eps. 07 a 12 (cesárea, pedra no rim, implante, miopia, joelho, hérnia): roteiro, decupagem e direção prontos para revisão em `episodes/revisao-6-cirurgias.md`. Nada gravado nem animado.
+
 ## Como trabalhar com o Tulio
 - Brasileiro, escreve em português: responda em português. Não é desenvolvedor: passos manuais curtos e numerados (clicar duas vezes neste arquivo, fechar aquela janela...).
 - Parceiro crítico: apontar pontos fracos, verificar fatos na web antes de afirmar, dizer quando não tem certeza.

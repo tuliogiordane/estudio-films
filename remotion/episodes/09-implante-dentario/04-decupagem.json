@@ -1,0 +1,202 @@
+{
+  "_nota": "Decupagem do Ep. 09 (implante dentário), vertical 1080x1920, 30 fps, PT. Feita pela Direção (Opus) em 2026-12-10 sobre o roteiro v2 (18 falas). Tempos ESTIMADOS (voz v4 ~15,5 caracteres/s + 0,3 s de respiro + segurações de cena); os reais vêm da voz. Plano legível em 04c-plano-direcao.md; resumo para o dono em 06-roteiro-e-decupagem.md. Nada foi gerado nem renderizado.",
+  "formato": {
+    "plataformas": ["youtube-shorts", "instagram-reels", "tiktok"],
+    "largura": 1080,
+    "altura": 1920,
+    "fps": 30,
+    "idioma_render": "pt"
+  },
+  "regras": {
+    "safeZone": "nada essencial abaixo de y 1380",
+    "legenda": "palavra a palavra, y 1240-1350",
+    "chamadasEAvisos": "alto, y 150-300",
+    "pulsoDeLuz": "um só, no beat 'resposta' (o osso fecha em volta da rosca)",
+    "sangue": "nenhum (a gengiva levanta como tampa de terreno; sem corte, sem broca girando no osso)",
+    "adereços": "só adesivo/popup 2D (manual de montagem, ossinho do Pixel, espelho de mão, calendário, ícones)",
+    "movimento": "só humano; problemas resolvidos com câmera",
+    "trilha": "A (public/sfx/identidade/trilha-a.wav) + efeitos originais; sem ambiente"
+  },
+  "elenco": {
+    "nico": "nico_v4, Marcio, paciente adulto, um dente faltando (pré-molar de baixo, lado direito dele)",
+    "lupa": "lupa_v3, Raquel, jaleco, explica",
+    "nena": "nena_v4, Edna, pergunta da idade",
+    "pixel": "pixel_v2, sem fala, reage a 'osso' (C3)",
+    "maos": "não entram: o parafuso desce sozinho no esquema (sem instrumento na boca)"
+  },
+  "mecanismoDeRevelacao": {
+    "nome": "O dente-casa levantado do alicerce + time-lapse do osso",
+    "resumo": "A boca vira um 'corte de terreno' visto de lado, como a planta de um engenheiro: gengiva rosa em cima, osso em camadas embaixo (casca branca e miolo esponjoso), dentes vizinhos com as raízes visíveis. A camada de gengiva sobre o buraco se ergue inteira, como uma casa levantada do alicerce, e mostra o que fica embaixo. O parafuso desce no lugar da raiz. Depois, a luz da cena vira dia e noite várias vezes (time-lapse) enquanto fios menta de osso novo sobem pela rosca. Quando fecham: o único pulso de luz. Por fim a coroa desce e a gengiva volta, escondendo tudo.",
+    "diferencas": "Stent: corpo em raio-X, túnel dentro da artéria, grua subindo. Catarata: mergulho da lupa no olho, olho em corte frontal. Apendicite: barriga de vidro vista de cima e ponto que desce. Ep. 10: olho-cinema e mapa de relevo da córnea. Aqui: vista LATERAL, ortogonal, de engenharia (elevação), explosão vertical de camadas e passagem do TEMPO como revelação (dia/noite). Nada fica transparente; as camadas se separam."
+  },
+  "cortes": [
+    { "id": "C1", "nome": "O buraco no sorriso", "beats": ["gancho", "acolhe"], "cenarios": ["consultorio-dentista (novo: cadeira + refletor)"], "inicio_s": 0.0, "fim_s": 7.2, "duracao_s": 7.2 },
+    { "id": "C2", "nome": "Debaixo da gengiva", "beats": ["surpresa1a", "surpresa1b", "piada"], "cenarios": ["terreno-boca (novo)", "consultorio-dentista"], "inicio_s": 7.2, "fim_s": 21.6, "duracao_s": 14.4 },
+    { "id": "C3", "nome": "O abraço do osso", "beats": ["surpresa2a", "surpresa2b", "resposta", "nico_entende"], "cenarios": ["terreno-boca em time-lapse", "consultorio-dentista"], "inicio_s": 21.6, "fim_s": 37.3, "duracao_s": 15.7 },
+    { "id": "C4", "nome": "Cigarro e coroa", "beats": ["fumo_pergunta", "fumo_resposta", "surpresa3", "sorriso"], "cenarios": ["consultorio-dentista", "terreno-boca", "sorriso-final"], "inicio_s": 37.3, "fim_s": 51.3, "duracao_s": 14.0 },
+    { "id": "C5", "nome": "A Vó, o enxerto e o fecho", "beats": ["nena_pergunta", "candidato", "enxerto", "cta", "fecho"], "cenarios": ["sorriso-final (Nena na cadeira)", "terreno-boca (osso fino)", "cta-tela"], "inicio_s": 51.3, "fim_s": 71.3, "duracao_s": 20.0 }
+  ],
+  "beats": [
+    {
+      "id": "gancho", "corte": "C1", "inicio_s": 0.0, "fim_s": 3.3, "quem": ["nico"],
+      "acao": "QUADRO 0 = CAPA: Nico em close, sorriso largo com o buraco de um dente embaixo, sobrancelhas altas. Pergunta inteira na tela desde o quadro 0.",
+      "plano": "PP (primeiro plano)", "angulo": "nível do olhar, frontal", "movimento": "estático 1 s, depois dolly out lento até PM (mostra a cadeira)", "lente": "50 mm",
+      "porque": "o buraco no sorriso é o assunto e o 'você' do vídeo; frontal = espelho do espectador",
+      "callout": { "pt": "POR QUE DEMORA MESES?", "pos": "alto, y 170-300" },
+      "sfx": ["zoom-sai (baixo, quadro 0)"], "transicao_saida": "corte seco"
+    },
+    {
+      "id": "acolhe", "corte": "C1", "inicio_s": 3.3, "fim_s": 7.2, "quem": ["lupa", "nico"],
+      "acao": "Lupa de jaleco ao lado da cadeira aponta a lupa para a boca do Nico (de fora, sem mergulho). No fim, o quadrado da lupa enquadra o buraco do sorriso.",
+      "plano": "PM two-shot", "angulo": "plongée leve (câmera um pouco acima, como o refletor)", "movimento": "pan curto seguindo a lupa até a boca", "lente": "35 mm",
+      "porque": "o gesto aponta para onde está a anatomia (a boca); o ângulo do refletor situa o consultório",
+      "sfx": ["whoosh", "tick"], "transicao_saida": "match cut: o quadrado da lupa vira a moldura do corte de terreno"
+    },
+    {
+      "id": "surpresa1a", "corte": "C2", "inicio_s": 7.2, "fim_s": 12.8, "quem": [],
+      "acao": "Corte de terreno visto de lado: dois dentes vizinhos com raízes, o vão no meio. A camada de gengiva sobre o vão se ergue inteira (explosão vertical, 1 s) e mostra o osso. O parafuso cinza desce girando devagar até o lugar da raiz (eixo vertical, sem instrumento).",
+      "plano": "PD (plano detalhe)", "angulo": "lateral, nível (elevação de engenharia)", "movimento": "estático; só a grua sobe 5% junto com a gengiva levantada", "lente": "tele 85 mm (achata, parece desenho técnico)",
+      "porque": "vista de lado é a única que mostra o 'em cima e embaixo' da gengiva; a câmera parada deixa seguir o parafuso até o fim",
+      "callout": { "pt": "IMPLANTE: PARAFUSO NO OSSO", "pos": "alto" },
+      "rotulos": ["GENGIVA", "OSSO", "RAIZ (vizinho)"],
+      "miniSilhueta": "canto sup. direito: rosto do Nico com o ponto no maxilar de baixo, lado direito dele",
+      "sfx": ["zoom-entra", "unfold (gengiva sobe)", "tick (parafuso assenta)", "rotulo"], "transicao_saida": "continua"
+    },
+    {
+      "id": "surpresa1b", "corte": "C2", "inicio_s": 12.8, "fim_s": 16.9, "quem": [],
+      "acao": "Aproxima no parafuso: rosca e brilho metálico frio. O rótulo TITÂNIO liga ao metal com linha fina.",
+      "plano": "PD fechado", "angulo": "lateral, nível", "movimento": "dolly in lento (de 85 mm em diante, sem zoom)", "lente": "85 mm",
+      "porque": "o material é a novidade; aproximar dá peso à palavra",
+      "callout": { "pt": "TITÂNIO", "pos": "ao lado do parafuso, linha fina" },
+      "sfx": ["shimmer", "rotulo"], "transicao_saida": "corte seco"
+    },
+    {
+      "id": "piada", "corte": "C2", "inicio_s": 16.9, "fim_s": 21.6, "quem": ["nico"],
+      "acao": "Nico arregala os olhos, mão no queixo (pose simples). Adesivo 2D de um folheto de montagem com o desenho de um dente pipoca na palavra 'manual'.",
+      "plano": "PP", "angulo": "contra-plongée leve (5°)", "movimento": "estático, punch-in de 4% no 'manual'", "lente": "50 mm",
+      "porque": "o susto cômico pede o rosto grande; contra-plongée dá um tom de exagero",
+      "popup": "nenhum (só o Nico na piada)",
+      "sfx": ["pop (adesivo)", "chime"], "transicao_saida": "corte seco"
+    },
+    {
+      "id": "surpresa2a", "corte": "C3", "inicio_s": 21.6, "fim_s": 26.5, "quem": ["pixel (popup 2D)"],
+      "acao": "Volta ao corte de terreno, agora com o parafuso no osso. A luz da cena passa de dia para noite (3 ciclos rápidos). Fios menta de osso novo sobem pela rosca. Na palavra 'osso', popup redondo do Pixel levantando as orelhas, com ossinho 2D.",
+      "plano": "PD", "angulo": "lateral, nível", "movimento": "câmera TRAVADA (time-lapse pede tripé)", "lente": "85 mm",
+      "porque": "o tempo é o assunto; só a luz e o osso mudam, a câmera não",
+      "callout": { "pt": "O OSSO ABRAÇA A ROSCA", "pos": "alto" },
+      "popup": "Pixel, canto sup. esquerdo, só 1,2 s",
+      "sfx": ["whoosh-low (cada ciclo, bem baixo)", "pop (Pixel)", "rotulo"], "transicao_saida": "continua"
+    },
+    {
+      "id": "surpresa2b", "corte": "C3", "inicio_s": 26.5, "fim_s": 29.2, "quem": [],
+      "acao": "Os fios continuam subindo; a palavra técnica aparece letra a letra ao lado.",
+      "plano": "PD", "angulo": "lateral, nível", "movimento": "travada", "lente": "85 mm",
+      "porque": "mesma câmera para o espectador ver o crescimento contínuo",
+      "callout": { "pt": "OSSEOINTEGRAÇÃO", "pos": "ao lado da rosca" },
+      "sfx": ["type (curto)"], "transicao_saida": "continua"
+    },
+    {
+      "id": "resposta", "corte": "C3", "inicio_s": 29.2, "fim_s": 34.6, "quem": [],
+      "acao": "Calendário 2D no alto vira as páginas (4 a 6). No 'Só então', o osso fecha em volta da rosca: ÚNICO pulso de luz do vídeo. Um encaixe vazio aparece em cima, esperando a coroa.",
+      "plano": "PD abrindo para PM do terreno", "angulo": "lateral, nível", "movimento": "dolly out lento depois do pulso", "lente": "85 mm",
+      "porque": "abre para mostrar que o 'alicerce' está pronto e falta a casa",
+      "callout": { "pt": "EM GERAL, 4 A 6 MESES", "pos": "alto" },
+      "sfx": ["tick (páginas)", "pulso (único)"], "transicao_saida": "corte seco"
+    },
+    {
+      "id": "nico_entende", "corte": "C3", "inicio_s": 34.6, "fim_s": 37.3, "quem": ["nico"],
+      "acao": "Nico na cadeira, dedo para cima, 'entendi'. Ainda com o buraco no sorriso.",
+      "plano": "PM", "angulo": "nível do olhar", "movimento": "estático", "lente": "35 mm",
+      "porque": "a resposta do gancho dita pelo 'você'",
+      "sfx": ["ding"], "transicao_saida": "corte seco"
+    },
+    {
+      "id": "fumo_pergunta", "corte": "C4", "inicio_s": 37.3, "fim_s": 39.2, "quem": ["nico", "lupa"],
+      "acao": "Nico levanta a mão, em dúvida; Lupa de costas em primeiro plano, desfocada.",
+      "plano": "OTS (sobre o ombro da Lupa)", "angulo": "nível do olhar", "movimento": "estático", "lente": "50 mm",
+      "porque": "primeira pergunta 'de diálogo' do vídeo; o OTS mostra quem vai responder",
+      "sfx": ["tick"], "transicao_saida": "corte seco"
+    },
+    {
+      "id": "fumo_resposta", "corte": "C4", "inicio_s": 39.2, "fim_s": 44.0, "quem": [],
+      "acao": "Corte de terreno no meio do time-lapse: uma nuvem cinza 2D passa e os fios menta param e ficam cinza. Selo amarelo de alerta. Nada de cigarro 3D.",
+      "plano": "PD", "angulo": "lateral, nível", "movimento": "estático", "lente": "85 mm",
+      "porque": "mostra o efeito no mesmo lugar onde o espectador viu o osso crescer",
+      "callout": { "pt": "CIGARRO ATRAPALHA", "pos": "alto" },
+      "sfx": ["pop (selo)", "rewind curtíssimo (fios recuam)"], "transicao_saida": "corte seco"
+    },
+    {
+      "id": "surpresa3", "corte": "C4", "inicio_s": 44.0, "fim_s": 48.0, "quem": [],
+      "acao": "Osso já fechado. A coroa desce de cima e encaixa; a gengiva volta ao lugar e esconde o parafuso. A explosão vertical se desfaz.",
+      "plano": "PD → PM do terreno", "angulo": "lateral, nível", "movimento": "grua desce acompanhando a coroa", "lente": "85 mm",
+      "porque": "a mesma grua que subiu com a gengiva agora desce: fecha o mecanismo",
+      "callout": { "pt": "COROA SOB MEDIDA", "pos": "alto" },
+      "sfx": ["zoom-sai", "tap (encaixe)", "marca"], "transicao_saida": "corte seco"
+    },
+    {
+      "id": "sorriso", "corte": "C4", "inicio_s": 48.0, "fim_s": 51.3, "quem": ["nico"],
+      "acao": "Nico sorri completo, com espelho de mão 2D (adesivo) ao lado do rosto.",
+      "plano": "PP", "angulo": "nível do olhar, frontal (rima com a capa)", "movimento": "dolly in de 4%", "lente": "50 mm",
+      "porque": "antes e depois no mesmo enquadramento da capa",
+      "sfx": ["chime"], "transicao_saida": "corte seco"
+    },
+    {
+      "id": "nena_pergunta", "corte": "C5", "inicio_s": 51.3, "fim_s": 54.8, "quem": ["nena", "nico"],
+      "acao": "Vó Nena na cadeira de espera ao lado, mão no queixo, curiosa; Nico ao fundo desfocado.",
+      "plano": "PM", "angulo": "nível do olhar", "movimento": "estático", "lente": "50 mm",
+      "porque": "nova personagem entra com calma",
+      "sfx": ["tick"], "transicao_saida": "corte seco"
+    },
+    {
+      "id": "candidato", "corte": "C5", "inicio_s": 54.8, "fim_s": 58.9, "quem": ["lupa", "nena"],
+      "acao": "Lupa sorri para a Nena; ícones 2D coração e osso pipocam entre as duas.",
+      "plano": "two-shot PM", "angulo": "nível do olhar", "movimento": "dolly out leve de 3%", "lente": "35 mm",
+      "porque": "relação entre as duas; a resposta é para a Vó",
+      "callout": { "pt": "SAÚDE E OSSO PESAM MAIS", "pos": "alto" },
+      "sfx": ["pop", "pop"], "transicao_saida": "corte seco"
+    },
+    {
+      "id": "enxerto", "corte": "C5", "inicio_s": 58.9, "fim_s": 63.6, "quem": [],
+      "acao": "Corte de terreno com camada de osso fina; blocos menta de enxerto preenchem o espaço; o parafuso fica parado em cima, esperando.",
+      "plano": "PD", "angulo": "lateral, nível", "movimento": "estático", "lente": "85 mm",
+      "porque": "mesma linguagem de terreno: 'aterro antes da obra'",
+      "callout": { "pt": "POUCO OSSO? ENXERTO", "pos": "alto" },
+      "sfx": ["tap x3 (blocos)"], "transicao_saida": "corte seco"
+    },
+    {
+      "id": "cta", "corte": "C5", "inicio_s": 63.6, "fim_s": 66.9, "quem": ["nico"],
+      "acao": "Nico, sorriso completo, aponta para a caixa de comentário 2D no alto.",
+      "plano": "PM", "angulo": "nível do olhar", "movimento": "estático", "lente": "35 mm",
+      "porque": "CTA simples, só nos 2 últimos beats",
+      "callout": { "pt": "COMENTE: RAIZ", "pos": "alto" },
+      "sfx": ["pop", "ding"], "transicao_saida": "corte seco"
+    },
+    {
+      "id": "fecho", "corte": "C5", "inicio_s": 66.9, "fim_s": 71.3, "quem": ["lupa", "nico", "nena"],
+      "acao": "Lupa acena com a lupa; Nico e Nena ao fundo. Aviso escrito no alto.",
+      "plano": "PM", "angulo": "nível do olhar", "movimento": "dolly out leve, fade curto no fim", "lente": "35 mm",
+      "porque": "fecho calmo",
+      "aviso": "Este vídeo não substitui consulta com dentista. (alto, y 150-260)",
+      "sfx": ["marca"], "transicao_saida": "fade curto"
+    }
+  ],
+  "modelosNovos": [
+    { "nome": "cadeira de dentista + refletor", "beats": ["gancho", "acolhe", "piada", "nico_entende", "fumo_pergunta"], "origem": "modelagem própria (blocos, estilo cenario_sala_v1)", "referencia": "cadeira reclinável simples, braço do refletor, sem broca 3D" },
+    { "nome": "arcada em 'corte de terreno' (lateral)", "beats": ["surpresa1a", "surpresa1b", "surpresa2a", "surpresa2b", "resposta", "fumo_resposta", "surpresa3", "enxerto"], "origem": "modelagem própria em código (camadas: gengiva, osso cortical, osso esponjoso); dentes vizinhos com raízes podem vir de BodyParts3D (dentes inferiores, CC BY 4.0, crédito na descrição) ou ser feitos à mão", "referencia": "pré-molar inferior com uma raiz; corte vertical tipo maquete" },
+    { "nome": "implante (parafuso de titânio) + coroa", "beats": ["surpresa1a", "surpresa1b", "surpresa3"], "origem": "modelagem própria (LatheGeometry + rosca helicoidal; coroa de pré-molar simplificada)", "referencia": "implante cônico de ~10 mm com encaixe no topo; coroa branca-marfim" },
+    { "nome": "fios de osso novo (osseointegração)", "beats": ["surpresa2a", "surpresa2b", "resposta", "fumo_resposta"], "origem": "modelagem própria (tubos finos/instâncias crescendo por shader de progresso)", "referencia": "trabéculas menta subindo pela rosca" },
+    { "nome": "ciclo dia/noite da cena (time-lapse)", "beats": ["surpresa2a", "resposta"], "origem": "código (luz e cor de fundo animadas)", "referencia": "3 ciclos em ~3 s, sem piscar forte (respeitar pulso único)" },
+    { "nome": "blocos de enxerto", "beats": ["enxerto"], "origem": "modelagem própria", "referencia": "grânulos menta preenchendo o osso fino" },
+    { "nome": "pose Nico mão no queixo / dedo para cima / sorriso com dente faltando", "beats": ["gancho", "piada", "nico_entende"], "origem": "nico_v4: pose por osso; o buraco do dente precisa de textura/morph de boca (verificar se o GLB tem dentes separados)", "referencia": "sorriso largo com um vão embaixo, lado direito dele" },
+    { "nome": "adesivos 2D: manual de montagem, ossinho, espelho de mão, calendário, nuvem cinza, selo de alerta, ícones coração/osso, caixa de comentário", "beats": ["piada", "surpresa2a", "resposta", "fumo_resposta", "sorriso", "candidato", "cta"], "origem": "SVG próprio", "referencia": "estilo dos adesivos do Ep. 06" }
+  ],
+  "testesAntesDoRender": [
+    "Capa: still do quadro 0 com o vão no sorriso legível no celular e a pergunta inteira no alto",
+    "Lado do dente: vão no lado direito do Nico (esquerda do espectador) e a mini-silhueta concordando",
+    "Corte de terreno: parafuso alinhado ao eixo das raízes vizinhas; não atravessa a raiz do vizinho",
+    "Time-lapse: o ciclo de luz não vira 'pisca-pisca' (não pode parecer pulso)",
+    "Safe zone y1380 em todos os quadros; legenda y1240-1350 livre"
+  ],
+  "caracteresFalados": 966,
+  "duracaoEstimada_s": 71.3
+}

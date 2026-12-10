@@ -1,0 +1,162 @@
+{
+  "_nota": "Roteiro do episódio 07 (cesárea), versão 2 corrigida pela Direção (Opus, 2026-12-10). Tema sensível: sem imagem gráfica, sem sangue, sem julgar tipo de parto. Falas só em PT-BR. O que mudou e por quê: 03-direcao-roteiro.md. Fontes: sources/cesarea.md. Plataforma: tiktok (faixa 61-120 s; alvo 75-88 s). Paciente = Tia Bel (personagem NOVA, adulta e grávida, ainda não aprovada pelo Tulio: ver 03-direcao-roteiro.md, seção 3). Sem voz nem render.",
+  "voices": {
+    "model": "eleven_v4",
+    "lupa": { "nome": "Raquel", "id": "GDzHdQOi6jjf8zaXhCYD" },
+    "zeca": { "nome": "Andre Luiz", "id": "71UaF1rBHO8vXlliAqQg" },
+    "bel": { "nome": "A DEFINIR (voz feminina adulta, calorosa, diferente da Raquel)", "id": null }
+  },
+  "baseRate": "+0%",
+  "cenasNovas": [
+    "consultorio-prenatal: Tia Bel, grávida, sentada reclinada na maca do consultório; Zeca ao lado; Lupa de jaleco.",
+    "lupa-perfil: a Lupa segura a lupa de lado, junto à barriga da Bel; dentro do quadrado da lente aparece a fatia de perfil (camadas da barriga, útero e bebê). A lente desliza do umbigo para baixo como um scanner.",
+    "fatia-perfil: maquete de perfil em camadas (pele, gordura, músculo, útero, bebê) vista de lado; linhas menta marcam onde ficam os cortes, sem sangue.",
+    "costas-anestesia: (como vai ser) Bel sentada na mesa, curvada, vista de costas; um ponto menta na parte baixa das costas e uma cor fria que desce pela parte de baixo do corpo.",
+    "puxao: (como vai ser) Bel deitada e acordada, pano azul na frente do peito, ícone 2D de 'puxão' sem raio de dor.",
+    "zeca-cama: popup 2D da piada: Lupa puxando o cobertor do Zeca de manhã.",
+    "pov-bebe: (como vai ser) câmera subjetiva da Bel: acima do pano azul, as mãos enluvadas levantam um bebê de blocos, limpo, enrolado em pano.",
+    "relogio-hora: relógio de blocos dando uma volta (cerca de uma hora).",
+    "calendario-39: calendário de blocos com as semanas se enchendo até a 39ª completa, em amarelo.",
+    "conversa-obstetra: Bel e Lupa sentadas frente a frente, prancheta 2D com dois caminhos (parto normal e cesárea) com peso igual.",
+    "zeca-cta: Zeca com a mão na barriga da Bel (com licença dela) aponta para a caixa de comentário 2D.",
+    "lupa-final: Lupa acena com a lupa; aviso escrito no alto."
+  ],
+  "beats": [
+    {
+      "id": "gancho",
+      "estrutura": "gancho",
+      "quem": "zeca",
+      "scene": "consultorio-prenatal",
+      "cena": "Quadro 0 = capa: Zeca olha a barriga da Bel de olhos arregalados; pergunta inteira na tela.",
+      "pt": "[surprised] Tia Bel, o bebê vai nascer de cesárea? Mas por onde ele sai?",
+      "callout": { "pt": "POR ONDE O BEBÊ SAI?" }
+    },
+    {
+      "id": "bel-passa",
+      "estrutura": "desenvolvimento",
+      "quem": "bel",
+      "scene": "consultorio-prenatal",
+      "cena": "Bel ri e aponta a Lupa com o queixo.",
+      "pt": "[amused] Pergunta pra sua mãe, ela é a médica!"
+    },
+    {
+      "id": "definicao",
+      "estrutura": "desenvolvimento",
+      "quem": "lupa",
+      "scene": "lupa-perfil",
+      "cena": "A Lupa encosta a lupa de lado na barriga da Bel; dentro da lente aparece a fatia de perfil.",
+      "pt": "[warm] Na cesárea, o bebê nasce por um corte na barriga e outro no útero."
+    },
+    {
+      "id": "surpresa1a",
+      "estrutura": "surpresa 1",
+      "quem": "lupa",
+      "scene": "fatia-perfil",
+      "cena": "A lente desce até o pé da barriga; uma linha menta curta e deitada acende na pele, bem embaixo.",
+      "pt": "[calm] O corte da pele costuma ser deitado, lá embaixo, quase na linha do biquíni.",
+      "callout": { "pt": "CORTE BAIXO E DEITADO" }
+    },
+    {
+      "id": "surpresa1b",
+      "estrutura": "surpresa 1",
+      "quem": "lupa",
+      "scene": "fatia-perfil",
+      "cena": "Na fatia de perfil, a parte de baixo do útero ganha a mesma linha menta.",
+      "pt": "No útero também: em geral, a abertura fica na parte de baixo.",
+      "callout": { "pt": "ÚTERO ABERTO EMBAIXO" }
+    },
+    {
+      "id": "pergunta-bel",
+      "estrutura": "desenvolvimento",
+      "quem": "bel",
+      "scene": "consultorio-prenatal",
+      "cena": "Bel, mão na barriga, sobrancelhas levantadas.",
+      "pt": "[curious] E eu vou estar acordada?"
+    },
+    {
+      "id": "surpresa2a",
+      "estrutura": "surpresa 2",
+      "quem": "lupa",
+      "scene": "costas-anestesia",
+      "cena": "(como vai ser) Bel sentada e curvada, de costas; ponto menta na parte baixa das costas; uma cor fria desce pela parte de baixo do corpo.",
+      "pt": "[calm] Na maioria das vezes, sim. A anestesia é nas costas e adormece a parte de baixo do corpo.",
+      "callout": { "pt": "ANESTESIA NAS COSTAS" }
+    },
+    {
+      "id": "surpresa2b",
+      "estrutura": "surpresa 2",
+      "quem": "lupa",
+      "scene": "puxao",
+      "cena": "(como vai ser) Bel deitada e calma, pano azul na frente; ícone 2D de puxão, sem raio de dor.",
+      "pt": "Dá para sentir uns puxões, mas sem dor.",
+      "callout": { "pt": "PUXÃO, SIM. DOR, NÃO." }
+    },
+    {
+      "id": "piada",
+      "estrutura": "piada",
+      "quem": "zeca",
+      "scene": "zeca-cama",
+      "cena": "Popup 2D: a Lupa puxando o cobertor do Zeca de manhã. Só o Zeca no popup da piada.",
+      "pt": "[amused] Puxão sem dor? Igual a mãe me tirando da cama!"
+    },
+    {
+      "id": "nascimento",
+      "estrutura": "desenvolvimento",
+      "quem": "lupa",
+      "scene": "pov-bebe",
+      "cena": "(como vai ser) Subjetiva da Bel: as mãos enluvadas levantam o bebê de blocos acima do pano. Único pulso de luz.",
+      "pt": "[warm] Aí a equipe tira o bebê pela abertura e levanta ele pra você ver."
+    },
+    {
+      "id": "duracao",
+      "estrutura": "desenvolvimento",
+      "quem": "lupa",
+      "scene": "relogio-hora",
+      "cena": "Relógio de blocos dá uma volta enquanto as mãos fecham as camadas na fatia de perfil.",
+      "pt": "A cirurgia toda leva cerca de uma hora."
+    },
+    {
+      "id": "surpresa3a",
+      "estrutura": "surpresa 3",
+      "quem": "lupa",
+      "scene": "conversa-obstetra",
+      "cena": "Prancheta 2D com dois caminhos de peso igual; selo 'bem informada'.",
+      "pt": "[calm] Sem motivo médico, a gestante também pode pedir a cesárea, bem informada dos riscos."
+    },
+    {
+      "id": "surpresa3b",
+      "estrutura": "surpresa 3",
+      "quem": "lupa",
+      "scene": "calendario-39",
+      "cena": "Calendário de blocos: as semanas se enchem até a 39ª completa, em amarelo.",
+      "pt": "Mas, numa gravidez sem risco, só com 39 semanas completas. É regra do Conselho Federal de Medicina.",
+      "callout": { "pt": "A PEDIDO: SÓ COM 39 SEMANAS" }
+    },
+    {
+      "id": "decisao",
+      "estrutura": "desenvolvimento",
+      "quem": "lupa",
+      "scene": "conversa-obstetra",
+      "cena": "Bel e Lupa frente a frente, calmas.",
+      "pt": "[warm] Parto normal ou cesárea: a decisão é conversada com o obstetra.",
+      "callout": { "pt": "DECIDA COM O OBSTETRA" }
+    },
+    {
+      "id": "cta",
+      "estrutura": "fecho (CTA)",
+      "quem": "zeca",
+      "scene": "zeca-cta",
+      "cena": "Zeca aponta para a caixa de comentário 2D; Bel sorri ao fundo.",
+      "pt": "[excited] Comente BEBÊ e mande pra quem está esperando um!",
+      "callout": { "pt": "COMENTE: BEBÊ" }
+    },
+    {
+      "id": "fecho",
+      "estrutura": "fecho",
+      "quem": "lupa",
+      "scene": "lupa-final",
+      "cena": "Lupa acena com a lupa. Aviso escrito no alto (y 150 a 260).",
+      "pt": "[warm] Este vídeo não substitui consulta médica. Sutura em Pixel."
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "_nota": "Decupagem do Ep. 10 (cirurgia de miopia a laser), vertical 1080x1920, 30 fps, PT. Feita pela Direção (Opus) em 2026-12-10 sobre o roteiro v2 (17 falas). Tempos ESTIMADOS (voz v4 ~15,5 caracteres/s + 0,3 s + segurações); os reais vêm da voz. Plano legível em 04c-plano-direcao.md; resumo para o dono em 06-roteiro-e-decupagem.md. Nada foi gerado nem renderizado.",
+  "formato": {
+    "plataformas": ["youtube-shorts", "instagram-reels", "tiktok"],
+    "largura": 1080,
+    "altura": 1920,
+    "fps": 30,
+    "idioma_render": "pt"
+  },
+  "regras": {
+    "safeZone": "nada essencial abaixo de y 1380",
+    "legenda": "palavra a palavra, y 1240-1350",
+    "chamadasEAvisos": "alto, y 150-300",
+    "pulsoDeLuz": "um só, no beat 'surpresa2b' (o foco cai na tela/retina e a placa fica nítida)",
+    "sangue": "nenhum; nada de olho real aberto, pinça ou blefarostato; laser e retalho só em esquema",
+    "adereços": "só adesivo/popup 2D (alfinete de mapa, colírio, lâmpada com halo, calendário, selo 18+)",
+    "movimento": "só humano; problemas resolvidos com câmera",
+    "trilha": "A (public/sfx/identidade/trilha-a.wav) + efeitos originais; sem ambiente"
+  },
+  "elenco": {
+    "nico": "nico_v4, Marcio, PACIENTE (adulto); usa óculos até o beat 'recuperacao'",
+    "lupa": "lupa_v3, Raquel, jaleco, explica",
+    "zeca": "zeca_v3, Andre Luiz (voz pendente), só no beat da idade; NÃO é paciente",
+    "maos": "não entram"
+  },
+  "mecanismoDeRevelacao": {
+    "nome": "Olho-cinema + mapa de relevo da córnea",
+    "resumo": "1) O vídeo abre DENTRO da visão do Nico (POV borrado) e a câmera SAI do olho para o rosto (o contrário do mergulho da catarata). 2) O olho vira uma sala de cinema vista de lado: a córnea é a janela curva da frente, a retina é a tela do fundo, e um feixe menta atravessa a sala. Na miopia o feixe se junta no ar, antes da tela, e o filme na tela fica borrado. 3) A córnea passa a ser vista de cima como um MAPA DE RELEVO, com curvas de nível coloridas; o laser varre o centro e as curvas do meio se afastam (centro mais plano). 4) De volta ao cinema, o feixe se junta exatamente na tela: pulso único e imagem nítida. 5) No fim, o POV do começo volta nítido (a placa é legível).",
+    "diferencas": "Stent: raio-X e túnel. Catarata: lupa mergulha no olho, olho em corte, lente trocada. Apendicite: barriga de vidro vista de cima. Ep. 09: corte de terreno lateral e time-lapse. Aqui: POV (a tela do celular É a visão do paciente), câmera que SAI do olho, metáfora de espaço (sala de cinema) e mapa topográfico. Nenhuma lente é trocada e o cristalino nem aparece."
+  },
+  "cortes": [
+    { "id": "C1", "nome": "A placa borrada", "beats": ["gancho", "acolhe"], "cenarios": ["pov-placa (novo: rua de blocos com placa de ônibus)", "consultorio-lupa (cenario_sala_v1)"], "inicio_s": 0.0, "fim_s": 7.1, "duracao_s": 7.1 },
+    { "id": "C2", "nome": "O cinema dentro do olho", "beats": ["surpresa1a", "surpresa1b", "surpresa1c"], "cenarios": ["olho-cinema (novo)"], "inicio_s": 7.1, "fim_s": 20.4, "duracao_s": 13.3 },
+    { "id": "C3", "nome": "O mapa e o laser", "beats": ["surpresa2a", "piada", "surpresa2b"], "cenarios": ["mapa-cornea (novo)", "olho-cinema"], "inicio_s": 20.4, "fim_s": 33.6, "duracao_s": 13.2 },
+    { "id": "C4", "nome": "LASIK, PRK e depois", "beats": ["surpresa3a", "surpresa3b", "recuperacao", "riscos1", "riscos2"], "cenarios": ["lasik-tampa (novo)", "prk-superficie (novo)", "consultorio-lupa", "alerta-olho"], "inicio_s": 33.6, "fim_s": 55.8, "duracao_s": 22.2 },
+    { "id": "C5", "nome": "O Zeca, a idade e o fecho", "beats": ["zeca", "candidato", "cta", "fecho"], "cenarios": ["consultorio-lupa", "pov-placa nítida", "cta-tela"], "inicio_s": 55.8, "fim_s": 71.1, "duracao_s": 15.3 }
+  ],
+  "beats": [
+    {
+      "id": "gancho", "corte": "C1", "inicio_s": 0.0, "fim_s": 3.3, "quem": ["nico"],
+      "acao": "QUADRO 0 = CAPA: visão subjetiva do Nico; rua de blocos e uma placa de ônibus ao longe, toda borrada; a borda dos óculos aparece nas laterais do quadro. Pergunta inteira no alto. Aos 1,5 s a câmera recua para trás, sai pelo olho e revela o rosto do Nico apertando os olhos.",
+      "plano": "POV → PP", "angulo": "nível do olhar", "movimento": "dolly out (a câmera sai do olho)", "lente": "35 mm",
+      "porque": "o espectador sente a miopia antes de ouvir a explicação; sair do olho é o contrário do mergulho da catarata",
+      "callout": { "pt": "TIRAR O GRAU COM LASER?", "pos": "alto, y 170-300" },
+      "sfx": ["zoom-sai"], "transicao_saida": "corte seco"
+    },
+    {
+      "id": "acolhe", "corte": "C1", "inicio_s": 3.3, "fim_s": 7.1, "quem": ["lupa", "nico"],
+      "acao": "Consultório. Lupa levanta a lupa de frente para o olho do Nico, sem encostar e sem mergulhar.",
+      "plano": "PM two-shot de perfil", "angulo": "nível do olhar", "movimento": "estático; no fim, dolly in até o olho do Nico através da lupa", "lente": "50 mm",
+      "porque": "o gesto aponta para o olho (onde está a anatomia); perfil prepara a vista lateral do cinema",
+      "sfx": ["whoosh", "tick"], "transicao_saida": "match cut: o contorno do olho de perfil vira a parede da sala de cinema"
+    },
+    {
+      "id": "surpresa1a", "corte": "C2", "inicio_s": 7.1, "fim_s": 11.8, "quem": [],
+      "acao": "Sala de cinema vista de lado, no formato do olho: janela curva na frente (córnea), tela no fundo (retina). Um feixe menta entra pela janela e atravessa a sala.",
+      "plano": "PG (a sala inteira)", "angulo": "lateral, nível", "movimento": "travelling lateral lento da janela até a tela, acompanhando o feixe", "lente": "28 mm",
+      "porque": "o caminho da luz é horizontal: a câmera anda junto com ele",
+      "callout": { "pt": "CÓRNEA = JANELA · RETINA = TELA", "pos": "alto" },
+      "rotulos": ["CÓRNEA", "RETINA"],
+      "miniSilhueta": "canto sup. direito: rosto do Nico de perfil com o olho marcado",
+      "sfx": ["zoom-entra", "shimmer", "rotulo"], "transicao_saida": "continua"
+    },
+    {
+      "id": "surpresa1b", "corte": "C2", "inicio_s": 11.8, "fim_s": 15.7, "quem": [],
+      "acao": "O feixe se junta num ponto no meio da sala, ANTES da tela, e chega à tela espalhado; o filme na tela mostra a placa borrada.",
+      "plano": "PC (sala + tela)", "angulo": "lateral, nível", "movimento": "estático", "lente": "28 mm",
+      "porque": "câmera parada para ver onde o ponto se forma",
+      "callout": { "pt": "MIOPIA: FOCO ANTES DA RETINA", "pos": "alto" },
+      "sfx": ["tick (ponto)", "rotulo"], "transicao_saida": "continua"
+    },
+    {
+      "id": "surpresa1c", "corte": "C2", "inicio_s": 15.7, "fim_s": 20.4, "quem": [],
+      "acao": "A sala estica um pouco (olho comprido) e volta; depois a janela da frente fica mais curva (córnea curva demais). Em ambos, o ponto fica antes da tela.",
+      "plano": "PG", "angulo": "lateral, nível", "movimento": "estático (a deformação é a ação)", "lente": "28 mm",
+      "porque": "as duas causas no mesmo enquadramento, para comparar",
+      "sfx": ["unfold (estica)", "unfold (curva)"], "transicao_saida": "corte seco com whoosh-low para a vista de cima"
+    },
+    {
+      "id": "surpresa2a", "corte": "C3", "inicio_s": 20.4, "fim_s": 25.9, "quem": [],
+      "acao": "A córnea vista DE CIMA como mapa de relevo: curvas de nível coloridas (menta por fora, amarelo no centro). Um feixe fino de laser varre o centro em espiral; as curvas do meio se afastam e o amarelo diminui (centro mais plano).",
+      "plano": "PD", "angulo": "zenital", "movimento": "estático, rotação lentíssima do mapa (roll de 5°) para dar vida", "lente": "50 mm",
+      "porque": "de cima, 'aplanar' vira uma mudança de desenho fácil de ler (curvas se afastando)",
+      "callout": { "pt": "LASER APLANA O CENTRO", "pos": "alto" },
+      "sfx": ["shimmer-dull (laser, baixo)", "rotulo"], "transicao_saida": "continua"
+    },
+    {
+      "id": "piada", "corte": "C3", "inicio_s": 25.9, "fim_s": 29.6, "quem": ["nico (popup)"],
+      "acao": "Popup redondo do Nico (só ele) no canto superior; adesivo 2D de alfinete vermelho de mapa pipoca no centro do mapa na palavra 'aqui'.",
+      "plano": "PD do mapa + popup PP", "angulo": "zenital (mapa)", "movimento": "estático", "lente": "50 mm",
+      "porque": "a piada nasce da imagem que está na tela",
+      "popup": "Nico, canto sup. esquerdo",
+      "sfx": ["pop (alfinete)", "chime"], "transicao_saida": "corte seco de volta ao cinema"
+    },
+    {
+      "id": "surpresa2b", "corte": "C3", "inicio_s": 29.6, "fim_s": 33.6, "quem": [],
+      "acao": "Cinema de novo: a janela está menos curva; o feixe se junta exatamente na tela. ÚNICO pulso de luz e a placa fica nítida no filme.",
+      "plano": "PC → PD da tela", "angulo": "lateral, nível", "movimento": "dolly in lento até a tela depois do pulso", "lente": "28 → 50 mm (troca no corte, não zoom)",
+      "porque": "o espectador acompanha o ponto até a tela e vê o resultado",
+      "callout": { "pt": "FOCO NA RETINA", "pos": "alto" },
+      "sfx": ["pulso (único)", "ding"], "transicao_saida": "corte seco"
+    },
+    {
+      "id": "surpresa3a", "corte": "C4", "inicio_s": 33.6, "fim_s": 39.0, "quem": [],
+      "acao": "Esquema da córnea de lado (fatia curva em camadas). Uma tampinha fina abre como capa de livro (dobradiça de um lado), o laser age embaixo, a tampinha volta.",
+      "plano": "PD", "angulo": "lateral, plongée leve de 15° (para ver a tampinha abrir)", "movimento": "estático", "lente": "85 mm",
+      "porque": "a capa de livro só se entende vendo de lado e um pouco de cima",
+      "callout": { "pt": "LASIK: RETALHO FINO", "pos": "alto" },
+      "sfx": ["unfold (abre)", "shimmer-dull", "tap (fecha)"], "transicao_saida": "corte seco (mesma câmera)"
+    },
+    {
+      "id": "surpresa3b", "corte": "C4", "inicio_s": 39.0, "fim_s": 42.9, "quem": [],
+      "acao": "Mesma córnea, mesma câmera: nada se abre; a camada fininha de cima sai e o laser age na superfície.",
+      "plano": "PD", "angulo": "lateral, plongée leve", "movimento": "estático (mesmo enquadramento da 3a, para comparar)", "lente": "85 mm",
+      "porque": "comparação justa: só muda a técnica",
+      "callout": { "pt": "PRK: SEM RETALHO", "pos": "alto" },
+      "sfx": ["shimmer-dull"], "transicao_saida": "corte seco"
+    },
+    {
+      "id": "recuperacao", "corte": "C4", "inicio_s": 42.9, "fim_s": 47.4, "quem": ["nico", "lupa"],
+      "acao": "Consultório: Nico SEM óculos, piscando; calendário 2D vira dias e depois meses.",
+      "plano": "PM", "angulo": "nível do olhar", "movimento": "dolly in leve", "lente": "35 mm",
+      "porque": "primeira vez que vemos o Nico sem óculos",
+      "callout": { "pt": "FIRMA EM MESES", "pos": "alto" },
+      "sfx": ["tick (folhas)"], "transicao_saida": "corte seco"
+    },
+    {
+      "id": "riscos1", "corte": "C4", "inicio_s": 47.4, "fim_s": 51.4, "quem": ["nico"],
+      "acao": "PP do Nico; gota de colírio 2D cai ao lado do olho; uma lâmpada 2D ganha um halo.",
+      "plano": "PP", "angulo": "nível do olhar, 3/4", "movimento": "estático", "lente": "50 mm",
+      "porque": "o efeito colateral é dele: perto do rosto, sem drama",
+      "callout": { "pt": "OLHO SECO E HALOS", "pos": "alto" },
+      "sfx": ["drip", "shimmer"], "transicao_saida": "corte seco"
+    },
+    {
+      "id": "riscos2", "corte": "C4", "inicio_s": 51.4, "fim_s": 55.8, "quem": [],
+      "acao": "Cinema: o ponto para um pouco antes da tela; uma seta menta curta empurra até a tela ('ajuste').",
+      "plano": "PC", "angulo": "lateral, nível", "movimento": "estático", "lente": "28 mm",
+      "porque": "reaproveita a linguagem do cinema para 'não saiu no ponto'",
+      "callout": { "pt": "ÀS VEZES PRECISA RETOCAR", "pos": "alto" },
+      "sfx": ["rewind curtíssimo", "tick"], "transicao_saida": "corte seco"
+    },
+    {
+      "id": "zeca", "corte": "C5", "inicio_s": 55.8, "fim_s": 58.4, "quem": ["zeca"],
+      "acao": "Zeca entra no consultório de supetão, apontando para o próprio olho, sorrisão.",
+      "plano": "PA", "angulo": "contra-plongée leve", "movimento": "whip pan curto da porta para o Zeca", "lente": "28 mm",
+      "porque": "a energia do Zeca pede movimento",
+      "sfx": ["whoosh", "tap"], "transicao_saida": "corte seco"
+    },
+    {
+      "id": "candidato", "corte": "C5", "inicio_s": 58.4, "fim_s": 63.1, "quem": ["lupa", "zeca"],
+      "acao": "Lupa levanta a mão com calma; selo menta '18+' e calendário de 1 ano aparecem entre os dois.",
+      "plano": "two-shot PM", "angulo": "nível do olhar", "movimento": "estático", "lente": "35 mm",
+      "porque": "a regra fica entre mãe e filho, sem bronca",
+      "callout": { "pt": "18+ E GRAU ESTÁVEL HÁ 1 ANO", "pos": "alto" },
+      "sfx": ["pop", "marca"], "transicao_saida": "corte seco"
+    },
+    {
+      "id": "cta", "corte": "C5", "inicio_s": 63.1, "fim_s": 66.3, "quem": ["nico"],
+      "acao": "POV do começo agora nítido (a placa se lê) por 0,8 s; câmera sai do olho e mostra o Nico sem óculos apontando a caixa de comentário 2D.",
+      "plano": "POV → PM", "angulo": "nível do olhar", "movimento": "dolly out (rima com a capa)", "lente": "35 mm",
+      "porque": "fecha o antes e depois no mesmo plano da capa",
+      "callout": { "pt": "COMENTE: FOCO", "pos": "alto" },
+      "sfx": ["pop", "ding"], "transicao_saida": "corte seco"
+    },
+    {
+      "id": "fecho", "corte": "C5", "inicio_s": 66.3, "fim_s": 71.1, "quem": ["lupa", "nico", "zeca"],
+      "acao": "Lupa acena com a lupa; Nico e Zeca ao fundo. Aviso escrito no alto.",
+      "plano": "PM", "angulo": "nível do olhar", "movimento": "dolly out leve, fade curto", "lente": "35 mm",
+      "porque": "fecho calmo",
+      "aviso": "Este vídeo não substitui consulta com oftalmologista. (alto, y 150-260)",
+      "sfx": ["marca"], "transicao_saida": "fade curto"
+    }
+  ],
+  "modelosNovos": [
+    { "nome": "rua de blocos com placa de ônibus (POV)", "beats": ["gancho", "cta"], "origem": "modelagem própria (blocos) + desfoque em pós (versão borrada e nítida)", "referencia": "placa simples com texto grande; borda dos óculos em 2D nas laterais" },
+    { "nome": "óculos do Nico", "beats": ["gancho", "acolhe", "surpresa1a"], "origem": "modelagem própria, presa ao osso da cabeça do nico_v4 (testar em todos os ângulos, regra do adereço preso a osso)", "referencia": "armação escura retangular, diferente da armação menta da Lupa" },
+    { "nome": "sala de cinema no formato do olho (vista lateral)", "beats": ["surpresa1a", "surpresa1b", "surpresa1c", "surpresa2b", "riscos2"], "origem": "modelagem própria em código (parede curva, janela curva na frente, tela côncava no fundo, feixe menta)", "referencia": "esquema de olho em perfil, sem cristalino nem íris detalhados" },
+    { "nome": "mapa de relevo da córnea", "beats": ["surpresa2a", "piada"], "origem": "código (anéis concêntricos com cor por altura; animação de afastamento no centro)", "referencia": "mapa topográfico de córnea simplificado (menta → amarelo), sem números" },
+    { "nome": "córnea em camadas com tampinha (LASIK) e sem tampinha (PRK)", "beats": ["surpresa3a", "surpresa3b"], "origem": "modelagem própria (fatia curva com 3 camadas; tampinha com dobradiça)", "referencia": "esquema lateral, espessuras exageradas para leitura" },
+    { "nome": "adesivos 2D: alfinete de mapa, colírio, lâmpada com halo, calendário, selo 18+, caixa de comentário", "beats": ["piada", "recuperacao", "riscos1", "candidato", "cta"], "origem": "SVG próprio", "referencia": "estilo dos adesivos do Ep. 06" }
+  ],
+  "testesAntesDoRender": [
+    "Capa: POV borrado ainda lê como 'rua com placa' e a pergunta fica nítida no alto",
+    "Óculos do Nico: frente, perfil e 3/4 sem atravessar o rosto",
+    "Cinema: o ponto antes da tela legível no celular (contraste do feixe)",
+    "Mapa: afastamento das curvas visível em 2 s (não parecer só troca de cor)",
+    "Pulso único: nada mais pisca (laser sem flash)",
+    "Safe zone y1380 e legenda y1240-1350 livre em todos os quadros"
+  ],
+  "caracteresFalados": 992,
+  "duracaoEstimada_s": 71.1
+}
