@@ -1,0 +1,51 @@
+{
+ "text": "Depois, ela desce para o lado direito de baixo.",
+ "duration": 3.28,
+ "words": [
+  {
+   "t": 0.0,
+   "d": 0.8,
+   "text": "Depois,"
+  },
+  {
+   "t": 0.8,
+   "d": 0.24,
+   "text": "ela"
+  },
+  {
+   "t": 1.04,
+   "d": 0.32,
+   "text": "desce"
+  },
+  {
+   "t": 1.36,
+   "d": 0.187,
+   "text": "para"
+  },
+  {
+   "t": 1.547,
+   "d": 0.053,
+   "text": "o"
+  },
+  {
+   "t": 1.6,
+   "d": 0.32,
+   "text": "lado"
+  },
+  {
+   "t": 1.92,
+   "d": 0.52,
+   "text": "direito"
+  },
+  {
+   "t": 2.44,
+   "d": 0.12,
+   "text": "de"
+  },
+  {
+   "t": 2.56,
+   "d": 0.72,
+   "text": "baixo."
+  }
+ ]
+}

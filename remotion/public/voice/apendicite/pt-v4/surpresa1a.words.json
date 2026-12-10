@@ -1,0 +1,41 @@
+{
+ "text": "A dor costuma começar perto do umbigo.",
+ "duration": 2.88,
+ "words": [
+  {
+   "t": 0.08,
+   "d": 0.16,
+   "text": "A"
+  },
+  {
+   "t": 0.24,
+   "d": 0.32,
+   "text": "dor"
+  },
+  {
+   "t": 0.56,
+   "d": 0.52,
+   "text": "costuma"
+  },
+  {
+   "t": 1.08,
+   "d": 0.48,
+   "text": "começar"
+  },
+  {
+   "t": 1.56,
+   "d": 0.36,
+   "text": "perto"
+  },
+  {
+   "t": 1.92,
+   "d": 0.08,
+   "text": "do"
+  },
+  {
+   "t": 2.0,
+   "d": 0.88,
+   "text": "umbigo."
+  }
+ ]
+}

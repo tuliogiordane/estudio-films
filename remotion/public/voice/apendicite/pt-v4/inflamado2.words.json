@@ -1,0 +1,51 @@
+{
+ "text": "Sem cuidado, ele pode estourar, e isso é grave.",
+ "duration": 3.76,
+ "words": [
+  {
+   "t": 0.0,
+   "d": 0.32,
+   "text": "Sem"
+  },
+  {
+   "t": 0.32,
+   "d": 0.84,
+   "text": "cuidado,"
+  },
+  {
+   "t": 1.16,
+   "d": 0.173,
+   "text": "ele"
+  },
+  {
+   "t": 1.333,
+   "d": 0.187,
+   "text": "pode"
+  },
+  {
+   "t": 1.52,
+   "d": 0.88,
+   "text": "estourar,"
+  },
+  {
+   "t": 2.4,
+   "d": 0.16,
+   "text": "e"
+  },
+  {
+   "t": 2.56,
+   "d": 0.32,
+   "text": "isso"
+  },
+  {
+   "t": 2.88,
+   "d": 0.16,
+   "text": "é"
+  },
+  {
+   "t": 3.04,
+   "d": 0.72,
+   "text": "grave."
+  }
+ ]
+}

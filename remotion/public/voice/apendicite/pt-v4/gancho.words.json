@@ -1,0 +1,71 @@
+{
+ "text": "Mãe, o Pipo está reclamando de uma dor estranha na barriga. Será apendicite?",
+ "duration": 5.12,
+ "words": [
+  {
+   "t": 0.147,
+   "d": 0.573,
+   "text": "Mãe,"
+  },
+  {
+   "t": 0.72,
+   "d": 0.16,
+   "text": "o"
+  },
+  {
+   "t": 0.88,
+   "d": 0.24,
+   "text": "Pipo"
+  },
+  {
+   "t": 1.12,
+   "d": 0.2,
+   "text": "está"
+  },
+  {
+   "t": 1.32,
+   "d": 0.48,
+   "text": "reclamando"
+  },
+  {
+   "t": 1.8,
+   "d": 0.12,
+   "text": "de"
+  },
+  {
+   "t": 1.92,
+   "d": 0.12,
+   "text": "uma"
+  },
+  {
+   "t": 2.04,
+   "d": 0.2,
+   "text": "dor"
+  },
+  {
+   "t": 2.24,
+   "d": 0.56,
+   "text": "estranha"
+  },
+  {
+   "t": 2.8,
+   "d": 0.16,
+   "text": "na"
+  },
+  {
+   "t": 2.96,
+   "d": 0.88,
+   "text": "barriga."
+  },
+  {
+   "t": 3.84,
+   "d": 0.24,
+   "text": "Será"
+  },
+  {
+   "t": 4.08,
+   "d": 1.04,
+   "text": "apendicite?"
+  }
+ ]
+}

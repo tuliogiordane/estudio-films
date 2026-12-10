@@ -1,0 +1,71 @@
+{
+ "text": "Muitas crianças voltam à escola em até uma semana. Esporte, só mais tarde.",
+ "duration": 5.44,
+ "words": [
+  {
+   "t": 0.08,
+   "d": 0.4,
+   "text": "Muitas"
+  },
+  {
+   "t": 0.48,
+   "d": 0.56,
+   "text": "crianças"
+  },
+  {
+   "t": 1.04,
+   "d": 0.347,
+   "text": "voltam"
+  },
+  {
+   "t": 1.387,
+   "d": 0.053,
+   "text": "à"
+  },
+  {
+   "t": 1.44,
+   "d": 0.44,
+   "text": "escola"
+  },
+  {
+   "t": 1.88,
+   "d": 0.12,
+   "text": "em"
+  },
+  {
+   "t": 2.0,
+   "d": 0.4,
+   "text": "até"
+  },
+  {
+   "t": 2.4,
+   "d": 0.24,
+   "text": "uma"
+  },
+  {
+   "t": 2.64,
+   "d": 0.88,
+   "text": "semana."
+  },
+  {
+   "t": 3.52,
+   "d": 0.96,
+   "text": "Esporte,"
+  },
+  {
+   "t": 4.48,
+   "d": 0.16,
+   "text": "só"
+  },
+  {
+   "t": 4.64,
+   "d": 0.24,
+   "text": "mais"
+  },
+  {
+   "t": 4.88,
+   "d": 0.56,
+   "text": "tarde."
+  }
+ ]
+}

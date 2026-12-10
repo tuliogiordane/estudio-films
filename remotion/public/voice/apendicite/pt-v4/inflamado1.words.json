@@ -1,0 +1,51 @@
+{
+ "text": "Quando ele inflama, às vezes com infecção, é apendicite.",
+ "duration": 4.32,
+ "words": [
+  {
+   "t": 0.069,
+   "d": 0.251,
+   "text": "Quando"
+  },
+  {
+   "t": 0.32,
+   "d": 0.16,
+   "text": "ele"
+  },
+  {
+   "t": 0.48,
+   "d": 0.88,
+   "text": "inflama,"
+  },
+  {
+   "t": 1.36,
+   "d": 0.24,
+   "text": "às"
+  },
+  {
+   "t": 1.6,
+   "d": 0.32,
+   "text": "vezes"
+  },
+  {
+   "t": 1.92,
+   "d": 0.16,
+   "text": "com"
+  },
+  {
+   "t": 2.08,
+   "d": 0.92,
+   "text": "infecção,"
+  },
+  {
+   "t": 3.0,
+   "d": 0.12,
+   "text": "é"
+  },
+  {
+   "t": 3.12,
+   "d": 1.2,
+   "text": "apendicite."
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "text": "Em alguns casos leves, o médico tenta só antibiótico. Mas a inflamação pode voltar.",
+ "duration": 5.92,
+ "words": [
+  {
+   "t": 0.0,
+   "d": 0.24,
+   "text": "Em"
+  },
+  {
+   "t": 0.24,
+   "d": 0.32,
+   "text": "alguns"
+  },
+  {
+   "t": 0.56,
+   "d": 0.4,
+   "text": "casos"
+  },
+  {
+   "t": 0.96,
+   "d": 0.6,
+   "text": "leves,"
+  },
+  {
+   "t": 1.56,
+   "d": 0.12,
+   "text": "o"
+  },
+  {
+   "t": 1.68,
+   "d": 0.507,
+   "text": "médico"
+  },
+  {
+   "t": 2.187,
+   "d": 0.293,
+   "text": "tenta"
+  },
+  {
+   "t": 2.48,
+   "d": 0.24,
+   "text": "só"
+  },
+  {
+   "t": 2.72,
+   "d": 1.24,
+   "text": "antibiótico."
+  },
+  {
+   "t": 3.96,
+   "d": 0.2,
+   "text": "Mas"
+  },
+  {
+   "t": 4.16,
+   "d": 0.08,
+   "text": "a"
+  },
+  {
+   "t": 4.24,
+   "d": 0.72,
+   "text": "inflamação"
+  },
+  {
+   "t": 4.96,
+   "d": 0.32,
+   "text": "pode"
+  },
+  {
+   "t": 5.28,
+   "d": 0.64,
+   "text": "voltar."
+  }
+ ]
+}

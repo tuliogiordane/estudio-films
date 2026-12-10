@@ -1,0 +1,51 @@
+{
+ "text": "O tratamento padrão é tirar o apêndice: a apendicectomia.",
+ "duration": 4.56,
+ "words": [
+  {
+   "t": 0.069,
+   "d": 0.051,
+   "text": "O"
+  },
+  {
+   "t": 0.12,
+   "d": 0.52,
+   "text": "tratamento"
+  },
+  {
+   "t": 0.64,
+   "d": 0.64,
+   "text": "padrão"
+  },
+  {
+   "t": 1.28,
+   "d": 0.24,
+   "text": "é"
+  },
+  {
+   "t": 1.52,
+   "d": 0.347,
+   "text": "tirar"
+  },
+  {
+   "t": 1.867,
+   "d": 0.053,
+   "text": "o"
+  },
+  {
+   "t": 1.92,
+   "d": 1.04,
+   "text": "apêndice:"
+  },
+  {
+   "t": 2.96,
+   "d": 0.24,
+   "text": "a"
+  },
+  {
+   "t": 3.2,
+   "d": 1.36,
+   "text": "apendicectomia."
+  }
+ ]
+}

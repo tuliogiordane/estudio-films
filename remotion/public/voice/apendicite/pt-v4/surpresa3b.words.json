@@ -1,0 +1,46 @@
+{
+ "text": "Na cirurgia, em geral, bastam poucos cortes pequenos.",
+ "duration": 4.0,
+ "words": [
+  {
+   "t": 0.0,
+   "d": 0.28,
+   "text": "Na"
+  },
+  {
+   "t": 0.28,
+   "d": 0.84,
+   "text": "cirurgia,"
+  },
+  {
+   "t": 1.12,
+   "d": 0.16,
+   "text": "em"
+  },
+  {
+   "t": 1.28,
+   "d": 0.64,
+   "text": "geral,"
+  },
+  {
+   "t": 1.92,
+   "d": 0.453,
+   "text": "bastam"
+  },
+  {
+   "t": 2.373,
+   "d": 0.387,
+   "text": "poucos"
+  },
+  {
+   "t": 2.76,
+   "d": 0.44,
+   "text": "cortes"
+  },
+  {
+   "t": 3.2,
+   "d": 0.8,
+   "text": "pequenos."
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "text": "Dor de barriga forte, ou que vai piorando? Procure o pronto-socorro na hora.",
+ "duration": 5.52,
+ "words": [
+  {
+   "t": 0.16,
+   "d": 0.2,
+   "text": "Dor"
+  },
+  {
+   "t": 0.36,
+   "d": 0.12,
+   "text": "de"
+  },
+  {
+   "t": 0.48,
+   "d": 0.48,
+   "text": "barriga"
+  },
+  {
+   "t": 0.96,
+   "d": 0.88,
+   "text": "forte,"
+  },
+  {
+   "t": 1.84,
+   "d": 0.24,
+   "text": "ou"
+  },
+  {
+   "t": 2.08,
+   "d": 0.12,
+   "text": "que"
+  },
+  {
+   "t": 2.2,
+   "d": 0.2,
+   "text": "vai"
+  },
+  {
+   "t": 2.4,
+   "d": 1.04,
+   "text": "piorando?"
+  },
+  {
+   "t": 3.44,
+   "d": 0.44,
+   "text": "Procure"
+  },
+  {
+   "t": 3.88,
+   "d": 0.08,
+   "text": "o"
+  },
+  {
+   "t": 3.96,
+   "d": 0.84,
+   "text": "pronto-socorro"
+  },
+  {
+   "t": 4.8,
+   "d": 0.24,
+   "text": "na"
+  },
+  {
+   "t": 5.04,
+   "d": 0.48,
+   "text": "hora."
+  }
+ ]
+}

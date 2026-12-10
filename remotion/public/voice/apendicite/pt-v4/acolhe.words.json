@@ -1,0 +1,46 @@
+{
+ "text": "Fez bem em trazer seu irmão logo, filho.",
+ "duration": 2.72,
+ "words": [
+  {
+   "t": 0.08,
+   "d": 0.4,
+   "text": "Fez"
+  },
+  {
+   "t": 0.48,
+   "d": 0.24,
+   "text": "bem"
+  },
+  {
+   "t": 0.72,
+   "d": 0.12,
+   "text": "em"
+  },
+  {
+   "t": 0.84,
+   "d": 0.36,
+   "text": "trazer"
+  },
+  {
+   "t": 1.2,
+   "d": 0.16,
+   "text": "seu"
+  },
+  {
+   "t": 1.36,
+   "d": 0.32,
+   "text": "irmão"
+  },
+  {
+   "t": 1.68,
+   "d": 0.48,
+   "text": "logo,"
+  },
+  {
+   "t": 2.16,
+   "d": 0.56,
+   "text": "filho."
+  }
+ ]
+}
