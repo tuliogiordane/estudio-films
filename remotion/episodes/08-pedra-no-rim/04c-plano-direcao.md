@@ -1,37 +1,38 @@
 # Ep. 08 (pedra no rim do Nico): Plano de Direção
 
-Data: 2026-12-10 · **PLANO PARA APROVAÇÃO DO TULIO. Nada foi gerado** (sem voz, sem render, sem mexer em `src/`).
-Base: `02-roteiro.json` v2 (16 falas, 943 caracteres), `03-direcao-roteiro.md`, `04-decupagem.json`, `fotografia.md`.
-Formato: TikTok vertical 1080x1920, 30 fps, só PT. Vozes: Nico = Marcio, Lupa = Raquel, Zeca = Andre Luiz. Trilha A + efeitos originais, sem ambiente. Duração estimada: **~72 s**.
+Data: 2026-12-10 · **APROVADO PELO TULIO com ajustes (2026-12-10). Nada foi gerado** (sem voz, sem render, sem mexer em `src/`).
+Base: `02-roteiro.json` v2 (16 falas, 927 caracteres), `03-direcao-roteiro.md`, `04-decupagem.json`, `fotografia.md`.
+Formato: TikTok vertical 1080x1920, 30 fps, só PT. Vozes: Nico = Marcio, Lupa = Raquel, Zeca = Andre Luiz. Trilha A + efeitos originais, sem ambiente. Duração estimada: **~70 s**.
 
 Regras: nada essencial abaixo de y1380; legenda em y 1240 a 1350; chamadas no alto (y 150 a 300); sem sangue e sem urina realista (a urina são bolinhas menta); adereços só em popup 2D; **um único pulso de luz** (a pedra quebrando); movimento só humano; quadro 0 = capa.
 
 ---
 
-## 1. Tabela-resumo (16 cenas, 4 cortes)
+## 1. Tabela-resumo (16 cenas, 5 cortes)
 
 | # | Cena | Quem | Plano e câmera | Tempo |
 |---|---|---|---|---|
-| **C1 · A pedra (~19 s)** | | | | |
+| **C1 · A pedra, casa da Lupa (~19 s)** | | | | |
 | 1 | Gancho: "pode doer tanto?" | Nico, Zeca | PM, **holandês 8°**, push-in | 0,0 a 3,6 |
 | 2 | Rim atrás + **escotilha nas costas** | Lupa, Nico | arco de 180° para trás, tampa abre, dolly in | 3,6 a 9,1 |
 | 3 | Forma e desce pelo ureter | maquete | PD perfil 3/4, travelling lateral | 9,1 a 14,2 |
 | 4 | Trava, a urina para | maquete | PD, travelling para e fica | 14,2 a 19,4 |
-| **C2 · As ondas (~25 s)** | | | | |
+| **C2 · As ondas, casa da Lupa (~14 s)** | | | | |
 | 5 | **Surpresa 1a**: dor em ondas | ureter | PD, holandês 10° que volta a cada onda | 19,4 a 23,4 |
 | 6 | **Surpresa 1b**: 20 a 60 min, enjoo | HUD + Nico | tela dividida, estático | 23,4 a 28,6 |
 | 7 | Tem pedra que nem dói | maquete | PD perfil, estático e calmo | 28,6 a 33,1 |
-| 8 | "Vai ter que operar?" | Nico | PP, nível do olhar | 33,1 a 35,4 |
-| 9 | **Surpresa 2**: pequena sai sozinha | maquete | PD, tilt down lento | 35,4 a 39,6 |
-| 10 | **Piada** do Zeca | Zeca, popup | PM, estático, push-in | 39,6 a 44,2 |
-| **C3 · Sem corte grande (~14 s)** | | | | |
-| 11 | Maior: sem corte grande | Nico de bruços | PM das costas, contra-plongée leve | 44,2 a 47,5 |
-| 12 | **Surpresa 3a**: ondas de choque (**pulso**) | almofada, pedra | PM → PD, push-in | 47,5 a 53,8 |
-| 13 | **Surpresa 3b**: tubo sobe | maquete | PD perfil, **tilt up** | 53,8 a 58,5 |
-| **C4 · Alerta e CTA (~13 s)** | | | | |
-| 14 | Febre + dor = urgência | Nico | PM, estático | 58,5 a 63,1 |
-| 15 | CTA "Comente PEDRINHA" | Zeca (Pixel) | PM, estático | 63,1 a 66,9 |
-| 16 | Fecho e aviso | Lupa | PM, dolly out, fade | 66,9 a 71,6 |
+| **C3 · Consultório (~10 s)** | | | | |
+| 8 | Virada + "Vai ter que operar?" | Nico, Zeca | tela de exame → dolly out → PP | 33,1 a 36,0 |
+| 9 | **Surpresa 2**: pequena sai sozinha | maquete | PD, tilt down lento | 36,0 a 40,2 |
+| 10 | **Piada** do Zeca | Zeca, popup | PM, estático, push-in | 40,2 a 43,0 |
+| **C4 · Sem corte grande, consultório (~14 s)** | | | | |
+| 11 | Maior: sem corte grande | Nico de bruços | PM das costas, contra-plongée leve | 43,0 a 46,3 |
+| 12 | **Surpresa 3a**: ondas de choque (**pulso**) | almofada, pedra | PM → PD, push-in | 46,3 a 52,6 |
+| 13 | **Surpresa 3b**: tubo sobe | maquete | PD perfil, **tilt up** | 52,6 a 57,3 |
+| **C5 · Alerta e CTA, consultório (~13 s)** | | | | |
+| 14 | Febre + dor = urgência | Nico | PM, estático | 57,3 a 61,9 |
+| 15 | CTA "Comente PEDRINHA" | Zeca | PM, estático | 61,9 a 65,7 |
+| 16 | Fecho e aviso | Lupa | PM, dolly out, fade | 65,7 a 70,4 |
 
 ---
 
@@ -92,7 +93,7 @@ Legenda: **Montagem** · **Direção** · **Foto** · **Rótulo e som**.
 | Foto | **PD, ~60 mm.** O travelling para junto com a pedra e a câmera fica parada |
 | Rótulo e som | `tick` na trava, `error` bem baixo |
 
-### C2 · As ondas
+### C2 · As ondas (casa da Lupa)
 
 **5 · Surpresa 1a (Lupa, 4,0 s):** "Ela chega de repente, forte, e vem em ondas."
 | | |
@@ -113,20 +114,22 @@ Legenda: **Montagem** · **Direção** · **Foto** · **Rótulo e som**.
 **7 · Silêncio (Lupa, 4,5 s):** "Já outras são tão pequenas que nem doem, e só aparecem num exame."
 | | |
 |---|---|
-| Montagem | Corte seco |
-| Direção | Pedrinha parada no rim; o HUD fica reto; ícone de exame acende |
+| Montagem | Corte seco. Sai com o ícone do exame **crescendo até encher a tela** |
+| Direção | Pedrinha parada no rim; o HUD fica reto; ícone de exame acende e cresce |
 | Foto | **PD, perfil, estático e reto** (contraste com o holandês). Tele ~50 mm |
 | Rótulo e som | `chime` |
 
-**8 · Pergunta (Nico, 2,3 s):** "E a minha, vai ter que operar?"
+### C3 · No consultório
+
+**8 · Virada e pergunta (Nico, 2,9 s):** "E a minha, vai ter que operar?"
 | | |
 |---|---|
-| Montagem | Corte seco |
-| Direção | Nico preocupado olha para a Lupa |
-| Foto | **PP, nível do olhar**, estático, ~50 mm |
-| Rótulo e som | `tick` |
+| Montagem | **Match cut pelo exame**: o ícone que encheu a tela é a tela de exame na parede do consultório |
+| Direção | Consultório. Nico sentado na maca (pernas fora), preocupado, olha para a Lupa; Zeca ao lado, sem pipoca. **Entender:** agora é consulta, com exame feito |
+| Foto | Começa na tela de exame; **dolly out** de 0,6 s até o **PP, nível do olhar**, ~50 mm |
+| Rótulo e som | `whoosh`, `tick` |
 
-**9 · Surpresa 2 (Lupa, 4,2 s):** "Nem sempre. Pedra pequena costuma sair sozinha, pela urina."
+**9 · Surpresa 2 (Lupa, 4,2 s):** "Nem sempre. Quando é pequena, costuma sair sozinha, pela urina."
 | | |
 |---|---|
 | Montagem | Corte seco |
@@ -134,15 +137,15 @@ Legenda: **Montagem** · **Direção** · **Foto** · **Rótulo e som**.
 | Foto | **PD, perfil, tilt down lento** que para quando a pedra chega. Por que: o público segue a pedra até o fim |
 | Rótulo e som | **PEDRA PEQUENA COSTUMA SAIR SOZINHA** (2 linhas). `rotulo`, `pop` |
 
-**10 · Piada (Zeca, 4,6 s):** "Sai sozinha? Tipo visita que entende a indireta!"
+**10 · Piada (Zeca, 2,8 s):** "Nico, tá colecionando pedra?"
 | | |
 |---|---|
 | Montagem | Corte seco |
-| Direção | Zeca aponta com a pipoca um popup 2D: visita de bloco pega o chapéu e sai pela porta. Ninguém responde |
+| Direção | No consultório, Zeca aponta um popup 2D: pote com etiqueta "COLEÇÃO DO NICO" e uma pedrinha caindo dentro na palavra "pedra". Ninguém responde |
 | Foto | **PM, nível do olhar**, estático, push-in de 4% no fim |
-| Rótulo e som | `pop`, `chime` |
+| Rótulo e som | `pop`, `tick`, `chime` |
 
-### C3 · Sem corte grande
+### C4 · Sem corte grande
 
 **11 · Surpresa 3 abre (Lupa, 3,3 s):** "Se for maior, dá para tratar sem corte grande."
 | | |
@@ -168,13 +171,13 @@ Legenda: **Montagem** · **Direção** · **Foto** · **Rótulo e som**.
 | Foto | **PD, perfil, tilt up** acompanhando o tubo e parando junto. Por que: é o único movimento para cima do vídeo, ao contrário da pedra que desceu |
 | Rótulo e som | **URETEROSCOPIA**. `rotulo`, `tap` no toque |
 
-### C4 · Alerta e CTA
+### C5 · Alerta e CTA
 
 **14 · Alerta (Lupa, 4,6 s):** "Mas febre, calafrio ou dor forte demais pedem atendimento na hora."
 | | |
 |---|---|
 | Montagem | Corte seco |
-| Direção | Nico no sofá com manta, tremor leve só nos ombros; termômetro 2D sobe; seta para a porta. **Sentir:** firmeza, sem pânico |
+| Direção | Nico na maca do consultório com manta, tremor leve só nos ombros; termômetro 2D sobe; seta para a placa de pronto atendimento. **Sentir:** firmeza, sem pânico |
 | Foto | **PM, nível do olhar**, estático |
 | Rótulo e som | **FEBRE + DOR = URGÊNCIA**. `rotulo`, `ding` |
 
@@ -182,7 +185,7 @@ Legenda: **Montagem** · **Direção** · **Foto** · **Rótulo e som**.
 | | |
 |---|---|
 | Montagem | Corte seco |
-| Direção | Zeca aponta a caixa de comentário 2D; Nico melhor ao fundo; Pixel no sofá (opcional) |
+| Direção | No consultório, Zeca aponta a caixa de comentário 2D; Nico melhor ao fundo |
 | Foto | **PM, nível do olhar**, estático |
 | Rótulo e som | **COMENTE: PEDRINHA**. `pop`, `ding` |
 
@@ -197,7 +200,7 @@ Legenda: **Montagem** · **Direção** · **Foto** · **Rótulo e som**.
 ---
 
 ## 4. O que existe e o que falta modelar
-Já existe: nico_v4, lupa_v3, zeca_v3, pixel_v2, `cenario_sala_v1` (maca) e, no `organs.glb`, **rim, ureter, bexiga e uma pedra** (`Org_Kidney_R`, `Org_Ureter_R`, `Org_Bladder`, `Hid_Org_KidneyStone`; origem BodyParts3D, CC BY 4.0, crédito na descrição).
+Já existe: nico_v4, lupa_v3, zeca_v3, `cenario_sala_v1` (maca) e, no `organs.glb`, **rim, ureter, bexiga e uma pedra** (`Org_Kidney_R`, `Org_Ureter_R`, `Org_Bladder`, `Hid_Org_KidneyStone`; origem BodyParts3D, CC BY 4.0, crédito na descrição).
 Falta (detalhe em `modelosNovos[]`): sala de estar com sofá, tampa articulada na moldura da lupa, contorno das costelas (BodyParts3D CC BY 4.0 ou blocos), partículas de urina, aperto do ureter em ondas, pedra em pedacinhos, almofada e anéis, tubo fino, HUD de ondas, adesivos e poses.
 
 ## 5. Testes em quadro isolado
@@ -210,8 +213,8 @@ Falta (detalhe em `modelosNovos[]`): sala de estar com sofá, tampa articulada n
 | Holandês legível no celular (sem enjoar) | 2 ângulos: 8° e 10° |
 | Safe zone | máscara y1380 em todos |
 
-## 6. Dúvidas para o Tulio
-1. **Plano holandês** na dor (capa e ondas): ok para o canal, ou prefere nível do olhar?
-2. **Piada**: a recomendada (visita que entende a indireta) ou uma das outras (`03-direcao-roteiro.md`, seção 4)?
-3. **Cenário**: a sala da casa da Lupa (Nico visitando o Zeca) ou o consultório?
-4. **Pixel** no CTA: entra ou fica fora?
+## 6. Respostas do Tulio (2026-12-10)
+1. Imagem torta na dor: **aprovada**.
+2. Piada: do Zeca, "Nico, tá colecionando pedra?".
+3. Cenário: começa na **casa da Lupa** e passa ao **consultório** (virada na cena 8).
+4. Pixel: **não aparece**.

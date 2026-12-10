@@ -1,0 +1,66 @@
+{
+ "text": "A visão melhora em poucos dias, mas pode levar meses para firmar.",
+ "duration": 4.8,
+ "words": [
+  {
+   "t": 0.137,
+   "d": 0.183,
+   "text": "A"
+  },
+  {
+   "t": 0.32,
+   "d": 0.28,
+   "text": "visão"
+  },
+  {
+   "t": 0.6,
+   "d": 0.44,
+   "text": "melhora"
+  },
+  {
+   "t": 1.04,
+   "d": 0.133,
+   "text": "em"
+  },
+  {
+   "t": 1.173,
+   "d": 0.427,
+   "text": "poucos"
+  },
+  {
+   "t": 1.6,
+   "d": 0.88,
+   "text": "dias,"
+  },
+  {
+   "t": 2.48,
+   "d": 0.24,
+   "text": "mas"
+  },
+  {
+   "t": 2.72,
+   "d": 0.32,
+   "text": "pode"
+  },
+  {
+   "t": 3.04,
+   "d": 0.4,
+   "text": "levar"
+  },
+  {
+   "t": 3.44,
+   "d": 0.48,
+   "text": "meses"
+  },
+  {
+   "t": 3.92,
+   "d": 0.36,
+   "text": "para"
+  },
+  {
+   "t": 4.28,
+   "d": 0.52,
+   "text": "firmar."
+  }
+ ]
+}

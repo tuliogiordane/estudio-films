@@ -1,0 +1,71 @@
+{
+ "text": "E, se o grau não sair no ponto, pode ser preciso outra cirurgia.",
+ "duration": 4.72,
+ "words": [
+  {
+   "t": 0.08,
+   "d": 0.56,
+   "text": "E,"
+  },
+  {
+   "t": 0.64,
+   "d": 0.12,
+   "text": "se"
+  },
+  {
+   "t": 0.76,
+   "d": 0.12,
+   "text": "o"
+  },
+  {
+   "t": 0.88,
+   "d": 0.32,
+   "text": "grau"
+  },
+  {
+   "t": 1.2,
+   "d": 0.24,
+   "text": "não"
+  },
+  {
+   "t": 1.44,
+   "d": 0.36,
+   "text": "sair"
+  },
+  {
+   "t": 1.8,
+   "d": 0.253,
+   "text": "no"
+  },
+  {
+   "t": 2.053,
+   "d": 0.587,
+   "text": "ponto,"
+  },
+  {
+   "t": 2.64,
+   "d": 0.24,
+   "text": "pode"
+  },
+  {
+   "t": 2.88,
+   "d": 0.2,
+   "text": "ser"
+  },
+  {
+   "t": 3.08,
+   "d": 0.56,
+   "text": "preciso"
+  },
+  {
+   "t": 3.64,
+   "d": 0.28,
+   "text": "outra"
+  },
+  {
+   "t": 3.92,
+   "d": 0.8,
+   "text": "cirurgia."
+  }
+ ]
+}

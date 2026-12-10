@@ -1,0 +1,41 @@
+{
+ "text": "Mãe, eu também quero laser no olho!",
+ "duration": 2.72,
+ "words": [
+  {
+   "t": 0.16,
+   "d": 0.56,
+   "text": "Mãe,"
+  },
+  {
+   "t": 0.72,
+   "d": 0.16,
+   "text": "eu"
+  },
+  {
+   "t": 0.88,
+   "d": 0.4,
+   "text": "também"
+  },
+  {
+   "t": 1.28,
+   "d": 0.267,
+   "text": "quero"
+  },
+  {
+   "t": 1.547,
+   "d": 0.293,
+   "text": "laser"
+  },
+  {
+   "t": 1.84,
+   "d": 0.2,
+   "text": "no"
+  },
+  {
+   "t": 2.04,
+   "d": 0.68,
+   "text": "olho!"
+  }
+ ]
+}

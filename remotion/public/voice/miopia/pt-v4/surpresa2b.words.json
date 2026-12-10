@@ -1,0 +1,56 @@
+{
+ "text": "Com a curva nova, o foco cai certinho na retina.",
+ "duration": 3.52,
+ "words": [
+  {
+   "t": 0.0,
+   "d": 0.2,
+   "text": "Com"
+  },
+  {
+   "t": 0.2,
+   "d": 0.12,
+   "text": "a"
+  },
+  {
+   "t": 0.32,
+   "d": 0.4,
+   "text": "curva"
+  },
+  {
+   "t": 0.72,
+   "d": 0.56,
+   "text": "nova,"
+  },
+  {
+   "t": 1.28,
+   "d": 0.08,
+   "text": "o"
+  },
+  {
+   "t": 1.36,
+   "d": 0.44,
+   "text": "foco"
+  },
+  {
+   "t": 1.8,
+   "d": 0.28,
+   "text": "cai"
+  },
+  {
+   "t": 2.08,
+   "d": 0.64,
+   "text": "certinho"
+  },
+  {
+   "t": 2.72,
+   "d": 0.2,
+   "text": "na"
+  },
+  {
+   "t": 2.92,
+   "d": 0.6,
+   "text": "retina."
+  }
+ ]
+}

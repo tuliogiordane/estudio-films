@@ -1,0 +1,61 @@
+{
+ "text": "Na PRK, nada se abre: o laser age direto na superfície.",
+ "duration": 4.88,
+ "words": [
+  {
+   "t": 0.0,
+   "d": 0.24,
+   "text": "Na"
+  },
+  {
+   "t": 0.24,
+   "d": 1.04,
+   "text": "PRK,"
+  },
+  {
+   "t": 1.28,
+   "d": 0.32,
+   "text": "nada"
+  },
+  {
+   "t": 1.6,
+   "d": 0.24,
+   "text": "se"
+  },
+  {
+   "t": 1.84,
+   "d": 0.72,
+   "text": "abre:"
+  },
+  {
+   "t": 2.56,
+   "d": 0.08,
+   "text": "o"
+  },
+  {
+   "t": 2.64,
+   "d": 0.56,
+   "text": "laser"
+  },
+  {
+   "t": 3.2,
+   "d": 0.32,
+   "text": "age"
+  },
+  {
+   "t": 3.52,
+   "d": 0.36,
+   "text": "direto"
+  },
+  {
+   "t": 3.88,
+   "d": 0.12,
+   "text": "na"
+  },
+  {
+   "t": 4.0,
+   "d": 0.88,
+   "text": "superfície."
+  }
+ ]
+}

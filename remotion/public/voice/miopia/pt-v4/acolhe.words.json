@@ -1,0 +1,61 @@
+{
+ "text": "Em muitos casos, dá. E nada é trocado dentro do olho.",
+ "duration": 4.24,
+ "words": [
+  {
+   "t": 0.08,
+   "d": 0.12,
+   "text": "Em"
+  },
+  {
+   "t": 0.2,
+   "d": 0.56,
+   "text": "muitos"
+  },
+  {
+   "t": 0.76,
+   "d": 0.52,
+   "text": "casos,"
+  },
+  {
+   "t": 1.28,
+   "d": 0.64,
+   "text": "dá."
+  },
+  {
+   "t": 1.92,
+   "d": 0.24,
+   "text": "E"
+  },
+  {
+   "t": 2.16,
+   "d": 0.36,
+   "text": "nada"
+  },
+  {
+   "t": 2.52,
+   "d": 0.08,
+   "text": "é"
+  },
+  {
+   "t": 2.6,
+   "d": 0.52,
+   "text": "trocado"
+  },
+  {
+   "t": 3.12,
+   "d": 0.32,
+   "text": "dentro"
+  },
+  {
+   "t": 3.44,
+   "d": 0.2,
+   "text": "do"
+  },
+  {
+   "t": 3.64,
+   "d": 0.6,
+   "text": "olho."
+  }
+ ]
+}

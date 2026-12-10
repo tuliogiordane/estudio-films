@@ -1,0 +1,66 @@
+{
+ "text": "O laser tira camadas microscópicas e deixa o centro dela mais plano.",
+ "duration": 4.88,
+ "words": [
+  {
+   "t": 0.08,
+   "d": 0.12,
+   "text": "O"
+  },
+  {
+   "t": 0.2,
+   "d": 0.52,
+   "text": "laser"
+  },
+  {
+   "t": 0.72,
+   "d": 0.32,
+   "text": "tira"
+  },
+  {
+   "t": 1.04,
+   "d": 0.48,
+   "text": "camadas"
+  },
+  {
+   "t": 1.52,
+   "d": 1.2,
+   "text": "microscópicas"
+  },
+  {
+   "t": 2.72,
+   "d": 0.12,
+   "text": "e"
+  },
+  {
+   "t": 2.84,
+   "d": 0.28,
+   "text": "deixa"
+  },
+  {
+   "t": 3.12,
+   "d": 0.2,
+   "text": "o"
+  },
+  {
+   "t": 3.32,
+   "d": 0.387,
+   "text": "centro"
+  },
+  {
+   "t": 3.707,
+   "d": 0.253,
+   "text": "dela"
+  },
+  {
+   "t": 3.96,
+   "d": 0.32,
+   "text": "mais"
+  },
+  {
+   "t": 4.28,
+   "d": 0.6,
+   "text": "plano."
+  }
+ ]
+}

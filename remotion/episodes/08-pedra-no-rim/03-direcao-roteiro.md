@@ -74,3 +74,10 @@ v1: "Então a pedrinha tem paciência, igual eu na fila do pão!" O fato é "sai
 
 943 caracteres falados (sem marcas). Título sugerido para validar: "Pedra no rim: por que DÓI tanto?" (32 caracteres).
 Nota: o fato 7 ("Já outras...") vem logo depois das ondas de dor; o "Já" faz o contraste com "dói tanto" do gancho.
+
+## 7. Respostas do Tulio (2026-12-10)
+- Cenário: começa na **casa da Lupa** e vai ao **consultório** em "pergunta-nico" (depois de "só aparecem num exame": o ícone do exame vira a tela na parede). Casa: cenas 1 a 7. Consultório: 8 a 16 (as maquetes continuam como inserções).
+- Piada (substitui a da visita): **"Nico, tá colecionando pedra?"** (Zeca), com popup de pote "COLEÇÃO DO NICO".
+- Fala ajustada para não repetir "pedra" antes da piada: **"Nem sempre. Quando é pequena, costuma sair sozinha, pela urina."** (tela igual).
+- Imagem torta na dor: aprovada. **Pixel não aparece.**
+- 927 caracteres falados.

@@ -1,0 +1,86 @@
+{
+ "text": "Olho seco e um brilho em volta das luzes à noite são comuns, e costumam passar.",
+ "duration": 5.28,
+ "words": [
+  {
+   "t": 0.0,
+   "d": 0.32,
+   "text": "Olho"
+  },
+  {
+   "t": 0.32,
+   "d": 0.56,
+   "text": "seco"
+  },
+  {
+   "t": 0.88,
+   "d": 0.08,
+   "text": "e"
+  },
+  {
+   "t": 0.96,
+   "d": 0.16,
+   "text": "um"
+  },
+  {
+   "t": 1.12,
+   "d": 0.4,
+   "text": "brilho"
+  },
+  {
+   "t": 1.52,
+   "d": 0.16,
+   "text": "em"
+  },
+  {
+   "t": 1.68,
+   "d": 0.24,
+   "text": "volta"
+  },
+  {
+   "t": 1.92,
+   "d": 0.24,
+   "text": "das"
+  },
+  {
+   "t": 2.16,
+   "d": 0.32,
+   "text": "luzes"
+  },
+  {
+   "t": 2.48,
+   "d": 0.08,
+   "text": "à"
+  },
+  {
+   "t": 2.56,
+   "d": 0.48,
+   "text": "noite"
+  },
+  {
+   "t": 3.04,
+   "d": 0.28,
+   "text": "são"
+  },
+  {
+   "t": 3.32,
+   "d": 0.68,
+   "text": "comuns,"
+  },
+  {
+   "t": 4.0,
+   "d": 0.24,
+   "text": "e"
+  },
+  {
+   "t": 4.24,
+   "d": 0.56,
+   "text": "costumam"
+  },
+  {
+   "t": 4.8,
+   "d": 0.48,
+   "text": "passar."
+  }
+ ]
+}

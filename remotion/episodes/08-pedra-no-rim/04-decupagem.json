@@ -1,5 +1,5 @@
 {
- "_nota": "Decupagem do Ep. 08 (pedra no rim), vertical 1080x1920, 30 fps, PT. Gerada pela Direção (Opus) em 2026-12-10 a partir do roteiro v2 (16 beats). Tempos ESTIMADOS (voz v4 ~15,5 caracteres/s + 0,35 s + pausas de imagem). Plano legível em 04c-plano-direcao.md. Nada foi renderizado.",
+ "_nota": "Decupagem do Ep. 08 (pedra no rim), vertical 1080x1920, 30 fps, PT. Gerada pela Direção (Opus) em 2026-12-10 a partir do roteiro v2 (16 beats). Tempos ESTIMADOS (voz v4 ~15,5 caracteres/s + 0,35 s + pausas de imagem). Plano legível em 04c-plano-direcao.md. Nada foi renderizado. Atualizada em 2026-12-10 com as respostas do Tulio: casa da Lupa e depois consultório (virada em 'pergunta-nico'), piada nova, sem Pixel.",
  "formato": {
   "plataformas": [
    "tiktok"
@@ -23,8 +23,7 @@
   "nico": "nico_v4, Marcio (plASsyS7JE6GCAvx9uIc), paciente adulto",
   "lupa": "lupa_v3, Raquel",
   "zeca": "zeca_v3, Andre Luiz, amigo do Nico, piada e CTA",
-  "pixel": "pixel_v2, opcional no CTA",
-  "fora": "Pipo, Nena, Bel"
+  "fora": "Pixel, Pipo, Nena, Bel"
  },
  "mecanismoDeRevelacao": {
   "nome": "Escotilha nas costas e o encanamento",
@@ -55,27 +54,42 @@
   },
   {
    "id": "C2",
-   "nome": "As ondas",
+   "nome": "As ondas (casa)",
    "beats": [
     "surpresa1a",
     "surpresa1b",
-    "silencio",
+    "silencio"
+   ],
+   "descricao": "Ondas de dor e pedras que nem doem",
+   "cenarios": [
+    "maquete",
+    "sala de estar da casa da Lupa"
+   ],
+   "inicio_s": 19.4,
+   "fim_s": 33.1,
+   "duracao_s": 13.7,
+   "frames": 411
+  },
+  {
+   "id": "C3",
+   "nome": "No consultório: vai operar?",
+   "beats": [
     "pergunta-nico",
     "surpresa2",
     "piada"
    ],
-   "descricao": "Ondas de dor, pedras que nem doem, a pequena sai sozinha, piada",
+   "descricao": "Virada de cenário, a pequena sai sozinha, piada",
    "cenarios": [
-    "maquete",
-    "sala de estar"
+    "consultório (cenario_sala_v1)",
+    "maquete"
    ],
-   "inicio_s": 19.4,
-   "fim_s": 44.2,
-   "duracao_s": 24.8,
-   "frames": 744
+   "inicio_s": 33.1,
+   "fim_s": 43.0,
+   "duracao_s": 9.9,
+   "frames": 297
   },
   {
-   "id": "C3",
+   "id": "C4",
    "nome": "Sem corte grande",
    "beats": [
     "surpresa3a",
@@ -84,16 +98,16 @@
    ],
    "descricao": "Ondas de choque por fora (pulso), tubo que sobe",
    "cenarios": [
-    "maca (cenario_sala_v1)",
+    "consultório (cenario_sala_v1)",
     "maquete"
    ],
-   "inicio_s": 44.2,
-   "fim_s": 58.5,
+   "inicio_s": 43.0,
+   "fim_s": 57.3,
    "duracao_s": 14.3,
    "frames": 429
   },
   {
-   "id": "C4",
+   "id": "C5",
    "nome": "Alerta e CTA",
    "beats": [
     "alerta",
@@ -102,19 +116,18 @@
    ],
    "descricao": "Febre e calafrio, comentário, fecho",
    "cenarios": [
-    "sala de estar",
-    "fundo da Lupa"
+    "consultório (cenario_sala_v1)"
    ],
-   "inicio_s": 58.5,
-   "fim_s": 71.6,
+   "inicio_s": 57.3,
+   "fim_s": 70.4,
    "duracao_s": 13.1,
    "frames": 393
   }
  ],
  "totalEstimado": {
-  "segundos": 71.6,
-  "frames": 2148,
-  "nota": "alvo 70 a 88 s; se passar de 88 s, cortar 'silencio' (-4,5 s)"
+  "segundos": 70.4,
+  "frames": 2112,
+  "nota": "alvo 70 a 88 s"
  },
  "beats": [
   {
@@ -411,30 +424,35 @@
     }
    ],
    "transicaoEntrada": "corte seco",
-   "transicaoSaida": "corte seco",
+   "transicaoSaida": "o ícone do exame cresce até encher a tela (transição para o consultório)",
    "momentoNarrativo": "Desenvolvimento",
-   "obs": ""
+   "obs": "Fim da parte na casa da Lupa."
   },
   {
    "id": "pergunta-nico",
-   "corte": 2,
+   "corte": 3,
    "slot": {
     "inicio_s": 33.1,
-    "fim_s": 35.4,
+    "fim_s": 36.0,
     "inicio_frame": 993,
-    "fim_frame": 1062,
-    "duracao_frames": 69
+    "fim_frame": 1080,
+    "duracao_frames": 87
    },
-   "cena": "sofa-dor",
-   "plano": "PP do Nico",
+   "cena": "virada-consultorio (cenario_sala_v1)",
+   "plano": "PD da tela de exame → PP do Nico sentado na maca",
    "angulo": "Nível do olhar",
-   "movimentoCamera": "Estático",
+   "movimentoCamera": "Começa colado na tela de exame; dolly out de 0,6 s revela o consultório e para no PP do Nico",
    "lente": "normal ~50 mm",
    "emCena": [
     {
      "quem": "nico_v4",
-     "pose": "olha para a Lupa",
+     "pose": "sentado na beirada da maca, pernas fora da maca, olha para a Lupa",
      "expressao": "preocupado"
+    },
+    {
+     "quem": "zeca_v3",
+     "pose": "de pé ao lado, sem pipoca",
+     "expressao": "sorriso"
     }
    ],
    "popups": [],
@@ -442,24 +460,29 @@
    "hud": "nenhum",
    "sfx": [
     {
+     "nome": "whoosh",
+     "frame": 0,
+     "volume": 0.3
+    },
+    {
      "nome": "tick",
-     "frame": 10,
+     "frame": 22,
      "volume": 0.25
     }
    ],
-   "transicaoEntrada": "corte seco",
+   "transicaoEntrada": "match cut pelo ícone do exame (casa → consultório)",
    "transicaoSaida": "corte seco",
-   "momentoNarrativo": "Desenvolvimento",
-   "obs": ""
+   "momentoNarrativo": "Virada de cenário",
+   "obs": "Zeca já visível ao lado: ele acompanhou o Nico. Lupa de jaleco. O quadro deixa claro que o cenário mudou (maca, tela de exame na parede)."
   },
   {
    "id": "surpresa2",
-   "corte": 2,
+   "corte": 3,
    "slot": {
-    "inicio_s": 35.4,
-    "fim_s": 39.6,
-    "inicio_frame": 1062,
-    "fim_frame": 1188,
+    "inicio_s": 36.0,
+    "fim_s": 40.2,
+    "inicio_frame": 1080,
+    "fim_frame": 1206,
     "duracao_frames": 126
    },
    "cena": "pedra-sai (encanamento)",
@@ -494,15 +517,15 @@
   },
   {
    "id": "piada",
-   "corte": 2,
+   "corte": 3,
    "slot": {
-    "inicio_s": 39.6,
-    "fim_s": 44.2,
-    "inicio_frame": 1188,
-    "fim_frame": 1326,
-    "duracao_frames": 138
+    "inicio_s": 40.2,
+    "fim_s": 43.0,
+    "inicio_frame": 1206,
+    "fim_frame": 1290,
+    "duracao_frames": 84
    },
-   "cena": "sofa-dor + popup visita-indireta",
+   "cena": "consultório + popup colecao-pedras",
    "plano": "PM do Zeca + popup 2D",
    "angulo": "Nível do olhar",
    "movimentoCamera": "Estático; dolly in de 4% no fim",
@@ -510,14 +533,14 @@
    "emCena": [
     {
      "quem": "zeca_v3",
-     "pose": "aponta o popup com a pipoca",
+     "pose": "aponta o popup",
      "expressao": "sorriso enorme"
     }
    ],
    "popups": [
     {
      "tipo": "popup 2D",
-     "conteudo": "visita de bloco pega o chapéu e sai pela porta",
+     "conteudo": "pote de vidro com etiqueta 'COLEÇÃO DO NICO'; pedrinha amarela cai dentro na palavra 'pedra'",
      "posicao": "canto superior direito, y 180-600"
     }
    ],
@@ -526,12 +549,17 @@
    "sfx": [
     {
      "nome": "pop",
-     "frame": 20,
+     "frame": 10,
      "volume": 0.35
     },
     {
+     "nome": "tick",
+     "frame": 45,
+     "volume": 0.3
+    },
+    {
      "nome": "chime",
-     "frame": 95,
+     "frame": 65,
      "volume": 0.2
     }
    ],
@@ -542,12 +570,12 @@
   },
   {
    "id": "surpresa3a",
-   "corte": 3,
+   "corte": 4,
    "slot": {
-    "inicio_s": 44.2,
-    "fim_s": 47.5,
-    "inicio_frame": 1326,
-    "fim_frame": 1425,
+    "inicio_s": 43.0,
+    "fim_s": 46.3,
+    "inicio_frame": 1290,
+    "fim_frame": 1389,
     "duracao_frames": 99
    },
    "cena": "choque-fora",
@@ -575,16 +603,16 @@
    "transicaoEntrada": "corte seco",
    "transicaoSaida": "continuidade",
    "momentoNarrativo": "Surpresa 3",
-   "obs": "Maca do cenario_sala_v1 (Nico deitado: conferir pernas dentro do volume, regra do Stent v3)."
+   "obs": "Maca do consultório (cenario_sala_v1): conferir pernas dentro do volume, regra do Stent v3."
   },
   {
    "id": "surpresa3b",
-   "corte": 3,
+   "corte": 4,
    "slot": {
-    "inicio_s": 47.5,
-    "fim_s": 53.8,
-    "inicio_frame": 1425,
-    "fim_frame": 1614,
+    "inicio_s": 46.3,
+    "fim_s": 52.6,
+    "inicio_frame": 1389,
+    "fim_frame": 1578,
     "duracao_frames": 189
    },
    "cena": "choque-fora",
@@ -625,12 +653,12 @@
   },
   {
    "id": "surpresa3c",
-   "corte": 3,
+   "corte": 4,
    "slot": {
-    "inicio_s": 53.8,
-    "fim_s": 58.5,
-    "inicio_frame": 1614,
-    "fim_frame": 1755,
+    "inicio_s": 52.6,
+    "fim_s": 57.3,
+    "inicio_frame": 1578,
+    "fim_frame": 1719,
     "duracao_frames": 141
    },
    "cena": "tubo-sobe (encanamento)",
@@ -665,23 +693,23 @@
   },
   {
    "id": "alerta",
-   "corte": 4,
+   "corte": 5,
    "slot": {
-    "inicio_s": 58.5,
-    "fim_s": 63.1,
-    "inicio_frame": 1755,
-    "fim_frame": 1893,
+    "inicio_s": 57.3,
+    "fim_s": 61.9,
+    "inicio_frame": 1719,
+    "fim_frame": 1857,
     "duracao_frames": 138
    },
-   "cena": "termometro (sala de estar)",
+   "cena": "termometro (consultório)",
    "plano": "PM do Nico com manta",
    "angulo": "Nível do olhar",
-   "movimentoCamera": "Estático; seta 2D para a porta",
+   "movimentoCamera": "Estático; seta 2D de pronto atendimento",
    "lente": "normal ~35 mm",
    "emCena": [
     {
      "quem": "nico_v4",
-     "pose": "enrolado numa manta, tremor leve (pequeno, só ombros)",
+     "pose": "sentado na maca, enrolado numa manta, tremor leve (pequeno, só ombros)",
      "expressao": "desconforto"
     }
    ],
@@ -690,6 +718,11 @@
      "tipo": "adesivo 2D",
      "conteudo": "termômetro subindo",
      "posicao": "canto superior esquerdo"
+    },
+    {
+     "tipo": "adesivo 2D",
+     "conteudo": "seta para a placa de pronto atendimento",
+     "posicao": "lado direito, y 600-900"
     }
    ],
    "callout": {
@@ -717,15 +750,15 @@
   },
   {
    "id": "cta",
-   "corte": 4,
+   "corte": 5,
    "slot": {
-    "inicio_s": 63.1,
-    "fim_s": 66.9,
-    "inicio_frame": 1893,
-    "fim_frame": 2007,
+    "inicio_s": 61.9,
+    "fim_s": 65.7,
+    "inicio_frame": 1857,
+    "fim_frame": 1971,
     "duracao_frames": 114
    },
-   "cena": "zeca-cta",
+   "cena": "zeca-cta (consultório)",
    "plano": "PM do Zeca, Nico melhor ao fundo",
    "angulo": "Nível do olhar",
    "movimentoCamera": "Estático",
@@ -735,11 +768,6 @@
      "quem": "zeca_v3",
      "pose": "aponta a caixa de comentário",
      "expressao": "animado"
-    },
-    {
-     "quem": "pixel_v2",
-     "pose": "no sofá, abana o rabo (opcional)",
-     "expressao": "-"
     }
    ],
    "popups": [
@@ -774,15 +802,15 @@
   },
   {
    "id": "fecho",
-   "corte": 4,
+   "corte": 5,
    "slot": {
-    "inicio_s": 66.9,
-    "fim_s": 71.6,
-    "inicio_frame": 2007,
-    "fim_frame": 2148,
+    "inicio_s": 65.7,
+    "fim_s": 70.4,
+    "inicio_frame": 1971,
+    "fim_frame": 2112,
     "duracao_frames": 141
    },
-   "cena": "lupa-final",
+   "cena": "lupa-final (consultório)",
    "plano": "PM da Lupa",
    "angulo": "Nível do olhar",
    "movimentoCamera": "Dolly out leve de 4%; fade curto",
@@ -815,10 +843,8 @@
    "nome": "sala de estar da Lupa (sofá, porta)",
    "beats": [
     "gancho",
-    "pergunta-nico",
-    "piada",
-    "alerta",
-    "cta"
+    "onde",
+    "surpresa1b"
    ],
    "origem": "código (BlockKit)",
    "referencia": "-"
@@ -898,7 +924,7 @@
    "referencia": "SBN, MSD"
   },
   {
-   "nome": "adesivos 2D: enjoo, seta até a virilha, exame de imagem, visita saindo, termômetro, caixa de comentário, mini-silhueta de costas",
+   "nome": "adesivos 2D: enjoo, seta até a virilha, exame de imagem, pote 'COLEÇÃO DO NICO', termômetro, placa de pronto atendimento, caixa de comentário, mini-silhueta de costas",
    "beats": [
     "vários"
    ],

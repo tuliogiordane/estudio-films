@@ -1,5 +1,5 @@
 {
-  "_nota": "Roteiro do episódio 10 (cirurgia de miopia a laser), v2 revisada pela Direção (Opus) em 2026-12-10: fatos auditados e corrigidos (ver 03-direcao-roteiro.md). Só PT-BR. PACIENTE TROCADO: Nico (adulto) no lugar do Zeca, porque o cast não define o Zeca como maior de idade (ele é filho da Lupa e irmão mais velho do Pipo, de 6 anos) e a cirurgia exige 18 anos ou mais e grau estável há pelo menos 1 ano. O Zeca entra só no beat da idade, como alívio cômico. Mecanismo: 'olho-cinema' (córnea = janela da frente, retina = tela) + 'mapa da córnea' (curvas de nível que o laser aplana). A lente natural não é trocada (diferente da catarata, ep. 05). Fontes: 01-pesquisa.md e sources/miopia-laser.md. Alvo 70 a 88 s. Vozes ElevenLabs eleven_v4. Validar com --platform tiktok.",
+  "_nota": "Roteiro do episódio 10 (cirurgia de miopia a laser), v2 revisada pela Direção (Opus) em 2026-12-10: fatos auditados e corrigidos (ver 03-direcao-roteiro.md). Só PT-BR. PACIENTE TROCADO: Nico (adulto) no lugar do Zeca, porque o cast não define o Zeca como maior de idade (ele é filho da Lupa e irmão mais velho do Pipo, de 6 anos) e a cirurgia exige 18 anos ou mais e grau estável há pelo menos 1 ano. O Zeca entra só no beat da idade, como alívio cômico. Mecanismo: 'olho-cinema' (córnea = janela da frente, retina = tela) + 'mapa da córnea' (curvas de nível que o laser aplana). A lente natural não é trocada (diferente da catarata, ep. 05). Fontes: 01-pesquisa.md e sources/miopia-laser.md. Alvo 70 a 88 s. Vozes ElevenLabs eleven_v4. Validar com --platform tiktok. Ajustes do Tulio aplicados em 2026-12-10: Nico usa LENTES DE CONTATO (sem óculos em nenhum lugar), 'halos' virou linguagem simples, fala nova 'lente-exame', voz do Zeca aprovada.",
   "titulo": "Dá pra tirar o grau com LASER?",
   "voices": {
     "model": "eleven_v4",
@@ -14,7 +14,7 @@
     "zeca": {
       "nome": "Andre Luiz",
       "id": "71UaF1rBHO8vXlliAqQg",
-      "nota": "voz do Zeca pendente de aprovação do Tulio (ver ep. 06)"
+      "nota": "aprovada pelo Tulio em 2026-12-10"
     }
   },
   "baseRate": "+0%",
@@ -24,9 +24,10 @@
     "mapa-cornea: a córnea vista de cima, como um mapa de relevo com curvas de nível coloridas; o laser apaga o centro e as curvas se afastam (centro mais plano).",
     "lasik-tampa: a córnea de lado; uma tampinha fina abre como a capa de um livro, o laser age embaixo, a tampinha volta.",
     "prk-superficie: a córnea de lado, sem tampinha; a camada de cima sai e o laser age na superfície.",
-    "alerta-olho: gota de colírio 2D e uma lâmpada com halo, ao lado do Nico.",
+    "alerta-olho: gota de colírio 2D e uma lâmpada com um brilho em volta, ao lado do Nico.",
     "selo-18: Zeca entra no consultório; selo menta '18+' e um calendário de 1 ano.",
-    "cta-tela: Nico sem óculos aponta para uma caixa de comentário em 2D."
+    "cta-tela: Nico, olhos relaxados, aponta para uma caixa de comentário em 2D.",
+    "lente-exame: adesivos 2D de lente de contato indo para o estojo e um calendário, ao lado do Nico."
   ],
   "beats": [
     {
@@ -34,8 +35,8 @@
       "estrutura": "gancho",
       "quem": "nico",
       "scene": "pov-placa",
-      "cena": "Quadro 0 = capa: visão do Nico, placa de ônibus ao longe toda borrada; a borda dos óculos aparece no quadro. Depois a câmera sai do olho e mostra o rosto dele apertando os olhos.",
-      "pt": "[surprised] Lupa, dá pra tirar o grau dos óculos com laser?",
+      "cena": "Quadro 0 = capa: visão do Nico sem a lente, placa de ônibus ao longe toda borrada, quadro limpo (sem moldura nas laterais). Depois a câmera sai do olho e mostra o rosto dele apertando os olhos; adesivo 2D de lente de contato na ponta do dedo pipoca em 'lente'.",
+      "pt": "[surprised] Lupa, dá pra largar a lente de contato com laser?",
       "callout": {
         "pt": "TIRAR O GRAU COM LASER?"
       }
@@ -87,8 +88,7 @@
       "pt": "[calm] O laser tira camadas microscópicas e deixa o centro dela mais plano.",
       "callout": {
         "pt": "LASER APLANA O CENTRO"
-      },
-      "slotExtra": 0.8
+      }
     },
     {
       "id": "piada",
@@ -96,8 +96,7 @@
       "quem": "nico",
       "scene": "mapa-cornea",
       "cena": "Popup do Nico (só ele) sobre o mapa; adesivo 2D de um alfinete vermelho de mapa pipoca no centro.",
-      "pt": "[amused] Meu olho tem mapa? Cadê o 'você está aqui'?",
-      "slotExtra": 0.6
+      "pt": "[amused] Meu olho tem mapa? Cadê o 'você está aqui'?"
     },
     {
       "id": "surpresa2b",
@@ -108,8 +107,7 @@
       "pt": "Com a curva nova, o foco cai certinho na retina.",
       "callout": {
         "pt": "FOCO NA RETINA"
-      },
-      "slotExtra": 0.6
+      }
     },
     {
       "id": "surpresa3a",
@@ -138,7 +136,7 @@
       "estrutura": "desenvolvimento",
       "quem": "lupa",
       "scene": "consultorio-lupa",
-      "cena": "Nico sem óculos, piscando; calendário 2D vira dias e depois meses.",
+      "cena": "Nico piscando, olhos relaxados; o estojo de lente 2D fica fechado; calendário 2D vira dias e depois meses.",
       "pt": "[calm] A visão melhora em poucos dias, mas pode levar meses para firmar.",
       "callout": {
         "pt": "FIRMA EM MESES"
@@ -149,10 +147,10 @@
       "estrutura": "desenvolvimento",
       "quem": "lupa",
       "scene": "alerta-olho",
-      "cena": "Gota de colírio 2D ao lado do olho; uma lâmpada ganha um halo.",
-      "pt": "Olho seco e halos nas luzes são comuns, e costumam passar.",
+      "cena": "Gota de colírio 2D ao lado do olho; uma lâmpada ganha um brilho redondo em volta.",
+      "pt": "Olho seco e um brilho em volta das luzes à noite são comuns, e costumam passar.",
       "callout": {
-        "pt": "OLHO SECO E HALOS"
+        "pt": "OLHO SECO E BRILHO NAS LUZES"
       }
     },
     {
@@ -186,12 +184,23 @@
       }
     },
     {
+      "id": "lente-exame",
+      "estrutura": "desenvolvimento",
+      "quem": "lupa",
+      "scene": "lente-exame",
+      "cena": "Lupa olha para o Nico; adesivo 2D da lente de contato entra no estojo e a tampa fecha; calendário 2D ao lado.",
+      "pt": "[calm] Nico, antes do exame, fica um tempo sem a lente de contato. O médico diz quanto.",
+      "callout": {
+        "pt": "SEM LENTE ANTES DO EXAME"
+      }
+    },
+    {
       "id": "cta",
       "estrutura": "fecho (CTA)",
       "quem": "nico",
       "scene": "cta-tela",
-      "cena": "Nico sem óculos aponta para a caixa de comentário em 2D.",
-      "pt": "[excited] Comente FOCO e mande pra quem vive de óculos!",
+      "cena": "Nico, olhos relaxados e abertos, aponta para a caixa de comentário em 2D.",
+      "pt": "[excited] Comente FOCO e mande pra quem vive apertando os olhos!",
       "callout": {
         "pt": "COMENTE: FOCO"
       }

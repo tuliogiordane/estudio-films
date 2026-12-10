@@ -1,23 +1,33 @@
 {
-  "_nota": "Roteiro do episódio 08 (pedra no rim, cálculo renal), versão 2 corrigida pela Direção (Opus, 2026-12-10). Falas só em PT-BR. O que mudou e por quê: 03-direcao-roteiro.md. Fontes: sources/pedra-no-rim.md. Plataforma: tiktok (faixa 61-120 s; alvo 75-88 s). Paciente = Nico (adulto, voz Marcio já aprovada). Sem voz nem render.",
+  "_nota": "Roteiro do episódio 08 (pedra no rim, cálculo renal), versão 2 corrigida pela Direção (Opus, 2026-12-10). Falas só em PT-BR. O que mudou e por quê: 03-direcao-roteiro.md. Fontes: sources/pedra-no-rim.md. Plataforma: tiktok (faixa 61-120 s; alvo 75-88 s). Paciente = Nico (adulto, voz Marcio já aprovada). Sem voz nem render. Respostas do Tulio aplicadas em 2026-12-10: começa na casa da Lupa e passa ao consultório a partir de 'pergunta-nico'; piada nova do Zeca; Pixel fora.",
   "voices": {
     "model": "eleven_v4",
-    "lupa": { "nome": "Raquel", "id": "GDzHdQOi6jjf8zaXhCYD" },
-    "zeca": { "nome": "Andre Luiz", "id": "71UaF1rBHO8vXlliAqQg" },
-    "nico": { "nome": "Marcio", "id": "plASsyS7JE6GCAvx9uIc" }
+    "lupa": {
+      "nome": "Raquel",
+      "id": "GDzHdQOi6jjf8zaXhCYD"
+    },
+    "zeca": {
+      "nome": "Andre Luiz",
+      "id": "71UaF1rBHO8vXlliAqQg"
+    },
+    "nico": {
+      "nome": "Marcio",
+      "id": "plASsyS7JE6GCAvx9uIc"
+    }
   },
   "baseRate": "+0%",
   "cenasNovas": [
     "sofa-dor: Nico no sofá da sala da casa da Lupa (visita o amigo Zeca), curvado, mão na lateral das costas (flanco); Zeca com um balde de pipoca ao lado.",
+    "virada-consultorio: o ícone 2D do exame cresce até encher a tela e, ao encolher, é a tela de exame na parede do consultório; Nico já sentado na maca, Zeca ao lado.",
     "escotilha-costas: vista de costas do Nico; a Lupa encosta a lupa no flanco e a moldura da lente vira uma tampa que se abre para cima (dobradiça no alto), mostrando o rim sob as costelas.",
     "encanamento: maquete transparente de perfil (rim, ureter, bexiga) com bolinhas menta de urina correndo; a pedra (cristal amarelo) desce e trava.",
     "ondas-dor: o ureter aperta em ondas atrás da pedra; HUD de ondas no alto com '20 a 60 min'.",
     "pedra-sai: pedrinha pequena desce com as bolinhas até a bexiga.",
-    "visita-indireta: popup 2D da piada: visita de bloco pegando o chapéu e saindo pela porta.",
+    "colecao-pedras: popup 2D da piada: pote de vidro com etiqueta 'COLEÇÃO DO NICO' e uma pedrinha caindo dentro.",
     "choque-fora: vista de costas; almofada de bloco encostada nas costas; anéis concêntricos convergem na pedra, que vira pedacinhos.",
     "tubo-sobe: maquete de perfil; um tubo fino sobe pela bexiga e pelo ureter, contra o fluxo, até a pedra.",
     "termometro: termômetro de blocos e Nico com calafrio (tremor leve), seta para a porta.",
-    "zeca-cta: Zeca aponta para a caixa de comentário 2D; Nico melhor ao fundo.",
+    "zeca-cta: no consultório, Zeca aponta para a caixa de comentário 2D; Nico melhor ao fundo.",
     "lupa-final: Lupa acena com a lupa; aviso escrito no alto."
   ],
   "beats": [
@@ -28,7 +38,9 @@
       "scene": "sofa-dor",
       "cena": "Quadro 0 = capa: Nico curvado no sofá, mão no flanco, careta; pergunta inteira na tela.",
       "pt": "[pained] Ai! Como uma pedrinha tão pequena pode doer tanto?",
-      "callout": { "pt": "POR QUE DÓI TANTO?" }
+      "callout": {
+        "pt": "POR QUE DÓI TANTO?"
+      }
     },
     {
       "id": "onde",
@@ -45,7 +57,9 @@
       "scene": "encanamento",
       "cena": "Maquete de perfil: a pedra nasce dentro do rim e começa a descer com as bolinhas de urina.",
       "pt": "A pedra se forma dentro do rim e pode descer pelo ureter, o tubo da urina.",
-      "callout": { "pt": "URETER: O TUBO DA URINA" }
+      "callout": {
+        "pt": "URETER: O TUBO DA URINA"
+      }
     },
     {
       "id": "trava",
@@ -62,7 +76,9 @@
       "scene": "ondas-dor",
       "cena": "O ureter aperta em ondas atrás da pedra; o HUD de ondas sobe e desce.",
       "pt": "[calm] Ela chega de repente, forte, e vem em ondas.",
-      "callout": { "pt": "A DOR VEM EM ONDAS" }
+      "callout": {
+        "pt": "A DOR VEM EM ONDAS"
+      }
     },
     {
       "id": "surpresa1b",
@@ -77,15 +93,15 @@
       "estrutura": "desenvolvimento",
       "quem": "lupa",
       "scene": "encanamento",
-      "cena": "Maquete: uma pedrinha parada no rim, sem ondas; ícone 2D de exame de imagem acende ao lado.",
+      "cena": "Maquete: uma pedrinha parada no rim, sem ondas; ícone 2D de exame de imagem acende ao lado e, no fim, cresce até encher a tela (transição para o consultório).",
       "pt": "Já outras são tão pequenas que nem doem, e só aparecem num exame."
     },
     {
       "id": "pergunta-nico",
       "estrutura": "desenvolvimento",
       "quem": "nico",
-      "scene": "sofa-dor",
-      "cena": "Nico, preocupado, olha para a Lupa.",
+      "scene": "virada-consultorio",
+      "cena": "Já no consultório: a imagem do exame encolhe e vira a tela na parede; Nico, sentado na maca, olha preocupado para a Lupa; Zeca ao lado.",
       "pt": "[worried] E a minha, vai ter que operar?"
     },
     {
@@ -94,16 +110,18 @@
       "quem": "lupa",
       "scene": "pedra-sai",
       "cena": "Pedrinha pequena desce com as bolinhas até a bexiga.",
-      "pt": "[warm] Nem sempre. Pedra pequena costuma sair sozinha, pela urina.",
-      "callout": { "pt": "PEDRA PEQUENA COSTUMA SAIR SOZINHA" }
+      "pt": "[warm] Nem sempre. Quando é pequena, costuma sair sozinha, pela urina.",
+      "callout": {
+        "pt": "PEDRA PEQUENA COSTUMA SAIR SOZINHA"
+      }
     },
     {
       "id": "piada",
       "estrutura": "piada",
       "quem": "zeca",
-      "scene": "visita-indireta",
-      "cena": "Popup 2D: visita de bloco pega o chapéu e sai pela porta. Só o Zeca no quadro da piada.",
-      "pt": "[amused] Sai sozinha? Tipo visita que entende a indireta!"
+      "scene": "colecao-pedras",
+      "cena": "No consultório. Popup 2D: pote com etiqueta 'COLEÇÃO DO NICO'; uma pedrinha cai dentro na palavra 'pedra'. Só o Zeca no quadro da piada.",
+      "pt": "[amused] Nico, tá colecionando pedra?"
     },
     {
       "id": "surpresa3a",
@@ -120,7 +138,9 @@
       "scene": "choque-fora",
       "cena": "Anéis convergem na pedra, que vira pedacinhos. Único pulso de luz.",
       "pt": "Ondas de choque, aplicadas por fora do corpo, quebram a pedra em pedacinhos.",
-      "callout": { "pt": "ONDAS DE CHOQUE POR FORA" }
+      "callout": {
+        "pt": "ONDAS DE CHOQUE POR FORA"
+      }
     },
     {
       "id": "surpresa3c",
@@ -129,32 +149,38 @@
       "scene": "tubo-sobe",
       "cena": "Um tubo fino sobe pela bexiga e pelo ureter até a pedra.",
       "pt": "Ou um tubo bem fino sobe pelo próprio caminho da urina até a pedra.",
-      "callout": { "pt": "URETEROSCOPIA" }
+      "callout": {
+        "pt": "URETEROSCOPIA"
+      }
     },
     {
       "id": "alerta",
       "estrutura": "mas",
       "quem": "lupa",
       "scene": "termometro",
-      "cena": "Termômetro de blocos sobe; Nico com calafrio; seta para a porta.",
+      "cena": "Consultório: termômetro de blocos sobe; Nico na maca com manta e calafrio; seta 2D para a placa de pronto atendimento.",
       "pt": "[serious] Mas febre, calafrio ou dor forte demais pedem atendimento na hora.",
-      "callout": { "pt": "FEBRE + DOR = URGÊNCIA" }
+      "callout": {
+        "pt": "FEBRE + DOR = URGÊNCIA"
+      }
     },
     {
       "id": "cta",
       "estrutura": "fecho (CTA)",
       "quem": "zeca",
       "scene": "zeca-cta",
-      "cena": "Zeca aponta para a caixa de comentário 2D.",
+      "cena": "Consultório: Zeca aponta para a caixa de comentário 2D.",
       "pt": "[excited] Comente PEDRINHA e mande pra quem já passou por isso!",
-      "callout": { "pt": "COMENTE: PEDRINHA" }
+      "callout": {
+        "pt": "COMENTE: PEDRINHA"
+      }
     },
     {
       "id": "fecho",
       "estrutura": "fecho",
       "quem": "lupa",
       "scene": "lupa-final",
-      "cena": "Lupa acena com a lupa. Aviso escrito no alto (y 150 a 260).",
+      "cena": "No consultório, Lupa acena com a lupa. Aviso escrito no alto (y 150 a 260).",
       "pt": "[warm] Este vídeo não substitui consulta médica. Sutura em Pixel."
     }
   ]

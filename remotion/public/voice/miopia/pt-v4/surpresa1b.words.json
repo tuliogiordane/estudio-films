@@ -1,0 +1,61 @@
+{
+ "text": "Na miopia, a imagem fica nítida antes de chegar na tela.",
+ "duration": 4.08,
+ "words": [
+  {
+   "t": 0.0,
+   "d": 0.24,
+   "text": "Na"
+  },
+  {
+   "t": 0.24,
+   "d": 0.76,
+   "text": "miopia,"
+  },
+  {
+   "t": 1.0,
+   "d": 0.28,
+   "text": "a"
+  },
+  {
+   "t": 1.28,
+   "d": 0.28,
+   "text": "imagem"
+  },
+  {
+   "t": 1.56,
+   "d": 0.36,
+   "text": "fica"
+  },
+  {
+   "t": 1.92,
+   "d": 0.76,
+   "text": "nítida"
+  },
+  {
+   "t": 2.68,
+   "d": 0.24,
+   "text": "antes"
+  },
+  {
+   "t": 2.92,
+   "d": 0.12,
+   "text": "de"
+  },
+  {
+   "t": 3.04,
+   "d": 0.32,
+   "text": "chegar"
+  },
+  {
+   "t": 3.36,
+   "d": 0.16,
+   "text": "na"
+  },
+  {
+   "t": 3.52,
+   "d": 0.56,
+   "text": "tela."
+  }
+ ]
+}

@@ -80,3 +80,24 @@ v1: "Então é tipo o meu pé depois de horas no videogame!" Liga "dormência" a
 | 16 | Lupa | Este vídeo não substitui consulta médica. Sutura em Pixel. | (aviso no alto) |
 
 953 caracteres falados (sem marcas). Título sugerido para validar: "Cesárea: por onde o BEBÊ sai?" (29 caracteres).
+
+## 7. Respostas do Tulio (2026-12-10)
+- **Pipo** (6 anos, voz Nandinha `2X9Z76WMMBAwEqPIZQjd`) substitui o Zeca em roteiro, decupagem e direção. As seções acima que citam o Zeca são histórico.
+- Falas novas ou trocadas:
+  - gancho (Pipo): "Tia Bel, o que é cesárea? Por onde o bebê sai?"
+  - cuidado1 (Lupa): "E a equipe deve cuidar de você com respeito do começo ao fim." Tela: CUIDADO E RESPEITO
+  - cuidado2 (Lupa): "Na prática: explicar cada passo antes, ouvir a gestante e preservar a privacidade." Tela: EXPLICAR, OUVIR, PRESERVAR
+  - cuidado3 (Lupa): "Por lei, ela também pode ter ao lado um acompanhante que escolher." Tela: ACOMPANHANTE É DIREITO
+  - nascimento (Lupa): "Aí o bebê sai pela abertura, e levantam ele pra você ver." (para não repetir "equipe")
+  - cta (Pipo): "Comenta BEBÊ e manda pra quem vai ganhar um priminho!"
+- Fontes dos fatos novos: C8 a C11 em `sources/cesarea.md`.
+- Tia Bel aprovada; voz só depois da personagem pronta. POV da mãe e selo "como vai ser" aprovados.
+- **Último a produzir.** 1145 caracteres falados; ~88 s estimados.
+- **Para a revisão médica/jurídica:** a Lei 14.737/2023 permite, em centro cirúrgico com restrição justificada pela equipe, só acompanhante que seja profissional de saúde. A fala usa "pode ter" e a imagem mostra a Lupa (médica) como acompanhante; confirmar se a frase precisa dessa ressalva.
+
+## Tia Bel: decisão do Tulio (2026-12-10)
+- Traços da Lupa (mesma pele #c98a63 e cabelo escuro #2b2d42), não ruiva. Irmã da Lupa, grávida.
+- Referências em `../Referencias-Visuais/07-cesarea/` só para barriga, vestido e penteado.
+- Bebê: o enrolado na manta (07-3-1) como guia. Selo: só "COMO VAI SER", grande.
+- Voz: escolher depois do personagem pronto.
+- **Atualização (mesmo dia):** o Tulio achou a referência muito ruim. A Tia Bel será criada **do zero, junto com ele**, em etapas com aprovação. Não usar 07-1 nem 07-2.

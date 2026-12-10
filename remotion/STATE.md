@@ -3,8 +3,11 @@
 Leia este arquivo e o `CLAUDE.md`. Abra arquivos de episódio, `brand/` e handoffs antigos (`archive/handoffs/`) **só quando a tarefa pedir**. Para listar ou buscar dentro de JSON grande (roteiro, decupagem, cast), use `grep`/`jq`/trechos, não leia o arquivo inteiro.
 
 ## Atualização 2026-12-10
-- Ep. 06 (apendicite): vídeo completo em `out/entrega/ep06-pt/`; revisão do Tulio em `episodes/06-apendicite/08-revisao-do-tulio.md`. Não publicado (falta cirurgião pediátrico).
-- Eps. 07 a 12 (cesárea, pedra no rim, implante, miopia, joelho, hérnia): roteiro, decupagem e direção prontos para revisão em `episodes/revisao-6-cirurgias.md`. Nada gravado nem animado.
+- Ep. 06 (apendicite): **EM REVISÃO do Tulio, não concluído**. Vídeo em `out/entrega/ep06-pt/`; checklist em `episodes/06-apendicite/08-revisao-do-tulio.md`. Não publicado (falta cirurgião pediátrico).
+- Ep. 10 (miopia): **montado, aguardando revisão do Tulio** (`out/entrega/ep10-pt/`; falta oftalmologista). Depois: 08 pedra no rim → 07 cesárea por último (Tia Bel criada do zero junto com ele).
+- Planos futuros, não produzir: 11 prótese de joelho, 12 hérnia inguinal.
+- Ep. 09 implante dentário: **cancelado** (no Brasil quem faz é dentista); arquivos em `_to_delete/ep09-implante-cancelado/`.
+- Referências visuais pedidas em `../Referencias-Visuais/PEDIDO-DE-REFERENCIAS.md`.
 
 ## Como trabalhar com o Tulio
 - Brasileiro, escreve em português: responda em português. Não é desenvolvedor: passos manuais curtos e numerados (clicar duas vezes neste arquivo, fechar aquela janela...).
@@ -22,7 +25,7 @@ Leia este arquivo e o `CLAUDE.md`. Abra arquivos de episódio, `brand/` e handof
 | 03 | Stent | Shorts PT | Pronto tecnicamente, NÃO publicado. Falta cardiologista, ouvir com som, "Uso de IA" no YouTube. `episodes/03-stent/` |
 | 04 | Vesícula | Shorts PT | Versão escolhida: **v2 3D** (elenco Blender). NADA publicado. `episodes/04-vesicula/` (detalhes da v2 em `08-v2-3d.md`) |
 
-Fila: cesárea (sensível), pedra-no-rim, apendicite, implante-dentario, miopia-laser, protese-joelho, hernia-inguinal (`config/niches.json`).
+Fila: ver "Atualização 2026-12-10" no topo.
 
 ## Em aberto no ep. 04 v2 (precisa do Tulio)
 1. Ouvir os dois vídeos com som (ding do BILE, volume, voz do beat `gas` a +24%; se corrida, `slotExtra` 0,3 e rodar `npm run voice:vesicula` + render).

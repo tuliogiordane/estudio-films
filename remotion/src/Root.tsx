@@ -1,3 +1,4 @@
+import { MIOPIA_COMPLETO_FRAMES, MiopiaCompleto } from "./episodes/miopia10/Completo";
 import { APENDICITE_COMPLETO_FRAMES, ApendiciteCompleto } from "./episodes/apendicite06/Completo";
 import { APENDICITE_BLOCO1_FRAMES, ApendiciteBloco1 } from "./episodes/apendicite06/Bloco1";
 import { APENDICITE_CENA1_FRAMES, ApendiciteCena1 } from "./episodes/apendicite06/Cena1";
@@ -117,6 +118,9 @@ const vertical: { folder: string; episode: EpisodeId; comps: { id: string; lang:
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Folder name="Ep10-Miopia">
+        <Composition id="Miopia-Completo" component={MiopiaCompleto} width={1080} height={1920} fps={30} durationInFrames={MIOPIA_COMPLETO_FRAMES} defaultProps={{}} />
+      </Folder>
       <Folder name="Ep06-Apendicite">
         <Composition id="Apendicite-Completo" component={ApendiciteCompleto} width={1080} height={1920} fps={30} durationInFrames={APENDICITE_COMPLETO_FRAMES} defaultProps={{}} />
         <Composition id="Apendicite-Bloco1" component={ApendiciteBloco1} width={1080} height={1920} fps={30} durationInFrames={APENDICITE_BLOCO1_FRAMES} defaultProps={{ trilha: true }} />

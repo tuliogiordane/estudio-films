@@ -1,0 +1,81 @@
+{
+ "text": "No LASIK, abre-se uma tampinha fina na córnea, o laser age embaixo, e ela volta.",
+ "duration": 6.0,
+ "words": [
+  {
+   "t": 0.08,
+   "d": 0.32,
+   "text": "No"
+  },
+  {
+   "t": 0.4,
+   "d": 0.64,
+   "text": "LASIK,"
+  },
+  {
+   "t": 1.04,
+   "d": 0.4,
+   "text": "abre-se"
+  },
+  {
+   "t": 1.44,
+   "d": 0.16,
+   "text": "uma"
+  },
+  {
+   "t": 1.6,
+   "d": 0.56,
+   "text": "tampinha"
+  },
+  {
+   "t": 2.16,
+   "d": 0.4,
+   "text": "fina"
+  },
+  {
+   "t": 2.56,
+   "d": 0.12,
+   "text": "na"
+  },
+  {
+   "t": 2.68,
+   "d": 0.72,
+   "text": "córnea,"
+  },
+  {
+   "t": 3.4,
+   "d": 0.08,
+   "text": "o"
+  },
+  {
+   "t": 3.48,
+   "d": 0.48,
+   "text": "laser"
+  },
+  {
+   "t": 3.96,
+   "d": 0.2,
+   "text": "age"
+  },
+  {
+   "t": 4.16,
+   "d": 0.76,
+   "text": "embaixo,"
+  },
+  {
+   "t": 4.92,
+   "d": 0.12,
+   "text": "e"
+  },
+  {
+   "t": 5.04,
+   "d": 0.24,
+   "text": "ela"
+  },
+  {
+   "t": 5.28,
+   "d": 0.72,
+   "text": "volta."
+  }
+ ]
+}

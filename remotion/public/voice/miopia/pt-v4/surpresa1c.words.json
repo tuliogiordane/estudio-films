@@ -1,0 +1,71 @@
+{
+ "text": "A causa pode ser um olho comprido demais ou uma córnea curva demais.",
+ "duration": 4.88,
+ "words": [
+  {
+   "t": 0.0,
+   "d": 0.24,
+   "text": "A"
+  },
+  {
+   "t": 0.24,
+   "d": 0.48,
+   "text": "causa"
+  },
+  {
+   "t": 0.72,
+   "d": 0.24,
+   "text": "pode"
+  },
+  {
+   "t": 0.96,
+   "d": 0.2,
+   "text": "ser"
+  },
+  {
+   "t": 1.16,
+   "d": 0.12,
+   "text": "um"
+  },
+  {
+   "t": 1.28,
+   "d": 0.24,
+   "text": "olho"
+  },
+  {
+   "t": 1.52,
+   "d": 0.6,
+   "text": "comprido"
+  },
+  {
+   "t": 2.12,
+   "d": 0.72,
+   "text": "demais"
+  },
+  {
+   "t": 2.84,
+   "d": 0.2,
+   "text": "ou"
+  },
+  {
+   "t": 3.04,
+   "d": 0.24,
+   "text": "uma"
+  },
+  {
+   "t": 3.28,
+   "d": 0.48,
+   "text": "córnea"
+  },
+  {
+   "t": 3.76,
+   "d": 0.4,
+   "text": "curva"
+  },
+  {
+   "t": 4.16,
+   "d": 0.72,
+   "text": "demais."
+  }
+ ]
+}

@@ -45,3 +45,11 @@ Segunda graça: o Zeca pedindo laser e a Lupa freando (beat da idade).
 - Sem sangue e sem olho aberto com instrumento: o laser é desenho sobre um mapa; o retalho é uma "capa de livro" num esquema lateral. OK.
 - Redundância: tirei "tampinha" repetida em falas seguidas ("Na PRK, nada se abre") e "córnea" em falas seguidas.
 - Anti-template: **olho-cinema + mapa de relevo da córnea**, diferente do Stent (raio-X/túnel), da catarata (mergulho no olho em corte), da apendicite (barriga de vidro) e do Ep. 09 (corte de terreno lateral + time-lapse).
+
+## 7. Ajustes do Tulio (2026-12-10)
+- **Lentes de contato, nenhum óculos.** gancho: "Lupa, dá pra largar a lente de contato com laser?"; CTA: "Comente FOCO e mande pra quem vive apertando os olhos!"; sem moldura de óculos na visão borrada; adesivos 2D de lente e estojo. A armação menta da Lupa fica (assinatura fixa do personagem em `brand/cast.json`).
+- **"Halos" saiu.** Fala: "Olho seco e um brilho em volta das luzes à noite são comuns, e costumam passar." Tela: OLHO SECO E BRILHO NAS LUZES.
+- **Fala nova (lente-exame), depois da idade:** "Nico, antes do exame, fica um tempo sem a lente de contato. O médico diz quanto." Fontes J e K em `sources/miopia-laser.md`.
+- Aprovados: Nico paciente, Zeca na idade, voz do Zeca, cinema no olho, piada do mapa.
+- **Voz gerada** (18 falas, `scripts/voice/miopia-gerar.py`). Duração real 88,3 s (fala + 0,3 s por cena). As seguradas extras (`slotExtra`) saíram: o pulso cai na palavra "retina".
+- Revisão do oftalmologista passa a cobrir 18 falas, incluindo a da lente.
