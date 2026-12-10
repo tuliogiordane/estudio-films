@@ -63,13 +63,13 @@ const lerp = (f: number, a: number, b: number, v0: number, v1: number, e: (t: nu
 
 /** Câmera: ~1150 px por metro do mundo na altura da barriga (lente normal, fov 40°). Início: umbigo em (485, 1070) px;
  * fim: umbigo no centro do quadro (540, 960). A câmera não muda de lugar (pan/tilt de ~4°). */
-const PX_M = 1900; // PD do tronco: o tronco ocupa a largura, o queixo fica no alto
-const FOV = 40;
-const ALT = (1920 / PX_M / 2) / Math.tan(((FOV / 2) * Math.PI) / 180);
+export const PX_M = 1900; // PD do tronco: o tronco ocupa a largura, o queixo fica no alto
+export const FOV = 40;
+export const ALT = (1920 / PX_M / 2) / Math.tan(((FOV / 2) * Math.PI) / 180);
 const alvoTela = (x: number, y: number): V3 => [UMBIGO_MUNDO[0] + (540 - x) / PX_M, UMBIGO_MUNDO[1], UMBIGO_MUNDO[2] - (y - 960) / PX_M];
 const ALVO_INI = alvoTela(485, 1070);
-const ALVO_FIM = alvoTela(540, 960);
-const CAM_POS: V3 = [ALVO_INI[0], ALVO_INI[1] + ALT, ALVO_INI[2]];
+export const ALVO_FIM = alvoTela(540, 960);
+export const CAM_POS: V3 = [ALVO_INI[0], ALVO_INI[1] + ALT, ALVO_INI[2]];
 
 /** Altura do vidro da lupa acima do umbigo (m do mundo): o peito sobe com o encosto, a lupa passa por cima sem encostar. */
 const LUPA_ALTURA = 0.085;

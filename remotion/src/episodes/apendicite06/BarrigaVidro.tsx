@@ -92,7 +92,7 @@ const EspacoOrgaos: React.FC<{ children: React.ReactNode }> = ({ children }) => 
   );
 };
 
-export const OrgaosApendice: React.FC<{ planos?: THREE.Plane[]; inflamado?: boolean; brilho?: number; esconde?: string[] }> = ({ planos, inflamado = false, brilho = 0.45, esconde = [] }) => {
+export const OrgaosApendice: React.FC<{ planos?: THREE.Plane[]; inflamado?: boolean; brilho?: number; esconde?: string[]; ordem?: number }> = ({ planos, inflamado = false, brilho = 0.45, esconde = [], ordem = 30 }) => {
   const gltf = useLoader(GLTFLoader, staticFile("modelos/apendicite06/orgaos-apendice.glb"));
   const cena = useMemo(() => {
     const r = gltf.scene.clone(true);
@@ -127,6 +127,8 @@ export const OrgaosApendice: React.FC<{ planos?: THREE.Plane[]; inflamado?: bool
       const base = o.name.replace(/_\d+$/, "");
       const quer = inflamado ? base === "Apendice_Inflamado" || (base !== "Apendice" && ORGAOS_VISIVEIS.includes(base)) : ORGAOS_VISIVEIS.includes(base);
       o.visible = quer && !esconde.includes(base);
+      // cena 5: enquanto os outros órgãos apagam, o cólon é desenhado ANTES deles (eles se misturam por cima e somem sem estalo)
+      o.renderOrder = ordem;
     });
     if (planos) aplicaRecorte(cena, planos, true);
   });
@@ -193,6 +195,7 @@ export const OrgaosTronco: React.FC<{ planos?: THREE.Plane[]; discreto?: number;
   const cena = useMemo(() => {
     const r = gltf.scene.clone(true);
     r.updateMatrixWorld(true);
+    const prepasses: THREE.Mesh[] = [];
     r.traverse((o) => {
       const m = o as THREE.Mesh;
       if (!m.isMesh) return;
@@ -228,16 +231,36 @@ export const OrgaosTronco: React.FC<{ planos?: THREE.Plane[]; discreto?: number;
       m.receiveShadow = false;
       m.frustumCulled = false;
       m.renderOrder = look.ordem;
+      if (!look.veu) prepasses.push(m);
     });
+    // Cena 5 (apagando): passe só de profundidade antes da cor. Assim cada órgão mostra só a superfície da frente enquanto fica
+    // translúcido (sem as alças de trás aparecendo em manchas). Só liga com discreto < 1: na cena 4 nada muda.
+    // `transparent` para entrar na MESMA fila do cólon e dos órgãos (ordem 20,5: depois do cólon em 20,4, antes dos órgãos).
+    for (const m of prepasses) {
+      const d = new THREE.Mesh(m.geometry, new THREE.MeshBasicMaterial({ colorWrite: false, depthWrite: true, transparent: true }));
+      d.userData.prepasse = true;
+      d.userData.nome = m.userData.nome;
+      d.frustumCulled = false;
+      d.renderOrder = 20.5;
+      m.parent!.add(d);
+      m.userData.depthWriteOriginal = (m.material as THREE.Material).depthWrite;
+    }
     return r;
   }, [gltf, brilho]);
   useLayoutEffect(() => {
+    const apagando = discreto < 1;
     cena.traverse((o) => {
       const m = o as THREE.Mesh;
       if (!m.isMesh) return;
+      const oculto = discreto <= 0.001 || esconde.includes(m.userData.nome);
+      if (m.userData.prepasse) {
+        m.visible = apagando && !oculto;
+        return;
+      }
       const mat = m.material as THREE.MeshStandardMaterial;
       mat.opacity = mat.userData.opacidade * discreto;
-      m.visible = discreto > 0.01 && !esconde.includes(m.userData.nome);
+      if (m.userData.depthWriteOriginal !== undefined) mat.depthWrite = apagando ? false : m.userData.depthWriteOriginal;
+      m.visible = !oculto;
     });
     if (planos) aplicaRecorte(cena, planos, true);
   });
@@ -328,7 +351,7 @@ export const PipoVidro: React.FC<{
       {h > 0 ? (
         <NaMaca id="pipo_v3" encostoGraus={g} morphs={morphs} pose={poseFinal} ik={IK_BRACOS} onPosed={posarDentro} bodyOpacity={opacidade} hideExtra={ROUPA}>
           <OrgaosTronco planos={dentro} discreto={tronco} />
-          <OrgaosApendice planos={dentro} inflamado={inflamado} />
+          <OrgaosApendice planos={dentro} inflamado={inflamado} ordem={tronco < 1 ? 20.4 : 30} />
         </NaMaca>
       ) : null}
     </group>
