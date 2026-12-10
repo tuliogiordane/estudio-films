@@ -1,0 +1,76 @@
+{
+ "text": "No ponto entupido, um balão é inflado e empurra a placa contra a parede.",
+ "duration": 4.64,
+ "words": [
+  {
+   "t": 0.0,
+   "d": 0.24,
+   "text": "No"
+  },
+  {
+   "t": 0.24,
+   "d": 0.24,
+   "text": "ponto"
+  },
+  {
+   "t": 0.48,
+   "d": 0.8,
+   "text": "entupido,"
+  },
+  {
+   "t": 1.28,
+   "d": 0.2,
+   "text": "um"
+  },
+  {
+   "t": 1.48,
+   "d": 0.28,
+   "text": "balão"
+  },
+  {
+   "t": 1.76,
+   "d": 0.16,
+   "text": "é"
+  },
+  {
+   "t": 1.92,
+   "d": 0.64,
+   "text": "inflado"
+  },
+  {
+   "t": 2.56,
+   "d": 0.24,
+   "text": "e"
+  },
+  {
+   "t": 2.8,
+   "d": 0.4,
+   "text": "empurra"
+  },
+  {
+   "t": 3.2,
+   "d": 0.12,
+   "text": "a"
+  },
+  {
+   "t": 3.32,
+   "d": 0.36,
+   "text": "placa"
+  },
+  {
+   "t": 3.68,
+   "d": 0.267,
+   "text": "contra"
+  },
+  {
+   "t": 3.947,
+   "d": 0.053,
+   "text": "a"
+  },
+  {
+   "t": 4.0,
+   "d": 0.64,
+   "text": "parede."
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "text": "Um cateter fino sobe pelas artérias do braço até o coração.",
+ "duration": 4.24,
+ "words": [
+  {
+   "t": 0.0,
+   "d": 0.16,
+   "text": "Um"
+  },
+  {
+   "t": 0.16,
+   "d": 0.56,
+   "text": "cateter"
+  },
+  {
+   "t": 0.72,
+   "d": 0.48,
+   "text": "fino"
+  },
+  {
+   "t": 1.2,
+   "d": 0.32,
+   "text": "sobe"
+  },
+  {
+   "t": 1.52,
+   "d": 0.36,
+   "text": "pelas"
+  },
+  {
+   "t": 1.88,
+   "d": 0.4,
+   "text": "artérias"
+  },
+  {
+   "t": 2.28,
+   "d": 0.12,
+   "text": "do"
+  },
+  {
+   "t": 2.4,
+   "d": 0.72,
+   "text": "braço"
+  },
+  {
+   "t": 3.12,
+   "d": 0.28,
+   "text": "até"
+  },
+  {
+   "t": 3.4,
+   "d": 0.12,
+   "text": "o"
+  },
+  {
+   "t": 3.52,
+   "d": 0.72,
+   "text": "coração."
+  }
+ ]
+}

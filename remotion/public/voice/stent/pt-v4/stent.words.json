@@ -1,0 +1,66 @@
+{
+ "text": "Depois, fica o stent: uma malha metálica que mantém a artéria aberta.",
+ "duration": 5.04,
+ "words": [
+  {
+   "t": 0.0,
+   "d": 0.8,
+   "text": "Depois,"
+  },
+  {
+   "t": 0.8,
+   "d": 0.28,
+   "text": "fica"
+  },
+  {
+   "t": 1.08,
+   "d": 0.12,
+   "text": "o"
+  },
+  {
+   "t": 1.2,
+   "d": 0.96,
+   "text": "stent:"
+  },
+  {
+   "t": 2.16,
+   "d": 0.16,
+   "text": "uma"
+  },
+  {
+   "t": 2.32,
+   "d": 0.4,
+   "text": "malha"
+  },
+  {
+   "t": 2.72,
+   "d": 0.56,
+   "text": "metálica"
+  },
+  {
+   "t": 3.28,
+   "d": 0.16,
+   "text": "que"
+  },
+  {
+   "t": 3.44,
+   "d": 0.44,
+   "text": "mantém"
+  },
+  {
+   "t": 3.88,
+   "d": 0.16,
+   "text": "a"
+  },
+  {
+   "t": 4.04,
+   "d": 0.36,
+   "text": "artéria"
+  },
+  {
+   "t": 4.4,
+   "d": 0.64,
+   "text": "aberta."
+  }
+ ]
+}

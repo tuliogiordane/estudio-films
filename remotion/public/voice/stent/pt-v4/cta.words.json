@@ -1,0 +1,51 @@
+{
+ "text": "Se quiser entender melhor, comente com a palavra CORAÇÃO.",
+ "duration": 3.92,
+ "words": [
+  {
+   "t": 0.0,
+   "d": 0.28,
+   "text": "Se"
+  },
+  {
+   "t": 0.28,
+   "d": 0.28,
+   "text": "quiser"
+  },
+  {
+   "t": 0.56,
+   "d": 0.44,
+   "text": "entender"
+  },
+  {
+   "t": 1.0,
+   "d": 0.68,
+   "text": "melhor,"
+  },
+  {
+   "t": 1.68,
+   "d": 0.4,
+   "text": "comente"
+  },
+  {
+   "t": 2.08,
+   "d": 0.12,
+   "text": "com"
+  },
+  {
+   "t": 2.2,
+   "d": 0.12,
+   "text": "a"
+  },
+  {
+   "t": 2.32,
+   "d": 0.72,
+   "text": "palavra"
+  },
+  {
+   "t": 3.04,
+   "d": 0.88,
+   "text": "CORAÇÃO."
+  }
+ ]
+}

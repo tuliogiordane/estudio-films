@@ -47,3 +47,13 @@ Consultado em: 2026-11-23. Notas parafraseadas. Revisar com cardiologista interv
 | 15 remédio contra coágulo no stent, não parar sozinho | MedlinePlus + AHA (Stent) + NHLBI + Cleveland Clinic | 4 | OK |
 
 Pendência que continua: revisão de cardiologista (anotada desde novembro) e leitura da diretriz SBC.
+
+## Acréscimo para o roteiro v3 (2026-12-09)
+- Nenhuma fonte nova foi aberta nesta rodada. O roteiro v3 usa só fatos já listados acima e nas verificações de 2026-11-23 e 2026-12-08 (ver `episodes/03-stent/01b-pesquisa-v3.md`).
+- Pendências continuam: revisão de cardiologista intervencionista; leitura da diretriz SBC/SBHCI; conferir o domínio oficial da Harvard (health.harvard.edu) antes de citar na descrição.
+
+## Acréscimo auditoria v3 (2026-12-09)
+- Fontes novas para a frase "sem abrir o peito" (hook e resposta do roteiro v3), lidas em 2026-12-09:
+- NHLBI, Stents ("not considered major surgery"; procedimento por cateter, sem incisão grande): https://www.nhlbi.nih.gov/health/stents
+- Cleveland Clinic, Angioplasty ("less invasive than … bypass surgery"): https://my.clevelandclinic.org/health/treatments/22060-angioplasty
+- Ressalva: nem todo caso é tratável por cateter (depende da artéria e do paciente). O roteiro diz "dá para", não "sempre".

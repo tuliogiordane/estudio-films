@@ -1,0 +1,46 @@
+{
+ "text": "Entendi tudo! Vou tomar no horário, sem esquecer.",
+ "duration": 4.08,
+ "words": [
+  {
+   "t": 0.206,
+   "d": 0.674,
+   "text": "Entendi"
+  },
+  {
+   "t": 0.88,
+   "d": 0.8,
+   "text": "tudo!"
+  },
+  {
+   "t": 1.68,
+   "d": 0.24,
+   "text": "Vou"
+  },
+  {
+   "t": 1.92,
+   "d": 0.32,
+   "text": "tomar"
+  },
+  {
+   "t": 2.24,
+   "d": 0.16,
+   "text": "no"
+  },
+  {
+   "t": 2.4,
+   "d": 0.76,
+   "text": "horário,"
+  },
+  {
+   "t": 3.16,
+   "d": 0.2,
+   "text": "sem"
+  },
+  {
+   "t": 3.36,
+   "d": 0.72,
+   "text": "esquecer."
+  }
+ ]
+}

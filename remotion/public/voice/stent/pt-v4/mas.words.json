@@ -1,0 +1,71 @@
+{
+ "text": "Mas o stent não cura a causa: a artéria pode voltar a estreitar.",
+ "duration": 4.8,
+ "words": [
+  {
+   "t": 0.0,
+   "d": 0.28,
+   "text": "Mas"
+  },
+  {
+   "t": 0.28,
+   "d": 0.12,
+   "text": "o"
+  },
+  {
+   "t": 0.4,
+   "d": 0.56,
+   "text": "stent"
+  },
+  {
+   "t": 0.96,
+   "d": 0.4,
+   "text": "não"
+  },
+  {
+   "t": 1.36,
+   "d": 0.213,
+   "text": "cura"
+  },
+  {
+   "t": 1.573,
+   "d": 0.107,
+   "text": "a"
+  },
+  {
+   "t": 1.68,
+   "d": 0.84,
+   "text": "causa:"
+  },
+  {
+   "t": 2.52,
+   "d": 0.16,
+   "text": "a"
+  },
+  {
+   "t": 2.68,
+   "d": 0.52,
+   "text": "artéria"
+  },
+  {
+   "t": 3.2,
+   "d": 0.32,
+   "text": "pode"
+  },
+  {
+   "t": 3.52,
+   "d": 0.427,
+   "text": "voltar"
+  },
+  {
+   "t": 3.947,
+   "d": 0.053,
+   "text": "a"
+  },
+  {
+   "t": 4.0,
+   "d": 0.8,
+   "text": "estreitar."
+  }
+ ]
+}

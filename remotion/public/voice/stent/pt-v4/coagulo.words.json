@@ -1,0 +1,71 @@
+{
+ "text": "Se a placa rompe, pode se formar um coágulo que fecha a artéria.",
+ "duration": 4.4,
+ "words": [
+  {
+   "t": 0.0,
+   "d": 0.2,
+   "text": "Se"
+  },
+  {
+   "t": 0.2,
+   "d": 0.12,
+   "text": "a"
+  },
+  {
+   "t": 0.32,
+   "d": 0.4,
+   "text": "placa"
+  },
+  {
+   "t": 0.72,
+   "d": 0.64,
+   "text": "rompe,"
+  },
+  {
+   "t": 1.36,
+   "d": 0.32,
+   "text": "pode"
+  },
+  {
+   "t": 1.68,
+   "d": 0.2,
+   "text": "se"
+  },
+  {
+   "t": 1.88,
+   "d": 0.28,
+   "text": "formar"
+  },
+  {
+   "t": 2.16,
+   "d": 0.16,
+   "text": "um"
+  },
+  {
+   "t": 2.32,
+   "d": 0.68,
+   "text": "coágulo"
+  },
+  {
+   "t": 3.0,
+   "d": 0.32,
+   "text": "que"
+  },
+  {
+   "t": 3.32,
+   "d": 0.28,
+   "text": "fecha"
+  },
+  {
+   "t": 3.6,
+   "d": 0.16,
+   "text": "a"
+  },
+  {
+   "t": 3.76,
+   "d": 0.64,
+   "text": "artéria."
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "text": "Sutura em Pixel.",
+ "duration": 1.52,
+ "words": [
+  {
+   "t": 0.0,
+   "d": 0.6,
+   "text": "Sutura"
+  },
+  {
+   "t": 0.6,
+   "d": 0.2,
+   "text": "em"
+  },
+  {
+   "t": 0.8,
+   "d": 0.72,
+   "text": "Pixel."
+  }
+ ]
+}
