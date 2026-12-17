@@ -1,0 +1,66 @@
+{
+ "text": "Can you live without a whole organ? Without this one, you can.",
+ "duration": 4.24,
+ "words": [
+  {
+   "t": 0.08,
+   "d": 0.24,
+   "text": "Can"
+  },
+  {
+   "t": 0.32,
+   "d": 0.24,
+   "text": "you"
+  },
+  {
+   "t": 0.56,
+   "d": 0.4,
+   "text": "live"
+  },
+  {
+   "t": 0.96,
+   "d": 0.2,
+   "text": "without"
+  },
+  {
+   "t": 1.16,
+   "d": 0.12,
+   "text": "a"
+  },
+  {
+   "t": 1.28,
+   "d": 0.4,
+   "text": "whole"
+  },
+  {
+   "t": 1.68,
+   "d": 0.8,
+   "text": "organ?"
+  },
+  {
+   "t": 2.48,
+   "d": 0.4,
+   "text": "Without"
+  },
+  {
+   "t": 2.88,
+   "d": 0.24,
+   "text": "this"
+  },
+  {
+   "t": 3.12,
+   "d": 0.48,
+   "text": "one,"
+  },
+  {
+   "t": 3.6,
+   "d": 0.16,
+   "text": "you"
+  },
+  {
+   "t": 3.76,
+   "d": 0.48,
+   "text": "can."
+  }
+ ]
+}

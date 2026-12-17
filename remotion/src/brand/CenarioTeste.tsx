@@ -28,6 +28,7 @@ const macaParaSala = (x: number, y: number, z = 0): [number, number, number] => 
 type Medidas = { pivo: number; cabeca: number; perna: number; tronco: number; esconde?: string[] };
 const SKATE = ["Skate", "Base_do_truck", "Eixo", "Roda", "Rolamento"]; // nomes como o GLTFLoader os devolve (espaço vira _)
 const OSSOS: Partial<Record<CastId, Medidas>> = {
+  bel_v11: { pivo: 0.98, cabeca: 0.565, perna: 0.065, tronco: 0.105 },
   nico_v4: { pivo: 1.02, cabeca: 0.6, perna: 0.08, tronco: 0.1 },
   lupa_v3: { pivo: 0.98, cabeca: 0.565, perna: 0.108, tronco: 0.127 },
   nena_v4: { pivo: 0.76, cabeca: 0.435, perna: 0.09, tronco: 0.12 }, // o poncho mede 0,19 atrás, mas é macio: conta 0,12

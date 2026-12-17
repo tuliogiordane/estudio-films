@@ -1,0 +1,41 @@
+{
+ "text": "Mom, what's this lump in my groin?",
+ "duration": 3.04,
+ "words": [
+  {
+   "t": 0.16,
+   "d": 0.8,
+   "text": "Mom,"
+  },
+  {
+   "t": 0.96,
+   "d": 0.32,
+   "text": "what's"
+  },
+  {
+   "t": 1.28,
+   "d": 0.32,
+   "text": "this"
+  },
+  {
+   "t": 1.6,
+   "d": 0.32,
+   "text": "lump"
+  },
+  {
+   "t": 1.92,
+   "d": 0.2,
+   "text": "in"
+  },
+  {
+   "t": 2.12,
+   "d": 0.24,
+   "text": "my"
+  },
+  {
+   "t": 2.36,
+   "d": 0.68,
+   "text": "groin?"
+  }
+ ]
+}

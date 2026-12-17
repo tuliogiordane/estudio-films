@@ -1,0 +1,51 @@
+{
+ "text": "Then it moves down to the lower right side.",
+ "duration": 2.56,
+ "words": [
+  {
+   "t": 0.0,
+   "d": 0.28,
+   "text": "Then"
+  },
+  {
+   "t": 0.28,
+   "d": 0.12,
+   "text": "it"
+  },
+  {
+   "t": 0.4,
+   "d": 0.32,
+   "text": "moves"
+  },
+  {
+   "t": 0.72,
+   "d": 0.32,
+   "text": "down"
+  },
+  {
+   "t": 1.04,
+   "d": 0.12,
+   "text": "to"
+  },
+  {
+   "t": 1.16,
+   "d": 0.2,
+   "text": "the"
+  },
+  {
+   "t": 1.36,
+   "d": 0.32,
+   "text": "lower"
+  },
+  {
+   "t": 1.68,
+   "d": 0.32,
+   "text": "right"
+  },
+  {
+   "t": 2.0,
+   "d": 0.56,
+   "text": "side."
+  }
+ ]
+}

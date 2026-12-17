@@ -1,0 +1,41 @@
+{
+ "text": "Afterwards, the hospital stay usually lasts weeks.",
+ "duration": 3.68,
+ "words": [
+  {
+   "t": 0.0,
+   "d": 1.0,
+   "text": "Afterwards,"
+  },
+  {
+   "t": 1.0,
+   "d": 0.12,
+   "text": "the"
+  },
+  {
+   "t": 1.12,
+   "d": 0.48,
+   "text": "hospital"
+  },
+  {
+   "t": 1.6,
+   "d": 0.4,
+   "text": "stay"
+  },
+  {
+   "t": 2.0,
+   "d": 0.48,
+   "text": "usually"
+  },
+  {
+   "t": 2.48,
+   "d": 0.48,
+   "text": "lasts"
+  },
+  {
+   "t": 2.96,
+   "d": 0.72,
+   "text": "weeks."
+  }
+ ]
+}

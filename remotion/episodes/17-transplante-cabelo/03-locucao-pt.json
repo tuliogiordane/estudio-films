@@ -1,0 +1,80 @@
+{
+ "modelo": "eleven_v4",
+ "nota": "Ep. 17 (transplante de cabelo) PT-BR. Falas tiradas de 02-roteiro.json (roteiro aprovado). Teto: 3.000 caracteres nos três episódios (16, 17 e 12), com as marcas.",
+ "vozes": {
+  "lupa": "GDzHdQOi6jjf8zaXhCYD",
+  "nico": "plASsyS7JE6GCAvx9uIc"
+ },
+ "falas": [
+  {
+   "id": "gancho",
+   "quem": "nico",
+   "texto_v4": "[worried] Lupa, se eu transplantar o cabelo, a calvície não leva de novo?"
+  },
+  {
+   "id": "nome",
+   "quem": "lupa",
+   "texto_v4": "[warm] Em geral, não. No transplante, os fios vêm da parte de trás da cabeça."
+  },
+  {
+   "id": "piada",
+   "quem": "nico",
+   "texto_v4": "[amused] Tira de lá e põe na frente? Essa parte eu nem vejo mesmo!"
+  },
+  {
+   "id": "dht",
+   "quem": "lupa",
+   "texto_v4": "[calm] Na calvície comum, um hormônio, o DHT, vai encolhendo os fios sensíveis."
+  },
+  {
+   "id": "resiste",
+   "quem": "lupa",
+   "texto_v4": "[curious] Só que os de trás costumam resistir a ele."
+  },
+  {
+   "id": "planta",
+   "quem": "lupa",
+   "texto_v4": "A equipe tira um pouco deles e planta onde o cabelo é mais ralo."
+  },
+  {
+   "id": "leva",
+   "quem": "lupa",
+   "texto_v4": "[warm] E, no lugar novo, eles costumam continuar resistentes."
+  },
+  {
+   "id": "queda",
+   "quem": "lupa",
+   "texto_v4": "[calm] Mas, nas primeiras semanas, muitos desses fios caem."
+  },
+  {
+   "id": "piada2",
+   "quem": "nico",
+   "texto_v4": "[surprised] Caíram?! Meu cabelo novo já pediu demissão?"
+  },
+  {
+   "id": "volta",
+   "quem": "lupa",
+   "texto_v4": "[warm] Calma, é normal. Meses depois, eles voltam a crescer."
+  },
+  {
+   "id": "final",
+   "quem": "lupa",
+   "texto_v4": "O resultado completo pode levar um ano ou mais."
+  },
+  {
+   "id": "caso",
+   "quem": "lupa",
+   "texto_v4": "[warm] Cada cabeça é diferente: a equipe avalia a área doadora e explica o plano."
+  },
+  {
+   "id": "cta",
+   "quem": "nico",
+   "texto_v4": "[excited] Comenta RAIZ e manda pra quem confere o cabelo em todo espelho!"
+  },
+  {
+   "id": "fecho",
+   "quem": "lupa",
+   "texto_v4": "[warm] Este vídeo não substitui consulta médica. Sutura em Pixel."
+  }
+ ]
+}

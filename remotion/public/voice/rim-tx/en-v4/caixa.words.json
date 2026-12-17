@@ -1,0 +1,61 @@
+{
+ "text": "Before that, it usually waits on ice, in a cold solution.",
+ "duration": 4.16,
+ "words": [
+  {
+   "t": 0.08,
+   "d": 0.4,
+   "text": "Before"
+  },
+  {
+   "t": 0.48,
+   "d": 0.56,
+   "text": "that,"
+  },
+  {
+   "t": 1.04,
+   "d": 0.24,
+   "text": "it"
+  },
+  {
+   "t": 1.28,
+   "d": 0.4,
+   "text": "usually"
+  },
+  {
+   "t": 1.68,
+   "d": 0.32,
+   "text": "waits"
+  },
+  {
+   "t": 2.0,
+   "d": 0.16,
+   "text": "on"
+  },
+  {
+   "t": 2.16,
+   "d": 0.6,
+   "text": "ice,"
+  },
+  {
+   "t": 2.76,
+   "d": 0.12,
+   "text": "in"
+  },
+  {
+   "t": 2.88,
+   "d": 0.08,
+   "text": "a"
+  },
+  {
+   "t": 2.96,
+   "d": 0.32,
+   "text": "cold"
+  },
+  {
+   "t": 3.28,
+   "d": 0.88,
+   "text": "solution."
+  }
+ ]
+}

@@ -10,7 +10,13 @@ import { EXPRESSIONS, MORPH_FALLBACK, type ExpressionName, type Morphs } from ".
 export type CastId =
   | "nico" | "nico_v2" | "lupa_v2" | "pipo_v2" | "nena_v2" | "zeca_v2" | "lupa" | "pipo" | "nena" | "zeca" | "pixel" | "maos" | "organs"
   /** Elenco novo (2026-12-01): rosto v3, mãos com dedos, sapatos novos, conserto da axila. */
-  | "nico_v4" | "lupa_v3" | "nena_v3" | "nena_v4" | "pipo_v3" | "zeca_v3" | "pixel_v2";
+  | "nico_v4" | "lupa_v3" | "nena_v3" | "nena_v4" | "pipo_v3" | "zeca_v3" | "pixel_v2" | "bel_v11"
+  /** Bel v12 (2026-12-10): rosto mais vivo (blender/tia_bel_v12.py). */
+  | "bel_v12"
+  /** Bel v13 (2026-12-10): rosto no estilo da Lupa, irmãs (blender/tia_bel_v13.py). */
+  | "bel_v13"
+  /** Bel v14 (2026-12-10): rubor pintado na pele (blender/tia_bel_v14.py). */
+  | "bel_v14";
 
 type V3 = [number, number, number];
 /** Por osso: [rx,ry,rz] em graus (eixos locais do osso) ou { r: rotação, t: deslocamento em metros nos eixos do modelo
@@ -133,6 +139,17 @@ export const Cast3D: React.FC<{
           if (c.color && c.emissive) {
             c.emissive.copy(c.color);
             c.emissiveIntensity = lift;
+            if (c.vertexColors) {
+              // O rubor e a pele da Bel estão nas cores da malha. A emissão
+              // deve seguir essas cores, como já faz com a textura do vestido.
+              c.onBeforeCompile = (shader) => {
+                shader.fragmentShader = shader.fragmentShader.replace(
+                  "#include <emissivemap_fragment>",
+                  "#include <emissivemap_fragment>\n#ifdef USE_COLOR\n totalEmissiveRadiance *= vColor.rgb;\n#endif",
+                );
+              };
+              c.customProgramCacheKey = () => "cast-emission-vertex-color";
+            }
             // peças com textura (tricô da Vó Nena): o brilho extra segue a textura; sem isso a cor-base branca lava tudo
             if (c.map) c.emissiveMap = c.map;
           }

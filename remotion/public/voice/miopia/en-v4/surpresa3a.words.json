@@ -1,0 +1,101 @@
+{
+ "text": "In LASIK, a thin flap is opened on the cornea, the laser works underneath, and the flap goes back.",
+ "duration": 6.56,
+ "words": [
+  {
+   "t": 0.08,
+   "d": 0.24,
+   "text": "In"
+  },
+  {
+   "t": 0.32,
+   "d": 0.76,
+   "text": "LASIK,"
+  },
+  {
+   "t": 1.08,
+   "d": 0.2,
+   "text": "a"
+  },
+  {
+   "t": 1.28,
+   "d": 0.24,
+   "text": "thin"
+  },
+  {
+   "t": 1.52,
+   "d": 0.4,
+   "text": "flap"
+  },
+  {
+   "t": 1.92,
+   "d": 0.16,
+   "text": "is"
+  },
+  {
+   "t": 2.08,
+   "d": 0.28,
+   "text": "opened"
+  },
+  {
+   "t": 2.36,
+   "d": 0.12,
+   "text": "on"
+  },
+  {
+   "t": 2.48,
+   "d": 0.16,
+   "text": "the"
+  },
+  {
+   "t": 2.64,
+   "d": 0.84,
+   "text": "cornea,"
+  },
+  {
+   "t": 3.48,
+   "d": 0.12,
+   "text": "the"
+  },
+  {
+   "t": 3.6,
+   "d": 0.32,
+   "text": "laser"
+  },
+  {
+   "t": 3.92,
+   "d": 0.4,
+   "text": "works"
+  },
+  {
+   "t": 4.32,
+   "d": 0.76,
+   "text": "underneath,"
+  },
+  {
+   "t": 5.08,
+   "d": 0.12,
+   "text": "and"
+  },
+  {
+   "t": 5.2,
+   "d": 0.08,
+   "text": "the"
+  },
+  {
+   "t": 5.28,
+   "d": 0.32,
+   "text": "flap"
+  },
+  {
+   "t": 5.6,
+   "d": 0.24,
+   "text": "goes"
+  },
+  {
+   "t": 5.84,
+   "d": 0.72,
+   "text": "back."
+  }
+ ]
+}

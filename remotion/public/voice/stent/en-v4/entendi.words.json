@@ -1,0 +1,51 @@
+{
+ "text": "Got it! I'll take it on schedule, without forgetting.",
+ "duration": 3.68,
+ "words": [
+  {
+   "t": 0.432,
+   "d": 0.168,
+   "text": "Got"
+  },
+  {
+   "t": 0.6,
+   "d": 0.52,
+   "text": "it!"
+  },
+  {
+   "t": 1.12,
+   "d": 0.32,
+   "text": "I'll"
+  },
+  {
+   "t": 1.44,
+   "d": 0.16,
+   "text": "take"
+  },
+  {
+   "t": 1.6,
+   "d": 0.12,
+   "text": "it"
+  },
+  {
+   "t": 1.72,
+   "d": 0.12,
+   "text": "on"
+  },
+  {
+   "t": 1.84,
+   "d": 0.92,
+   "text": "schedule,"
+  },
+  {
+   "t": 2.76,
+   "d": 0.36,
+   "text": "without"
+  },
+  {
+   "t": 3.12,
+   "d": 0.56,
+   "text": "forgetting."
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "text": "But the stent doesn't cure the cause: the artery can narrow again.",
+ "duration": 4.0,
+ "words": [
+  {
+   "t": 0.0,
+   "d": 0.2,
+   "text": "But"
+  },
+  {
+   "t": 0.2,
+   "d": 0.12,
+   "text": "the"
+  },
+  {
+   "t": 0.32,
+   "d": 0.4,
+   "text": "stent"
+  },
+  {
+   "t": 0.72,
+   "d": 0.32,
+   "text": "doesn't"
+  },
+  {
+   "t": 1.04,
+   "d": 0.24,
+   "text": "cure"
+  },
+  {
+   "t": 1.28,
+   "d": 0.16,
+   "text": "the"
+  },
+  {
+   "t": 1.44,
+   "d": 0.88,
+   "text": "cause:"
+  },
+  {
+   "t": 2.32,
+   "d": 0.24,
+   "text": "the"
+  },
+  {
+   "t": 2.56,
+   "d": 0.32,
+   "text": "artery"
+  },
+  {
+   "t": 2.88,
+   "d": 0.16,
+   "text": "can"
+  },
+  {
+   "t": 3.04,
+   "d": 0.52,
+   "text": "narrow"
+  },
+  {
+   "t": 3.56,
+   "d": 0.44,
+   "text": "again."
+  }
+ ]
+}

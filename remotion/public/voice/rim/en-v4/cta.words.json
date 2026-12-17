@@ -1,0 +1,61 @@
+{
+ "text": "Comment STONE and send this to anyone who's been through it!",
+ "duration": 3.36,
+ "words": [
+  {
+   "t": 0.08,
+   "d": 0.4,
+   "text": "Comment"
+  },
+  {
+   "t": 0.48,
+   "d": 0.48,
+   "text": "STONE"
+  },
+  {
+   "t": 0.96,
+   "d": 0.16,
+   "text": "and"
+  },
+  {
+   "t": 1.12,
+   "d": 0.24,
+   "text": "send"
+  },
+  {
+   "t": 1.36,
+   "d": 0.2,
+   "text": "this"
+  },
+  {
+   "t": 1.56,
+   "d": 0.2,
+   "text": "to"
+  },
+  {
+   "t": 1.76,
+   "d": 0.36,
+   "text": "anyone"
+  },
+  {
+   "t": 2.12,
+   "d": 0.32,
+   "text": "who's"
+  },
+  {
+   "t": 2.44,
+   "d": 0.24,
+   "text": "been"
+  },
+  {
+   "t": 2.68,
+   "d": 0.2,
+   "text": "through"
+  },
+  {
+   "t": 2.88,
+   "d": 0.48,
+   "text": "it!"
+  }
+ ]
+}

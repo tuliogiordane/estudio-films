@@ -1,0 +1,46 @@
+{
+ "text": "Do I have to sleep at the hospital?",
+ "duration": 2.4,
+ "words": [
+  {
+   "t": 0.16,
+   "d": 0.16,
+   "text": "Do"
+  },
+  {
+   "t": 0.32,
+   "d": 0.28,
+   "text": "I"
+  },
+  {
+   "t": 0.6,
+   "d": 0.16,
+   "text": "have"
+  },
+  {
+   "t": 0.76,
+   "d": 0.2,
+   "text": "to"
+  },
+  {
+   "t": 0.96,
+   "d": 0.32,
+   "text": "sleep"
+  },
+  {
+   "t": 1.28,
+   "d": 0.16,
+   "text": "at"
+  },
+  {
+   "t": 1.44,
+   "d": 0.4,
+   "text": "the"
+  },
+  {
+   "t": 1.84,
+   "d": 0.56,
+   "text": "hospital?"
+  }
+ ]
+}

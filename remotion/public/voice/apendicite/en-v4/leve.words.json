@@ -1,0 +1,81 @@
+{
+ "text": "In some mild cases, the doctor tries antibiotics alone. But the inflammation can come back.",
+ "duration": 6.0,
+ "words": [
+  {
+   "t": 0.0,
+   "d": 0.24,
+   "text": "In"
+  },
+  {
+   "t": 0.24,
+   "d": 0.24,
+   "text": "some"
+  },
+  {
+   "t": 0.48,
+   "d": 0.4,
+   "text": "mild"
+  },
+  {
+   "t": 0.88,
+   "d": 0.72,
+   "text": "cases,"
+  },
+  {
+   "t": 1.6,
+   "d": 0.24,
+   "text": "the"
+  },
+  {
+   "t": 1.84,
+   "d": 0.24,
+   "text": "doctor"
+  },
+  {
+   "t": 2.08,
+   "d": 0.32,
+   "text": "tries"
+  },
+  {
+   "t": 2.4,
+   "d": 0.96,
+   "text": "antibiotics"
+  },
+  {
+   "t": 3.36,
+   "d": 0.72,
+   "text": "alone."
+  },
+  {
+   "t": 4.08,
+   "d": 0.16,
+   "text": "But"
+  },
+  {
+   "t": 4.24,
+   "d": 0.08,
+   "text": "the"
+  },
+  {
+   "t": 4.32,
+   "d": 0.72,
+   "text": "inflammation"
+  },
+  {
+   "t": 5.04,
+   "d": 0.24,
+   "text": "can"
+  },
+  {
+   "t": 5.28,
+   "d": 0.16,
+   "text": "come"
+  },
+  {
+   "t": 5.44,
+   "d": 0.56,
+   "text": "back."
+  }
+ ]
+}

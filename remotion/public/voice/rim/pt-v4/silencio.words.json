@@ -1,0 +1,71 @@
+{
+ "text": "Já outras são tão pequenas que nem doem, e só aparecem num exame.",
+ "duration": 4.64,
+ "words": [
+  {
+   "t": 0.0,
+   "d": 0.32,
+   "text": "Já"
+  },
+  {
+   "t": 0.32,
+   "d": 0.6,
+   "text": "outras"
+  },
+  {
+   "t": 0.92,
+   "d": 0.2,
+   "text": "são"
+  },
+  {
+   "t": 1.12,
+   "d": 0.24,
+   "text": "tão"
+  },
+  {
+   "t": 1.36,
+   "d": 0.56,
+   "text": "pequenas"
+  },
+  {
+   "t": 1.92,
+   "d": 0.16,
+   "text": "que"
+  },
+  {
+   "t": 2.08,
+   "d": 0.24,
+   "text": "nem"
+  },
+  {
+   "t": 2.32,
+   "d": 0.6,
+   "text": "doem,"
+  },
+  {
+   "t": 2.92,
+   "d": 0.2,
+   "text": "e"
+  },
+  {
+   "t": 3.12,
+   "d": 0.16,
+   "text": "só"
+  },
+  {
+   "t": 3.28,
+   "d": 0.56,
+   "text": "aparecem"
+  },
+  {
+   "t": 3.84,
+   "d": 0.2,
+   "text": "num"
+  },
+  {
+   "t": 4.04,
+   "d": 0.6,
+   "text": "exame."
+  }
+ ]
+}

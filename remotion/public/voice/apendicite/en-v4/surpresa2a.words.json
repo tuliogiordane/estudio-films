@@ -1,0 +1,71 @@
+{
+ "text": "A little tube attached to the large intestine, right where the pain arrives.",
+ "duration": 4.56,
+ "words": [
+  {
+   "t": 0.08,
+   "d": 0.08,
+   "text": "A"
+  },
+  {
+   "t": 0.16,
+   "d": 0.32,
+   "text": "little"
+  },
+  {
+   "t": 0.48,
+   "d": 0.56,
+   "text": "tube"
+  },
+  {
+   "t": 1.04,
+   "d": 0.28,
+   "text": "attached"
+  },
+  {
+   "t": 1.32,
+   "d": 0.12,
+   "text": "to"
+  },
+  {
+   "t": 1.44,
+   "d": 0.08,
+   "text": "the"
+  },
+  {
+   "t": 1.52,
+   "d": 0.32,
+   "text": "large"
+  },
+  {
+   "t": 1.84,
+   "d": 1.04,
+   "text": "intestine,"
+  },
+  {
+   "t": 2.88,
+   "d": 0.32,
+   "text": "right"
+  },
+  {
+   "t": 3.2,
+   "d": 0.12,
+   "text": "where"
+  },
+  {
+   "t": 3.32,
+   "d": 0.12,
+   "text": "the"
+  },
+  {
+   "t": 3.44,
+   "d": 0.24,
+   "text": "pain"
+  },
+  {
+   "t": 3.68,
+   "d": 0.88,
+   "text": "arrives."
+  }
+ ]
+}

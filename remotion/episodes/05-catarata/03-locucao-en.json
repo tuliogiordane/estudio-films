@@ -1,0 +1,27 @@
+{
+ "modelo": "eleven_v4",
+ "nota": "Versão em inglês da catarata (2026-12-14). Sem lei, direito ou sistema de saúde de país: nenhuma frase precisou de ressalva. Mesmas vozes aprovadas (Raquel/Marcio/Edna).",
+ "vozes": {"lupa": "GDzHdQOi6jjf8zaXhCYD", "nico": "plASsyS7JE6GCAvx9uIc", "nena": "FrCDCQwye0euHmliGxP9"},
+ "falas": [
+  {"id": "hook", "quem": "lupa", "texto": "[curious] Imagine someone replacing a lens inside your eye, while you're awake?", "ancora": "replacing"},
+  {"id": "lupa", "quem": "lupa", "texto": "[excited] I'm Lupa! Come with me and look inside this eye."},
+  {"id": "nena-reage", "quem": "nena", "texto": "[surprised] Awake? Replacing a lens? [warmly] Explain that to me properly."},
+  {"id": "cristalino", "quem": "lupa", "texto": "[curious] Inside the eye there is a natural lens.", "ancora": "lens"},
+  {"id": "turvo", "quem": "lupa", "texto": "[concerned] In a cataract, this lens turns cloudy, and vision can get blurry.", "ancora": "cloudy"},
+  {"id": "nico-janela", "quem": "nico", "texto": "[amused] Oh, so Grandma's little window got foggy!"},
+  {"id": "anestesia", "quem": "lupa", "texto": "[reassuring] First, the eye is numbed with drops. You usually stay awake.", "ancora": "drops"},
+  {"id": "calmante", "quem": "lupa", "texto": "[warmly] You may get a light sedative, if you need it."},
+  {"id": "incisao", "quem": "lupa", "texto": "The surgeon makes a very small incision at the edge of the cornea.", "ancora": "incision"},
+  {"id": "capsulorrexe", "quem": "lupa", "texto": "Then a round window is opened in the capsule around the lens.", "ancora": "window"},
+  {"id": "hidrodissecao", "quem": "lupa", "texto": "A fluid loosens the lens from the capsule.", "ancora": "loosens"},
+  {"id": "facoemulsificacao", "quem": "lupa", "texto": "[curious] With ultrasound, the lens is broken into tiny pieces and suctioned out.", "ancora": "broken"},
+  {"id": "lente-entra", "quem": "lupa", "texto": "[excited] A new lens, folded, goes in through the same incision.", "ancora": "lens"},
+  {"id": "lente-abre", "quem": "lupa", "texto": "It unfolds inside the capsule, usually behind the iris.", "ancora": "iris"},
+  {"id": "sem-pontos", "quem": "lupa", "texto": "Usually no stitches are needed: the incision seals itself.", "ancora": "seals"},
+  {"id": "nico-ponto", "quem": "nico", "texto": "[amused] No stitches? [short pause] [mischievously] Grandma would want to STITCH that!", "ancora": "stitch"},
+  {"id": "depois", "quem": "lupa", "texto": "[satisfied] Now, the new lens takes the place of the cloudy one.", "ancora": "lens"},
+  {"id": "aviso", "quem": "lupa", "texto": "[calmly] This video is informational and does not replace a visit to your doctor.", "ancora": "doctor"},
+  {"id": "cta", "quem": "lupa", "texto": "[warmly] If you want to understand more, comment the word LENS.", "ancora": "lens"},
+  {"id": "canal", "quem": "lupa", "texto": "[proudly] Suture in Pixels."}
+ ]
+}

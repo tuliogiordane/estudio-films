@@ -1,0 +1,66 @@
+{
+ "text": "Lupa, if I get a hair transplant, won't baldness take it too?",
+ "duration": 4.72,
+ "words": [
+  {
+   "t": 0.24,
+   "d": 0.8,
+   "text": "Lupa,"
+  },
+  {
+   "t": 1.04,
+   "d": 0.24,
+   "text": "if"
+  },
+  {
+   "t": 1.28,
+   "d": 0.08,
+   "text": "I"
+  },
+  {
+   "t": 1.36,
+   "d": 0.16,
+   "text": "get"
+  },
+  {
+   "t": 1.52,
+   "d": 0.16,
+   "text": "a"
+  },
+  {
+   "t": 1.68,
+   "d": 0.24,
+   "text": "hair"
+  },
+  {
+   "t": 1.92,
+   "d": 0.96,
+   "text": "transplant,"
+  },
+  {
+   "t": 2.88,
+   "d": 0.36,
+   "text": "won't"
+  },
+  {
+   "t": 3.24,
+   "d": 0.52,
+   "text": "baldness"
+  },
+  {
+   "t": 3.76,
+   "d": 0.24,
+   "text": "take"
+  },
+  {
+   "t": 4.0,
+   "d": 0.24,
+   "text": "it"
+  },
+  {
+   "t": 4.24,
+   "d": 0.48,
+   "text": "too?"
+  }
+ ]
+}

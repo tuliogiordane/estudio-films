@@ -1,3 +1,4 @@
+import { RIM_COMPLETO_FRAMES, RimCompleto } from "./episodes/rim08/Completo";
 import { MIOPIA_COMPLETO_FRAMES, MiopiaCompleto } from "./episodes/miopia10/Completo";
 import { APENDICITE_COMPLETO_FRAMES, ApendiciteCompleto } from "./episodes/apendicite06/Completo";
 import { APENDICITE_BLOCO1_FRAMES, ApendiciteBloco1 } from "./episodes/apendicite06/Bloco1";
@@ -118,6 +119,9 @@ const vertical: { folder: string; episode: EpisodeId; comps: { id: string; lang:
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Folder name="Ep08-Rim">
+        <Composition id="Rim-Completo" component={RimCompleto} width={1080} height={1920} fps={30} durationInFrames={RIM_COMPLETO_FRAMES} defaultProps={{}} />
+      </Folder>
       <Folder name="Ep10-Miopia">
         <Composition id="Miopia-Completo" component={MiopiaCompleto} width={1080} height={1920} fps={30} durationInFrames={MIOPIA_COMPLETO_FRAMES} defaultProps={{}} />
       </Folder>

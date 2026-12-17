@@ -1,0 +1,61 @@
+{
+ "text": "In common baldness, a hormone called DHT slowly shrinks sensitive hairs.",
+ "duration": 5.84,
+ "words": [
+  {
+   "t": 0.08,
+   "d": 0.24,
+   "text": "In"
+  },
+  {
+   "t": 0.32,
+   "d": 0.36,
+   "text": "common"
+  },
+  {
+   "t": 0.68,
+   "d": 0.92,
+   "text": "baldness,"
+  },
+  {
+   "t": 1.6,
+   "d": 0.12,
+   "text": "a"
+  },
+  {
+   "t": 1.72,
+   "d": 0.44,
+   "text": "hormone"
+  },
+  {
+   "t": 2.16,
+   "d": 0.4,
+   "text": "called"
+  },
+  {
+   "t": 2.56,
+   "d": 1.04,
+   "text": "DHT"
+  },
+  {
+   "t": 3.6,
+   "d": 0.64,
+   "text": "slowly"
+  },
+  {
+   "t": 4.24,
+   "d": 0.44,
+   "text": "shrinks"
+  },
+  {
+   "t": 4.68,
+   "d": 0.52,
+   "text": "sensitive"
+  },
+  {
+   "t": 5.2,
+   "d": 0.64,
+   "text": "hairs."
+  }
+ ]
+}

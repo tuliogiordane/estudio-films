@@ -1,0 +1,86 @@
+{
+ "text": "That's why the doctor prescribes a clot-preventing medicine for the stent. Don't stop on your own.",
+ "duration": 5.36,
+ "words": [
+  {
+   "t": 0.0,
+   "d": 0.32,
+   "text": "That's"
+  },
+  {
+   "t": 0.32,
+   "d": 0.16,
+   "text": "why"
+  },
+  {
+   "t": 0.48,
+   "d": 0.16,
+   "text": "the"
+  },
+  {
+   "t": 0.64,
+   "d": 0.32,
+   "text": "doctor"
+  },
+  {
+   "t": 0.96,
+   "d": 0.56,
+   "text": "prescribes"
+  },
+  {
+   "t": 1.52,
+   "d": 0.16,
+   "text": "a"
+  },
+  {
+   "t": 1.68,
+   "d": 0.72,
+   "text": "clot-preventing"
+  },
+  {
+   "t": 2.4,
+   "d": 0.48,
+   "text": "medicine"
+  },
+  {
+   "t": 2.88,
+   "d": 0.12,
+   "text": "for"
+  },
+  {
+   "t": 3.0,
+   "d": 0.12,
+   "text": "the"
+  },
+  {
+   "t": 3.12,
+   "d": 0.88,
+   "text": "stent."
+  },
+  {
+   "t": 4.0,
+   "d": 0.24,
+   "text": "Don't"
+  },
+  {
+   "t": 4.24,
+   "d": 0.32,
+   "text": "stop"
+  },
+  {
+   "t": 4.56,
+   "d": 0.16,
+   "text": "on"
+  },
+  {
+   "t": 4.72,
+   "d": 0.16,
+   "text": "your"
+  },
+  {
+   "t": 4.88,
+   "d": 0.48,
+   "text": "own."
+  }
+ ]
+}

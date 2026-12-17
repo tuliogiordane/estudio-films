@@ -1,0 +1,66 @@
+{
+ "text": "No, sweetie. In kids, a hernia doesn't fix itself: it needs surgery.",
+ "duration": 5.52,
+ "words": [
+  {
+   "t": 0.24,
+   "d": 0.4,
+   "text": "No,"
+  },
+  {
+   "t": 0.64,
+   "d": 0.88,
+   "text": "sweetie."
+  },
+  {
+   "t": 1.52,
+   "d": 0.24,
+   "text": "In"
+  },
+  {
+   "t": 1.76,
+   "d": 0.6,
+   "text": "kids,"
+  },
+  {
+   "t": 2.36,
+   "d": 0.12,
+   "text": "a"
+  },
+  {
+   "t": 2.48,
+   "d": 0.4,
+   "text": "hernia"
+  },
+  {
+   "t": 2.88,
+   "d": 0.32,
+   "text": "doesn't"
+  },
+  {
+   "t": 3.2,
+   "d": 0.24,
+   "text": "fix"
+  },
+  {
+   "t": 3.44,
+   "d": 0.96,
+   "text": "itself:"
+  },
+  {
+   "t": 4.4,
+   "d": 0.2,
+   "text": "it"
+  },
+  {
+   "t": 4.6,
+   "d": 0.2,
+   "text": "needs"
+  },
+  {
+   "t": 4.8,
+   "d": 0.72,
+   "text": "surgery."
+  }
+ ]
+}

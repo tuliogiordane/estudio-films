@@ -1,0 +1,81 @@
+{
+ "modelo": "eleven_v4",
+ "language_code": "en",
+ "nota": "EN. Falas do campo en de 02-roteiro.json (conferidas com brand/ressalvas-versoes-em-ingles.md). Teto: 3.000 caracteres nos três episódios (16, 17 e 12), com as marcas.",
+ "vozes": {
+  "lupa": "GDzHdQOi6jjf8zaXhCYD",
+  "nico": "plASsyS7JE6GCAvx9uIc"
+ },
+ "falas": [
+  {
+   "id": "gancho",
+   "quem": "nico",
+   "texto_v4": "[worried] Lupa, if I get a hair transplant, won't baldness take it too?"
+  },
+  {
+   "id": "nome",
+   "quem": "lupa",
+   "texto_v4": "[warm] Usually not. In a transplant, the hair comes from the back of the head."
+  },
+  {
+   "id": "piada",
+   "quem": "nico",
+   "texto_v4": "[amused] Move it up front? I never see that part anyway!"
+  },
+  {
+   "id": "dht",
+   "quem": "lupa",
+   "texto_v4": "[calm] In common baldness, a hormone called DHT slowly shrinks sensitive hairs."
+  },
+  {
+   "id": "resiste",
+   "quem": "lupa",
+   "texto_v4": "[curious] But the ones at the back usually resist it."
+  },
+  {
+   "id": "planta",
+   "quem": "lupa",
+   "texto_v4": "The team takes some of them and plants them where the hair is thinner."
+  },
+  {
+   "id": "leva",
+   "quem": "lupa",
+   "texto_v4": "[warm] And in their new spot, they usually stay resistant."
+  },
+  {
+   "id": "queda",
+   "quem": "lupa",
+   "texto_v4": "[calm] But in the first few weeks, many of those hairs fall out."
+  },
+  {
+   "id": "piada2",
+   "quem": "nico",
+   "texto_v4": "[surprised] They fell out?! My new hair already quit?"
+  },
+  {
+   "id": "volta",
+   "quem": "lupa",
+   "texto_v4": "[warm] Relax, that's normal. Months later, they grow back."
+  },
+  {
+   "id": "final",
+   "quem": "lupa",
+   "texto_v4": "The full result can take a year or more."
+  },
+  {
+   "id": "caso",
+   "quem": "lupa",
+   "texto_v4": "[warm] Every head is different: the team checks the donor area and explains the plan."
+  },
+  {
+   "id": "cta",
+   "quem": "nico",
+   "texto_v4": "[excited] Comment ROOTS and send this to someone who checks their hair in every mirror!"
+  },
+  {
+   "id": "fecho",
+   "quem": "lupa",
+   "texto_v4": "[warm] This video does not replace a medical consultation. Suture in Pixels."
+  }
+ ]
+}

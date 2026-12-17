@@ -1,0 +1,56 @@
+{
+ "text": "I'm Lupa! Come with me and look inside this artery.",
+ "duration": 3.52,
+ "words": [
+  {
+   "t": 0.08,
+   "d": 0.24,
+   "text": "I'm"
+  },
+  {
+   "t": 0.32,
+   "d": 0.88,
+   "text": "Lupa!"
+  },
+  {
+   "t": 1.2,
+   "d": 0.24,
+   "text": "Come"
+  },
+  {
+   "t": 1.44,
+   "d": 0.16,
+   "text": "with"
+  },
+  {
+   "t": 1.6,
+   "d": 0.24,
+   "text": "me"
+  },
+  {
+   "t": 1.84,
+   "d": 0.24,
+   "text": "and"
+  },
+  {
+   "t": 2.08,
+   "d": 0.24,
+   "text": "look"
+  },
+  {
+   "t": 2.32,
+   "d": 0.28,
+   "text": "inside"
+  },
+  {
+   "t": 2.6,
+   "d": 0.32,
+   "text": "this"
+  },
+  {
+   "t": 2.92,
+   "d": 0.6,
+   "text": "artery."
+  }
+ ]
+}

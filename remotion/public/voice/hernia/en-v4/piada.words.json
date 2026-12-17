@@ -1,0 +1,66 @@
+{
+ "text": "Yep! And it hides when I lie down. Is it playing hide-and-seek?",
+ "duration": 4.72,
+ "words": [
+  {
+   "t": 0.24,
+   "d": 0.8,
+   "text": "Yep!"
+  },
+  {
+   "t": 1.04,
+   "d": 0.16,
+   "text": "And"
+  },
+  {
+   "t": 1.2,
+   "d": 0.24,
+   "text": "it"
+  },
+  {
+   "t": 1.44,
+   "d": 0.4,
+   "text": "hides"
+  },
+  {
+   "t": 1.84,
+   "d": 0.16,
+   "text": "when"
+  },
+  {
+   "t": 2.0,
+   "d": 0.16,
+   "text": "I"
+  },
+  {
+   "t": 2.16,
+   "d": 0.16,
+   "text": "lie"
+  },
+  {
+   "t": 2.32,
+   "d": 0.8,
+   "text": "down."
+  },
+  {
+   "t": 3.12,
+   "d": 0.24,
+   "text": "Is"
+  },
+  {
+   "t": 3.36,
+   "d": 0.24,
+   "text": "it"
+  },
+  {
+   "t": 3.6,
+   "d": 0.28,
+   "text": "playing"
+  },
+  {
+   "t": 3.88,
+   "d": 0.84,
+   "text": "hide-and-seek?"
+  }
+ ]
+}

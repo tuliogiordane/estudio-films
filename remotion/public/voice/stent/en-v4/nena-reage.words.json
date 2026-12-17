@@ -1,0 +1,81 @@
+{
+ "text": "Through the wrist? I thought they opened the whole chest! Explain it to me properly.",
+ "duration": 5.6,
+ "words": [
+  {
+   "t": 0.16,
+   "d": 0.32,
+   "text": "Through"
+  },
+  {
+   "t": 0.48,
+   "d": 0.16,
+   "text": "the"
+  },
+  {
+   "t": 0.64,
+   "d": 0.88,
+   "text": "wrist?"
+  },
+  {
+   "t": 1.52,
+   "d": 0.2,
+   "text": "I"
+  },
+  {
+   "t": 1.72,
+   "d": 0.16,
+   "text": "thought"
+  },
+  {
+   "t": 1.88,
+   "d": 0.12,
+   "text": "they"
+  },
+  {
+   "t": 2.0,
+   "d": 0.32,
+   "text": "opened"
+  },
+  {
+   "t": 2.32,
+   "d": 0.2,
+   "text": "the"
+  },
+  {
+   "t": 2.52,
+   "d": 0.28,
+   "text": "whole"
+  },
+  {
+   "t": 2.8,
+   "d": 1.227,
+   "text": "chest!"
+  },
+  {
+   "t": 4.027,
+   "d": 0.373,
+   "text": "Explain"
+  },
+  {
+   "t": 4.4,
+   "d": 0.12,
+   "text": "it"
+  },
+  {
+   "t": 4.52,
+   "d": 0.12,
+   "text": "to"
+  },
+  {
+   "t": 4.64,
+   "d": 0.36,
+   "text": "me"
+  },
+  {
+   "t": 5.0,
+   "d": 0.6,
+   "text": "properly."
+  }
+ ]
+}

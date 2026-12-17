@@ -1,0 +1,46 @@
+{
+ "text": "They fell out?! My new hair already quit?",
+ "duration": 3.04,
+ "words": [
+  {
+   "t": 0.08,
+   "d": 0.36,
+   "text": "They"
+  },
+  {
+   "t": 0.44,
+   "d": 0.2,
+   "text": "fell"
+  },
+  {
+   "t": 0.64,
+   "d": 0.8,
+   "text": "out?!"
+  },
+  {
+   "t": 1.44,
+   "d": 0.16,
+   "text": "My"
+  },
+  {
+   "t": 1.6,
+   "d": 0.28,
+   "text": "new"
+  },
+  {
+   "t": 1.88,
+   "d": 0.2,
+   "text": "hair"
+  },
+  {
+   "t": 2.08,
+   "d": 0.48,
+   "text": "already"
+  },
+  {
+   "t": 2.56,
+   "d": 0.48,
+   "text": "quit?"
+  }
+ ]
+}

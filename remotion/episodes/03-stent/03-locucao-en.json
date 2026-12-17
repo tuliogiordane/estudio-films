@@ -1,0 +1,106 @@
+{
+ "modelo": "eleven_v4",
+ "nota": "Versão em inglês do stent (2026-12-14). Revisão de país: sem lei/direito/sistema de saúde. 'Crochê nas veias' mantido (trocadilho com a malha do stent). Mesmas vozes do PT (Raquel, Marcio, Edna).",
+ "vozes": {
+  "lupa": "GDzHdQOi6jjf8zaXhCYD",
+  "nico": "plASsyS7JE6GCAvx9uIc",
+  "nena": "FrCDCQwye0euHmliGxP9"
+ },
+ "falas": [
+  {
+   "id": "hook",
+   "quem": "lupa",
+   "texto_v4": "[curious] Imagine clearing a blocked artery in your heart... through the wrist?"
+  },
+  {
+   "id": "lupa",
+   "quem": "lupa",
+   "texto_v4": "[excited] I'm Lupa! Come with me and look inside this artery."
+  },
+  {
+   "id": "nena-reage",
+   "quem": "nena",
+   "texto_v4": "[surprised] Through the wrist? I thought they opened the whole chest! [warmly] Explain it to me properly."
+  },
+  {
+   "id": "coronaria",
+   "quem": "lupa",
+   "texto_v4": "The coronary artery is a tube that carries blood to the heart muscle."
+  },
+  {
+   "id": "placa",
+   "quem": "lupa",
+   "texto_v4": "Over the years, fat and cholesterol build up on the wall: that's plaque."
+  },
+  {
+   "id": "nico-encanador",
+   "quem": "nico",
+   "texto_v4": "[amused] Ah, so it's a clogged pipe! [mischievously] Call the plumber!"
+  },
+  {
+   "id": "menos-fluxo",
+   "quem": "lupa",
+   "texto_v4": "The plaque narrows the path, and less blood reaches the heart."
+  },
+  {
+   "id": "coagulo",
+   "quem": "lupa",
+   "texto_v4": "If the plaque ruptures, a clot can form and block the artery."
+  },
+  {
+   "id": "acesso",
+   "quem": "lupa",
+   "texto_v4": "To reopen it, the doctor goes in through an artery in the wrist, the radial."
+  },
+  {
+   "id": "cateter",
+   "quem": "lupa",
+   "texto_v4": "A thin catheter travels up the arteries of the arm to the heart."
+  },
+  {
+   "id": "balao",
+   "quem": "lupa",
+   "texto_v4": "At the blocked spot, a balloon is inflated and pushes the plaque against the wall."
+  },
+  {
+   "id": "stent",
+   "quem": "lupa",
+   "texto_v4": "Then the stent stays: a metal mesh that keeps the artery open."
+  },
+  {
+   "id": "croche",
+   "quem": "nena",
+   "texto_v4": "[amused] Oh my! Now that's what I call having crochet even in my veins!"
+  },
+  {
+   "id": "mas",
+   "quem": "lupa",
+   "texto_v4": "But the stent doesn't cure the cause: the artery can narrow again."
+  },
+  {
+   "id": "remedio",
+   "quem": "lupa",
+   "texto_v4": "That's why the doctor prescribes a clot-preventing medicine for the stent. Don't stop on your own."
+  },
+  {
+   "id": "entendi",
+   "quem": "nena",
+   "texto_v4": "[warmly] Got it! I'll take it on schedule, without forgetting."
+  },
+  {
+   "id": "aviso",
+   "quem": "lupa",
+   "texto_v4": "This video is informational and does not replace a visit with your doctor."
+  },
+  {
+   "id": "cta",
+   "quem": "lupa",
+   "texto_v4": "If you want to understand better, comment with the word HEART."
+  },
+  {
+   "id": "marca",
+   "quem": "lupa",
+   "texto_v4": "Suture in Pixels."
+  }
+ ]
+}

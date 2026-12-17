@@ -1,0 +1,46 @@
+{
+ "text": "The operation usually takes two to four hours.",
+ "duration": 3.28,
+ "words": [
+  {
+   "t": 0.0,
+   "d": 0.48,
+   "text": "The"
+  },
+  {
+   "t": 0.48,
+   "d": 0.48,
+   "text": "operation"
+  },
+  {
+   "t": 0.96,
+   "d": 0.48,
+   "text": "usually"
+  },
+  {
+   "t": 1.44,
+   "d": 0.4,
+   "text": "takes"
+  },
+  {
+   "t": 1.84,
+   "d": 0.24,
+   "text": "two"
+  },
+  {
+   "t": 2.08,
+   "d": 0.24,
+   "text": "to"
+  },
+  {
+   "t": 2.32,
+   "d": 0.24,
+   "text": "four"
+  },
+  {
+   "t": 2.56,
+   "d": 0.72,
+   "text": "hours."
+  }
+ ]
+}

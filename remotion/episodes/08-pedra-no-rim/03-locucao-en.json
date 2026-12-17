@@ -1,0 +1,22 @@
+{
+ "modelo": "eleven_v4",
+ "nota": "Versão em inglês da pedra no rim (2026-12-14). Revisão de país: sem lei/direito/sistema de saúde nas falas. Mesmas vozes do PT (Raquel, Marcio, André Luiz).",
+ "falas": [
+  {"id": "gancho", "quem": "nico", "texto": "[pained] Ouch! How can such a tiny stone hurt so much?"},
+  {"id": "onde", "quem": "lupa", "texto": "[calm] It could be a kidney stone. And the kidney sits right here, in the back, near the spine."},
+  {"id": "formacao", "quem": "lupa", "texto": "The stone forms inside the kidney and can travel down the ureter, the urine tube."},
+  {"id": "trava", "quem": "lupa", "texto": "When it gets stuck along the way, urine can't flow properly, and the pain begins."},
+  {"id": "surpresa1a", "quem": "lupa", "texto": "[calm] It comes suddenly, strong, and in waves."},
+  {"id": "surpresa1b", "quem": "lupa", "texto": "Each wave can last 20 to 60 minutes, and sometimes comes with nausea and vomiting."},
+  {"id": "silencio", "quem": "lupa", "texto": "Others are so small they don't hurt at all, and only show up on a scan."},
+  {"id": "pergunta-nico", "quem": "nico", "texto": "[worried] And mine, will it need surgery?"},
+  {"id": "surpresa2", "quem": "lupa", "texto": "[warm] Not always. When it's small, it usually passes on its own, through the urine."},
+  {"id": "piada", "quem": "zeca", "texto": "[amused] Nico, are you collecting stones?"},
+  {"id": "surpresa3a", "quem": "lupa", "texto": "[calm] If it's bigger, it can be treated without a big cut."},
+  {"id": "surpresa3b", "quem": "lupa", "texto": "Shock waves, applied from outside the body, break the stone into tiny pieces."},
+  {"id": "surpresa3c", "quem": "lupa", "texto": "Or a very thin tube goes up the urine's own path to the stone."},
+  {"id": "alerta", "quem": "lupa", "texto": "[serious] But fever, chills, or pain that's too strong need care right away."},
+  {"id": "cta", "quem": "zeca", "texto": "[excited] Comment STONE and send this to anyone who's been through it!"},
+  {"id": "fecho", "quem": "lupa", "texto": "[warm] This video does not replace a doctor's visit. Suture in Pixels."}
+ ]
+}

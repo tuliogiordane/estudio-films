@@ -1,0 +1,61 @@
+{
+ "text": "Comment AWAKE and send this to someone who won't believe it!",
+ "duration": 3.44,
+ "words": [
+  {
+   "t": 0.08,
+   "d": 0.36,
+   "text": "Comment"
+  },
+  {
+   "t": 0.44,
+   "d": 0.48,
+   "text": "AWAKE"
+  },
+  {
+   "t": 0.92,
+   "d": 0.24,
+   "text": "and"
+  },
+  {
+   "t": 1.16,
+   "d": 0.2,
+   "text": "send"
+  },
+  {
+   "t": 1.36,
+   "d": 0.16,
+   "text": "this"
+  },
+  {
+   "t": 1.52,
+   "d": 0.24,
+   "text": "to"
+  },
+  {
+   "t": 1.76,
+   "d": 0.28,
+   "text": "someone"
+  },
+  {
+   "t": 2.04,
+   "d": 0.2,
+   "text": "who"
+  },
+  {
+   "t": 2.24,
+   "d": 0.36,
+   "text": "won't"
+  },
+  {
+   "t": 2.6,
+   "d": 0.44,
+   "text": "believe"
+  },
+  {
+   "t": 3.04,
+   "d": 0.4,
+   "text": "it!"
+  }
+ ]
+}

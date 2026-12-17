@@ -1,0 +1,76 @@
+{
+ "text": "And if the prescription doesn't end up quite right, another surgery may be needed.",
+ "duration": 4.48,
+ "words": [
+  {
+   "t": 0.133,
+   "d": 0.107,
+   "text": "And"
+  },
+  {
+   "t": 0.24,
+   "d": 0.12,
+   "text": "if"
+  },
+  {
+   "t": 0.36,
+   "d": 0.16,
+   "text": "the"
+  },
+  {
+   "t": 0.52,
+   "d": 0.6,
+   "text": "prescription"
+  },
+  {
+   "t": 1.12,
+   "d": 0.28,
+   "text": "doesn't"
+  },
+  {
+   "t": 1.4,
+   "d": 0.12,
+   "text": "end"
+  },
+  {
+   "t": 1.52,
+   "d": 0.24,
+   "text": "up"
+  },
+  {
+   "t": 1.76,
+   "d": 0.4,
+   "text": "quite"
+  },
+  {
+   "t": 2.16,
+   "d": 0.64,
+   "text": "right,"
+  },
+  {
+   "t": 2.8,
+   "d": 0.4,
+   "text": "another"
+  },
+  {
+   "t": 3.2,
+   "d": 0.56,
+   "text": "surgery"
+  },
+  {
+   "t": 3.76,
+   "d": 0.12,
+   "text": "may"
+  },
+  {
+   "t": 3.88,
+   "d": 0.12,
+   "text": "be"
+  },
+  {
+   "t": 4.0,
+   "d": 0.48,
+   "text": "needed."
+  }
+ ]
+}

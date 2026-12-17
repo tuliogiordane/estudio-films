@@ -1,0 +1,61 @@
+{
+ "text": "Once the new heart beats, the machine hands the job back.",
+ "duration": 3.52,
+ "words": [
+  {
+   "t": 0.16,
+   "d": 0.28,
+   "text": "Once"
+  },
+  {
+   "t": 0.44,
+   "d": 0.12,
+   "text": "the"
+  },
+  {
+   "t": 0.56,
+   "d": 0.24,
+   "text": "new"
+  },
+  {
+   "t": 0.8,
+   "d": 0.32,
+   "text": "heart"
+  },
+  {
+   "t": 1.12,
+   "d": 0.64,
+   "text": "beats,"
+  },
+  {
+   "t": 1.76,
+   "d": 0.08,
+   "text": "the"
+  },
+  {
+   "t": 1.84,
+   "d": 0.48,
+   "text": "machine"
+  },
+  {
+   "t": 2.32,
+   "d": 0.32,
+   "text": "hands"
+  },
+  {
+   "t": 2.64,
+   "d": 0.2,
+   "text": "the"
+  },
+  {
+   "t": 2.84,
+   "d": 0.2,
+   "text": "job"
+  },
+  {
+   "t": 3.04,
+   "d": 0.48,
+   "text": "back."
+  }
+ ]
+}

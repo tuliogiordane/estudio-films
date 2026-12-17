@@ -1,0 +1,71 @@
+{
+ "text": "Vision improves within a few days, but it can take months to settle.",
+ "duration": 4.72,
+ "words": [
+  {
+   "t": 0.16,
+   "d": 0.4,
+   "text": "Vision"
+  },
+  {
+   "t": 0.56,
+   "d": 0.48,
+   "text": "improves"
+  },
+  {
+   "t": 1.04,
+   "d": 0.32,
+   "text": "within"
+  },
+  {
+   "t": 1.36,
+   "d": 0.08,
+   "text": "a"
+  },
+  {
+   "t": 1.44,
+   "d": 0.24,
+   "text": "few"
+  },
+  {
+   "t": 1.68,
+   "d": 0.88,
+   "text": "days,"
+  },
+  {
+   "t": 2.56,
+   "d": 0.24,
+   "text": "but"
+  },
+  {
+   "t": 2.8,
+   "d": 0.16,
+   "text": "it"
+  },
+  {
+   "t": 2.96,
+   "d": 0.2,
+   "text": "can"
+  },
+  {
+   "t": 3.16,
+   "d": 0.28,
+   "text": "take"
+  },
+  {
+   "t": 3.44,
+   "d": 0.4,
+   "text": "months"
+  },
+  {
+   "t": 3.84,
+   "d": 0.16,
+   "text": "to"
+  },
+  {
+   "t": 4.0,
+   "d": 0.72,
+   "text": "settle."
+  }
+ ]
+}

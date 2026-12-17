@@ -1,0 +1,36 @@
+{
+ "text": "Ele aparece quando você faz força?",
+ "duration": 2.48,
+ "words": [
+  {
+   "t": 0.08,
+   "d": 0.24,
+   "text": "Ele"
+  },
+  {
+   "t": 0.32,
+   "d": 0.64,
+   "text": "aparece"
+  },
+  {
+   "t": 0.96,
+   "d": 0.24,
+   "text": "quando"
+  },
+  {
+   "t": 1.2,
+   "d": 0.28,
+   "text": "você"
+  },
+  {
+   "t": 1.48,
+   "d": 0.32,
+   "text": "faz"
+  },
+  {
+   "t": 1.8,
+   "d": 0.68,
+   "text": "força?"
+  }
+ ]
+}

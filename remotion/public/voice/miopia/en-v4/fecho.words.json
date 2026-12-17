@@ -1,0 +1,76 @@
+{
+ "text": "This video does not replace a visit to an eye doctor. Suture in Pixels.",
+ "duration": 5.12,
+ "words": [
+  {
+   "t": 0.08,
+   "d": 0.24,
+   "text": "This"
+  },
+  {
+   "t": 0.32,
+   "d": 0.4,
+   "text": "video"
+  },
+  {
+   "t": 0.72,
+   "d": 0.32,
+   "text": "does"
+  },
+  {
+   "t": 1.04,
+   "d": 0.24,
+   "text": "not"
+  },
+  {
+   "t": 1.28,
+   "d": 0.4,
+   "text": "replace"
+  },
+  {
+   "t": 1.68,
+   "d": 0.08,
+   "text": "a"
+  },
+  {
+   "t": 1.76,
+   "d": 0.32,
+   "text": "visit"
+  },
+  {
+   "t": 2.08,
+   "d": 0.12,
+   "text": "to"
+  },
+  {
+   "t": 2.2,
+   "d": 0.12,
+   "text": "an"
+  },
+  {
+   "t": 2.32,
+   "d": 0.4,
+   "text": "eye"
+  },
+  {
+   "t": 2.72,
+   "d": 0.88,
+   "text": "doctor."
+  },
+  {
+   "t": 3.6,
+   "d": 0.56,
+   "text": "Suture"
+  },
+  {
+   "t": 4.16,
+   "d": 0.16,
+   "text": "in"
+  },
+  {
+   "t": 4.32,
+   "d": 0.8,
+   "text": "Pixels."
+  }
+ ]
+}

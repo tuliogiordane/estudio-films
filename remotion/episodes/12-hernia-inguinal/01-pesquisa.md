@@ -1,75 +1,65 @@
-# Episódio 12: hérnia inguinal. Pesquisa
+# Episódio 12: hérnia inguinal. Pesquisa (revisão de 2026-12-16)
 
-Data da consulta: 2026-12-10. Plataforma: Shorts/Reels/TikTok (vertical, só PT-BR). Duração-alvo 70 a 88 s (~1.000 a 1.150 caracteres de fala). Episódio novo, escrito para este tema.
-Fontes e links: `sources/hernia-inguinal.md`.
+Plataforma: YouTube Shorts (1080x1920; serve Reels/TikTok). Idiomas: PT-BR e EN. Data da consulta: 2026-12-16. Fontes completas (links, tipo, data): `sources/hernia-inguinal.md`. Versão anterior: `antigo/`.
 
 ## Fato central
-A hérnia inguinal é um caroço na virilha, em geral indolor ou com desconforto leve. A cirurgia depende de sexo e de sintomas. Homens sem sintomas podem só observar. Em mulheres, a cirurgia é indicada mesmo sem sintomas. Hérnia presa ou estrangulada é urgência (H1, H2, H3, H4).
+A hérnia inguinal é um caroço na virilha: parte de dentro (em geral intestino) empurra por um ponto fraco da parede da barriga. Costuma aparecer ou crescer com esforço, tosse ou peso, e tende a sumir deitado (H1, H3). Não se resolve sozinha: a cirurgia é o reparo, e a maioria acaba precisando dela (H1). A indicação muda por sexo e por sintomas (H1, H4, H5, H6, H7). Hérnia presa ou estrangulada pede ajuda médica na hora (H1, H4).
 
 ## Pergunta do espectador
-"Preciso operar esse caroço na virilha?" Resposta visual: o fluxo de decisão (homem ou mulher, com ou sem sintoma) e o caso de urgência.
-
-## Escolha do paciente
-Nico, o "você" do canal, adulto. A hérnia inguinal atinge adultos. Lupa explica.
+"O caroço some quando eu deito. Então não preciso operar?" Resposta: depende de quem tem a hérnia e de sintomas. Em homem sem sintoma, observar com o médico costuma ser seguro. Em mulher, a recomendação é operar mesmo sem sintoma.
 
 ## Problema → solução → mas
-- Problema: o caroço na virilha, que cresce em pé (H2, H4).
-- Solução: a cirurgia é indicada em mulheres e em homens com sintomas (H1, H3).
-- Mas: homens sem sintomas podem só observar (H1, H3). E hérnia presa ou estrangulada é urgência (H1, H3, H4).
+- Problema: o ponto fraco da virilha deixa um pedaço de dentro escapar e formar o caroço (H2, H3).
+- Solução: a cirurgia é o reparo; é a indicação em mulher e em homem com sintoma (H1, H5, H6).
+- Mas: homem sem sintoma pode esperar, com acompanhamento (H1, H4, H5). E hérnia presa ou estrangulada é emergência (H1, H4).
 
-## Três surpresas para o espectador
-1. O caroço muda com a posição: cresce em pé, diminui deitado (H2, H4, H3).
-2. Homem sem sintomas pode só observar. Mulher é operada mesmo sem sintomas (H1, H2, H3).
-3. Hérnia presa ou estrangulada é urgência, e a dor forte que não volta pede pronto-socorro (H1, H3, H4).
+## Surpresas (três, no roteiro)
+1. O caroço depende do esforço: cresce com tosse, peso e esforço, e tende a sumir deitado (H1, H3).
+2. Quem decide é o sexo e o sintoma: homem sem sintoma pode observar; mulher é operada mesmo sem sintoma (H1, H4, H5, H6, H7).
+3. Caroço preso que dói forte, ou com náusea, vômito, febre ou inchaço que cresce de repente, pede atendimento de emergência (H1, H3, H4).
 
-## Termos técnicos (para callouts)
-- Hérnia inguinal (caroço na virilha).
-- Virilha.
-- Hérnia presa (encarcerada) e estrangulada.
-- Observação (vigilância sem cirurgia).
-- Pronto-socorro.
+## Termos técnicos (callouts)
+- HÉRNIA INGUINAL / INGUINAL HERNIA
+- PONTO FRACO NA VIRILHA / WEAK SPOT IN THE GROIN
+- ESFORÇO FAZ CRESCER / STRAIN MAKES IT GROW
+- DEITADO, TENDE A SUMIR / LYING DOWN, IT FADES
+- HOMEM SEM SINTOMA: PODE OBSERVAR / MEN WITHOUT SYMPTOMS: CAN WATCH
+- MULHER: OPERAR MESMO SEM SINTOMA / WOMEN: OPERATE, EVEN WITHOUT SYMPTOMS
+- PRESO: AJUDA NA HORA / STUCK: HELP RIGHT AWAY
+- COMENTE: CAROÇO / COMMENT: LUMP
 
 ## Erros comuns que NÃO devem ser ditos
-- "A cirurgia precisa ser feita em até 4 horas": só resultado de busca, NÃO CONFIRMADO. Não usado.
-- "Hérnia sem sintoma nunca precisa de cirurgia": errado para mulheres (H1, H2).
-- Técnica (aberta, laparoscópica, malha): não lida em página. Não usado.
-- Probabilidade de sintoma em 2 anos (70%): só H1. Não usado.
-- Recuperação em dias ou semanas: não confirmado. Não usado.
-- Qualquer dado de hospital universitário brasileiro: não encontrado. Não usado.
-
-## Piadas: 8 opções (uma só no episódio)
-1. Zeca: "Então o caroço pode ganhar nome? Vou chamar de Gustavo!" Lupa: "Pode, meu filho. Mas ele precisa da avaliação do médico, mesmo assim." (usada)
-2. Zeca: "Se ele for do time do Corinthians, a gente faz torcida?" Lupa: "Torcida, não. Consulta, sim."
-3. Zeca: "Ele tem nome de caroço de bolo, então?" Lupa: "Bolo não, meu filho. Caroço, só na virilha."
-4. Zeca: "Posso dar um apelido, tipo Juvenal?" Lupa: "Pode, mas agenda a consulta antes."
-5. Zeca: "E se ele ficar com saudade e voltar sozinho?" Lupa: "Ele volta sozinho pra dentro, sim. Por isso ele some deitado."
-6. Zeca: "Então é um caroço tímido, que se esconde quando eu me deito?" Lupa: "Ele se esconde, sim. Mas não some pro médico."
-7. Zeca: "Vou correr com ele e ver se ele cansa primeiro." Lupa: "Ele cansa de você. Mas o cansaço não é diagnóstico."
-8. Zeca: "Ele pode ser meu segundo coração?" Lupa: "Não, meu filho. Coração é um só, e ele é de outra história."
-
-Melhor opção: nº 1. É a que tem o caroço como personagem e a resposta fala do ponto central (avaliação médica). Opção 5 explica a mudança com o corpo deitado, mas é mais longa e repete o que a cena já mostra.
+- "Hérnia some sozinha" ou "não precisa de cirurgia" sem condição. Só "pode observar" (homem sem sintoma), com acompanhamento.
+- Percentuais de homens e mulheres (27% e 3%) e "70% dos homens operam em 5 anos": só H1 confirma; não entram.
+- Hérnia presa é sempre emergência. O que as fontes dizem é: sinais de alerta e caso preso pedem ajuda médica na hora.
+- Técnicas (tela, laparoscopia), recuperação e tempo de volta ao trabalho: não confirmados como um só número; não entram.
+- Preço, fila, lei, direito do paciente, sistema de saúde de qualquer país: não entram.
+- "Sem risco" ou "não dói". Nenhuma fonte permite.
 
 ## Autoverificação (cada fato do roteiro → fonte 1 → fonte 2)
 
 | Fato no roteiro | Fonte 1 | Fonte 2 | Status |
 |---|---|---|---|
-| Caroço na virilha, em geral indolor ou com desconforto leve | H2 | H4 | ok |
-| Cresce em pé | H2 (aumenta em pé) | H4 (piora com esforço) | ok, H4 diz "esforço" |
-| Diminui deitado, volta para dentro | H2 | H3 | ok |
-| Homem sem sintomas: observação | H1 | H3 | ok |
-| Homem com sintomas: cirurgia | H1 | H3 | ok |
-| Mulher: cirurgia mesmo sem sintomas | H1 | H2 | ok |
-| Hérnia presa ou estrangulada é urgência | H1 | H3 | ok |
-| Dor forte que não volta, com náusea ou vômito: pronto-socorro | H3 | H4 | ok |
-| Aviso "não substitui consulta" | regra do canal | | ok |
+| Caroço na virilha (protuberância) | H1 ("bulge in the groin") | H3 ("bulge in the groin or scrotum") | ok |
+| Some ou achata deitado | H1 ("may get better when rest or lie down") | H3 ("flatten or disappear" deitado) | ok |
+| Ponto fraco da parede da barriga na virilha | H2 (fraqueza do músculo) | H3 ("weak spot in your groin area") | ok |
+| Pedaço de dentro (intestino) empurra por ali | H2 ("part of an internal organ, such as your bowel") | H3 ("tissue bulges") | ok |
+| Cresce ou aparece com esforço, tosse, peso | H1 (strain, lift, cough) | H3 (lifting, coughing, straining) | ok |
+| Homem sem sintoma pode observar com acompanhamento | H1 (safely delay; see a doctor regularly) | H4 ("you can probably wait") e H5 ("may not need treatment") | ok |
+| Cirurgia quando causa dor ou incômodo | H5 ("considered when ... symptoms such as pain") | H1 (maioria precisa de cirurgia) | ok |
+| Mulher: operar mesmo sem sintoma | H6 ("advised to have surgery ... too") | H7 ("watchful waiting is not indicated in women") | ok |
+| Mulher: risco de complicação maior | H6 ("risk of complications is higher") | H7 (emergência 3 a 4 vezes mais em mulheres) | ok |
+| Hérnia presa ou estrangulada: ajuda médica na hora | H1 ("seek medical help right away") | H4 ("medical emergency that requires immediate surgery") | ok |
+| Sinais: náusea, vômito, febre, dor forte, inchaço maior de repente | H1 (fever, nausea, vomiting, sudden severe pain, bulge suddenly larger) | H4 (nausea, vomiting, fever, tenderness, severe pain) | ok |
+| Aviso: não substitui consulta | Regra do canal (`brand/identidade.md`) | | ok |
 
-Frases sem fonte, retiradas: "A cirurgia é feita logo" foi mantida só como "urgência" (H3, H4). "Quem decide é o seu cirurgião": regra do canal.
-Nota: H2 e H3 são da mesma editora (MSD). Tratar como parcialmente independentes.
+Frases retiradas por falta de segunda fonte: percentuais de homens e mulheres; 70% em 5 anos; "em pé" como gatilho (só H1 fala em ficar em pé muito tempo); "pronto-socorro" e linhas de emergência de país.
 
 ## Validação
-`node scripts/publish/validate.mjs --platform tiktok --narration episodes/12-hernia-inguinal/02-roteiro.json`: 0 erros, 15 beats, 75 s.
+`node scripts/publish/validate.mjs --platform youtube-shorts --narration episodes/12-hernia-inguinal/02-roteiro.json --title "Caroço na VIRILHA: precisa operar?"`: 0 erros, 1 aviso (duração estimada 73 s, acima da faixa ideal de 30 a 60 s; teto 180 s). Com EN: 0 erros, 1 aviso (mesma duração). PT 836 caracteres de fala; EN 900 (sem as marcas de emoção).
 
 ## Pendências
-- Sem fonte universitária brasileira lida para hérnia. Não encontrei protocolo de hospital universitário. Buscar nos sites de HU-UFJF, HUCFF, Unicamp ou no Hospital de Clínicas (sites de cirurgia geral).
-- Voz do Nico (ElevenLabs v4) ainda não aprovada.
-- Técnicas e recuperação não confirmadas: não entram no roteiro.
+- Duração estimada 73 s pelo validador. Para perto de 60 s, cortar o beat `resposta-piada` (Lupa) ou `sintoma` na direção de cena.
+- Nenhuma fonte universitária brasileira lida para hérnia (H1 a H7 são de EUA, Reino Unido, Canadá, Alemanha e revisão internacional). Antes de publicar, conferir com revisão de cirurgião geral.
+- Os fatos de MedlinePlus, Mayo, Cleveland e Alberta não puderam ser abertos (ver `sources/hernia-inguinal.md`).
+- Voz do Nico (Marcio) e demais vozes: não geradas (sem ok).

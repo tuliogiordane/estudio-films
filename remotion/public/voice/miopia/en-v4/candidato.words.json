@@ -1,0 +1,91 @@
+{
+ "text": "Easy, kid: you usually need to be 18 or older, with a stable prescription for a year.",
+ "duration": 5.68,
+ "words": [
+  {
+   "t": 0.16,
+   "d": 0.56,
+   "text": "Easy,"
+  },
+  {
+   "t": 0.72,
+   "d": 0.72,
+   "text": "kid:"
+  },
+  {
+   "t": 1.44,
+   "d": 0.36,
+   "text": "you"
+  },
+  {
+   "t": 1.8,
+   "d": 0.28,
+   "text": "usually"
+  },
+  {
+   "t": 2.08,
+   "d": 0.12,
+   "text": "need"
+  },
+  {
+   "t": 2.2,
+   "d": 0.12,
+   "text": "to"
+  },
+  {
+   "t": 2.32,
+   "d": 0.28,
+   "text": "be"
+  },
+  {
+   "t": 2.6,
+   "d": 0.36,
+   "text": "18"
+  },
+  {
+   "t": 2.96,
+   "d": 0.16,
+   "text": "or"
+  },
+  {
+   "t": 3.12,
+   "d": 0.56,
+   "text": "older,"
+  },
+  {
+   "t": 3.68,
+   "d": 0.16,
+   "text": "with"
+  },
+  {
+   "t": 3.84,
+   "d": 0.24,
+   "text": "a"
+  },
+  {
+   "t": 4.08,
+   "d": 0.28,
+   "text": "stable"
+  },
+  {
+   "t": 4.36,
+   "d": 0.6,
+   "text": "prescription"
+  },
+  {
+   "t": 4.96,
+   "d": 0.16,
+   "text": "for"
+  },
+  {
+   "t": 5.12,
+   "d": 0.16,
+   "text": "a"
+  },
+  {
+   "t": 5.28,
+   "d": 0.4,
+   "text": "year."
+  }
+ ]
+}

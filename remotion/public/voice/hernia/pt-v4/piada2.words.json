@@ -1,0 +1,26 @@
+{
+ "text": "A tempo do desenho!",
+ "duration": 1.84,
+ "words": [
+  {
+   "t": 0.069,
+   "d": 0.171,
+   "text": "A"
+  },
+  {
+   "t": 0.24,
+   "d": 0.36,
+   "text": "tempo"
+  },
+  {
+   "t": 0.6,
+   "d": 0.12,
+   "text": "do"
+  },
+  {
+   "t": 0.72,
+   "d": 1.12,
+   "text": "desenho!"
+  }
+ ]
+}

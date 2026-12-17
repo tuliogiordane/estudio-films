@@ -1,0 +1,41 @@
+{
+ "text": "Oh, so Grandma's little window got foggy!",
+ "duration": 3.15,
+ "words": [
+  {
+   "t": 0.157,
+   "d": 0.472,
+   "text": "Oh,"
+  },
+  {
+   "t": 0.629,
+   "d": 0.315,
+   "text": "so"
+  },
+  {
+   "t": 0.944,
+   "d": 0.551,
+   "text": "Grandma's"
+  },
+  {
+   "t": 1.495,
+   "d": 0.236,
+   "text": "little"
+  },
+  {
+   "t": 1.731,
+   "d": 0.393,
+   "text": "window"
+  },
+  {
+   "t": 2.124,
+   "d": 0.275,
+   "text": "got"
+  },
+  {
+   "t": 2.399,
+   "d": 0.75,
+   "text": "foggy!"
+  }
+ ]
+}

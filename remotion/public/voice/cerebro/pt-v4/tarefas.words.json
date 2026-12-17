@@ -1,0 +1,51 @@
+{
+ "text": "Enquanto isso, o paciente conta, lê e nomeia figuras.",
+ "duration": 4.24,
+ "words": [
+  {
+   "t": 0.0,
+   "d": 0.48,
+   "text": "Enquanto"
+  },
+  {
+   "t": 0.48,
+   "d": 0.44,
+   "text": "isso,"
+  },
+  {
+   "t": 0.92,
+   "d": 0.12,
+   "text": "o"
+  },
+  {
+   "t": 1.04,
+   "d": 0.64,
+   "text": "paciente"
+  },
+  {
+   "t": 1.68,
+   "d": 0.72,
+   "text": "conta,"
+  },
+  {
+   "t": 2.4,
+   "d": 0.4,
+   "text": "lê"
+  },
+  {
+   "t": 2.8,
+   "d": 0.16,
+   "text": "e"
+  },
+  {
+   "t": 2.96,
+   "d": 0.48,
+   "text": "nomeia"
+  },
+  {
+   "t": 3.44,
+   "d": 0.8,
+   "text": "figuras."
+  }
+ ]
+}

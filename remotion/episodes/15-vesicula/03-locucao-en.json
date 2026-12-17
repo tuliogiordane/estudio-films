@@ -1,0 +1,70 @@
+{
+ "modelo": "eleven_v4",
+ "nota": "Ep. 15 EN. Falas do campo 'en' de 02-roteiro.json. Teto: 1.900 caracteres somando os Eps. 14 e 15.",
+ "vozes": {
+  "lupa": "GDzHdQOi6jjf8zaXhCYD",
+  "zeca": "71UaF1rBHO8vXlliAqQg"
+ },
+ "falas": [
+  {
+   "id": "gancho",
+   "quem": "lupa",
+   "texto_v4": "[curious] Can you live without a whole organ? Without this one, you can."
+  },
+  {
+   "id": "bolsinha",
+   "quem": "lupa",
+   "texto_v4": "[warm] It's the gallbladder, a small pouch right under the liver."
+  },
+  {
+   "id": "bile",
+   "quem": "lupa",
+   "texto_v4": "[calm] The liver makes bile, a fluid that helps digest fat."
+  },
+  {
+   "id": "guarda",
+   "quem": "lupa",
+   "texto_v4": "Between meals, the gallbladder stores it, like a reservoir."
+  },
+  {
+   "id": "solta",
+   "quem": "lupa",
+   "texto_v4": "[warm] When you eat, it squeezes and sends the bile into the intestine."
+  },
+  {
+   "id": "pedra",
+   "quem": "lupa",
+   "texto_v4": "Sometimes little stones block the gallbladder's exit, and removing it often helps."
+  },
+  {
+   "id": "caminho",
+   "quem": "lupa",
+   "texto_v4": "[calm] Without it, bile flows straight from the liver to the intestine, with no stop."
+  },
+  {
+   "id": "vida",
+   "quem": "lupa",
+   "texto_v4": "[warm] For many people, life goes on almost the same."
+  },
+  {
+   "id": "gordura",
+   "quem": "lupa",
+   "texto_v4": "[calm] But at first, a lot of fat at once may not sit well."
+  },
+  {
+   "id": "diarreia",
+   "quem": "lupa",
+   "texto_v4": "[warm] Diarrhea can show up too, and it usually passes with time."
+  },
+  {
+   "id": "cta",
+   "quem": "zeca",
+   "texto_v4": "[excited] Comment ORGAN and send this to someone who's had their gallbladder out!"
+  },
+  {
+   "id": "fecho",
+   "quem": "lupa",
+   "texto_v4": "[warm] This video is educational and does not replace a doctor visit. Suture in Pixels."
+  }
+ ]
+}

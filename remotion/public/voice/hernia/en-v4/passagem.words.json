@@ -1,0 +1,71 @@
+{
+ "text": "Before birth, a passage here should close. Yours left a tiny door open.",
+ "duration": 5.6,
+ "words": [
+  {
+   "t": 0.08,
+   "d": 0.48,
+   "text": "Before"
+  },
+  {
+   "t": 0.56,
+   "d": 0.72,
+   "text": "birth,"
+  },
+  {
+   "t": 1.28,
+   "d": 0.16,
+   "text": "a"
+  },
+  {
+   "t": 1.44,
+   "d": 0.56,
+   "text": "passage"
+  },
+  {
+   "t": 2.0,
+   "d": 0.28,
+   "text": "here"
+  },
+  {
+   "t": 2.28,
+   "d": 0.4,
+   "text": "should"
+  },
+  {
+   "t": 2.68,
+   "d": 0.84,
+   "text": "close."
+  },
+  {
+   "t": 3.52,
+   "d": 0.4,
+   "text": "Yours"
+  },
+  {
+   "t": 3.92,
+   "d": 0.24,
+   "text": "left"
+  },
+  {
+   "t": 4.16,
+   "d": 0.16,
+   "text": "a"
+  },
+  {
+   "t": 4.32,
+   "d": 0.4,
+   "text": "tiny"
+  },
+  {
+   "t": 4.72,
+   "d": 0.32,
+   "text": "door"
+  },
+  {
+   "t": 5.04,
+   "d": 0.56,
+   "text": "open."
+  }
+ ]
+}

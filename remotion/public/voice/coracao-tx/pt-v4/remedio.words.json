@@ -1,0 +1,51 @@
+{
+ "text": "E remédio contra rejeição todo dia, pra vida toda.",
+ "duration": 4.0,
+ "words": [
+  {
+   "t": 0.137,
+   "d": 0.143,
+   "text": "E"
+  },
+  {
+   "t": 0.28,
+   "d": 0.44,
+   "text": "remédio"
+  },
+  {
+   "t": 0.72,
+   "d": 0.32,
+   "text": "contra"
+  },
+  {
+   "t": 1.04,
+   "d": 0.72,
+   "text": "rejeição"
+  },
+  {
+   "t": 1.76,
+   "d": 0.4,
+   "text": "todo"
+  },
+  {
+   "t": 2.16,
+   "d": 0.64,
+   "text": "dia,"
+  },
+  {
+   "t": 2.8,
+   "d": 0.24,
+   "text": "pra"
+  },
+  {
+   "t": 3.04,
+   "d": 0.4,
+   "text": "vida"
+  },
+  {
+   "t": 3.44,
+   "d": 0.56,
+   "text": "toda."
+  }
+ ]
+}

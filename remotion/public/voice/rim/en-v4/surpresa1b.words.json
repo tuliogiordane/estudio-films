@@ -1,0 +1,81 @@
+{
+ "text": "Each wave can last 20 to 60 minutes, and sometimes comes with nausea and vomiting.",
+ "duration": 5.6,
+ "words": [
+  {
+   "t": 0.0,
+   "d": 0.32,
+   "text": "Each"
+  },
+  {
+   "t": 0.32,
+   "d": 0.32,
+   "text": "wave"
+  },
+  {
+   "t": 0.64,
+   "d": 0.16,
+   "text": "can"
+  },
+  {
+   "t": 0.8,
+   "d": 0.32,
+   "text": "last"
+  },
+  {
+   "t": 1.12,
+   "d": 0.4,
+   "text": "20"
+  },
+  {
+   "t": 1.52,
+   "d": 0.36,
+   "text": "to"
+  },
+  {
+   "t": 1.88,
+   "d": 0.36,
+   "text": "60"
+  },
+  {
+   "t": 2.24,
+   "d": 0.68,
+   "text": "minutes,"
+  },
+  {
+   "t": 2.92,
+   "d": 0.2,
+   "text": "and"
+  },
+  {
+   "t": 3.12,
+   "d": 0.64,
+   "text": "sometimes"
+  },
+  {
+   "t": 3.76,
+   "d": 0.24,
+   "text": "comes"
+  },
+  {
+   "t": 4.0,
+   "d": 0.16,
+   "text": "with"
+  },
+  {
+   "t": 4.16,
+   "d": 0.56,
+   "text": "nausea"
+  },
+  {
+   "t": 4.72,
+   "d": 0.16,
+   "text": "and"
+  },
+  {
+   "t": 4.88,
+   "d": 0.72,
+   "text": "vomiting."
+  }
+ ]
+}

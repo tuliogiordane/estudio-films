@@ -1,0 +1,853 @@
+{
+ "_nota": "Decupagem do Ep. 14 (transplante de rim). AGUARDA o 'de acordo' do Tulio no 04c-plano-direcao.md. Nada de voz, imagem, render ou código foi gerado. Tempos ESTIMADOS por número de caracteres (o maior entre PT e EN), sobre 60 s de fala; os reais vêm da voz.",
+ "formato": {
+  "plataformas": [
+   "youtube-shorts",
+   "instagram-reels",
+   "tiktok"
+  ],
+  "largura": 1080,
+  "altura": 1920,
+  "fps": 30,
+  "idiomas": [
+   "pt",
+   "en"
+  ],
+  "duracao_s_est": 62.4
+ },
+ "regras": {
+  "safeZone": "nada essencial abaixo de y 1380",
+  "legenda": "palavra a palavra, y 1240-1350",
+  "chamadas": "alto, y 170-300",
+  "capa": "só a pergunta curta (mais a imagem), dentro de y 300-1600",
+  "cores": {
+   "rinsAntigos": "cinza apagado",
+   "novoEMarcacoes": "#5fe3b5",
+   "tempo": "#ffd84a"
+  },
+  "pulsoDeLuz": "um só, no 3 do plano 9",
+  "sangue": "nenhum",
+  "movimento": "só humano",
+  "ladoAnatomico": "rim novo desenhado na fossa ilíaca DIREITA do Nico (esquerda da tela de frente); o lado nunca é falado nem escrito",
+  "planos": "beat acima de 6 s = 2 planos; se a voz real esticar um plano acima de 6 s, dividir de novo",
+  "trilha": "sfx/identidade/trilha-a.wav, sem ambiente, -14 LUFS"
+ },
+ "animacaoPtEn": {
+  "regra": "mesmo código, cenas e câmeras; só mudam textos e áudio. Cada ação começa numa palavra-marca lida do words.json de cada idioma; entra_na_palavra é dada em PT e terá equivalente EN.",
+  "arquivoDeTextos": "na fase de código: src/episodes/rim14/text.ts, a partir do bloco 'textos'. Nenhum texto fixo nas cenas."
+ },
+ "elenco": {
+  "nico": "nico_v4, paciente, sem voz",
+  "lupa": "lupa_v3, Raquel, jaleco",
+  "zeca": "zeca_v3, Andre Luiz, só no CTA",
+  "maos": "maos.glb, só luvas e pinça"
+ },
+ "cortes": [
+  {
+   "id": "C1",
+   "nome": "O enigma",
+   "beats": [
+    "gancho",
+    "nome",
+    "velho"
+   ],
+   "inicio_s_est": 0,
+   "fim_s_est": 13.9
+  },
+  {
+   "id": "C2",
+   "nome": "A chegada",
+   "beats": [
+    "lugar",
+    "caixa"
+   ],
+   "inicio_s_est": 13.9,
+   "fim_s_est": 24.3
+  },
+  {
+   "id": "C3",
+   "nome": "Os três encaixes",
+   "beats": [
+    "vasos",
+    "ureter"
+   ],
+   "inicio_s_est": 24.3,
+   "fim_s_est": 36.9
+  },
+  {
+   "id": "C4",
+   "nome": "Três no corpo",
+   "beats": [
+    "tempo",
+    "tres-rins"
+   ],
+   "inicio_s_est": 36.9,
+   "fim_s_est": 44.7
+  },
+  {
+   "id": "C5",
+   "nome": "Fecho",
+   "beats": [
+    "mas",
+    "cta",
+    "fecho",
+    "cartao-final"
+   ],
+   "inicio_s_est": 44.7,
+   "fim_s_est": 62.4
+  }
+ ],
+ "beats": [
+  {
+   "id": "gancho",
+   "corte": "C1",
+   "fala_ref": "02-roteiro.json#gancho",
+   "quemFala": "lupa",
+   "callout": null,
+   "popup": null,
+   "hud": null,
+   "medidor": null,
+   "adesivos": [
+    "capaPergunta"
+   ],
+   "planos": [
+    {
+     "id": "1",
+     "duracao_s_est": 5.1,
+     "entra_na_palavra": null,
+     "plano": "PA (coxas para cima) + caixa",
+     "angulo": "nível do olhar, frontal",
+     "movimento": "quadro 0 = capa, parado 1 s; depois dolly in de 8% em direção ao tronco",
+     "emCena": [
+      "nico",
+      "caixaTermica"
+     ],
+     "acao": "CAPA. Nico em pé, corpo translúcido, cabeça opaca, olhando para a câmera com cara de dúvida. Os dois rins antigos apagados no alto. Caixa térmica fechada na bancada, ao lado (lado direito do quadro). Só a pergunta escrita. Na palavra \"antigos\" os dois rins ganham contorno tracejado.",
+     "cenario": "prancha-teal",
+     "sfx": [
+      "identidade/trilha-a",
+      "identidade/zoom-entra"
+     ],
+     "transicaoSaida": "corte seco",
+     "inicio_s_est": 0,
+     "fim_s_est": 5.1
+    }
+   ]
+  },
+  {
+   "id": "nome",
+   "corte": "C1",
+   "fala_ref": "02-roteiro.json#nome",
+   "quemFala": "lupa",
+   "callout": {
+    "chave": "nome",
+    "posicao": "alto, y 170-300"
+   },
+   "popup": null,
+   "hud": "etapa1",
+   "medidor": null,
+   "adesivos": [],
+   "planos": [
+    {
+     "id": "2",
+     "duracao_s_est": 4.4,
+     "entra_na_palavra": null,
+     "plano": "PM (Lupa e caixa)",
+     "angulo": "leve contra-plongée (10°)",
+     "movimento": "estático; tilt curto do rosto da Lupa até a tampa na batida",
+     "emCena": [
+      "lupa",
+      "caixaTermica"
+     ],
+     "acao": "Lupa entra pela direita e bate de leve na tampa com o aro da lupa (cotovelo e punho). Na batida a tampa treme e solta um floco 2D.",
+     "cenario": "prancha-teal",
+     "sfx": [
+      "whoosh",
+      "tap",
+      "identidade/rotulo"
+     ],
+     "transicaoSaida": "corte seco",
+     "inicio_s_est": 5.1,
+     "fim_s_est": 9.5
+    }
+   ]
+  },
+  {
+   "id": "velho",
+   "corte": "C1",
+   "fala_ref": "02-roteiro.json#velho",
+   "quemFala": "lupa",
+   "callout": null,
+   "popup": {
+    "quem": "lupa",
+    "posicao": "alto à direita, x 750-1040, y 340-620",
+    "obs": "boca sincronizada; fora do lado da bacia onde entra o rim"
+   },
+   "hud": "etapa1",
+   "medidor": null,
+   "adesivos": [
+    "rotuloRinsAntigos",
+    "marcasCostasFrente"
+   ],
+   "planos": [
+    {
+     "id": "3",
+     "duracao_s_est": 4.4,
+     "entra_na_palavra": null,
+     "plano": "PM de perfil (tronco e bacia)",
+     "angulo": "nível do olhar, 90° de perfil",
+     "movimento": "câmera parada; o Nico vira 1/4 sobre os próprios pés nos primeiros 0,8 s",
+     "emCena": [
+      "nico"
+     ],
+     "acao": "De perfil, os dois rins aparecem atrás, junto à coluna, no alto do abdômen. Recebem rótulo \"RINS ANTIGOS\" e continuam cinza, sem mudar. Seta curta \"COSTAS\" / \"FRENTE\" para orientar.",
+     "cenario": "prancha-teal",
+     "sfx": [
+      "tick"
+     ],
+     "transicaoSaida": "continuidade (mesma câmera)",
+     "inicio_s_est": 9.5,
+     "fim_s_est": 13.9
+    }
+   ]
+  },
+  {
+   "id": "lugar",
+   "corte": "C2",
+   "fala_ref": "02-roteiro.json#lugar",
+   "quemFala": "lupa",
+   "callout": {
+    "chave": "lugar",
+    "posicao": "alto, y 170-300"
+   },
+   "popup": {
+    "quem": "lupa",
+    "posicao": "alto à direita, x 750-1040, y 340-620",
+    "obs": "boca sincronizada; fora do lado da bacia onde entra o rim"
+   },
+   "hud": "etapa2",
+   "medidor": null,
+   "adesivos": [
+    "arcoTrajeto",
+    "contornoDestino",
+    "contornoBacia"
+   ],
+   "planos": [
+    {
+     "id": "4A",
+     "duracao_s_est": 3.4,
+     "entra_na_palavra": null,
+     "plano": "PM de perfil (tronco e bacia)",
+     "angulo": "nível do olhar, perfil",
+     "movimento": "mesma câmera do 3; pedestal desce acompanhando a ponta do arco",
+     "emCena": [
+      "nico"
+     ],
+     "acao": "Um arco menta tracejado sai da direção da caixa (fora do quadro) e desce até a frente e embaixo da barriga. É uma seta de diagrama, não o órgão atravessando a pele. Rins antigos seguem visíveis no alto e atrás.",
+     "cenario": "prancha-teal",
+     "sfx": [
+      "whoosh-low"
+     ],
+     "transicaoSaida": "corte seco no eixo (mais perto)",
+     "inicio_s_est": 13.9,
+     "fim_s_est": 17.3
+    },
+    {
+     "id": "4B",
+     "duracao_s_est": 2.7,
+     "entra_na_palavra": "na frente",
+     "plano": "PD da bacia, de perfil",
+     "angulo": "nível do olhar, perfil",
+     "movimento": "dolly in de 8% e para",
+     "emCena": [
+      "nico"
+     ],
+     "acao": "Na ponta do arco surge o contorno tracejado em forma de rim, junto ao osso da bacia. O contorno fica vazio: o rim ainda está na caixa.",
+     "cenario": "prancha-teal",
+     "sfx": [
+      "identidade/rotulo"
+     ],
+     "transicaoSaida": "whip pan de volta pelo arco até a caixa",
+     "inicio_s_est": 17.3,
+     "fim_s_est": 20.0
+    }
+   ]
+  },
+  {
+   "id": "caixa",
+   "corte": "C2",
+   "fala_ref": "02-roteiro.json#caixa",
+   "quemFala": "lupa",
+   "callout": {
+    "chave": "caixa",
+    "posicao": "alto, y 170-300"
+   },
+   "popup": null,
+   "hud": "etapa2",
+   "medidor": null,
+   "adesivos": [
+    "flocos",
+    "termometroSemNumero"
+   ],
+   "planos": [
+    {
+     "id": "5A",
+     "duracao_s_est": 1.7,
+     "entra_na_palavra": null,
+     "plano": "POV de dentro da caixa (ponto de vista do rim)",
+     "angulo": "nadir",
+     "movimento": "estático; só a tampa abre",
+     "emCena": [
+      "lupa",
+      "maos"
+     ],
+     "acao": "Tela escura, a tampa abre por cima: entra luz, borda de gelo em blocos, o rosto da Lupa e a lâmpada cirúrgica vistos de baixo.",
+     "cenario": "interior-caixa",
+     "sfx": [
+      "unfold",
+      "chime"
+     ],
+     "transicaoSaida": "corte seco",
+     "inicio_s_est": 20.0,
+     "fim_s_est": 21.7
+    },
+    {
+     "id": "5B",
+     "duracao_s_est": 2.6,
+     "entra_na_palavra": "gelo",
+     "plano": "PD",
+     "angulo": "zenital",
+     "movimento": "dolly in de 6%",
+     "emCena": [
+      "caixaTermica",
+      "rimNovo"
+     ],
+     "acao": "De cima: o rim novo, cinza-rosado e liso, dentro de um recipiente com solução fria, cercado de gelo. Flocos 2D e termômetro 2D sem número.",
+     "cenario": "interior-caixa",
+     "sfx": [
+      "drip",
+      "identidade/rotulo"
+     ],
+     "transicaoSaida": "corte seco",
+     "inicio_s_est": 21.7,
+     "fim_s_est": 24.3
+    }
+   ]
+  },
+  {
+   "id": "vasos",
+   "corte": "C3",
+   "fala_ref": "02-roteiro.json#vasos",
+   "quemFala": "lupa",
+   "callout": {
+    "chave": "vasos",
+    "posicao": "alto, y 170-300"
+   },
+   "popup": {
+    "quem": "lupa",
+    "posicao": "alto à direita, x 750-1040, y 340-620",
+    "obs": "boca sincronizada; fora do lado da bacia onde entra o rim"
+   },
+   "hud": "etapa3 + tres-encaixes",
+   "medidor": null,
+   "adesivos": [
+    "rotuloArteria",
+    "rotuloVeia"
+   ],
+   "planos": [
+    {
+     "id": "6A",
+     "duracao_s_est": 3.6,
+     "entra_na_palavra": null,
+     "plano": "PM da bacia (diagrama 2D sobre o corpo)",
+     "angulo": "frontal, nível do olhar",
+     "movimento": "tilt down lento seguindo os vasos da bacia até a coxa",
+     "emCena": [
+      "nico"
+     ],
+     "acao": "Nico de frente outra vez. Acendem os dois tubos (dois tons de menta) que passam pela bacia e descem para a perna. O rim novo aparece ao lado do destino, ainda solto.",
+     "cenario": "prancha-teal",
+     "sfx": [
+      "whoosh",
+      "identidade/rotulo"
+     ],
+     "transicaoSaida": "corte seco no eixo (mais perto)",
+     "inicio_s_est": 24.3,
+     "fim_s_est": 27.9
+    },
+    {
+     "id": "6B",
+     "duracao_s_est": 4.0,
+     "entra_na_palavra": "A artéria",
+     "plano": "PD dos dois encaixes",
+     "angulo": "frontal, nível do olhar",
+     "movimento": "estático; dolly in de 8% só antes do primeiro encaixe",
+     "emCena": [
+      "rimNovo",
+      "maos"
+     ],
+     "acao": "Mãos enluvadas seguram o rim. A artéria encosta e encaixa (rótulo ARTÉRIA), depois a veia (rótulo VEIA). Dois dos três pontos do HUD acendem. Sem agulha, sem sangue, sem o rim mudar de cor.",
+     "cenario": "prancha-teal",
+     "sfx": [
+      "tap",
+      "tap"
+     ],
+     "transicaoSaida": "match cut na ponta solta do ureter",
+     "inicio_s_est": 27.9,
+     "fim_s_est": 31.9
+    }
+   ]
+  },
+  {
+   "id": "ureter",
+   "corte": "C3",
+   "fala_ref": "02-roteiro.json#ureter",
+   "quemFala": "lupa",
+   "callout": {
+    "chave": "ureter",
+    "posicao": "alto, y 170-300"
+   },
+   "popup": {
+    "quem": "lupa",
+    "posicao": "alto à direita, x 750-1040, y 340-620",
+    "obs": "boca sincronizada; fora do lado da bacia onde entra o rim"
+   },
+   "hud": "etapa3 + tres-encaixes",
+   "medidor": null,
+   "adesivos": [
+    "rotuloUreter",
+    "rotuloBexiga",
+    "setasUrina"
+   ],
+   "planos": [
+    {
+     "id": "7",
+     "duracao_s_est": 5.0,
+     "entra_na_palavra": null,
+     "plano": "PD (rim novo e bexiga)",
+     "angulo": "três quartos, plongée leve (20°)",
+     "movimento": "travelling curto do rim até a bexiga, acompanhando o ureter; para e fica",
+     "emCena": [
+      "rimNovo",
+      "bexiga",
+      "maos"
+     ],
+     "acao": "A pinça leva a ponta do ureter até o alto da bexiga; o ponto de união fecha com um anel menta (terceiro ponto do HUD). Setas pequenas mostram o sentido da urina: rim → bexiga.",
+     "cenario": "prancha-teal",
+     "sfx": [
+      "tap",
+      "drip",
+      "identidade/rotulo"
+     ],
+     "transicaoSaida": "corte seco",
+     "inicio_s_est": 31.9,
+     "fim_s_est": 36.9
+    }
+   ]
+  },
+  {
+   "id": "tempo",
+   "corte": "C4",
+   "fala_ref": "02-roteiro.json#tempo",
+   "quemFala": "lupa",
+   "callout": {
+    "chave": "tempo",
+    "posicao": "alto, y 170-300"
+   },
+   "popup": {
+    "quem": "lupa",
+    "posicao": "alto à direita, x 750-1040, y 340-620",
+    "obs": "boca sincronizada; fora do lado da bacia onde entra o rim"
+   },
+   "hud": "etapa4",
+   "medidor": null,
+   "adesivos": [
+    "mostradorFaixa"
+   ],
+   "planos": [
+    {
+     "id": "8",
+     "duracao_s_est": 3.6,
+     "entra_na_palavra": null,
+     "plano": "2D em tela cheia",
+     "angulo": "frontal",
+     "movimento": "estático",
+     "emCena": [],
+     "acao": "Mostrador analógico grande: o ponteiro anda e pinta uma fatia amarela entre a marca de 2 h e a de 4 h (números 2 e 4).",
+     "cenario": "relogio-2d",
+     "sfx": [
+      "tick",
+      "chime"
+     ],
+     "transicaoSaida": "corte seco",
+     "inicio_s_est": 36.9,
+     "fim_s_est": 40.5
+    }
+   ]
+  },
+  {
+   "id": "tres-rins",
+   "corte": "C4",
+   "fala_ref": "02-roteiro.json#tres-rins",
+   "quemFala": "lupa",
+   "callout": {
+    "chave": "tres-rins",
+    "posicao": "alto, y 170-300"
+   },
+   "popup": {
+    "quem": "lupa",
+    "posicao": "alto à direita, x 750-1040, y 340-620",
+    "obs": "boca sincronizada; fora do lado da bacia onde entra o rim"
+   },
+   "hud": "etapa4",
+   "medidor": null,
+   "adesivos": [
+    "contador123"
+   ],
+   "planos": [
+    {
+     "id": "9",
+     "duracao_s_est": 4.2,
+     "entra_na_palavra": null,
+     "plano": "PD do rim novo → PI",
+     "angulo": "nível do olhar, frontal",
+     "movimento": "dolly out contínuo até o corpo inteiro e para antes da contagem",
+     "emCena": [
+      "nico"
+     ],
+     "acao": "A câmera afasta do rim novo até o Nico inteiro. Os três contornos acendem um por vez: 1, 2 (antigos, no alto) e 3 (novo, embaixo). PULSO DE LUZ único no 3.",
+     "cenario": "prancha-teal",
+     "sfx": [
+      "identidade/zoom-sai",
+      "tick",
+      "tick",
+      "identidade/pulso"
+     ],
+     "transicaoSaida": "corte seco",
+     "inicio_s_est": 40.5,
+     "fim_s_est": 44.7
+    }
+   ]
+  },
+  {
+   "id": "mas",
+   "corte": "C5",
+   "fala_ref": "02-roteiro.json#mas",
+   "quemFala": "lupa",
+   "callout": {
+    "chave": "mas",
+    "posicao": "alto, y 170-300"
+   },
+   "popup": null,
+   "hud": null,
+   "medidor": null,
+   "adesivos": [],
+   "planos": [
+    {
+     "id": "10",
+     "duracao_s_est": 5.4,
+     "entra_na_palavra": null,
+     "plano": "PC (Lupa e Nico)",
+     "angulo": "nível do olhar",
+     "movimento": "estático",
+     "emCena": [
+      "lupa",
+      "nico"
+     ],
+     "acao": "Lupa ao lado do Nico (três contornos ainda marcados) baixa a lupa e fala para a câmera. Nico vira o rosto para ela.",
+     "cenario": "prancha-teal",
+     "sfx": [
+      "whoosh"
+     ],
+     "transicaoSaida": "corte seco",
+     "inicio_s_est": 44.7,
+     "fim_s_est": 50.1
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "corte": "C5",
+   "fala_ref": "02-roteiro.json#cta",
+   "quemFala": "zeca",
+   "callout": {
+    "chave": "cta",
+    "posicao": "alto, y 170-300"
+   },
+   "popup": null,
+   "hud": null,
+   "medidor": null,
+   "adesivos": [
+    "caixaComentario",
+    "tresRinsBlocos"
+   ],
+   "planos": [
+    {
+     "id": "11",
+     "duracao_s_est": 4.6,
+     "entra_na_palavra": null,
+     "plano": "PA",
+     "angulo": "leve contra-plongée (8°)",
+     "movimento": "estático; push-in de 3% na palavra \"TRÊS\"",
+     "emCena": [
+      "zeca"
+     ],
+     "acao": "Zeca aponta para a caixa de comentário 2D, onde a palavra TRÊS é digitada; três rins de blocos ao fundo.",
+     "cenario": "prancha-teal",
+     "sfx": [
+      "pop",
+      "type"
+     ],
+     "transicaoSaida": "corte seco",
+     "inicio_s_est": 50.1,
+     "fim_s_est": 54.7
+    }
+   ]
+  },
+  {
+   "id": "fecho",
+   "corte": "C5",
+   "fala_ref": "02-roteiro.json#fecho",
+   "quemFala": "lupa",
+   "callout": null,
+   "popup": null,
+   "hud": null,
+   "medidor": null,
+   "adesivos": [
+    "aviso"
+   ],
+   "planos": [
+    {
+     "id": "12",
+     "duracao_s_est": 5.2,
+     "entra_na_palavra": null,
+     "plano": "PM",
+     "angulo": "nível do olhar",
+     "movimento": "dolly out leve",
+     "emCena": [
+      "lupa"
+     ],
+     "acao": "Lupa acena com a lupa. Aviso escrito no alto (y 150-260).",
+     "cenario": "prancha-teal",
+     "sfx": [
+      "identidade/marca"
+     ],
+     "transicaoSaida": "fade curto",
+     "inicio_s_est": 54.7,
+     "fim_s_est": 59.9
+    }
+   ]
+  },
+  {
+   "id": "cartao-final",
+   "corte": "C5",
+   "fala_ref": null,
+   "quemFala": null,
+   "callout": null,
+   "popup": null,
+   "hud": null,
+   "medidor": null,
+   "adesivos": [
+    "arroba",
+    "avisoIA"
+   ],
+   "planos": [
+    {
+     "id": "13",
+     "duracao_s_est": 2.5,
+     "entra_na_palavra": null,
+     "plano": "cartão 2D",
+     "angulo": "frontal",
+     "movimento": "estático",
+     "emCena": [],
+     "acao": "Palavra RIM / KIDNEY digitada, linha menta ondulada, @ do canal e aviso de IA; fade suave.",
+     "cenario": "cartao-marca",
+     "sfx": [
+      "type",
+      "identidade/marca"
+     ],
+     "transicaoSaida": "fim",
+     "inicio_s_est": 59.9,
+     "fim_s_est": 62.4
+    }
+   ]
+  }
+ ],
+ "textos": {
+  "pt": {
+   "gancho": "ONDE VAI O RIM NOVO?",
+   "nome": "TRANSPLANTE DE RIM",
+   "lugar": "PARTE DE BAIXO DA BARRIGA",
+   "caixa": "GUARDADO NO GELO",
+   "vasos": "VASOS DA PERNA",
+   "ureter": "URETER",
+   "tempo": "DUAS A QUATRO HORAS",
+   "tres-rins": "TRÊS RINS",
+   "mas": "DEPENDE DO CASO",
+   "cta": "COMENTE: TRÊS",
+   "etapa1": "1/4 · Quem fica",
+   "etapa2": "2/4 · Chegada",
+   "etapa3": "3/4 · Ligações",
+   "etapa4": "4/4 · Depois",
+   "rinsAntigos": "RINS ANTIGOS",
+   "costas": "COSTAS",
+   "frente": "FRENTE",
+   "rimNovo": "RIM NOVO",
+   "arteria": "ARTÉRIA",
+   "veia": "VEIA",
+   "bexiga": "BEXIGA",
+   "horas2": "2 h",
+   "horas4": "4 h",
+   "digitado": "TRÊS",
+   "aviso": "Este vídeo não substitui consulta médica.",
+   "avisoIA": "Vídeo produzido com ferramentas de IA, com roteiro, direção e revisão humanos.",
+   "arroba": "@suturaempixel",
+   "cartaoPalavra": "RIM"
+  },
+  "en": {
+   "gancho": "WHERE DOES THE NEW KIDNEY GO?",
+   "nome": "KIDNEY TRANSPLANT",
+   "lugar": "LOWER BELLY",
+   "caixa": "KEPT ON ICE",
+   "vasos": "VESSELS TO THE LEG",
+   "ureter": "URETER",
+   "tempo": "TWO TO FOUR HOURS",
+   "tres-rins": "THREE KIDNEYS",
+   "mas": "IT DEPENDS ON THE CASE",
+   "cta": "COMMENT: THREE",
+   "etapa1": "1/4 · Who stays",
+   "etapa2": "2/4 · Arrival",
+   "etapa3": "3/4 · Hookups",
+   "etapa4": "4/4 · After",
+   "rinsAntigos": "OLD KIDNEYS",
+   "costas": "BACK",
+   "frente": "FRONT",
+   "rimNovo": "NEW KIDNEY",
+   "arteria": "ARTERY",
+   "veia": "VEIN",
+   "bexiga": "BLADDER",
+   "horas2": "2 h",
+   "horas4": "4 h",
+   "digitado": "THREE",
+   "aviso": "This video does not replace a medical consultation.",
+   "avisoIA": "Made with AI tools, with human script, direction and review.",
+   "arroba": "@sutureinpixels",
+   "cartaoPalavra": "KIDNEY"
+  }
+ },
+ "modelosNovos": [
+  {
+   "nome": "nico-translucido-em-pe (frente e perfil)",
+   "beats": [
+    "gancho",
+    "velho",
+    "lugar",
+    "vasos",
+    "tres-rins",
+    "mas"
+   ],
+   "referenciaVisual": "nico_v4 com bodyOpacity, cabeça opaca, avental liso; sem aparência de manequim nas juntas; vira 1/4 nos próprios pés.",
+   "tipo": "ajuste (testar)"
+  },
+  {
+   "nome": "rins-nativos-no-lugar",
+   "beats": [
+    "gancho",
+    "velho",
+    "lugar",
+    "tres-rins",
+    "mas"
+   ],
+   "referenciaVisual": "Org_Kidney_L/R de organs.glb, no alto e atrás, junto à coluna, sob as últimas costelas, o esquerdo um pouco mais alto; material cinza apagado e contorno tracejado.",
+   "tipo": "reaproveitar geometria, material novo"
+  },
+  {
+   "nome": "rim-do-transplante",
+   "beats": [
+    "caixa",
+    "vasos",
+    "ureter",
+    "tres-rins"
+   ],
+   "referenciaVisual": "Cópia do rim com hilo e três pontas curtas visíveis (artéria, veia, ureter); cinza-rosado liso; variante de contorno menta.",
+   "tipo": "novo"
+  },
+  {
+   "nome": "vasos-da-bacia-e-da-perna",
+   "beats": [
+    "vasos"
+   ],
+   "referenciaVisual": "Dois tubos (artéria e veia ilíacas) da parte baixa da barriga até a coxa, dois tons de menta, traço de diagrama; anatomia BodyParts3D (CC BY 4.0) ou curvas medidas.",
+   "tipo": "novo"
+  },
+  {
+   "nome": "contorno-da-bacia-e-costelas",
+   "beats": [
+    "velho",
+    "lugar",
+    "vasos",
+    "tres-rins"
+   ],
+   "referenciaVisual": "Linhas claras e discretas: osso da bacia (marco do destino) e últimas costelas (marco dos rins antigos).",
+   "tipo": "novo"
+  },
+  {
+   "nome": "bexiga-e-ureter-do-enxerto",
+   "beats": [
+    "ureter"
+   ],
+   "referenciaVisual": "Bexiga de organs.glb (Org_Bladder) + ureter curto e fino do rim novo, com ponta móvel e anel de união.",
+   "tipo": "parcial"
+  },
+  {
+   "nome": "caixa-termica-com-interior",
+   "beats": [
+    "gancho",
+    "nome",
+    "lugar",
+    "caixa"
+   ],
+   "referenciaVisual": "Caixa de blocos com tampa articulada, faces internas (vistas de baixo), gelo em blocos, recipiente transparente com solução; sem cruz vermelha, sem texto de país.",
+   "tipo": "novo"
+  },
+  {
+   "nome": "bancada",
+   "beats": [
+    "gancho",
+    "nome"
+   ],
+   "referenciaVisual": "Mesa simples na altura da cintura para a caixa.",
+   "tipo": "novo"
+  },
+  {
+   "nome": "adesivos-e-HUD-2D",
+   "beats": [
+    "nome",
+    "velho",
+    "lugar",
+    "caixa",
+    "vasos",
+    "ureter",
+    "tempo",
+    "tres-rins",
+    "cta",
+    "cartao-final"
+   ],
+   "referenciaVisual": "Floco, termômetro sem número, arco e contorno tracejado, três pontos de encaixe, mostrador analógico 2-4 h, contador 1-2-3, caixa de comentário, três rins de blocos.",
+   "tipo": "novo"
+  },
+  {
+   "nome": "poses",
+   "beats": [
+    "nome",
+    "vasos",
+    "ureter",
+    "mas",
+    "cta",
+    "fecho"
+   ],
+   "referenciaVisual": "Lupa: batida com o aro da lupa, baixar a lupa, aceno. Mãos (maos.glb): segurar o rim, pinça no ureter. Zeca: apontar com ombro e cotovelo.",
+   "tipo": "pose"
+  }
+ ]
+}

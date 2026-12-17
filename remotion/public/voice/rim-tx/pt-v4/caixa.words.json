@@ -1,0 +1,51 @@
+{
+ "text": "Antes, ele costuma esperar no gelo, numa solução fria.",
+ "duration": 4.08,
+ "words": [
+  {
+   "t": 0.08,
+   "d": 0.8,
+   "text": "Antes,"
+  },
+  {
+   "t": 0.88,
+   "d": 0.16,
+   "text": "ele"
+  },
+  {
+   "t": 1.04,
+   "d": 0.44,
+   "text": "costuma"
+  },
+  {
+   "t": 1.48,
+   "d": 0.28,
+   "text": "esperar"
+  },
+  {
+   "t": 1.76,
+   "d": 0.16,
+   "text": "no"
+  },
+  {
+   "t": 1.92,
+   "d": 0.72,
+   "text": "gelo,"
+  },
+  {
+   "t": 2.64,
+   "d": 0.16,
+   "text": "numa"
+  },
+  {
+   "t": 2.8,
+   "d": 0.56,
+   "text": "solução"
+  },
+  {
+   "t": 3.36,
+   "d": 0.72,
+   "text": "fria."
+  }
+ ]
+}

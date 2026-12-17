@@ -1,0 +1,219 @@
+{
+  "_nota": "Roteiro do episódio 12 (hérnia inguinal), PT-BR e EN. Reescrito em 2026-12-16; revisado pela Direção 1 (Opus) no mesmo dia: piada e resposta cortadas (repetiam o beat do esforço), urgência dividida sem repetir a ordem, duração de 73 s para ~60 s. Ver 03-direcao-roteiro.md. Versão anterior em antigo/. Plataforma: youtube-shorts (1080x1920). Paciente: Nico (adulto, avental de paciente, sem fala, sem sangue). Falas da Lupa e do Zeca (só CTA). Fontes: sources/hernia-inguinal.md (consulta 2026-12-16). Sem voz gerada.",
+  "voices": {
+    "model": "eleven_v4",
+    "lupa": {
+      "nome": "Raquel",
+      "id": "GDzHdQOi6jjf8zaXhCYD"
+    },
+    "zeca": {
+      "nome": "Andre Luiz",
+      "id": "71UaF1rBHO8vXlliAqQg"
+    }
+  },
+  "baseRate": "+0%",
+  "cenasNovas": [
+    "gancho-caroco: Nico (adulto) de pé, de lado, mão sobre a virilha por cima da calça; Lupa ao lado.",
+    "parede-porta: corte lateral da parede de blocos da barriga, na virilha; fenda com porta de vaivém (metáfora do ponto fraco).",
+    "pressao-porta: a pressão empurra a porta; ela abre e o tecido escapa e forma o caroço.",
+    "deitado-fecha: Nico deitado de costas; a porta volta a fechar e o tecido escorrega para dentro; seta de gravidade.",
+    "dois-caminhos: bifurcação de blocos com placas HOMEM/MULHER e SEM SINTOMA/COM SINTOMA.",
+    "urgencia-porta: a porta fecha sobre o tecido que ficou do lado de fora e o prende (pinça), em âmbar, com ícone de alerta; sem sangue. Não usar blocos cinza travando a passagem (é a imagem do Ep. 15).",
+    "emergencia-entrada: entrada de emergência de blocos com cruz menta.",
+    "cta-caroco: Zeca aponta para a caixa de comentário 2D."
+  ],
+  "beats": [
+    {
+      "id": "gancho",
+      "estrutura": "gancho",
+      "quem": "lupa",
+      "scene": "gancho-caroco",
+      "cena": "Capa: Lupa de jaleco ao lado de Nico de pé, de lado, mão na virilha por cima da calça. Pergunta inteira na tela nos 3 primeiros segundos.",
+      "pt": "[curious] Caroço na virilha que some deitado. Então não precisa de cirurgia?",
+      "en": "[curious] A groin lump that vanishes when you lie down. No surgery, then?",
+      "callout": {
+        "pt": "NÃO PRECISA DE CIRURGIA?",
+        "en": "NO SURGERY, THEN?"
+      },
+      "fontes": [
+        "H1",
+        "H3",
+        "H4"
+      ]
+    },
+    {
+      "id": "o-que-e",
+      "estrutura": "problema",
+      "quem": "lupa",
+      "scene": "parede-porta",
+      "cena": "Corte lateral da parede de blocos da barriga, na virilha. Uma fenda pequena com uma porta de vaivém de blocos (metáfora: o ponto fraco do músculo). Um pedaço de tecido bege de dentro encosta na porta.",
+      "pt": "[calm] É uma hérnia: um pedaço de dentro empurra por um ponto fraco da virilha.",
+      "en": "[calm] It's a hernia: a piece from inside pushes through a weak spot in the groin.",
+      "callout": {
+        "pt": "PONTO FRACO NA VIRILHA",
+        "en": "WEAK SPOT IN THE GROIN"
+      },
+      "fontes": [
+        "H2",
+        "H3"
+      ]
+    },
+    {
+      "id": "esforco",
+      "estrutura": "surpresa 1",
+      "quem": "lupa",
+      "scene": "pressao-porta",
+      "cena": "A pressão empurra a porta de vaivém; ela abre e o tecido escapa, formando o caroço sob a pele. Popup 2D com três setas: esforço, tosse, peso.",
+      "pt": "[curious] O caroço costuma aparecer ou crescer com esforço, tosse ou peso.",
+      "en": "[curious] The lump often appears or grows with straining, coughing or heavy lifting.",
+      "callout": {
+        "pt": "ESFORÇO FAZ CRESCER",
+        "en": "STRAIN MAKES IT GROW"
+      },
+      "fontes": [
+        "H1",
+        "H3"
+      ]
+    },
+    {
+      "id": "deitado",
+      "estrutura": "surpresa 1",
+      "quem": "lupa",
+      "scene": "deitado-fecha",
+      "cena": "Nico deitado de costas; a porta de vaivém fecha e o tecido escorrega de volta para dentro; seta de gravidade no popup. Resposta visual ao 'some deitado' do gancho.",
+      "pt": "Ao deitar, o pedaço escorrega de volta para dentro.",
+      "en": "When you lie down, the piece slips back inside.",
+      "callout": {
+        "pt": "VOLTA PARA DENTRO",
+        "en": "IT SLIPS BACK IN"
+      },
+      "fontes": [
+        "H3",
+        "H4",
+        "H1"
+      ]
+    },
+    {
+      "id": "homem",
+      "estrutura": "surpresa 2",
+      "quem": "lupa",
+      "scene": "dois-caminhos",
+      "cena": "Caminho de blocos com bifurcação. Placa HOMEM SEM SINTOMA aponta para ESPERAR.",
+      "pt": "[calm] Em homem sem sintomas, dá para esperar.",
+      "en": "[calm] For a man with no symptoms, waiting is an option.",
+      "callout": {
+        "pt": "HOMEM SEM SINTOMA: PODE ESPERAR",
+        "en": "MEN, NO SYMPTOMS: CAN WAIT"
+      },
+      "fontes": [
+        "H1",
+        "H4",
+        "H5"
+      ]
+    },
+    {
+      "id": "mas",
+      "estrutura": "mas",
+      "quem": "lupa",
+      "scene": "dois-caminhos",
+      "cena": "No caminho ESPERAR, a Lupa encosta a lupa numa placa menta com um estetoscópio (acompanhamento); firme e gentil.",
+      "pt": "[warm] Mas esperar não é ignorar: vá ao médico de tempos em tempos.",
+      "en": "[warm] But waiting isn't ignoring it: get it checked regularly.",
+      "callout": {
+        "pt": "ESPERAR NÃO É IGNORAR",
+        "en": "WAITING IS NOT IGNORING"
+      },
+      "fontes": [
+        "H1",
+        "H4"
+      ]
+    },
+    {
+      "id": "sintoma",
+      "estrutura": "surpresa 2",
+      "quem": "lupa",
+      "scene": "dois-caminhos",
+      "cena": "A placa vira: COM SINTOMA aponta para OPERAR.",
+      "pt": "[calm] Se causa dor ou incômodo, a cirurgia costuma ser indicada.",
+      "en": "[calm] If it causes pain or discomfort, surgery is usually recommended.",
+      "fontes": [
+        "H5",
+        "H1"
+      ]
+    },
+    {
+      "id": "mulher",
+      "estrutura": "surpresa 2",
+      "quem": "lupa",
+      "scene": "dois-caminhos",
+      "cena": "Segunda placa, MULHER: os dois caminhos se juntam em OPERAR.",
+      "pt": "[serious] Já em mulher, a recomendação é operar mesmo sem sintoma.",
+      "en": "[serious] For women, surgery is advised even without symptoms.",
+      "callout": {
+        "pt": "MULHER: OPERAR MESMO SEM SINTOMA",
+        "en": "WOMEN: SURGERY, EVEN WITH NO SYMPTOMS"
+      },
+      "fontes": [
+        "H6",
+        "H7"
+      ]
+    },
+    {
+      "id": "urgencia",
+      "estrutura": "surpresa 3",
+      "quem": "lupa",
+      "scene": "urgencia-porta",
+      "cena": "A porta fecha sobre o pedaço que ficou do lado de fora e o prende; o pedaço fica âmbar (único pulso de luz do vídeo); ícone de alerta. Sem sangue.",
+      "pt": "[serious] Se o caroço fica preso e não volta mais, não espere.",
+      "en": "[serious] If the lump gets stuck and won't go back in, don't wait.",
+      "callout": {
+        "pt": "PRESO: NÃO ESPERE",
+        "en": "STUCK: DON'T WAIT"
+      },
+      "fontes": [
+        "H1",
+        "H4"
+      ]
+    },
+    {
+      "id": "sinais",
+      "estrutura": "surpresa 3",
+      "quem": "lupa",
+      "scene": "emergencia-entrada",
+      "cena": "Entrada de emergência de blocos, cruz menta de brilho fixo; quatro ícones 2D acendem um a um (dor, náusea, vômito, febre); Lupa aponta a porta.",
+      "pt": "Dor forte, náusea, vômito ou febre junto? É emergência.",
+      "en": "Severe pain, nausea, vomiting or fever as well? That's an emergency.",
+      "callout": {
+        "pt": "SINAIS DE ALERTA",
+        "en": "WARNING SIGNS"
+      },
+      "fontes": [
+        "H1",
+        "H3",
+        "H4"
+      ]
+    },
+    {
+      "id": "cta",
+      "estrutura": "fecho (CTA)",
+      "quem": "zeca",
+      "scene": "cta-caroco",
+      "cena": "Zeca aponta para uma caixa de comentário 2D no alto, com o caroço de blocos ao fundo.",
+      "pt": "[excited] Comenta CAROÇO e manda pra quem está adiando o médico!",
+      "en": "[excited] Comment LUMP and send this to someone putting off a checkup!",
+      "callout": {
+        "pt": "COMENTE: CAROÇO",
+        "en": "COMMENT: LUMP"
+      }
+    },
+    {
+      "id": "fecho",
+      "estrutura": "fecho",
+      "quem": "lupa",
+      "scene": "lupa-final",
+      "cena": "A Lupa acena com a lupa; Nico e Zeca ao fundo. Aviso escrito no ALTO (y 150 a 260).",
+      "pt": "[warm] Este vídeo não substitui uma consulta. Sutura em Pixel.",
+      "en": "[warm] This video does not replace a consultation. Suture in Pixels."
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+ "text": "It's a kidney transplant: the new organ comes from a donor.",
+ "duration": 3.84,
+ "words": [
+  {
+   "t": 0.08,
+   "d": 0.2,
+   "text": "It's"
+  },
+  {
+   "t": 0.28,
+   "d": 0.12,
+   "text": "a"
+  },
+  {
+   "t": 0.4,
+   "d": 0.4,
+   "text": "kidney"
+  },
+  {
+   "t": 0.8,
+   "d": 1.0,
+   "text": "transplant:"
+  },
+  {
+   "t": 1.8,
+   "d": 0.12,
+   "text": "the"
+  },
+  {
+   "t": 1.92,
+   "d": 0.24,
+   "text": "new"
+  },
+  {
+   "t": 2.16,
+   "d": 0.4,
+   "text": "organ"
+  },
+  {
+   "t": 2.56,
+   "d": 0.32,
+   "text": "comes"
+  },
+  {
+   "t": 2.88,
+   "d": 0.12,
+   "text": "from"
+  },
+  {
+   "t": 3.0,
+   "d": 0.16,
+   "text": "a"
+  },
+  {
+   "t": 3.16,
+   "d": 0.68,
+   "text": "donor."
+  }
+ ]
+}

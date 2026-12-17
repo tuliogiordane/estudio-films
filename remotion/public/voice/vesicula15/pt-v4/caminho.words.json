@@ -1,0 +1,76 @@
+{
+ "text": "Sem a vesícula, a bile desce direto do fígado para o intestino, sem parada.",
+ "duration": 5.44,
+ "words": [
+  {
+   "t": 0.16,
+   "d": 0.2,
+   "text": "Sem"
+  },
+  {
+   "t": 0.36,
+   "d": 0.2,
+   "text": "a"
+  },
+  {
+   "t": 0.56,
+   "d": 0.76,
+   "text": "vesícula,"
+  },
+  {
+   "t": 1.32,
+   "d": 0.12,
+   "text": "a"
+  },
+  {
+   "t": 1.44,
+   "d": 0.36,
+   "text": "bile"
+  },
+  {
+   "t": 1.8,
+   "d": 0.28,
+   "text": "desce"
+  },
+  {
+   "t": 2.08,
+   "d": 0.56,
+   "text": "direto"
+  },
+  {
+   "t": 2.64,
+   "d": 0.16,
+   "text": "do"
+  },
+  {
+   "t": 2.8,
+   "d": 0.48,
+   "text": "fígado"
+  },
+  {
+   "t": 3.28,
+   "d": 0.107,
+   "text": "para"
+  },
+  {
+   "t": 3.387,
+   "d": 0.053,
+   "text": "o"
+  },
+  {
+   "t": 3.44,
+   "d": 0.96,
+   "text": "intestino,"
+  },
+  {
+   "t": 4.4,
+   "d": 0.24,
+   "text": "sem"
+  },
+  {
+   "t": 4.64,
+   "d": 0.8,
+   "text": "parada."
+  }
+ ]
+}

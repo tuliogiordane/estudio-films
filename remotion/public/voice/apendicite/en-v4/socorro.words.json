@@ -1,0 +1,86 @@
+{
+ "text": "Severe belly pain, or pain that keeps getting worse? Go to the emergency room right away.",
+ "duration": 6.24,
+ "words": [
+  {
+   "t": 0.16,
+   "d": 0.48,
+   "text": "Severe"
+  },
+  {
+   "t": 0.64,
+   "d": 0.32,
+   "text": "belly"
+  },
+  {
+   "t": 0.96,
+   "d": 0.68,
+   "text": "pain,"
+  },
+  {
+   "t": 1.64,
+   "d": 0.36,
+   "text": "or"
+  },
+  {
+   "t": 2.0,
+   "d": 0.32,
+   "text": "pain"
+  },
+  {
+   "t": 2.32,
+   "d": 0.12,
+   "text": "that"
+  },
+  {
+   "t": 2.44,
+   "d": 0.32,
+   "text": "keeps"
+  },
+  {
+   "t": 2.76,
+   "d": 0.2,
+   "text": "getting"
+  },
+  {
+   "t": 2.96,
+   "d": 0.96,
+   "text": "worse?"
+  },
+  {
+   "t": 3.92,
+   "d": 0.16,
+   "text": "Go"
+  },
+  {
+   "t": 4.08,
+   "d": 0.12,
+   "text": "to"
+  },
+  {
+   "t": 4.2,
+   "d": 0.32,
+   "text": "the"
+  },
+  {
+   "t": 4.52,
+   "d": 0.36,
+   "text": "emergency"
+  },
+  {
+   "t": 4.88,
+   "d": 0.4,
+   "text": "room"
+  },
+  {
+   "t": 5.28,
+   "d": 0.24,
+   "text": "right"
+  },
+  {
+   "t": 5.52,
+   "d": 0.72,
+   "text": "away."
+  }
+ ]
+}

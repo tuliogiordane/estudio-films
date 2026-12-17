@@ -1,0 +1,56 @@
+{
+ "text": "A new lens, folded, goes in through the same incision.",
+ "duration": 3.868,
+ "words": [
+  {
+   "t": 0.087,
+   "d": 0.103,
+   "text": "A"
+  },
+  {
+   "t": 0.19,
+   "d": 0.24,
+   "text": "new"
+  },
+  {
+   "t": 0.43,
+   "d": 0.72,
+   "text": "lens,"
+  },
+  {
+   "t": 1.15,
+   "d": 0.72,
+   "text": "folded,"
+  },
+  {
+   "t": 1.87,
+   "d": 0.24,
+   "text": "goes"
+  },
+  {
+   "t": 2.11,
+   "d": 0.16,
+   "text": "in"
+  },
+  {
+   "t": 2.27,
+   "d": 0.16,
+   "text": "through"
+  },
+  {
+   "t": 2.43,
+   "d": 0.24,
+   "text": "the"
+  },
+  {
+   "t": 2.67,
+   "d": 0.36,
+   "text": "same"
+  },
+  {
+   "t": 3.03,
+   "d": 0.838,
+   "text": "incision."
+  }
+ ]
+}

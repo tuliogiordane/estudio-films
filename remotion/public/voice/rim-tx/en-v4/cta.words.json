@@ -1,0 +1,61 @@
+{
+ "text": "Comment THREE and send this to someone who never imagined it!",
+ "duration": 3.6,
+ "words": [
+  {
+   "t": 0.08,
+   "d": 0.32,
+   "text": "Comment"
+  },
+  {
+   "t": 0.4,
+   "d": 0.4,
+   "text": "THREE"
+  },
+  {
+   "t": 0.8,
+   "d": 0.24,
+   "text": "and"
+  },
+  {
+   "t": 1.04,
+   "d": 0.24,
+   "text": "send"
+  },
+  {
+   "t": 1.28,
+   "d": 0.16,
+   "text": "this"
+  },
+  {
+   "t": 1.44,
+   "d": 0.24,
+   "text": "to"
+  },
+  {
+   "t": 1.68,
+   "d": 0.32,
+   "text": "someone"
+  },
+  {
+   "t": 2.0,
+   "d": 0.24,
+   "text": "who"
+  },
+  {
+   "t": 2.24,
+   "d": 0.4,
+   "text": "never"
+  },
+  {
+   "t": 2.64,
+   "d": 0.48,
+   "text": "imagined"
+  },
+  {
+   "t": 3.12,
+   "d": 0.48,
+   "text": "it!"
+  }
+ ]
+}

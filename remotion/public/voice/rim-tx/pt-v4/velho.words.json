@@ -1,0 +1,56 @@
+{
+ "text": "Na maioria das vezes, os rins doentes ficam onde estão.",
+ "duration": 3.76,
+ "words": [
+  {
+   "t": 0.0,
+   "d": 0.24,
+   "text": "Na"
+  },
+  {
+   "t": 0.24,
+   "d": 0.4,
+   "text": "maioria"
+  },
+  {
+   "t": 0.64,
+   "d": 0.24,
+   "text": "das"
+  },
+  {
+   "t": 0.88,
+   "d": 0.64,
+   "text": "vezes,"
+  },
+  {
+   "t": 1.52,
+   "d": 0.16,
+   "text": "os"
+  },
+  {
+   "t": 1.68,
+   "d": 0.32,
+   "text": "rins"
+  },
+  {
+   "t": 2.0,
+   "d": 0.56,
+   "text": "doentes"
+  },
+  {
+   "t": 2.56,
+   "d": 0.44,
+   "text": "ficam"
+  },
+  {
+   "t": 3.0,
+   "d": 0.24,
+   "text": "onde"
+  },
+  {
+   "t": 3.24,
+   "d": 0.52,
+   "text": "estão."
+  }
+ ]
+}

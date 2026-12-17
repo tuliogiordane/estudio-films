@@ -1,0 +1,76 @@
+{
+ "text": "Not always. When it's small, it usually passes on its own, through the urine.",
+ "duration": 5.12,
+ "words": [
+  {
+   "t": 0.16,
+   "d": 0.32,
+   "text": "Not"
+  },
+  {
+   "t": 0.48,
+   "d": 0.88,
+   "text": "always."
+  },
+  {
+   "t": 1.36,
+   "d": 0.16,
+   "text": "When"
+  },
+  {
+   "t": 1.52,
+   "d": 0.4,
+   "text": "it's"
+  },
+  {
+   "t": 1.92,
+   "d": 0.4,
+   "text": "small,"
+  },
+  {
+   "t": 2.32,
+   "d": 0.24,
+   "text": "it"
+  },
+  {
+   "t": 2.56,
+   "d": 0.4,
+   "text": "usually"
+  },
+  {
+   "t": 2.96,
+   "d": 0.36,
+   "text": "passes"
+  },
+  {
+   "t": 3.32,
+   "d": 0.12,
+   "text": "on"
+  },
+  {
+   "t": 3.44,
+   "d": 0.24,
+   "text": "its"
+  },
+  {
+   "t": 3.68,
+   "d": 0.4,
+   "text": "own,"
+  },
+  {
+   "t": 4.08,
+   "d": 0.2,
+   "text": "through"
+  },
+  {
+   "t": 4.28,
+   "d": 0.12,
+   "text": "the"
+  },
+  {
+   "t": 4.4,
+   "d": 0.72,
+   "text": "urine."
+  }
+ ]
+}

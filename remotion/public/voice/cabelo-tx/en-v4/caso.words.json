@@ -1,0 +1,76 @@
+{
+ "text": "Every head is different: the team checks the donor area and explains the plan.",
+ "duration": 4.88,
+ "words": [
+  {
+   "t": 0.16,
+   "d": 0.4,
+   "text": "Every"
+  },
+  {
+   "t": 0.56,
+   "d": 0.24,
+   "text": "head"
+  },
+  {
+   "t": 0.8,
+   "d": 0.16,
+   "text": "is"
+  },
+  {
+   "t": 0.96,
+   "d": 0.88,
+   "text": "different:"
+  },
+  {
+   "t": 1.84,
+   "d": 0.2,
+   "text": "the"
+  },
+  {
+   "t": 2.04,
+   "d": 0.2,
+   "text": "team"
+  },
+  {
+   "t": 2.24,
+   "d": 0.28,
+   "text": "checks"
+  },
+  {
+   "t": 2.52,
+   "d": 0.12,
+   "text": "the"
+  },
+  {
+   "t": 2.64,
+   "d": 0.4,
+   "text": "donor"
+  },
+  {
+   "t": 3.04,
+   "d": 0.4,
+   "text": "area"
+  },
+  {
+   "t": 3.44,
+   "d": 0.16,
+   "text": "and"
+  },
+  {
+   "t": 3.6,
+   "d": 0.48,
+   "text": "explains"
+  },
+  {
+   "t": 4.08,
+   "d": 0.08,
+   "text": "the"
+  },
+  {
+   "t": 4.16,
+   "d": 0.72,
+   "text": "plan."
+  }
+ ]
+}

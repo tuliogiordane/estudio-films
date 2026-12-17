@@ -1,0 +1,76 @@
+{
+ "text": "Sem motivo médico, a gestante também pode pedir a cesárea, bem informada dos riscos.",
+ "duration": 5.68,
+ "words": [
+  {
+   "t": 0.08,
+   "d": 0.28,
+   "text": "Sem"
+  },
+  {
+   "t": 0.36,
+   "d": 0.36,
+   "text": "motivo"
+  },
+  {
+   "t": 0.72,
+   "d": 0.76,
+   "text": "médico,"
+  },
+  {
+   "t": 1.48,
+   "d": 0.12,
+   "text": "a"
+  },
+  {
+   "t": 1.6,
+   "d": 0.587,
+   "text": "gestante"
+  },
+  {
+   "t": 2.187,
+   "d": 0.453,
+   "text": "também"
+  },
+  {
+   "t": 2.64,
+   "d": 0.24,
+   "text": "pode"
+  },
+  {
+   "t": 2.88,
+   "d": 0.28,
+   "text": "pedir"
+  },
+  {
+   "t": 3.16,
+   "d": 0.12,
+   "text": "a"
+  },
+  {
+   "t": 3.28,
+   "d": 0.76,
+   "text": "cesárea,"
+  },
+  {
+   "t": 4.04,
+   "d": 0.36,
+   "text": "bem"
+  },
+  {
+   "t": 4.4,
+   "d": 0.48,
+   "text": "informada"
+  },
+  {
+   "t": 4.88,
+   "d": 0.16,
+   "text": "dos"
+  },
+  {
+   "t": 5.04,
+   "d": 0.64,
+   "text": "riscos."
+  }
+ ]
+}

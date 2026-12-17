@@ -12,7 +12,7 @@
     "alerta": "#c94b4b"
   },
   "fonte": "Inter (800/900 para destaque, 600 para texto)",
- "familia": "Zeca e Pipo são filhos da Lupa (decisão do Tulio, 2026-12-09). Lupa é a médica-chefe e mãe; Zeca é o mais velho e Pipo o caçula.",
+  "familia": "Zeca e Pipo são filhos da Lupa (decisão do Tulio, 2026-12-09). Lupa é a médica-chefe e mãe; Zeca é o mais velho e Pipo o caçula.",
   "personagens": [
     {
       "id": "paciente",
@@ -82,7 +82,7 @@
       "bordao": "A definir",
       "voz": {
         "definitiva": "Francisca confirmada pelo Tulio em 2026-12-02 (−8%, tom −10%)",
-        "teste":"pt-BR-FranciscaNeural, velocidade -8%, tom -10% (aprovada pelo Tulio em 2026-12-01 como melhor que versões mais graves)",
+        "teste": "pt-BR-FranciscaNeural, velocidade -8%, tom -10% (aprovada pelo Tulio em 2026-12-01 como melhor que versões mais graves)",
         "nao_fazer": "Não envelhecer a voz baixando tom/velocidade além disso: -18%/-22% e -24%/-30% ficaram 'péssimas' (Tulio, 2026-12-01).",
         "como_soar_mais_velha": "A idade vem do ROTEIRO, não do som: frases com pausas (reticências, vírgulas), ritmo de quem conta história e expressões de avó, como 'ai, meu filho…', 'ai, meu querido…', 'no meu tempo…', 'senta aqui, que eu te conto…', 'olha só…'. Usar com moderação (1 por fala), sem caricatura."
       },
@@ -113,6 +113,28 @@
       "existe": true,
       "codigo": "src/brand/Crew.tsx → Pixel",
       "visual_v1": "primeira versão desenhada em 2026-11-23, sujeita a ajustes"
+    },
+    {
+      "id": "bel",
+      "nome": "Tia Bel",
+      "modelo3d": "bel_v11",
+      "idade": 30,
+      "familia": "Irmã da Lupa e tia do Zeca e Pipo",
+      "arquetipo": "Fotógrafa irreverente e engraçada, sempre sonhou em ser mãe",
+      "visual": "Mesma altura da Lupa, pele marrom, cabelo preto ondulado com franja e mechas azuis, vestido branco floral, tênis brancos, brincos e colar minimalista",
+      "gestacao": "8 a 9 meses",
+      "bordao": "A definir",
+      "nichos": [
+        "cirurgia",
+        "corpo-humano",
+        "infantil-engracado"
+      ],
+      "voz": {
+        "nome": "Sofia - Natural & Expressive",
+        "id": "n2a9VtkZLl8j1FSXHsL7",
+        "escolha": "Tulio em 2026-12-10"
+      },
+      "referencia": "blender/out/tia-bel-prototipo/v11/Tia-Bel-v11.blend"
     }
   ],
   "_principio": "O elenco existe para ser reaproveitado em QUALQUER nicho. Cada personagem tem um PAPEL de identidade (personalidade, bordão, silhueta, cor, adereço) que não muda; o nicho só muda o cenário, o traje e o assunto. Nomes abaixo são provisórios até o Tulio escolher.",

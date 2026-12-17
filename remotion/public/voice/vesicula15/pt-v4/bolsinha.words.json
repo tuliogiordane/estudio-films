@@ -1,0 +1,51 @@
+{
+ "text": "É a vesícula, uma bolsinha logo abaixo do fígado.",
+ "duration": 3.52,
+ "words": [
+  {
+   "t": 0.08,
+   "d": 0.107,
+   "text": "É"
+  },
+  {
+   "t": 0.187,
+   "d": 0.053,
+   "text": "a"
+  },
+  {
+   "t": 0.24,
+   "d": 1.04,
+   "text": "vesícula,"
+  },
+  {
+   "t": 1.28,
+   "d": 0.267,
+   "text": "uma"
+  },
+  {
+   "t": 1.547,
+   "d": 0.533,
+   "text": "bolsinha"
+  },
+  {
+   "t": 2.08,
+   "d": 0.36,
+   "text": "logo"
+  },
+  {
+   "t": 2.44,
+   "d": 0.36,
+   "text": "abaixo"
+  },
+  {
+   "t": 2.8,
+   "d": 0.16,
+   "text": "do"
+  },
+  {
+   "t": 2.96,
+   "d": 0.56,
+   "text": "fígado."
+  }
+ ]
+}

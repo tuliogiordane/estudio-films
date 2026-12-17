@@ -1,0 +1,71 @@
+{
+ "modelo": "eleven_v4",
+ "nota": "Ep. 13 (craniotomia acordada) PT-BR. Falas tiradas de 02-roteiro.json (roteiro aprovado). Teto do Tulio: 3.500 caracteres no episodio inteiro (PT+EN).",
+ "vozes": {
+  "lupa": "GDzHdQOi6jjf8zaXhCYD",
+  "zeca": "71UaF1rBHO8vXlliAqQg"
+ },
+ "falas": [
+  {
+   "id": "gancho",
+   "quem": "lupa",
+   "texto_v4": "[curious] Opéram seu cérebro enquanto você conversa. Como não dói?",
+   "grafia": {"Opéram": "Operam"}
+  },
+  {
+   "id": "nome",
+   "quem": "lupa",
+   "texto_v4": "[warm] É a craniotomia acordada: o paciente fica consciente para ajudar a equipe."
+  },
+  {
+   "id": "porque",
+   "quem": "lupa",
+   "texto_v4": "[calm] Porque cada área do cérebro cuida de algo: falar, mover a mão, sentir."
+  },
+  {
+   "id": "tumor",
+   "quem": "lupa",
+   "texto_v4": "Um tumor pode crescer perto dessas áreas. A meta é tirar o máximo sem ferir nenhuma delas."
+  },
+  {
+   "id": "estimulo",
+   "quem": "lupa",
+   "texto_v4": "[calm] Para achar essas áreas, o cirurgião dá um estímulo elétrico curto, um ponto de cada vez."
+  },
+  {
+   "id": "tarefas",
+   "quem": "lupa",
+   "texto_v4": "Enquanto isso, o paciente conta, lê e nomeia figuras."
+  },
+  {
+   "id": "marca",
+   "quem": "lupa",
+   "texto_v4": "[warm] Se a fala trava ou a mão se mexe sozinha, aquele ponto acende e fica protegido."
+  },
+  {
+   "id": "sem-receptor",
+   "quem": "lupa",
+   "texto_v4": "[warm] O segredo: o tecido do próprio cérebro não tem receptores de dor."
+  },
+  {
+   "id": "anestesia",
+   "quem": "lupa",
+   "texto_v4": "[calm] Mas o couro cabeludo e a membrana em volta do cérebro são sensíveis. Por isso, recebem anestesia antes de serem abertos."
+  },
+  {
+   "id": "fases",
+   "quem": "lupa",
+   "texto_v4": "Ele precisa estar acordado nos testes. No começo e no fim, pode dormir ou não: depende da equipe."
+  },
+  {
+   "id": "cta",
+   "quem": "zeca",
+   "texto_v4": "[excited] Comenta ACORDADO e manda pra quem não ia acreditar nisso!"
+  },
+  {
+   "id": "fecho",
+   "quem": "lupa",
+   "texto_v4": "[warm] Este vídeo não substitui consulta médica. Sutura em Pixel."
+  }
+ ]
+}

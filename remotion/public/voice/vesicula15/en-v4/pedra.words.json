@@ -1,0 +1,66 @@
+{
+ "text": "Sometimes little stones block the gallbladder's exit, and removing it often helps.",
+ "duration": 5.2,
+ "words": [
+  {
+   "t": 0.0,
+   "d": 0.8,
+   "text": "Sometimes"
+  },
+  {
+   "t": 0.8,
+   "d": 0.32,
+   "text": "little"
+  },
+  {
+   "t": 1.12,
+   "d": 0.48,
+   "text": "stones"
+  },
+  {
+   "t": 1.6,
+   "d": 0.28,
+   "text": "block"
+  },
+  {
+   "t": 1.88,
+   "d": 0.12,
+   "text": "the"
+  },
+  {
+   "t": 2.0,
+   "d": 0.88,
+   "text": "gallbladder's"
+  },
+  {
+   "t": 2.88,
+   "d": 0.48,
+   "text": "exit,"
+  },
+  {
+   "t": 3.36,
+   "d": 0.24,
+   "text": "and"
+  },
+  {
+   "t": 3.6,
+   "d": 0.48,
+   "text": "removing"
+  },
+  {
+   "t": 4.08,
+   "d": 0.32,
+   "text": "it"
+  },
+  {
+   "t": 4.4,
+   "d": 0.32,
+   "text": "often"
+  },
+  {
+   "t": 4.72,
+   "d": 0.48,
+   "text": "helps."
+  }
+ ]
+}

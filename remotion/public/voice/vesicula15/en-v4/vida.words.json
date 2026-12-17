@@ -1,0 +1,51 @@
+{
+ "text": "For many people, life goes on almost the same.",
+ "duration": 3.52,
+ "words": [
+  {
+   "t": 0.16,
+   "d": 0.16,
+   "text": "For"
+  },
+  {
+   "t": 0.32,
+   "d": 0.32,
+   "text": "many"
+  },
+  {
+   "t": 0.64,
+   "d": 0.72,
+   "text": "people,"
+  },
+  {
+   "t": 1.36,
+   "d": 0.32,
+   "text": "life"
+  },
+  {
+   "t": 1.68,
+   "d": 0.24,
+   "text": "goes"
+  },
+  {
+   "t": 1.92,
+   "d": 0.4,
+   "text": "on"
+  },
+  {
+   "t": 2.32,
+   "d": 0.4,
+   "text": "almost"
+  },
+  {
+   "t": 2.72,
+   "d": 0.28,
+   "text": "the"
+  },
+  {
+   "t": 3.0,
+   "d": 0.52,
+   "text": "same."
+  }
+ ]
+}

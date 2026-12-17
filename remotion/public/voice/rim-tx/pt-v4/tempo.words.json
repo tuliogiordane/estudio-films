@@ -1,0 +1,51 @@
+{
+ "text": "A operação costuma durar de duas a quatro horas.",
+ "duration": 3.44,
+ "words": [
+  {
+   "t": 0.0,
+   "d": 0.16,
+   "text": "A"
+  },
+  {
+   "t": 0.16,
+   "d": 0.56,
+   "text": "operação"
+  },
+  {
+   "t": 0.72,
+   "d": 0.48,
+   "text": "costuma"
+  },
+  {
+   "t": 1.2,
+   "d": 0.32,
+   "text": "durar"
+  },
+  {
+   "t": 1.52,
+   "d": 0.24,
+   "text": "de"
+  },
+  {
+   "t": 1.76,
+   "d": 0.48,
+   "text": "duas"
+  },
+  {
+   "t": 2.24,
+   "d": 0.2,
+   "text": "a"
+  },
+  {
+   "t": 2.44,
+   "d": 0.36,
+   "text": "quatro"
+  },
+  {
+   "t": 2.8,
+   "d": 0.64,
+   "text": "horas."
+  }
+ ]
+}

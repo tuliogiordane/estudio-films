@@ -1,0 +1,76 @@
+{
+ "text": "This video is educational and does not replace a doctor visit. Suture in Pixels.",
+ "duration": 5.68,
+ "words": [
+  {
+   "t": 0.08,
+   "d": 0.24,
+   "text": "This"
+  },
+  {
+   "t": 0.32,
+   "d": 0.4,
+   "text": "video"
+  },
+  {
+   "t": 0.72,
+   "d": 0.32,
+   "text": "is"
+  },
+  {
+   "t": 1.04,
+   "d": 0.72,
+   "text": "educational"
+  },
+  {
+   "t": 1.76,
+   "d": 0.28,
+   "text": "and"
+  },
+  {
+   "t": 2.04,
+   "d": 0.2,
+   "text": "does"
+  },
+  {
+   "t": 2.24,
+   "d": 0.24,
+   "text": "not"
+  },
+  {
+   "t": 2.48,
+   "d": 0.4,
+   "text": "replace"
+  },
+  {
+   "t": 2.88,
+   "d": 0.24,
+   "text": "a"
+  },
+  {
+   "t": 3.12,
+   "d": 0.36,
+   "text": "doctor"
+  },
+  {
+   "t": 3.48,
+   "d": 0.76,
+   "text": "visit."
+  },
+  {
+   "t": 4.24,
+   "d": 0.48,
+   "text": "Suture"
+  },
+  {
+   "t": 4.72,
+   "d": 0.16,
+   "text": "in"
+  },
+  {
+   "t": 4.88,
+   "d": 0.8,
+   "text": "Pixels."
+  }
+ ]
+}

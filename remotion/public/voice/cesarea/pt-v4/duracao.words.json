@@ -1,0 +1,46 @@
+{
+ "text": "A cirurgia toda leva cerca de uma hora.",
+ "duration": 2.96,
+ "words": [
+  {
+   "t": 0.0,
+   "d": 0.16,
+   "text": "A"
+  },
+  {
+   "t": 0.16,
+   "d": 0.72,
+   "text": "cirurgia"
+  },
+  {
+   "t": 0.88,
+   "d": 0.4,
+   "text": "toda"
+  },
+  {
+   "t": 1.28,
+   "d": 0.44,
+   "text": "leva"
+  },
+  {
+   "t": 1.72,
+   "d": 0.28,
+   "text": "cerca"
+  },
+  {
+   "t": 2.0,
+   "d": 0.28,
+   "text": "de"
+  },
+  {
+   "t": 2.28,
+   "d": 0.2,
+   "text": "uma"
+  },
+  {
+   "t": 2.48,
+   "d": 0.48,
+   "text": "hora."
+  }
+ ]
+}

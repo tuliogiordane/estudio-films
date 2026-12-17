@@ -1,0 +1,51 @@
+{
+ "text": "Ah, so it's a clogged pipe! Call the plumber!",
+ "duration": 3.84,
+ "words": [
+  {
+   "t": 0.16,
+   "d": 0.48,
+   "text": "Ah,"
+  },
+  {
+   "t": 0.64,
+   "d": 0.24,
+   "text": "so"
+  },
+  {
+   "t": 0.88,
+   "d": 0.24,
+   "text": "it's"
+  },
+  {
+   "t": 1.12,
+   "d": 0.12,
+   "text": "a"
+  },
+  {
+   "t": 1.24,
+   "d": 0.44,
+   "text": "clogged"
+  },
+  {
+   "t": 1.68,
+   "d": 0.88,
+   "text": "pipe!"
+  },
+  {
+   "t": 2.56,
+   "d": 0.24,
+   "text": "Call"
+  },
+  {
+   "t": 2.8,
+   "d": 0.24,
+   "text": "the"
+  },
+  {
+   "t": 3.04,
+   "d": 0.8,
+   "text": "plumber!"
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "modelo": "eleven_v4",
+ "nota": "Ep. 14 EN. Falas do campo 'en' de 02-roteiro.json. Teto: 1.900 caracteres somando os Eps. 14 e 15.",
+ "vozes": {
+  "lupa": "GDzHdQOi6jjf8zaXhCYD",
+  "zeca": "71UaF1rBHO8vXlliAqQg"
+ },
+ "falas": [
+  {
+   "id": "gancho",
+   "quem": "lupa",
+   "texto_v4": "[curious] Where does a new kidney go, if your old ones stay inside you?"
+  },
+  {
+   "id": "nome",
+   "quem": "lupa",
+   "texto_v4": "[warm] It's a kidney transplant: the new organ comes from a donor."
+  },
+  {
+   "id": "velho",
+   "quem": "lupa",
+   "texto_v4": "Most of the time, the diseased kidneys stay where they are."
+  },
+  {
+   "id": "lugar",
+   "quem": "lupa",
+   "texto_v4": "So the new kidney goes into the lower belly, at the front, near the hip bone."
+  },
+  {
+   "id": "caixa",
+   "quem": "lupa",
+   "texto_v4": "[calm] Before that, it usually waits on ice, in a cold solution."
+  },
+  {
+   "id": "vasos",
+   "quem": "lupa",
+   "texto_v4": "Right there run the blood vessels to the leg. The new kidney's artery and vein are joined to them."
+  },
+  {
+   "id": "ureter",
+   "quem": "lupa",
+   "texto_v4": "The ureter, the tube that carries urine, is sewn into the bladder."
+  },
+  {
+   "id": "tempo",
+   "quem": "lupa",
+   "texto_v4": "The operation usually takes two to four hours."
+  },
+  {
+   "id": "tres-rins",
+   "quem": "lupa",
+   "texto_v4": "[warm] In other words, most people end up with three kidneys."
+  },
+  {
+   "id": "mas",
+   "quem": "lupa",
+   "texto_v4": "But the details vary from case to case, and the team explains the plan."
+  },
+  {
+   "id": "cta",
+   "quem": "zeca",
+   "texto_v4": "[excited] Comment THREE and send this to someone who never imagined it!"
+  },
+  {
+   "id": "fecho",
+   "quem": "lupa",
+   "texto_v4": "[warm] This video does not replace a medical consultation. Suture in Pixels."
+  }
+ ]
+}

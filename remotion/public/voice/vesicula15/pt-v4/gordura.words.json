@@ -1,0 +1,61 @@
+{
+ "text": "Mas, no começo, muita gordura de uma vez pode cair mal.",
+ "duration": 4.64,
+ "words": [
+  {
+   "t": 0.16,
+   "d": 0.72,
+   "text": "Mas,"
+  },
+  {
+   "t": 0.88,
+   "d": 0.28,
+   "text": "no"
+  },
+  {
+   "t": 1.16,
+   "d": 0.84,
+   "text": "começo,"
+  },
+  {
+   "t": 2.0,
+   "d": 0.32,
+   "text": "muita"
+  },
+  {
+   "t": 2.32,
+   "d": 0.44,
+   "text": "gordura"
+  },
+  {
+   "t": 2.76,
+   "d": 0.12,
+   "text": "de"
+  },
+  {
+   "t": 2.88,
+   "d": 0.16,
+   "text": "uma"
+  },
+  {
+   "t": 3.04,
+   "d": 0.48,
+   "text": "vez"
+  },
+  {
+   "t": 3.52,
+   "d": 0.32,
+   "text": "pode"
+  },
+  {
+   "t": 3.84,
+   "d": 0.32,
+   "text": "cair"
+  },
+  {
+   "t": 4.16,
+   "d": 0.48,
+   "text": "mal."
+  }
+ ]
+}

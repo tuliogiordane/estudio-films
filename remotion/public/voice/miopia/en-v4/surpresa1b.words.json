@@ -1,0 +1,61 @@
+{
+ "text": "In nearsightedness, the image gets sharp before it reaches the screen.",
+ "duration": 4.4,
+ "words": [
+  {
+   "t": 0.0,
+   "d": 0.24,
+   "text": "In"
+  },
+  {
+   "t": 0.24,
+   "d": 1.12,
+   "text": "nearsightedness,"
+  },
+  {
+   "t": 1.36,
+   "d": 0.16,
+   "text": "the"
+  },
+  {
+   "t": 1.52,
+   "d": 0.32,
+   "text": "image"
+  },
+  {
+   "t": 1.84,
+   "d": 0.32,
+   "text": "gets"
+  },
+  {
+   "t": 2.16,
+   "d": 0.48,
+   "text": "sharp"
+  },
+  {
+   "t": 2.64,
+   "d": 0.48,
+   "text": "before"
+  },
+  {
+   "t": 3.12,
+   "d": 0.16,
+   "text": "it"
+  },
+  {
+   "t": 3.28,
+   "d": 0.32,
+   "text": "reaches"
+  },
+  {
+   "t": 3.6,
+   "d": 0.32,
+   "text": "the"
+  },
+  {
+   "t": 3.92,
+   "d": 0.48,
+   "text": "screen."
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "text": "With ultrasound, the lens is broken into tiny pieces and suctioned out.",
+ "duration": 4.602,
+ "words": [
+  {
+   "t": 0.167,
+   "d": 0.12,
+   "text": "With"
+  },
+  {
+   "t": 0.287,
+   "d": 0.96,
+   "text": "ultrasound,"
+  },
+  {
+   "t": 1.247,
+   "d": 0.12,
+   "text": "the"
+  },
+  {
+   "t": 1.367,
+   "d": 0.28,
+   "text": "lens"
+  },
+  {
+   "t": 1.647,
+   "d": 0.32,
+   "text": "is"
+  },
+  {
+   "t": 1.967,
+   "d": 0.32,
+   "text": "broken"
+  },
+  {
+   "t": 2.287,
+   "d": 0.36,
+   "text": "into"
+  },
+  {
+   "t": 2.647,
+   "d": 0.28,
+   "text": "tiny"
+  },
+  {
+   "t": 2.927,
+   "d": 0.6,
+   "text": "pieces"
+  },
+  {
+   "t": 3.527,
+   "d": 0.227,
+   "text": "and"
+  },
+  {
+   "t": 3.754,
+   "d": 0.373,
+   "text": "suctioned"
+  },
+  {
+   "t": 4.127,
+   "d": 0.475,
+   "text": "out."
+  }
+ ]
+}

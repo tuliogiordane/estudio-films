@@ -1,0 +1,918 @@
+{
+ "_nota": "Decupagem do Ep. 16 (transplante de coração, historinha do Zeca). Produção em lote: sem aprovação plano a plano; ver 08-revisao-do-tulio.md. Nada de voz, imagem, render ou código foi gerado. Tempos ESTIMADOS.",
+ "formato": {
+  "plataformas": [
+   "youtube-shorts",
+   "instagram-reels",
+   "tiktok"
+  ],
+  "largura": 1080,
+  "altura": 1920,
+  "fps": 30,
+  "idiomas": [
+   "pt",
+   "en"
+  ],
+  "duracao_s_est": 70.5
+ },
+ "regras": {
+  "safeZone": "nada essencial abaixo de y 1380",
+  "legenda": "palavra a palavra, y 1240-1350",
+  "chamadas": "alto, y 170-300",
+  "hud": "alto à esquerda, y 90-150",
+  "popup": "alto à direita, x 750-1040, y 340-620; só quem o roteiro indica",
+  "capa": "quadro 0 = capa: só a pergunta curta e a imagem, centralizada, entre y 300 e y 1600 (essencial acima de y 1380)",
+  "sangue": "nenhum",
+  "movimento": "só humano: nenhuma junta além do real; se o gesto não couber, muda a câmera",
+  "trilha": "sfx/identidade/trilha-a.wav + efeitos de identidade, sem ambiente, -14 LUFS",
+  "planos": "beat acima de 6 s = 2 planos",
+  "pulsoDeLuz": "um só, na primeira batida (plano 9A)",
+  "rostoNaCirurgia": "o rosto do Zeca nunca entra nos planos 6 a 9",
+  "cores": {
+   "anelETrabalho": "#5fe3b5",
+   "coracaoAntigo": "cinza-rosado sem brilho",
+   "coracaoNovo": "cor neutra de tecido",
+   "tubos": "vidro com luz menta, sem vermelho"
+  }
+ },
+ "animacaoPtEn": {
+  "regra": "mesmo código, cenas e câmeras; só mudam textos (por chave) e áudio. Cada ação começa numa palavra-marca lida do words.json de cada idioma; entra_na_palavra está em PT e terá equivalente EN.",
+  "arquivoDeTextos": "na fase de código: src/episodes/coracao16/text.ts, a partir do bloco 'textos'. Nenhum texto fixo nas cenas."
+ },
+ "fotografia": {
+  "assinatura": "foco que segue o trabalho: peito em primeiro plano e máquina ao fundo; fica nítido quem está bombeando",
+  "naoUsar": "mergulho de lupa, grua sobre pano, tela dividida, perfil de atlas, prancha com pedestal (eps. 13, 14 e 15)"
+ },
+ "elenco": {
+  "zeca": "zeca_v3, Andre Luiz, paciente (boné virado, avental)",
+  "lupa": "lupa_v3, Raquel, jaleco, só explica",
+  "maos": "maos.glb, luvas, únicas que operam"
+ },
+ "cortes": [
+  {
+   "id": "C1",
+   "nome": "Quem assume",
+   "beats": [
+    "gancho",
+    "nome",
+    "maquina"
+   ],
+   "inicio_s_est": 0.0,
+   "fim_s_est": 12.9
+  },
+  {
+   "id": "C2",
+   "nome": "A lição de casa",
+   "beats": [
+    "piada",
+    "resposta"
+   ],
+   "inicio_s_est": 12.9,
+   "fim_s_est": 21.2
+  },
+  {
+   "id": "C3",
+   "nome": "A troca",
+   "beats": [
+    "sai",
+    "pressa",
+    "entra",
+    "devolve"
+   ],
+   "inicio_s_est": 21.2,
+   "fim_s_est": 42.4
+  },
+  {
+   "id": "C4",
+   "nome": "Depois",
+   "beats": [
+    "internacao",
+    "remedio",
+    "piada2",
+    "resposta2"
+   ],
+   "inicio_s_est": 42.4,
+   "fim_s_est": 57.4
+  },
+  {
+   "id": "C5",
+   "nome": "Fecho",
+   "beats": [
+    "cta",
+    "fecho",
+    "cartao-final"
+   ],
+   "inicio_s_est": 57.4,
+   "fim_s_est": 70.5
+  }
+ ],
+ "beats": [
+  {
+   "id": "gancho",
+   "corte": "C1",
+   "fala_ref": "02-roteiro.json#gancho",
+   "quemFala": "zeca",
+   "callout": {
+    "chave": "gancho",
+    "posicao": "alto, y 170-300"
+   },
+   "popup": null,
+   "hud": null,
+   "medidor": null,
+   "adesivos": [
+    "capaPergunta"
+   ],
+   "planos": [
+    {
+     "id": "1",
+     "plano": "PM two-shot (Zeca na cama, Lupa ao lado)",
+     "angulo": "nível do olhar",
+     "movimento": "quadro 0 = capa, parado 1 s; depois o foco passa do rosto do Zeca para o peito, com dolly in de 6%",
+     "emCena": [
+      "zeca",
+      "lupa"
+     ],
+     "acao": "CAPA. Zeca recostado na cama, boné virado, avental por cima da camiseta, sorrindo, indicador perto do próprio peito (sem afundar na roupa). Lupa de jaleco ao lado, um passo atrás, com a lupa baixada. O coração aparece no peito com o anel menta. Em 'coração' o anel dá uma volta.",
+     "porque": "O sorriso dele e o coração aceso fazem a pergunta, e o foco já ensina a regra do vídeo.",
+     "transicaoSaida": "corte seco",
+     "sfx": [
+      "identidade/trilha-a",
+      "identidade/zoom-entra"
+     ],
+     "entra_na_palavra": null,
+     "inicio_s_est": 0.0,
+     "fim_s_est": 4.9,
+     "duracao_s_est": 4.9
+    }
+   ]
+  },
+  {
+   "id": "nome",
+   "corte": "C1",
+   "fala_ref": "02-roteiro.json#nome",
+   "quemFala": "lupa",
+   "callout": {
+    "chave": "nome",
+    "posicao": "alto, y 170-300"
+   },
+   "popup": null,
+   "hud": "etapa1",
+   "medidor": null,
+   "adesivos": [
+    "anelTrabalho"
+   ],
+   "planos": [
+    {
+     "id": "2",
+     "plano": "PM em profundidade (peito na frente, máquina atrás)",
+     "angulo": "plongée leve (15°)",
+     "movimento": "estático; o foco passa do peito para a máquina junto com o anel",
+     "emCena": [
+      "zeca",
+      "lupa",
+      "maquina"
+     ],
+     "acao": "A Lupa, do lado de trás da cama, vira o rosto e a lupa (um giro curto de ombro) para a máquina. O anel menta sai do peito por um tubo de luz e chega à máquina. O foco vai junto. O Zeca acompanha com os olhos, sobrancelhas levantadas.",
+     "porque": "Quem está com o trabalho está em foco: a resposta é vista antes de ser explicada.",
+     "transicaoSaida": "corte seco no eixo (mais perto da máquina)",
+     "sfx": [
+      "whoosh",
+      "identidade/rotulo"
+     ],
+     "entra_na_palavra": null,
+     "inicio_s_est": 4.9,
+     "fim_s_est": 9.6,
+     "duracao_s_est": 4.8
+    }
+   ]
+  },
+  {
+   "id": "maquina",
+   "corte": "C1",
+   "fala_ref": "02-roteiro.json#maquina",
+   "quemFala": "lupa",
+   "callout": {
+    "chave": "maquina",
+    "posicao": "alto, y 170-300"
+   },
+   "popup": {
+    "quem": "lupa",
+    "posicao": "alto à direita, x 750-1040, y 340-620",
+    "obs": "boca sincronizada"
+   },
+   "hud": "etapa1",
+   "medidor": null,
+   "adesivos": [
+    "iconesCoracaoPulmao"
+   ],
+   "planos": [
+    {
+     "id": "3",
+     "plano": "PD da máquina",
+     "angulo": "nível do olhar",
+     "movimento": "estático",
+     "emCena": [
+      "maquina"
+     ],
+     "acao": "A bomba de roletes gira e o oxigenador solta bolhas menta. Em 'coração' acende o ícone de coração sobre a bomba; em 'pulmão', o de pulmão sobre o oxigenador. No fim o anel segue pelo tubo de volta, na direção do corpo.",
+     "porque": "Duas peças, dois trabalhos, sem disputa de atenção.",
+     "transicaoSaida": "corte seco",
+     "sfx": [
+      "beep",
+      "drip"
+     ],
+     "entra_na_palavra": null,
+     "inicio_s_est": 9.6,
+     "fim_s_est": 12.9,
+     "duracao_s_est": 3.3
+    }
+   ]
+  },
+  {
+   "id": "piada",
+   "corte": "C2",
+   "fala_ref": "02-roteiro.json#piada",
+   "quemFala": "zeca",
+   "callout": null,
+   "popup": {
+    "quem": "zeca",
+    "posicao": "alto à direita, x 750-1040, y 340-620",
+    "obs": "só o Zeca; boca sincronizada"
+   },
+   "hud": null,
+   "medidor": null,
+   "adesivos": [
+    "cadernoLicao",
+    "bracoMecanicoDesenhado"
+   ],
+   "planos": [
+    {
+     "id": "4",
+     "plano": "PM (Zeca e máquina ao fundo)",
+     "angulo": "contra-plongée leve (8°)",
+     "movimento": "push-in de 4%",
+     "emCena": [
+      "zeca",
+      "maquina"
+     ],
+     "acao": "Zeca se inclina um pouco para a máquina, olhos brilhando. Em 'lição' pipoca o adesivo do caderno, com um braço mecânico de desenho segurando o lápis e escrevendo.",
+     "porque": "De baixo, o plano dele de se dar bem parece grandioso, e a piada cresce.",
+     "transicaoSaida": "corte seco",
+     "sfx": [
+      "pop",
+      "identidade/rotulo"
+     ],
+     "entra_na_palavra": null,
+     "inicio_s_est": 12.9,
+     "fim_s_est": 18.0,
+     "duracao_s_est": 5.0
+    }
+   ]
+  },
+  {
+   "id": "resposta",
+   "corte": "C2",
+   "fala_ref": "02-roteiro.json#resposta",
+   "quemFala": "lupa",
+   "callout": null,
+   "popup": null,
+   "hud": null,
+   "medidor": null,
+   "adesivos": [],
+   "planos": [
+    {
+     "id": "5",
+     "plano": "PP da Lupa, com o caderno 2D na borda",
+     "angulo": "nível do olhar",
+     "movimento": "estático",
+     "emCena": [
+      "lupa"
+     ],
+     "acao": "Sorriso de lado. Em 'sua' o caderno se fecha, empurrado pelo adesivo da lupa (2D). O braço da Lupa não se mexe.",
+     "porque": "Resposta de mãe é curta e olho no olho.",
+     "transicaoSaida": "corte seco",
+     "sfx": [
+      "tap"
+     ],
+     "entra_na_palavra": null,
+     "inicio_s_est": 18.0,
+     "fim_s_est": 21.2,
+     "duracao_s_est": 3.2
+    }
+   ]
+  },
+  {
+   "id": "sai",
+   "corte": "C3",
+   "fala_ref": "02-roteiro.json#sai",
+   "quemFala": "lupa",
+   "callout": {
+    "chave": "sai",
+    "posicao": "alto, y 170-300"
+   },
+   "popup": null,
+   "hud": "etapa2",
+   "medidor": null,
+   "adesivos": [
+    "silhuetaCorpo",
+    "contornoEncaixe"
+   ],
+   "planos": [
+    {
+     "id": "6",
+     "plano": "PD do peito pela janela do campo",
+     "angulo": "plongée 60°",
+     "movimento": "estático do começo ao fim; o anel corre só no tubo até a máquina",
+     "emCena": [
+      "maos",
+      "coracaoAntigo"
+     ],
+     "acao": "Campo azul cobre tudo menos uma janela em que o peito é de vidro: pulmões discretos, coração parado em cor cinza-rosada. O boné do Zeca está pendurado na grade, no canto (é ele). As Mãos soltam o coração, que perde o brilho, sobe reto e sai pela borda. Fica o contorno tracejado com as pontas dos vasos.",
+     "porque": "Câmera parada para seguir a retirada inteira; o boné mantém o personagem presente sem mostrar o rosto.",
+     "transicaoSaida": "corte seco",
+     "sfx": [
+      "tick",
+      "whoosh-low"
+     ],
+     "entra_na_palavra": null,
+     "inicio_s_est": 21.2,
+     "fim_s_est": 25.8,
+     "duracao_s_est": 4.6
+    }
+   ]
+  },
+  {
+   "id": "pressa",
+   "corte": "C3",
+   "fala_ref": "02-roteiro.json#pressa",
+   "quemFala": "lupa",
+   "callout": {
+    "chave": "pressa",
+    "posicao": "alto, y 170-300"
+   },
+   "popup": null,
+   "hud": "etapa3",
+   "medidor": null,
+   "adesivos": [
+    "contornoCarga",
+    "silhuetaCorpo"
+   ],
+   "planos": [
+    {
+     "id": "7",
+     "plano": "PD do coração do doador",
+     "angulo": "nível do olhar (de lado)",
+     "movimento": "dolly in de 8%",
+     "emCena": [
+      "maos",
+      "coracaoDoador"
+     ],
+     "acao": "O coração novo entra sustentado pelas Mãos, cor neutra, parado. Em volta, o contorno menta se esvazia devagar, como carga. Sem relógio, gelo ou caixa.",
+     "porque": "Sozinho no quadro e de frente, o tempo correndo se lê sem susto.",
+     "transicaoSaida": "continuidade: a câmera sobe junto para o plano 8",
+     "sfx": [
+      "tick",
+      "tick"
+     ],
+     "entra_na_palavra": null,
+     "inicio_s_est": 25.8,
+     "fim_s_est": 31.7,
+     "duracao_s_est": 5.9
+    }
+   ]
+  },
+  {
+   "id": "entra",
+   "corte": "C3",
+   "fala_ref": "02-roteiro.json#entra",
+   "quemFala": "lupa",
+   "callout": {
+    "chave": "entra",
+    "posicao": "alto, y 170-300"
+   },
+   "popup": null,
+   "hud": "etapa3",
+   "medidor": null,
+   "adesivos": [
+    "rotulosVasos",
+    "pontosMenta",
+    "silhuetaCorpo"
+   ],
+   "planos": [
+    {
+     "id": "8",
+     "plano": "PD do encaixe",
+     "angulo": "plongée 60° (mesma do 6)",
+     "movimento": "sobe para a posição do 6 e fica parada; os pontos acendem um a um",
+     "emCena": [
+      "maos",
+      "coracaoDoador"
+     ],
+     "acao": "O coração desce no contorno tracejado. Fios menta desenham os pontos nos vasos, um de cada vez: átrio esquerdo, veias cavas, artéria pulmonar, aorta. Sem agulha perfurando.",
+     "porque": "É a imagem do 6 ao contrário: mesmo lugar, agora preenchido.",
+     "transicaoSaida": "corte seco",
+     "sfx": [
+      "unfold",
+      "tap",
+      "tap"
+     ],
+     "entra_na_palavra": null,
+     "inicio_s_est": 31.7,
+     "fim_s_est": 37.2,
+     "duracao_s_est": 5.4
+    }
+   ]
+  },
+  {
+   "id": "devolve",
+   "corte": "C3",
+   "fala_ref": "02-roteiro.json#devolve",
+   "quemFala": "lupa",
+   "callout": {
+    "chave": "devolve",
+    "posicao": "alto, y 170-300"
+   },
+   "popup": null,
+   "hud": "etapa4",
+   "medidor": null,
+   "adesivos": [
+    "anelTrabalho"
+   ],
+   "planos": [
+    {
+     "id": "9A",
+     "plano": "PM em profundidade (peito na frente, máquina atrás)",
+     "angulo": "plongée leve (15°), mesma câmera do 2",
+     "movimento": "estático; foco na máquina até 'bate', então vem para o coração",
+     "emCena": [
+      "coracaoDoador",
+      "maquina"
+     ],
+     "acao": "Em 'bate', o coração novo dá a primeira batida com o ÚNICO pulso de luz. O anel sai da máquina e volta a correr por ele.",
+     "porque": "Mesmo quadro do 2, caminho ao contrário: a pergunta está respondida na imagem.",
+     "transicaoSaida": "continuidade",
+     "sfx": [
+      "identidade/pulso",
+      "chime"
+     ],
+     "entra_na_palavra": "bate",
+     "inicio_s_est": 37.2,
+     "fim_s_est": 40.3,
+     "duracao_s_est": 3.1
+    },
+    {
+     "id": "9B",
+     "plano": "PD do coração batendo",
+     "angulo": "plongée 45°",
+     "movimento": "dolly in de 5%, depois parado",
+     "emCena": [
+      "coracaoDoador"
+     ],
+     "acao": "Rótulos somem. O coração bate sozinho, com o anel; ao fundo, desfocada, a máquina apaga.",
+     "porque": "Tempo para ver o que mudou.",
+     "transicaoSaida": "fade curto para o quarto",
+     "sfx": [
+      "beep"
+     ],
+     "entra_na_palavra": null,
+     "inicio_s_est": 40.3,
+     "fim_s_est": 42.4,
+     "duracao_s_est": 2.1
+    }
+   ]
+  },
+  {
+   "id": "internacao",
+   "corte": "C4",
+   "fala_ref": "02-roteiro.json#internacao",
+   "quemFala": "lupa",
+   "callout": {
+    "chave": "internacao",
+    "posicao": "alto, y 170-300"
+   },
+   "popup": null,
+   "hud": null,
+   "medidor": null,
+   "adesivos": [
+    "janelaDiaNoite"
+   ],
+   "planos": [
+    {
+     "id": "10",
+     "plano": "PG do quarto",
+     "angulo": "nível do olhar",
+     "movimento": "travelling lateral lento de 6%",
+     "emCena": [
+      "zeca"
+     ],
+     "acao": "Zeca sentado na cama, sem boné na hora do sono e de boné de novo, rindo para o tablet apoiado no colo. Pela janela, dia e noite passam várias vezes.",
+     "porque": "Plano aberto e calmo mostra tempo passando sem contar dias.",
+     "transicaoSaida": "corte seco",
+     "sfx": [
+      "whoosh"
+     ],
+     "entra_na_palavra": null,
+     "inicio_s_est": 42.4,
+     "fim_s_est": 46.5,
+     "duracao_s_est": 4.1
+    }
+   ]
+  },
+  {
+   "id": "remedio",
+   "corte": "C4",
+   "fala_ref": "02-roteiro.json#remedio",
+   "quemFala": "lupa",
+   "callout": {
+    "chave": "remedio",
+    "posicao": "alto, y 170-300"
+   },
+   "popup": null,
+   "hud": null,
+   "medidor": null,
+   "adesivos": [
+    "caixinhaRemedio7"
+   ],
+   "planos": [
+    {
+     "id": "11",
+     "plano": "PD 2D da caixinha, com a cama desfocada atrás",
+     "angulo": "frontal",
+     "movimento": "estático; o foco fica na caixinha",
+     "emCena": [],
+     "acao": "A caixinha de sete dias ocupa o meio (y 620 a 940). Os dias acendem um a um; em 'vida toda' a fileira recomeça.",
+     "porque": "Rotina é repetição: a imagem não precisa de mais nada.",
+     "transicaoSaida": "continuidade",
+     "sfx": [
+      "type",
+      "tick"
+     ],
+     "entra_na_palavra": null,
+     "inicio_s_est": 46.5,
+     "fim_s_est": 50.6,
+     "duracao_s_est": 4.1
+    }
+   ]
+  },
+  {
+   "id": "piada2",
+   "corte": "C4",
+   "fala_ref": "02-roteiro.json#piada2",
+   "quemFala": "zeca",
+   "callout": null,
+   "popup": {
+    "quem": "zeca",
+    "posicao": "alto à direita, x 750-1040, y 340-620",
+    "obs": "só o Zeca; boca sincronizada"
+   },
+   "hud": null,
+   "medidor": null,
+   "adesivos": [
+    "caixinhaRemedio7"
+   ],
+   "planos": [
+    {
+     "id": "12",
+     "plano": "o mesmo quadro da caixinha, com popup",
+     "angulo": "frontal",
+     "movimento": "estático",
+     "emCena": [],
+     "acao": "No popup, o Zeca levanta uma sobrancelha. Sábado e domingo piscam.",
+     "porque": "Não mudar o quadro deixa o olho ir direto ao fim de semana.",
+     "transicaoSaida": "corte seco",
+     "sfx": [
+      "pop"
+     ],
+     "entra_na_palavra": null,
+     "inicio_s_est": 50.6,
+     "fim_s_est": 52.3,
+     "duracao_s_est": 1.7
+    }
+   ]
+  },
+  {
+   "id": "resposta2",
+   "corte": "C4",
+   "fala_ref": "02-roteiro.json#resposta2",
+   "quemFala": "lupa",
+   "callout": {
+    "chave": "resposta2",
+    "posicao": "alto, y 170-300"
+   },
+   "popup": null,
+   "hud": null,
+   "medidor": null,
+   "adesivos": [],
+   "planos": [
+    {
+     "id": "13",
+     "plano": "PM two-shot",
+     "angulo": "nível do olhar",
+     "movimento": "estático",
+     "emCena": [
+      "lupa",
+      "zeca"
+     ],
+     "acao": "A Lupa ergue a lupa como palavra final (braço já na pose no corte; só o ombro baixa no fim). Zeca faz bico e depois ri.",
+     "porque": "Os dois juntos: a regra é dura, o clima é de casa.",
+     "transicaoSaida": "corte seco",
+     "sfx": [
+      "tap"
+     ],
+     "entra_na_palavra": null,
+     "inicio_s_est": 52.3,
+     "fim_s_est": 57.4,
+     "duracao_s_est": 5.1
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "corte": "C5",
+   "fala_ref": "02-roteiro.json#cta",
+   "quemFala": "zeca",
+   "callout": {
+    "chave": "cta",
+    "posicao": "alto, y 170-300"
+   },
+   "popup": null,
+   "hud": null,
+   "medidor": null,
+   "adesivos": [
+    "caixaComentario",
+    "sinalBatida"
+   ],
+   "planos": [
+    {
+     "id": "14A",
+     "plano": "PA (Zeca na cama)",
+     "angulo": "contra-plongée 8°",
+     "movimento": "push-in de 3%",
+     "emCena": [
+      "zeca"
+     ],
+     "acao": "Zeca, boné virado, aponta para a caixa de comentário 2D, onde BATIDA é digitada.",
+     "porque": "Energia no convite.",
+     "transicaoSaida": "corte seco no eixo",
+     "sfx": [
+      "pop",
+      "type"
+     ],
+     "entra_na_palavra": null,
+     "inicio_s_est": 57.4,
+     "fim_s_est": 60.1,
+     "duracao_s_est": 2.7
+    },
+    {
+     "id": "14B",
+     "plano": "PM (Zeca)",
+     "angulo": "nível do olhar",
+     "movimento": "estático",
+     "emCena": [
+      "zeca"
+     ],
+     "acao": "Um sinal pequeno de batida menta pulsa no peito dele (traço, sem clarão: não é o pulso de luz). Ele pisca.",
+     "porque": "Lembra o que o vídeo mostrou.",
+     "transicaoSaida": "corte seco",
+     "sfx": [
+      "beep"
+     ],
+     "entra_na_palavra": null,
+     "inicio_s_est": 60.1,
+     "fim_s_est": 62.3,
+     "duracao_s_est": 2.2
+    }
+   ]
+  },
+  {
+   "id": "fecho",
+   "corte": "C5",
+   "fala_ref": "02-roteiro.json#fecho",
+   "quemFala": "lupa",
+   "callout": null,
+   "popup": null,
+   "hud": null,
+   "medidor": null,
+   "adesivos": [
+    "aviso"
+   ],
+   "planos": [
+    {
+     "id": "15",
+     "plano": "PC (Lupa na frente, Zeca ao fundo)",
+     "angulo": "nível do olhar",
+     "movimento": "dolly out de 8%",
+     "emCena": [
+      "lupa",
+      "zeca"
+     ],
+     "acao": "A Lupa acena com a mão da lupa (movimento pequeno, do ombro); Zeca acena atrás. Aviso no alto (y 150 a 260). Máquina já fora do quadro.",
+     "porque": "Afastar encerra; todos em casa.",
+     "transicaoSaida": "fade para o cartão",
+     "sfx": [
+      "identidade/zoom-sai"
+     ],
+     "entra_na_palavra": null,
+     "inicio_s_est": 62.3,
+     "fim_s_est": 68.0,
+     "duracao_s_est": 5.7
+    }
+   ]
+  },
+  {
+   "id": "cartao-final",
+   "corte": "C5",
+   "fala_ref": null,
+   "quemFala": null,
+   "callout": null,
+   "popup": null,
+   "hud": null,
+   "medidor": null,
+   "adesivos": [
+    "cartaoPalavra",
+    "arroba",
+    "avisoIA"
+   ],
+   "planos": [
+    {
+     "id": "16",
+     "plano": "cartão 2D em tela cheia",
+     "angulo": "2D frontal",
+     "movimento": "estático; letras digitadas",
+     "emCena": [],
+     "acao": "CORAÇÃO / HEART digitado em branco, sublinhado menta ondulado, linha branca e @suturaempixel (EN @sutureinpixels) com o aviso de IA.",
+     "porque": "Fecha o vídeo e assina o canal.",
+     "transicaoSaida": "fade suave para preto",
+     "sfx": [
+      "type",
+      "identidade/marca"
+     ],
+     "entra_na_palavra": null,
+     "inicio_s_est": 68.0,
+     "fim_s_est": 70.5,
+     "duracao_s_est": 2.5
+    }
+   ]
+  }
+ ],
+ "textos": {
+  "pt": {
+   "gancho": "QUEM FAZ O TRABALHO DELE?",
+   "nome": "TRANSPLANTE DE CORAÇÃO",
+   "maquina": "MÁQUINA CORAÇÃO-PULMÃO",
+   "sai": "CORAÇÃO DOENTE SAI",
+   "pressa": "POUCAS HORAS",
+   "entra": "NO MESMO LUGAR",
+   "devolve": "O TRABALHO VOLTA AO CORAÇÃO",
+   "internacao": "SEMANAS NO HOSPITAL",
+   "remedio": "REMÉDIO TODO DIA",
+   "resposta2": "CADA CASO, UM PLANO",
+   "cta": "COMENTE: BATIDA",
+   "etapa1": "1/4 · A máquina",
+   "etapa2": "2/4 · Sai",
+   "etapa3": "3/4 · Entra",
+   "etapa4": "4/4 · Bate",
+   "rotAtrio": "ÁTRIO",
+   "rotCavas": "VEIAS CAVAS",
+   "rotPulmonar": "ARTÉRIA PULMONAR",
+   "rotAorta": "AORTA",
+   "digitado": "BATIDA",
+   "cartaoPalavra": "CORAÇÃO",
+   "aviso": "Este vídeo não substitui consulta médica.",
+   "avisoIA": "Vídeo produzido com ferramentas de IA, com roteiro, direção e revisão humanos.",
+   "arroba": "@suturaempixel"
+  },
+  "en": {
+   "gancho": "WHO DOES ITS JOB?",
+   "nome": "HEART TRANSPLANT",
+   "maquina": "HEART-LUNG MACHINE",
+   "sai": "THE OLD HEART COMES OUT",
+   "pressa": "A FEW HOURS",
+   "entra": "IN THE SAME SPOT",
+   "devolve": "THE JOB GOES BACK TO THE HEART",
+   "internacao": "WEEKS IN THE HOSPITAL",
+   "remedio": "MEDICINE EVERY DAY",
+   "resposta2": "EVERY CASE, ITS OWN PLAN",
+   "cta": "COMMENT: BEAT",
+   "etapa1": "1/4 · The machine",
+   "etapa2": "2/4 · Out",
+   "etapa3": "3/4 · In",
+   "etapa4": "4/4 · Beat",
+   "rotAtrio": "ATRIUM",
+   "rotCavas": "VENAE CAVAE",
+   "rotPulmonar": "PULMONARY ARTERY",
+   "rotAorta": "AORTA",
+   "digitado": "BEAT",
+   "cartaoPalavra": "HEART",
+   "aviso": "This video does not replace a medical consultation.",
+   "avisoIA": "Made with AI tools, with human script, direction and review.",
+   "arroba": "@sutureinpixels"
+  }
+ },
+ "modelosNovos": [
+  {
+   "nome": "quarto-de-hospital-do-zeca",
+   "beats": [
+    "gancho",
+    "internacao",
+    "cta",
+    "fecho"
+   ],
+   "referenciaVisual": "Cama de blocos com cabeceira reclinada, cobertor até a cintura, janela grande, mesa lateral, tablet; fundo azul-petróleo.",
+   "tipo": "novo"
+  },
+  {
+   "nome": "zeca-paciente",
+   "beats": [
+    "gancho",
+    "piada",
+    "internacao",
+    "cta"
+   ],
+   "referenciaVisual": "zeca_v3 com avental por cima da camiseta (prop liso), boné virado, pose recostada; pernas sob o cobertor.",
+   "tipo": "ajuste"
+  },
+  {
+   "nome": "maquina-coracao-pulmao",
+   "beats": [
+    "nome",
+    "maquina",
+    "piada",
+    "devolve"
+   ],
+   "referenciaVisual": "Console sobre rodas com bomba de roletes que gira, oxigenador transparente com bolhas menta, reservatório e dois tubos de vidro; inspirado na máquina real, em blocos.",
+   "tipo": "novo"
+  },
+  {
+   "nome": "mesa-e-campo-azul-com-janela",
+   "beats": [
+    "sai",
+    "pressa",
+    "entra",
+    "devolve"
+   ],
+   "referenciaVisual": "Campo azul cobrindo o corpo, janela sobre o tórax, grade da mesa com o boné pendurado.",
+   "tipo": "ajuste do campo do Ep. 07"
+  },
+  {
+   "nome": "torax-anatomico-bp3d",
+   "beats": [
+    "sai",
+    "entra",
+    "devolve"
+   ],
+   "referenciaVisual": "BodyParts3D: coração (83 peças, já usadas), envelope dos pulmões (Ep. 06), costelas e esterno bem apagados; encaixado no tronco do zeca_v3 em corpo de vidro.",
+   "tipo": "reaproveitar e encaixar"
+  },
+  {
+   "nome": "grandes-vasos-e-cotos",
+   "beats": [
+    "sai",
+    "entra"
+   ],
+   "referenciaVisual": "Aorta, tronco pulmonar, veias cavas e veias pulmonares do BodyParts3D, cortados para deixar as pontas onde o coração se liga; manguito de átrio esquerdo feito por nós.",
+   "tipo": "novo (conferir peças no pacote)"
+  },
+  {
+   "nome": "coracao-doador",
+   "beats": [
+    "pressa",
+    "entra",
+    "devolve"
+   ],
+   "referenciaVisual": "Cópia do coração com material de cor neutra, parado e batendo (escala suave), contorno menta de carga.",
+   "tipo": "variante"
+  },
+  {
+   "nome": "tubos-da-maquina-ao-torax",
+   "beats": [
+    "nome",
+    "sai",
+    "devolve"
+   ],
+   "referenciaVisual": "Saída das veias cavas para a máquina e volta pela aorta; vidro com luz menta que corre.",
+   "tipo": "novo"
+  },
+  {
+   "nome": "maos-com-pinca-e-porta-agulha",
+   "beats": [
+    "sai",
+    "pressa",
+    "entra"
+   ],
+   "referenciaVisual": "maos.glb segurando o coração por baixo e pinça; antebraços entram pela borda do quadro.",
+   "tipo": "ajuste"
+  },
+  {
+   "nome": "adesivos-2D",
+   "beats": [
+    "maquina",
+    "piada",
+    "remedio",
+    "cta"
+   ],
+   "referenciaVisual": "Ícones coração e pulmão, caderno de lição com braço mecânico, caixinha de 7 dias, janela dia e noite, caixa de comentário, sinal de batida.",
+   "tipo": "novo"
+  }
+ ]
+}

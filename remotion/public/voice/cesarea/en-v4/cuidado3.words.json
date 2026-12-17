@@ -1,0 +1,91 @@
+{
+ "text": "Many hospitals let her have a support person by her side. Ask the hospital ahead of time.",
+ "duration": 5.28,
+ "words": [
+  {
+   "t": 0.16,
+   "d": 0.28,
+   "text": "Many"
+  },
+  {
+   "t": 0.44,
+   "d": 0.6,
+   "text": "hospitals"
+  },
+  {
+   "t": 1.04,
+   "d": 0.16,
+   "text": "let"
+  },
+  {
+   "t": 1.2,
+   "d": 0.16,
+   "text": "her"
+  },
+  {
+   "t": 1.36,
+   "d": 0.12,
+   "text": "have"
+  },
+  {
+   "t": 1.48,
+   "d": 0.24,
+   "text": "a"
+  },
+  {
+   "t": 1.72,
+   "d": 0.28,
+   "text": "support"
+  },
+  {
+   "t": 2.0,
+   "d": 0.4,
+   "text": "person"
+  },
+  {
+   "t": 2.4,
+   "d": 0.16,
+   "text": "by"
+  },
+  {
+   "t": 2.56,
+   "d": 0.16,
+   "text": "her"
+  },
+  {
+   "t": 2.72,
+   "d": 0.84,
+   "text": "side."
+  },
+  {
+   "t": 3.56,
+   "d": 0.16,
+   "text": "Ask"
+  },
+  {
+   "t": 3.72,
+   "d": 0.12,
+   "text": "the"
+  },
+  {
+   "t": 3.84,
+   "d": 0.48,
+   "text": "hospital"
+  },
+  {
+   "t": 4.32,
+   "d": 0.2,
+   "text": "ahead"
+  },
+  {
+   "t": 4.52,
+   "d": 0.12,
+   "text": "of"
+  },
+  {
+   "t": 4.64,
+   "d": 0.64,
+   "text": "time."
+  }
+ ]
+}

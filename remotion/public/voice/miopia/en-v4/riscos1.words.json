@@ -1,0 +1,71 @@
+{
+ "text": "Dry eyes and glare around lights at night are common, and usually fade.",
+ "duration": 4.56,
+ "words": [
+  {
+   "t": 0.0,
+   "d": 0.4,
+   "text": "Dry"
+  },
+  {
+   "t": 0.4,
+   "d": 0.36,
+   "text": "eyes"
+  },
+  {
+   "t": 0.76,
+   "d": 0.12,
+   "text": "and"
+  },
+  {
+   "t": 0.88,
+   "d": 0.56,
+   "text": "glare"
+  },
+  {
+   "t": 1.44,
+   "d": 0.24,
+   "text": "around"
+  },
+  {
+   "t": 1.68,
+   "d": 0.32,
+   "text": "lights"
+  },
+  {
+   "t": 2.0,
+   "d": 0.24,
+   "text": "at"
+  },
+  {
+   "t": 2.24,
+   "d": 0.24,
+   "text": "night"
+  },
+  {
+   "t": 2.48,
+   "d": 0.16,
+   "text": "are"
+  },
+  {
+   "t": 2.64,
+   "d": 0.68,
+   "text": "common,"
+  },
+  {
+   "t": 3.32,
+   "d": 0.2,
+   "text": "and"
+  },
+  {
+   "t": 3.52,
+   "d": 0.4,
+   "text": "usually"
+  },
+  {
+   "t": 3.92,
+   "d": 0.64,
+   "text": "fade."
+  }
+ ]
+}

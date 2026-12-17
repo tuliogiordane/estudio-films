@@ -1,0 +1,36 @@
+{
+ "text": "And mine, will it need surgery?",
+ "duration": 2.56,
+ "words": [
+  {
+   "t": 0.08,
+   "d": 0.48,
+   "text": "And"
+  },
+  {
+   "t": 0.56,
+   "d": 0.72,
+   "text": "mine,"
+  },
+  {
+   "t": 1.28,
+   "d": 0.24,
+   "text": "will"
+  },
+  {
+   "t": 1.52,
+   "d": 0.2,
+   "text": "it"
+  },
+  {
+   "t": 1.72,
+   "d": 0.16,
+   "text": "need"
+  },
+  {
+   "t": 1.88,
+   "d": 0.68,
+   "text": "surgery?"
+  }
+ ]
+}

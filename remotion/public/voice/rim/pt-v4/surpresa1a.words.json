@@ -1,0 +1,51 @@
+{
+ "text": "Ela chega de repente, forte, e vem em ondas.",
+ "duration": 4.0,
+ "words": [
+  {
+   "t": 0.08,
+   "d": 0.28,
+   "text": "Ela"
+  },
+  {
+   "t": 0.36,
+   "d": 0.28,
+   "text": "chega"
+  },
+  {
+   "t": 0.64,
+   "d": 0.2,
+   "text": "de"
+  },
+  {
+   "t": 0.84,
+   "d": 1.0,
+   "text": "repente,"
+  },
+  {
+   "t": 1.84,
+   "d": 0.84,
+   "text": "forte,"
+  },
+  {
+   "t": 2.68,
+   "d": 0.2,
+   "text": "e"
+  },
+  {
+   "t": 2.88,
+   "d": 0.24,
+   "text": "vem"
+  },
+  {
+   "t": 3.12,
+   "d": 0.2,
+   "text": "em"
+  },
+  {
+   "t": 3.32,
+   "d": 0.68,
+   "text": "ondas."
+  }
+ ]
+}

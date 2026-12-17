@@ -1,0 +1,71 @@
+{
+ "text": "It goes into the same spot, and its vessels are stitched to yours.",
+ "duration": 4.24,
+ "words": [
+  {
+   "t": 0.137,
+   "d": 0.103,
+   "text": "It"
+  },
+  {
+   "t": 0.24,
+   "d": 0.24,
+   "text": "goes"
+  },
+  {
+   "t": 0.48,
+   "d": 0.24,
+   "text": "into"
+  },
+  {
+   "t": 0.72,
+   "d": 0.16,
+   "text": "the"
+  },
+  {
+   "t": 0.88,
+   "d": 0.32,
+   "text": "same"
+  },
+  {
+   "t": 1.2,
+   "d": 0.8,
+   "text": "spot,"
+  },
+  {
+   "t": 2.0,
+   "d": 0.16,
+   "text": "and"
+  },
+  {
+   "t": 2.16,
+   "d": 0.16,
+   "text": "its"
+  },
+  {
+   "t": 2.32,
+   "d": 0.48,
+   "text": "vessels"
+  },
+  {
+   "t": 2.8,
+   "d": 0.16,
+   "text": "are"
+  },
+  {
+   "t": 2.96,
+   "d": 0.4,
+   "text": "stitched"
+  },
+  {
+   "t": 3.36,
+   "d": 0.12,
+   "text": "to"
+  },
+  {
+   "t": 3.48,
+   "d": 0.76,
+   "text": "yours."
+  }
+ ]
+}

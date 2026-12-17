@@ -1,0 +1,26 @@
+{
+ "modelo": "eleven_v4",
+ "nota": "Versão em inglês da apendicite (2026-12-14). Revisão de país: nenhuma lei/direito/sistema de saúde nas falas; 'pronto-socorro' virou 'emergency room'. Mesmas vozes do PT (Raquel, André Luiz, Nandinha).",
+ "falas": [
+  {"id": "gancho", "quem": "zeca", "texto": "[surprised] Mom, Pipo is complaining about a strange belly ache. Could it be appendicitis?"},
+  {"id": "acolhe", "quem": "lupa", "texto": "[warm] You did well to bring your brother right away, son."},
+  {"id": "dor", "quem": "pipo", "texto": "[sad] It hurts right here."},
+  {"id": "surpresa1a", "quem": "lupa", "texto": "[calm] The pain usually starts near the belly button."},
+  {"id": "surpresa1b", "quem": "lupa", "texto": "Then it moves down to the lower right side."},
+  {"id": "confirma", "quem": "lupa", "texto": "But the doctor is the one who confirms it, with tests."},
+  {"id": "pergunta", "quem": "pipo", "texto": "[curious] And what is the appendix?"},
+  {"id": "surpresa2a", "quem": "lupa", "texto": "[calm] A little tube attached to the large intestine, right where the pain arrives."},
+  {"id": "surpresa2b", "quem": "lupa", "texto": "It has no known essential function."},
+  {"id": "piada", "quem": "pipo", "texto": "[amazed] I have a little tube inside me and I didn't even know? Can I give it a name?"},
+  {"id": "inflamado1", "quem": "lupa", "texto": "[calm] When it becomes inflamed, sometimes with infection, it's appendicitis."},
+  {"id": "inflamado2", "quem": "lupa", "texto": "Without care, it can burst, and that is serious."},
+  {"id": "surpresa3a", "quem": "lupa", "texto": "[calm] The standard treatment is removing the appendix: appendectomy."},
+  {"id": "leve", "quem": "lupa", "texto": "In some mild cases, the doctor tries antibiotics alone. But the inflammation can come back."},
+  {"id": "surpresa3b", "quem": "lupa", "texto": "In surgery, usually just a few small cuts are enough."},
+  {"id": "surpresa3c", "quem": "lupa", "texto": "Through one of them goes a thin camera, which shows what's inside."},
+  {"id": "escola", "quem": "lupa", "texto": "[warm] Many children go back to school within a week. Sports, only later."},
+  {"id": "socorro", "quem": "lupa", "texto": "[calm] Severe belly pain, or pain that keeps getting worse? Go to the emergency room right away."},
+  {"id": "cta", "quem": "zeca", "texto": "[excited] Comment BELLY and send this to anyone who looks after kids!"},
+  {"id": "fecho", "quem": "lupa", "texto": "[warm] This video does not replace a medical visit. Suture in Pixels."}
+ ]
+}

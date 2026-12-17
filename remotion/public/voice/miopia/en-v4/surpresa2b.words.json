@@ -1,0 +1,56 @@
+{
+ "text": "With the new curve, focus lands right on the retina.",
+ "duration": 3.28,
+ "words": [
+  {
+   "t": 0.0,
+   "d": 0.2,
+   "text": "With"
+  },
+  {
+   "t": 0.2,
+   "d": 0.12,
+   "text": "the"
+  },
+  {
+   "t": 0.32,
+   "d": 0.24,
+   "text": "new"
+  },
+  {
+   "t": 0.56,
+   "d": 0.84,
+   "text": "curve,"
+  },
+  {
+   "t": 1.4,
+   "d": 0.4,
+   "text": "focus"
+  },
+  {
+   "t": 1.8,
+   "d": 0.28,
+   "text": "lands"
+  },
+  {
+   "t": 2.08,
+   "d": 0.32,
+   "text": "right"
+  },
+  {
+   "t": 2.4,
+   "d": 0.12,
+   "text": "on"
+  },
+  {
+   "t": 2.52,
+   "d": 0.12,
+   "text": "the"
+  },
+  {
+   "t": 2.64,
+   "d": 0.64,
+   "text": "retina."
+  }
+ ]
+}

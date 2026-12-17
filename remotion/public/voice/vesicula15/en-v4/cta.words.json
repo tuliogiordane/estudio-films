@@ -1,0 +1,66 @@
+{
+ "text": "Comment ORGAN and send this to someone who's had their gallbladder out!",
+ "duration": 3.68,
+ "words": [
+  {
+   "t": 0.343,
+   "d": 0.137,
+   "text": "Comment"
+  },
+  {
+   "t": 0.48,
+   "d": 0.48,
+   "text": "ORGAN"
+  },
+  {
+   "t": 0.96,
+   "d": 0.24,
+   "text": "and"
+  },
+  {
+   "t": 1.2,
+   "d": 0.24,
+   "text": "send"
+  },
+  {
+   "t": 1.44,
+   "d": 0.16,
+   "text": "this"
+  },
+  {
+   "t": 1.6,
+   "d": 0.2,
+   "text": "to"
+  },
+  {
+   "t": 1.8,
+   "d": 0.16,
+   "text": "someone"
+  },
+  {
+   "t": 1.96,
+   "d": 0.2,
+   "text": "who's"
+  },
+  {
+   "t": 2.16,
+   "d": 0.2,
+   "text": "had"
+  },
+  {
+   "t": 2.36,
+   "d": 0.2,
+   "text": "their"
+  },
+  {
+   "t": 2.56,
+   "d": 0.56,
+   "text": "gallbladder"
+  },
+  {
+   "t": 3.12,
+   "d": 0.56,
+   "text": "out!"
+  }
+ ]
+}

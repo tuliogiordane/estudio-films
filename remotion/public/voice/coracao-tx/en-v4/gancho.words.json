@@ -1,0 +1,56 @@
+{
+ "text": "Mom, while they swap my heart, who does its job?",
+ "duration": 3.68,
+ "words": [
+  {
+   "t": 0.16,
+   "d": 0.64,
+   "text": "Mom,"
+  },
+  {
+   "t": 0.8,
+   "d": 0.32,
+   "text": "while"
+  },
+  {
+   "t": 1.12,
+   "d": 0.16,
+   "text": "they"
+  },
+  {
+   "t": 1.28,
+   "d": 0.36,
+   "text": "swap"
+  },
+  {
+   "t": 1.64,
+   "d": 0.32,
+   "text": "my"
+  },
+  {
+   "t": 1.96,
+   "d": 0.6,
+   "text": "heart,"
+  },
+  {
+   "t": 2.56,
+   "d": 0.16,
+   "text": "who"
+  },
+  {
+   "t": 2.72,
+   "d": 0.16,
+   "text": "does"
+  },
+  {
+   "t": 2.88,
+   "d": 0.24,
+   "text": "its"
+  },
+  {
+   "t": 3.12,
+   "d": 0.56,
+   "text": "job?"
+  }
+ ]
+}

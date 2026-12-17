@@ -1,0 +1,36 @@
+{
+ "text": "It has no known essential function.",
+ "duration": 2.48,
+ "words": [
+  {
+   "t": 0.0,
+   "d": 0.28,
+   "text": "It"
+  },
+  {
+   "t": 0.28,
+   "d": 0.2,
+   "text": "has"
+  },
+  {
+   "t": 0.48,
+   "d": 0.32,
+   "text": "no"
+  },
+  {
+   "t": 0.8,
+   "d": 0.4,
+   "text": "known"
+  },
+  {
+   "t": 1.2,
+   "d": 0.56,
+   "text": "essential"
+  },
+  {
+   "t": 1.76,
+   "d": 0.72,
+   "text": "function."
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "text": "Oh my! Now that's what I call having crochet even in my veins!",
+ "duration": 5.2,
+ "words": [
+  {
+   "t": 0.16,
+   "d": 0.4,
+   "text": "Oh"
+  },
+  {
+   "t": 0.56,
+   "d": 0.88,
+   "text": "my!"
+  },
+  {
+   "t": 1.44,
+   "d": 0.32,
+   "text": "Now"
+  },
+  {
+   "t": 1.76,
+   "d": 0.36,
+   "text": "that's"
+  },
+  {
+   "t": 2.12,
+   "d": 0.12,
+   "text": "what"
+  },
+  {
+   "t": 2.24,
+   "d": 0.24,
+   "text": "I"
+  },
+  {
+   "t": 2.48,
+   "d": 0.16,
+   "text": "call"
+  },
+  {
+   "t": 2.64,
+   "d": 0.32,
+   "text": "having"
+  },
+  {
+   "t": 2.96,
+   "d": 0.64,
+   "text": "crochet"
+  },
+  {
+   "t": 3.6,
+   "d": 0.28,
+   "text": "even"
+  },
+  {
+   "t": 3.88,
+   "d": 0.12,
+   "text": "in"
+  },
+  {
+   "t": 4.0,
+   "d": 0.36,
+   "text": "my"
+  },
+  {
+   "t": 4.36,
+   "d": 0.84,
+   "text": "veins!"
+  }
+ ]
+}

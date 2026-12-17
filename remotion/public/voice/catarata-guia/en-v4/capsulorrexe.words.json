@@ -1,0 +1,66 @@
+{
+ "text": "Then a round window is opened in the capsule around the lens.",
+ "duration": 3.839,
+ "words": [
+  {
+   "t": 0.0,
+   "d": 0.4,
+   "text": "Then"
+  },
+  {
+   "t": 0.4,
+   "d": 0.16,
+   "text": "a"
+  },
+  {
+   "t": 0.56,
+   "d": 0.4,
+   "text": "round"
+  },
+  {
+   "t": 0.96,
+   "d": 0.4,
+   "text": "window"
+  },
+  {
+   "t": 1.36,
+   "d": 0.24,
+   "text": "is"
+  },
+  {
+   "t": 1.6,
+   "d": 0.32,
+   "text": "opened"
+  },
+  {
+   "t": 1.92,
+   "d": 0.08,
+   "text": "in"
+  },
+  {
+   "t": 2.0,
+   "d": 0.24,
+   "text": "the"
+  },
+  {
+   "t": 2.24,
+   "d": 0.6,
+   "text": "capsule"
+  },
+  {
+   "t": 2.84,
+   "d": 0.24,
+   "text": "around"
+  },
+  {
+   "t": 3.08,
+   "d": 0.12,
+   "text": "the"
+  },
+  {
+   "t": 3.2,
+   "d": 0.639,
+   "text": "lens."
+  }
+ ]
+}

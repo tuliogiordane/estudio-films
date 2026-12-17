@@ -1,0 +1,70 @@
+{
+ "modelo": "eleven_v4",
+ "nota": "Ep. 15 (vesícula) PT-BR. Falas tiradas de 02-roteiro.json (roteiro aprovado). Teto do Tulio: 1.900 caracteres somando os Eps. 14 e 15.",
+ "vozes": {
+  "lupa": "GDzHdQOi6jjf8zaXhCYD",
+  "zeca": "71UaF1rBHO8vXlliAqQg"
+ },
+ "falas": [
+  {
+   "id": "gancho",
+   "quem": "lupa",
+   "texto_v4": "[curious] Dá para viver sem um órgão inteiro? Sem este aqui, dá."
+  },
+  {
+   "id": "bolsinha",
+   "quem": "lupa",
+   "texto_v4": "[warm] É a vesícula, uma bolsinha logo abaixo do fígado."
+  },
+  {
+   "id": "bile",
+   "quem": "lupa",
+   "texto_v4": "[calm] O fígado produz a bile, um líquido que ajuda a digerir a gordura."
+  },
+  {
+   "id": "guarda",
+   "quem": "lupa",
+   "texto_v4": "Entre as refeições, a vesícula guarda essa bile, como um reservatório."
+  },
+  {
+   "id": "solta",
+   "quem": "lupa",
+   "texto_v4": "[warm] Quando você come, ela aperta e solta a bile no intestino."
+  },
+  {
+   "id": "pedra",
+   "quem": "lupa",
+   "texto_v4": "Às vezes, pedrinhas travam a saída da vesícula, e tirá-la costuma ajudar."
+  },
+  {
+   "id": "caminho",
+   "quem": "lupa",
+   "texto_v4": "[calm] Sem a vesícula, a bile desce direto do fígado para o intestino, sem parada."
+  },
+  {
+   "id": "vida",
+   "quem": "lupa",
+   "texto_v4": "[warm] Para muita gente, a vida continua quase igual."
+  },
+  {
+   "id": "gordura",
+   "quem": "lupa",
+   "texto_v4": "[calm] Mas, no começo, muita gordura de uma vez pode cair mal."
+  },
+  {
+   "id": "diarreia",
+   "quem": "lupa",
+   "texto_v4": "[warm] Diarreia também pode aparecer, e em geral passa com o tempo."
+  },
+  {
+   "id": "cta",
+   "quem": "zeca",
+   "texto_v4": "[excited] Comenta ÓRGÃO e manda pra quem já tirou a vesícula!"
+  },
+  {
+   "id": "fecho",
+   "quem": "lupa",
+   "texto_v4": "[warm] Este vídeo é educativo e não substitui consulta médica. Sutura em Pixel."
+  }
+ ]
+}

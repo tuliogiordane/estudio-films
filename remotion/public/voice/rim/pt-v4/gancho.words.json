@@ -1,0 +1,51 @@
+{
+ "text": "Ai! Como uma pedrinha tão pequena pode doer tanto?",
+ "duration": 4.16,
+ "words": [
+  {
+   "t": 0.16,
+   "d": 0.8,
+   "text": "Ai!"
+  },
+  {
+   "t": 0.96,
+   "d": 0.24,
+   "text": "Como"
+  },
+  {
+   "t": 1.2,
+   "d": 0.24,
+   "text": "uma"
+  },
+  {
+   "t": 1.44,
+   "d": 0.64,
+   "text": "pedrinha"
+  },
+  {
+   "t": 2.08,
+   "d": 0.36,
+   "text": "tão"
+  },
+  {
+   "t": 2.44,
+   "d": 0.52,
+   "text": "pequena"
+  },
+  {
+   "t": 2.96,
+   "d": 0.24,
+   "text": "pode"
+  },
+  {
+   "t": 3.2,
+   "d": 0.48,
+   "text": "doer"
+  },
+  {
+   "t": 3.68,
+   "d": 0.48,
+   "text": "tanto?"
+  }
+ ]
+}

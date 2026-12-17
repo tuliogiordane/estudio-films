@@ -1,0 +1,56 @@
+{
+ "text": "Comenta BEBÊ e manda pra quem vai ganhar um priminho!",
+ "duration": 3.76,
+ "words": [
+  {
+   "t": 0.206,
+   "d": 0.434,
+   "text": "Comenta"
+  },
+  {
+   "t": 0.64,
+   "d": 0.72,
+   "text": "BEBÊ"
+  },
+  {
+   "t": 1.36,
+   "d": 0.32,
+   "text": "e"
+  },
+  {
+   "t": 1.68,
+   "d": 0.24,
+   "text": "manda"
+  },
+  {
+   "t": 1.92,
+   "d": 0.16,
+   "text": "pra"
+  },
+  {
+   "t": 2.08,
+   "d": 0.16,
+   "text": "quem"
+  },
+  {
+   "t": 2.24,
+   "d": 0.16,
+   "text": "vai"
+  },
+  {
+   "t": 2.4,
+   "d": 0.32,
+   "text": "ganhar"
+  },
+  {
+   "t": 2.72,
+   "d": 0.2,
+   "text": "um"
+  },
+  {
+   "t": 2.92,
+   "d": 0.84,
+   "text": "priminho!"
+  }
+ ]
+}

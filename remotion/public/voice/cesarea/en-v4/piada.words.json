@@ -1,0 +1,56 @@
+{
+ "text": "Tugging without pain? Like Mom pulling me out of bed!",
+ "duration": 3.92,
+ "words": [
+  {
+   "t": 0.137,
+   "d": 0.423,
+   "text": "Tugging"
+  },
+  {
+   "t": 0.56,
+   "d": 0.4,
+   "text": "without"
+  },
+  {
+   "t": 0.96,
+   "d": 0.8,
+   "text": "pain?"
+  },
+  {
+   "t": 1.76,
+   "d": 0.4,
+   "text": "Like"
+  },
+  {
+   "t": 2.16,
+   "d": 0.32,
+   "text": "Mom"
+  },
+  {
+   "t": 2.48,
+   "d": 0.28,
+   "text": "pulling"
+  },
+  {
+   "t": 2.76,
+   "d": 0.12,
+   "text": "me"
+  },
+  {
+   "t": 2.88,
+   "d": 0.16,
+   "text": "out"
+  },
+  {
+   "t": 3.04,
+   "d": 0.16,
+   "text": "of"
+  },
+  {
+   "t": 3.2,
+   "d": 0.72,
+   "text": "bed!"
+  }
+ ]
+}

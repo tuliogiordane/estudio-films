@@ -1,0 +1,51 @@
+{
+ "text": "Between meals, the gallbladder stores it, like a reservoir.",
+ "duration": 3.84,
+ "words": [
+  {
+   "t": 0.0,
+   "d": 0.48,
+   "text": "Between"
+  },
+  {
+   "t": 0.48,
+   "d": 0.68,
+   "text": "meals,"
+  },
+  {
+   "t": 1.16,
+   "d": 0.12,
+   "text": "the"
+  },
+  {
+   "t": 1.28,
+   "d": 0.64,
+   "text": "gallbladder"
+  },
+  {
+   "t": 1.92,
+   "d": 0.52,
+   "text": "stores"
+  },
+  {
+   "t": 2.44,
+   "d": 0.36,
+   "text": "it,"
+  },
+  {
+   "t": 2.8,
+   "d": 0.187,
+   "text": "like"
+  },
+  {
+   "t": 2.987,
+   "d": 0.053,
+   "text": "a"
+  },
+  {
+   "t": 3.04,
+   "d": 0.8,
+   "text": "reservoir."
+  }
+ ]
+}

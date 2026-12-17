@@ -1,0 +1,71 @@
+{
+ "text": "Todo dia é todo dia, filho. E a equipe explica o seu plano.",
+ "duration": 4.64,
+ "words": [
+  {
+   "t": 0.08,
+   "d": 0.4,
+   "text": "Todo"
+  },
+  {
+   "t": 0.48,
+   "d": 0.4,
+   "text": "dia"
+  },
+  {
+   "t": 0.88,
+   "d": 0.24,
+   "text": "é"
+  },
+  {
+   "t": 1.12,
+   "d": 0.24,
+   "text": "todo"
+  },
+  {
+   "t": 1.36,
+   "d": 0.52,
+   "text": "dia,"
+  },
+  {
+   "t": 1.88,
+   "d": 0.68,
+   "text": "filho."
+  },
+  {
+   "t": 2.56,
+   "d": 0.08,
+   "text": "E"
+  },
+  {
+   "t": 2.64,
+   "d": 0.08,
+   "text": "a"
+  },
+  {
+   "t": 2.72,
+   "d": 0.56,
+   "text": "equipe"
+  },
+  {
+   "t": 3.28,
+   "d": 0.36,
+   "text": "explica"
+  },
+  {
+   "t": 3.64,
+   "d": 0.08,
+   "text": "o"
+  },
+  {
+   "t": 3.72,
+   "d": 0.2,
+   "text": "seu"
+  },
+  {
+   "t": 3.92,
+   "d": 0.72,
+   "text": "plano."
+  }
+ ]
+}

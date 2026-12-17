@@ -1,0 +1,66 @@
+{
+ "text": "But in the first few weeks, many of those hairs fall out.",
+ "duration": 3.68,
+ "words": [
+  {
+   "t": 0.08,
+   "d": 0.2,
+   "text": "But"
+  },
+  {
+   "t": 0.28,
+   "d": 0.12,
+   "text": "in"
+  },
+  {
+   "t": 0.4,
+   "d": 0.16,
+   "text": "the"
+  },
+  {
+   "t": 0.56,
+   "d": 0.32,
+   "text": "first"
+  },
+  {
+   "t": 0.88,
+   "d": 0.24,
+   "text": "few"
+  },
+  {
+   "t": 1.12,
+   "d": 0.8,
+   "text": "weeks,"
+  },
+  {
+   "t": 1.92,
+   "d": 0.32,
+   "text": "many"
+  },
+  {
+   "t": 2.24,
+   "d": 0.2,
+   "text": "of"
+  },
+  {
+   "t": 2.44,
+   "d": 0.227,
+   "text": "those"
+  },
+  {
+   "t": 2.667,
+   "d": 0.293,
+   "text": "hairs"
+  },
+  {
+   "t": 2.96,
+   "d": 0.24,
+   "text": "fall"
+  },
+  {
+   "t": 3.2,
+   "d": 0.48,
+   "text": "out."
+  }
+ ]
+}

@@ -1,0 +1,716 @@
+{
+ "_nota": "Decupagem do Ep. 15 (vesícula sem bolsa). AGUARDA o 'de acordo' do Tulio no 04c-plano-direcao.md. Nada de voz, imagem, render ou código de cena foi gerado. Tempos ESTIMADOS por caracteres (o maior entre PT e EN).",
+ "formato": {
+  "plataformas": [
+   "youtube-shorts",
+   "instagram-reels",
+   "tiktok"
+  ],
+  "largura": 1080,
+  "altura": 1920,
+  "fps": 30,
+  "idiomas": [
+   "pt",
+   "en"
+  ],
+  "duracao_s_est": 62.5
+ },
+ "regras": {
+  "safeZone": "nada essencial abaixo de y 1380",
+  "legenda": "palavra a palavra, y 1240-1350",
+  "chamadas": "alto, y 210-330",
+  "capa": "só a pergunta curta como texto, centralizada; pergunta em y 380-600, imagem em y 680-1320",
+  "pulsoDeLuz": "um só, no plano 7B",
+  "sangue": "nenhum",
+  "movimento": "só humano",
+  "mapa": "só linhas e estações; nenhuma região acende",
+  "planos": "beat acima de 6 s = 2 planos; se a voz real esticar, dividir",
+  "som": "sfx/identidade/trilha-a.wav e efeitos, sem ambiente, -14 LUFS",
+  "popup": "Lupa, borda menta, boca sincronizada"
+ },
+ "animacaoPtEn": {
+  "regra": "mesmas cenas, câmeras e durações de plano (vale a voz mais longa + 0,3 s); só mudam textos e áudio. Eventos presos à palavra-marca do words.json de cada idioma.",
+  "arquivoDeTextos": "a criar na fase de código: src/episodes/vesicula15/text.ts, com o bloco 'textos' abaixo. Nenhum texto fixo nas cenas."
+ },
+ "elenco": {
+  "nico": "nico_v4, paciente, sem voz",
+  "lupa": "lupa_v3, Raquel",
+  "zeca": "zeca_v3, Andre Luiz, só no CTA"
+ },
+ "cortes": [
+  {
+   "id": "C1",
+   "nome": "A pergunta",
+   "beats": [
+    "gancho",
+    "bolsinha"
+   ],
+   "inicio_s_est": 0,
+   "fim_s_est": 9.1
+  },
+  {
+   "id": "C2",
+   "nome": "O que a bolsinha faz",
+   "beats": [
+    "bile",
+    "guarda",
+    "solta"
+   ],
+   "inicio_s_est": 9.1,
+   "fim_s_est": 24.1
+  },
+  {
+   "id": "C3",
+   "nome": "O mapa",
+   "beats": [
+    "pedra",
+    "caminho"
+   ],
+   "inicio_s_est": 24.1,
+   "fim_s_est": 36.5
+  },
+  {
+   "id": "C4",
+   "nome": "Depois",
+   "beats": [
+    "vida",
+    "gordura",
+    "diarreia"
+   ],
+   "inicio_s_est": 36.5,
+   "fim_s_est": 48.8
+  },
+  {
+   "id": "C5",
+   "nome": "Fecho",
+   "beats": [
+    "cta",
+    "fecho",
+    "cartao-final"
+   ],
+   "inicio_s_est": 48.8,
+   "fim_s_est": 62.5
+  }
+ ],
+ "beats": [
+  {
+   "id": "gancho",
+   "corte": "C1",
+   "fala_ref": "02-roteiro.json#gancho",
+   "quemFala": "lupa",
+   "callout": null,
+   "popup": null,
+   "hud": null,
+   "adesivos": [
+    "pergunta",
+    "interrogacao"
+   ],
+   "planos": [
+    {
+     "id": "1",
+     "duracao_s_est": 4.7,
+     "plano": "PM",
+     "angulo": "nível do olhar",
+     "movimento": "quadro 0 parado 1 s; depois dolly in lento em direção à bolsinha",
+     "emCena": [
+      "nico"
+     ],
+     "acao": "CAPA. Nico de avental, sentado, sorrindo; a bolsinha verde de blocos flutua fora do corpo, ao lado da barriga, com um '?' desenhado. Só a pergunta curta como texto (sem legenda, popup ou HUD no quadro 0).",
+     "sfx": [
+      "identidade/trilha-a",
+      "identidade/zoom-entra"
+     ],
+     "transicaoSaida": "match cut: a bolsinha cresce no quadro e vira a bolsinha da prancha",
+     "justificativa": "De frente e na altura dos olhos, o sorriso e o órgão fora do lugar fazem a pergunta.",
+     "inicio_s_est": 0,
+     "fim_s_est": 4.7
+    }
+   ]
+  },
+  {
+   "id": "bolsinha",
+   "corte": "C1",
+   "fala_ref": "02-roteiro.json#bolsinha",
+   "quemFala": "lupa",
+   "callout": {
+    "chave": "bolsinha",
+    "posicao": "alto, y 210-330"
+   },
+   "popup": {
+    "quem": "lupa",
+    "posicao": "inferior esquerdo, x 40-300, y 940-1200"
+   },
+   "hud": "etapa1+silhueta",
+   "adesivos": [],
+   "planos": [
+    {
+     "id": "2",
+     "duracao_s_est": 4.4,
+     "plano": "PD",
+     "angulo": "frontal, nível do órgão (90°)",
+     "movimento": "zoom out curto, revelando o fígado em cima",
+     "emCena": [],
+     "acao": "A bolsinha encaixa logo abaixo do fígado, ganha contorno menta. Silhueta pequena do corpo com o ponto marcado.",
+     "sfx": [
+      "whoosh",
+      "identidade/rotulo"
+     ],
+     "transicaoSaida": "contínua",
+     "justificativa": "Frontal e reto, a posição 'abaixo do fígado' se lê sem explicação.",
+     "inicio_s_est": 4.7,
+     "fim_s_est": 9.1
+    }
+   ]
+  },
+  {
+   "id": "bile",
+   "corte": "C2",
+   "fala_ref": "02-roteiro.json#bile",
+   "quemFala": "lupa",
+   "callout": {
+    "chave": "bile",
+    "posicao": "alto, y 210-330"
+   },
+   "popup": {
+    "quem": "lupa",
+    "posicao": "inferior esquerdo, x 40-300, y 940-1200"
+   },
+   "hud": "etapa1+silhueta",
+   "adesivos": [],
+   "planos": [
+    {
+     "id": "3",
+     "duracao_s_est": 5.0,
+     "plano": "PM da prancha",
+     "angulo": "frontal (90°)",
+     "movimento": "pedestal para baixo junto com o fio de bile (assinatura)",
+     "emCena": [],
+     "acao": "O fígado solta um fio verde-claro que desce pelo canal e entra na bolsinha; a moldura quadrada da lupa (2D) acompanha a ponta do fio.",
+     "sfx": [
+      "drip",
+      "identidade/rotulo"
+     ],
+     "transicaoSaida": "contínua",
+     "justificativa": "A câmera anda com o líquido: o olho aprende o caminho que depois vira mapa.",
+     "inicio_s_est": 9.1,
+     "fim_s_est": 14.1
+    }
+   ]
+  },
+  {
+   "id": "guarda",
+   "corte": "C2",
+   "fala_ref": "02-roteiro.json#guarda",
+   "quemFala": "lupa",
+   "callout": {
+    "chave": "guarda",
+    "posicao": "alto, y 210-330"
+   },
+   "popup": {
+    "quem": "lupa",
+    "posicao": "inferior esquerdo, x 40-300, y 940-1200"
+   },
+   "hud": "etapa1+silhueta",
+   "adesivos": [],
+   "planos": [
+    {
+     "id": "4",
+     "duracao_s_est": 5.2,
+     "plano": "PD",
+     "angulo": "frontal (90°)",
+     "movimento": "estático",
+     "emCena": [],
+     "acao": "Bolsinha em corte: o nível da bile sobe como numa caixa d'água e para (sem escurecer).",
+     "sfx": [
+      "pop"
+     ],
+     "transicaoSaida": "corte seco",
+     "justificativa": "Câmera parada para o nível subindo ser o único movimento.",
+     "inicio_s_est": 14.1,
+     "fim_s_est": 19.3
+    }
+   ]
+  },
+  {
+   "id": "solta",
+   "corte": "C2",
+   "fala_ref": "02-roteiro.json#solta",
+   "quemFala": "lupa",
+   "callout": null,
+   "popup": {
+    "quem": "lupa",
+    "posicao": "inferior esquerdo, x 40-300, y 940-1200"
+   },
+   "hud": "etapa1+silhueta",
+   "adesivos": [],
+   "planos": [
+    {
+     "id": "5",
+     "duracao_s_est": 4.8,
+     "plano": "PM da prancha",
+     "angulo": "frontal (90°)",
+     "movimento": "pedestal para baixo até o intestino",
+     "emCena": [],
+     "acao": "Prato 2D pipoca no alto; a bolsinha se contrai duas vezes e a bile segue pelo canal até o intestino de blocos.",
+     "sfx": [
+      "pop",
+      "drip"
+     ],
+     "transicaoSaida": "match cut: as formas achatam e viram o mapa",
+     "justificativa": "Do mesmo ponto de vista, causa (prato) em cima e efeito (intestino) embaixo.",
+     "inicio_s_est": 19.3,
+     "fim_s_est": 24.1
+    }
+   ]
+  },
+  {
+   "id": "pedra",
+   "corte": "C3",
+   "fala_ref": "02-roteiro.json#pedra",
+   "quemFala": "lupa",
+   "callout": {
+    "chave": "pedra",
+    "posicao": "alto, y 210-330"
+   },
+   "popup": {
+    "quem": "lupa",
+    "posicao": "inferior esquerdo, x 40-300, y 940-1200"
+   },
+   "hud": "etapa2",
+   "adesivos": [],
+   "planos": [
+    {
+     "id": "6A",
+     "duracao_s_est": 3.0,
+     "plano": "PG do mapa",
+     "angulo": "frontal (2D plano)",
+     "movimento": "zoom out curto durante o achatamento",
+     "emCena": [],
+     "acao": "Os órgãos achatam em três estações: FÍGADO no alto, INTESTINO embaixo, linha tronco entre os dois e um ramal lateral até VESÍCULA.",
+     "sfx": [
+      "identidade/zoom-sai",
+      "identidade/marca"
+     ],
+     "transicaoSaida": "corte seco",
+     "justificativa": "O mapa inteiro precisa aparecer uma vez para o espectador se localizar.",
+     "inicio_s_est": 24.1,
+     "fim_s_est": 27.1
+    },
+    {
+     "id": "6B",
+     "duracao_s_est": 3.2,
+     "plano": "PD da estação",
+     "angulo": "frontal (2D plano)",
+     "movimento": "zoom in de 8% no portão",
+     "emCena": [],
+     "acao": "A saída da estação VESÍCULA vira um portão; blocos cinza travam e a bolinha de bile do ramal para. A linha tronco continua normal.",
+     "sfx": [
+      "tap",
+      "error"
+     ],
+     "transicaoSaida": "corte seco",
+     "justificativa": "O detalhe mostra onde exatamente trava.",
+     "inicio_s_est": 27.1,
+     "fim_s_est": 30.3
+    }
+   ]
+  },
+  {
+   "id": "caminho",
+   "corte": "C3",
+   "fala_ref": "02-roteiro.json#caminho",
+   "quemFala": "lupa",
+   "callout": {
+    "chave": "caminho",
+    "posicao": "alto, y 210-330"
+   },
+   "popup": {
+    "quem": "lupa",
+    "posicao": "inferior esquerdo, x 40-300, y 940-1200"
+   },
+   "hud": "etapa2",
+   "adesivos": [],
+   "planos": [
+    {
+     "id": "7A",
+     "duracao_s_est": 2.6,
+     "plano": "PG do mapa",
+     "angulo": "frontal (2D plano)",
+     "movimento": "estático",
+     "emCena": [],
+     "acao": "A estação VESÍCULA e o ramal saem do mapa, deslizando para o lado; a linha tronco fica menta.",
+     "sfx": [
+      "whoosh",
+      "identidade/rotulo"
+     ],
+     "transicaoSaida": "corte seco",
+     "justificativa": "Parado, o antes e o depois se comparam no mesmo desenho.",
+     "inicio_s_est": 30.3,
+     "fim_s_est": 32.9
+    },
+    {
+     "id": "7B",
+     "duracao_s_est": 3.6,
+     "plano": "PM do trajeto",
+     "angulo": "frontal (2D plano)",
+     "movimento": "pedestal para baixo seguindo a bolinha do FÍGADO ao INTESTINO",
+     "emCena": [],
+     "acao": "A bolinha de bile desce sem parar até o INTESTINO. Na chegada, o único pulso de luz do vídeo, curto, só na linha.",
+     "sfx": [
+      "identidade/pulso",
+      "ding"
+     ],
+     "transicaoSaida": "a linha menta sai pela borda e puxa a câmera (travelling lateral)",
+     "justificativa": "O mesmo movimento do beat bile responde ao gancho.",
+     "inicio_s_est": 32.9,
+     "fim_s_est": 36.5
+    }
+   ]
+  },
+  {
+   "id": "vida",
+   "corte": "C4",
+   "fala_ref": "02-roteiro.json#vida",
+   "quemFala": "lupa",
+   "callout": null,
+   "popup": {
+    "quem": "lupa",
+    "posicao": "inferior esquerdo, x 40-300, y 940-1200"
+   },
+   "hud": "etapa3",
+   "adesivos": [
+    "cartaoVida"
+   ],
+   "planos": [
+    {
+     "id": "8",
+     "duracao_s_est": 3.6,
+     "plano": "PA",
+     "angulo": "nível do olhar",
+     "movimento": "travelling lateral curto que termina parado",
+     "emCena": [
+      "nico"
+     ],
+     "acao": "Nico em pé, roupa casual, sorriso maior; cartão 2D VIDA ao lado.",
+     "sfx": [
+      "whoosh",
+      "pop"
+     ],
+     "transicaoSaida": "corte seco",
+     "justificativa": "Volta à pessoa em escala humana depois do diagrama.",
+     "inicio_s_est": 36.5,
+     "fim_s_est": 40.1
+    }
+   ]
+  },
+  {
+   "id": "gordura",
+   "corte": "C4",
+   "fala_ref": "02-roteiro.json#gordura",
+   "quemFala": "lupa",
+   "callout": {
+    "chave": "gordura",
+    "posicao": "alto, y 210-330"
+   },
+   "popup": {
+    "quem": "lupa",
+    "posicao": "inferior esquerdo, x 40-300, y 940-1200"
+   },
+   "hud": "etapa3",
+   "adesivos": [
+    "pratoPouco",
+    "pratoMuito"
+   ],
+   "planos": [
+    {
+     "id": "9",
+     "duracao_s_est": 4.2,
+     "plano": "PP",
+     "angulo": "nível do olhar",
+     "movimento": "estático",
+     "emCena": [
+      "nico"
+     ],
+     "acao": "Dois pratos 2D no alto, lado a lado: pouco (menta) e transbordando (cinza). Nico olha do primeiro ao segundo (olhos e pescoço, até 15°) e o sorriso murcha um pouco.",
+     "sfx": [
+      "pop",
+      "pop"
+     ],
+     "transicaoSaida": "corte seco",
+     "justificativa": "O rosto dá o julgamento sem precisar de comida em close.",
+     "inicio_s_est": 40.1,
+     "fim_s_est": 44.3
+    }
+   ]
+  },
+  {
+   "id": "diarreia",
+   "corte": "C4",
+   "fala_ref": "02-roteiro.json#diarreia",
+   "quemFala": "lupa",
+   "callout": null,
+   "popup": {
+    "quem": "lupa",
+    "posicao": "inferior esquerdo, x 40-300, y 940-1200"
+   },
+   "hud": "etapa3",
+   "adesivos": [
+    "calendario",
+    "barrigaInquieta"
+   ],
+   "planos": [
+    {
+     "id": "10",
+     "duracao_s_est": 4.5,
+     "plano": "PD 2D",
+     "angulo": "frontal (2D plano)",
+     "movimento": "travelling lateral lento pelas folhas",
+     "emCena": [],
+     "acao": "Folhas de calendário sem números passam; o ícone de barriga inquieta diminui até sumir.",
+     "sfx": [
+      "tick",
+      "chime"
+     ],
+     "transicaoSaida": "whoosh",
+     "justificativa": "Lateral é a direção do tempo, sem afirmar número de dias.",
+     "inicio_s_est": 44.3,
+     "fim_s_est": 48.8
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "corte": "C5",
+   "fala_ref": "02-roteiro.json#cta",
+   "quemFala": "zeca",
+   "callout": {
+    "chave": "cta",
+    "posicao": "alto, y 210-330"
+   },
+   "popup": null,
+   "hud": null,
+   "adesivos": [
+    "caixaComentario"
+   ],
+   "planos": [
+    {
+     "id": "11",
+     "duracao_s_est": 5.2,
+     "plano": "PA",
+     "angulo": "nível do olhar",
+     "movimento": "dolly in de 4%",
+     "emCena": [
+      "zeca"
+     ],
+     "acao": "Zeca, sorridente, aponta a caixa de comentário 2D (ombro até 90°, cotovelo), mapa sem o ramal ao fundo. A palavra ÓRGÃO / ORGAN é digitada.",
+     "sfx": [
+      "identidade/rotulo",
+      "type"
+     ],
+     "transicaoSaida": "corte seco",
+     "justificativa": "Olho no olho para pedir o comentário.",
+     "inicio_s_est": 48.8,
+     "fim_s_est": 54.0
+    }
+   ]
+  },
+  {
+   "id": "fecho",
+   "corte": "C5",
+   "fala_ref": "02-roteiro.json#fecho",
+   "quemFala": "lupa",
+   "callout": null,
+   "popup": null,
+   "hud": null,
+   "adesivos": [
+    "aviso"
+   ],
+   "planos": [
+    {
+     "id": "12",
+     "duracao_s_est": 5.9,
+     "plano": "PM",
+     "angulo": "nível do olhar",
+     "movimento": "dolly out lento",
+     "emCena": [
+      "lupa"
+     ],
+     "acao": "Lupa aponta o mapa ao fundo e depois acena com a lupa (só cotovelo e punho). Aviso no alto, y 210-330.",
+     "sfx": [
+      "identidade/marca"
+     ],
+     "transicaoSaida": "corte seco",
+     "justificativa": "Afastar encerra e deixa o mapa como lembrança.",
+     "inicio_s_est": 54.0,
+     "fim_s_est": 59.9
+    }
+   ]
+  },
+  {
+   "id": "cartao-final",
+   "corte": "C5",
+   "fala_ref": null,
+   "quemFala": null,
+   "callout": null,
+   "popup": null,
+   "hud": null,
+   "adesivos": [
+    "palavraFinal",
+    "arroba",
+    "avisoIA"
+   ],
+   "planos": [
+    {
+     "id": "13",
+     "duracao_s_est": 2.6,
+     "plano": "cartão 2D",
+     "angulo": "frontal",
+     "movimento": "parado",
+     "emCena": [],
+     "acao": "VESÍCULA / GALLBLADDER digitado rápido, linha menta ondulada, @ e aviso de IA; @ parado 2 s antes do fade.",
+     "sfx": [
+      "type"
+     ],
+     "transicaoSaida": "fade",
+     "justificativa": "Tempo para ler.",
+     "inicio_s_est": 59.9,
+     "fim_s_est": 62.5
+    }
+   ]
+  }
+ ],
+ "textos": {
+  "pt": {
+   "pergunta": "DÁ PARA VIVER SEM UM ÓRGÃO?",
+   "bolsinha": "BOLSINHA SOB O FÍGADO",
+   "bile": "BILE",
+   "guarda": "RESERVATÓRIO",
+   "pedra": "SAÍDA TRAVADA",
+   "caminho": "CAMINHO DIRETO",
+   "gordura": "GORDURA AOS POUCOS",
+   "cta": "COMENTE: ÓRGÃO",
+   "estacaoFigado": "FÍGADO",
+   "estacaoVesicula": "VESÍCULA",
+   "estacaoIntestino": "INTESTINO",
+   "cartaoVida": "VIDA",
+   "comentario": "ÓRGÃO",
+   "etapa1": "1/3 · Função",
+   "etapa2": "2/3 · Caminho",
+   "etapa3": "3/3 · Depois",
+   "aviso": "Vídeo educativo. Não substitui consulta médica.",
+   "palavraFinal": "VESÍCULA",
+   "arroba": "@suturaempixel",
+   "avisoIA": "Vídeo produzido com ferramentas de IA, com roteiro, direção e revisão humanos."
+  },
+  "en": {
+   "pergunta": "CAN YOU LIVE WITHOUT AN ORGAN?",
+   "bolsinha": "POUCH UNDER THE LIVER",
+   "bile": "BILE",
+   "guarda": "RESERVOIR",
+   "pedra": "BLOCKED EXIT",
+   "caminho": "DIRECT ROUTE",
+   "gordura": "GO EASY ON FAT",
+   "cta": "COMMENT: ORGAN",
+   "estacaoFigado": "LIVER",
+   "estacaoVesicula": "GALLBLADDER",
+   "estacaoIntestino": "INTESTINE",
+   "cartaoVida": "LIFE",
+   "comentario": "ORGAN",
+   "etapa1": "1/3 · Its job",
+   "etapa2": "2/3 · The route",
+   "etapa3": "3/3 · After",
+   "aviso": "Educational video. Not a substitute for a doctor.",
+   "palavraFinal": "GALLBLADDER",
+   "arroba": "@sutureinpixels",
+   "avisoIA": "Made with AI tools, with human script, direction and review."
+  }
+ },
+ "modelosNovos": [
+  {
+   "nome": "prancha-anatomica (fígado, vesícula em corte, canais, trecho do intestino, em blocos frontais)",
+   "beats": [
+    "bolsinha",
+    "bile",
+    "guarda",
+    "solta"
+   ],
+   "referenciaVisual": "Diorama plano visto de frente; fígado à esquerda do espectador (direita do paciente), vesícula logo abaixo, canal tronco até o intestino, canal da vesícula como ramal. Referências de forma: src/episodes/vesicula/GallbladderWorld.tsx e ossos Liver/Gallbladder/CysticDuct/CommonBileDuct de blender/organs.py (só como régua).",
+   "tipo": "novo"
+  },
+  {
+   "nome": "bolsinha-de-blocos solta (capa)",
+   "beats": [
+    "gancho",
+    "bolsinha"
+   ],
+   "referenciaVisual": "Mesma vesícula da prancha, fosca, verde-oliva #7d8a3f, contorno menta só depois de encaixada.",
+   "tipo": "novo (derivado da prancha)"
+  },
+  {
+   "nome": "bile (fio, nível que sobe, bolinha que viaja no canal)",
+   "beats": [
+    "bile",
+    "guarda",
+    "solta",
+    "pedra",
+    "caminho"
+   ],
+   "referenciaVisual": "Verde-claro, fosco, sem brilho úmido.",
+   "tipo": "novo"
+  },
+  {
+   "nome": "mapa-metro 2D (linha tronco, ramal, 3 estações, portão, blocos cinza)",
+   "beats": [
+    "pedra",
+    "caminho",
+    "cta",
+    "fecho"
+   ],
+   "referenciaVisual": "Traço grosso, estações redondas brancas, fundo #0b4a50. Só linhas e estações: nenhuma área acende.",
+   "tipo": "novo"
+  },
+  {
+   "nome": "achatamento prancha -> mapa (match cut)",
+   "beats": [
+    "solta",
+    "pedra"
+   ],
+   "referenciaVisual": "Cada órgão encolhe até o círculo da sua estação; canais viram linhas na mesma posição de tela.",
+   "tipo": "novo (animação)"
+  },
+  {
+   "nome": "adesivos 2D: interrogação, moldura da lupa, prato, dois pratos (pouco e muito), cartão VIDA, barriga inquieta, silhueta com ponto",
+   "beats": [
+    "gancho",
+    "bile",
+    "solta",
+    "vida",
+    "gordura",
+    "diarreia"
+   ],
+   "referenciaVisual": "Traço chapado, mesma espessura do mapa.",
+   "tipo": "novo"
+  },
+  {
+   "nome": "calendário sem números e caixa de comentário",
+   "beats": [
+    "diarreia",
+    "cta"
+   ],
+   "referenciaVisual": "AdesivoCalendario e CaixaComentario de src/episodes/miopia10/Adesivos10.tsx.",
+   "tipo": "reaproveitar e adaptar"
+  },
+  {
+   "nome": "elenco: nico_v4 (avental por tint e roupa casual, sentado e em pé), lupa_v3, zeca_v3",
+   "beats": [
+    "gancho",
+    "vida",
+    "gordura",
+    "cta",
+    "fecho"
+   ],
+   "referenciaVisual": "Já existem; só poses novas.",
+   "tipo": "reaproveitar"
+  }
+ ]
+}

@@ -1,5 +1,5 @@
 {
- "_nota": "Decupagem do Ep. 12 (hérnia inguinal), vertical 1080x1920, 30 fps, só PT. Gerada pela Direção (Opus) em 2026-12-10 a partir do 02-roteiro.json revisado. Tempos ESTIMADOS (~15,5 caracteres/s + 0,4 s). Plano legível em 04c-plano-direcao.md. Nada foi gerado nem renderizado.",
+ "_nota": "Decupagem do Ep. 12 (hérnia inguinal em criança, historinha do Pipo), a partir do 02-roteiro.json v3. Substitui a versão adulta (antigo/04-decupagem-v2-adulto.json). Produção em lote: sem aprovação plano a plano; ver 08-revisao-do-tulio.md. Nada de voz, imagem, render ou código foi gerado. Tempos ESTIMADOS.",
  "formato": {
   "plataformas": [
    "youtube-shorts",
@@ -9,634 +9,924 @@
   "largura": 1080,
   "altura": 1920,
   "fps": 30,
-  "idioma_render": "pt"
+  "idiomas": [
+   "pt",
+   "en"
+  ],
+  "duracao_s_est": 72.5
  },
  "regras": {
   "safeZone": "nada essencial abaixo de y 1380",
   "legenda": "palavra a palavra, y 1240-1350",
-  "chamadasEAvisos": "alto, y 150-300",
-  "pulsoDeLuz": "um só, em surpresa3a (hérnia presa)",
-  "sangue": "nenhum; conteúdo da hérnia bege-claro, presa = âmbar",
-  "pudor": "Nico sempre vestido; virilha só por cima da calça ou no esquema",
-  "adereços": "só adesivo/popup 2D",
-  "movimento": "só humano; resolver com câmera",
-  "trilha": "A + efeitos de identidade; sem ambiente; mix -14 LUFS"
+  "chamadas": "alto, y 170-300",
+  "hud": "alto à esquerda, y 90-150",
+  "popup": "alto à direita, x 750-1040, y 340-620; só quem o roteiro indica",
+  "capa": "quadro 0 = capa: só a pergunta curta e a imagem, centralizada, entre y 300 e y 1600 (essencial acima de y 1380)",
+  "sangue": "nenhum",
+  "movimento": "só humano: nenhuma junta além do real; se o gesto não couber, muda a câmera",
+  "trilha": "sfx/identidade/trilha-a.wav + efeitos de identidade, sem ambiente, -14 LUFS",
+  "planos": "beat acima de 6 s = 2 planos",
+  "pulsoDeLuz": "um só, quando a portinha fecha (plano 9B)",
+  "pudor": "Pipo SEMPRE vestido; nenhum plano fechado na virilha dele (todo quadro com o corpo mostra o rosto); interior só na janela da lupa, sem genitais; nenhuma mão toca a região",
+  "cores": {
+   "caroco": "menta; âmbar só no alerta",
+   "conteudoDaHernia": "bege claro",
+   "portinha": "#5fe3b5"
+  }
+ },
+ "animacaoPtEn": {
+  "regra": "mesmo código, cenas e câmeras; só mudam textos (por chave) e áudio. Cada ação começa numa palavra-marca lida do words.json de cada idioma; entra_na_palavra está em PT e terá equivalente EN.",
+  "arquivoDeTextos": "na fase de código: src/episodes/hernia12/text.ts, a partir do bloco 'textos'. Nenhum texto fixo nas cenas."
+ },
+ "fotografia": {
+  "assinatura": "câmera na altura dos olhos do Pipo e janela redonda da lupa que nunca engole a tela",
+  "naoUsar": "mergulho de lente em tela cheia (ep. 05/03), grua sobre pano (13), perfil e caixa (14), prancha e mapa (15), foco trocando (16), órbita na cabeça (17), roll de 90° da versão adulta"
  },
  "elenco": {
-  "nico": "nico_v4, Marcio, paciente (roupa casual)",
-  "lupa": "lupa_v3, Raquel, jaleco",
-  "zeca": "zeca_v3, Andre Luiz, amigo do Nico e filho da Lupa; piada e CTA"
+  "pipo": "pipo_v3, Nandinha, sempre de camiseta e bermuda",
+  "lupa": "lupa_v3, Raquel, moletom",
+  "zeca": "zeca_v3, Andre Luiz, só no CTA e fecho",
+  "maos": "maos.glb, só na janela"
  },
- "mecanismoDeRevelacao": {
-  "nome": "Parede que abre como páginas + câmera que deita junto",
-  "resumo": "1) A parede da virilha vira um esquema de camadas vistas de lado que se abrem uma a uma como páginas de livro, revelando o ponto fino por onde um dedinho de dentro escapa e vira o caroço. 2) Quando o Nico deita, a câmera gira 90° junto com ele: ele parece parado e a sala gira, e a seta da gravidade explica por que o caroço volta. 3) A decisão é um mapa de caminhos visto do alto.",
-  "diferencaDosAnteriores": "Stent: túnel e grua. Apendicite: barriga de vidro zenital. Joelho (Ep. 11): janela fixa e desmontagem vertical. Aqui: camadas que abrem como páginas, roll de câmera e mapa de decisão; nenhum corpo translúcido, nenhum mergulho."
- },
- "duracaoEstimada_s": 75.9,
  "cortes": [
   {
    "id": "C1",
    "nome": "O caroço",
    "beats": [
     "gancho",
-    "acolhe",
-    "parede",
-    "o-que-e"
+    "pergunta-lupa",
+    "piada"
    ],
-   "descricao": "Capa no consultório e o esquema das páginas: parede, ponto fraco, dedinho",
-   "cenarios": [
-    "cenario_sala_v1",
-    "esquema da parede (novo)"
-   ],
-   "inicio_s": 0.0,
-   "fim_s": 18.6,
-   "duracao_s": 18.6,
-   "frames": 558
+   "inicio_s_est": 0.0,
+   "fim_s_est": 11.5
   },
   {
    "id": "C2",
-   "nome": "Em pé x deitado",
+   "nome": "A portinha",
    "beats": [
-    "surpresa1a",
-    "surpresa1b",
-    "piada",
-    "resposta-piada",
-    "pergunta"
+    "nome",
+    "passagem",
+    "forca-deita"
    ],
-   "descricao": "Nico de pé, deita com a câmera girando; piada do sofá; pergunta",
-   "cenarios": [
-    "cenario_sala_v1 (maca)"
-   ],
-   "inicio_s": 18.6,
-   "fim_s": 36.4,
-   "duracao_s": 17.8,
-   "frames": 534
+   "inicio_s_est": 11.5,
+   "fim_s_est": 28.8
   },
   {
    "id": "C3",
-   "nome": "Operar ou observar",
+   "nome": "Tem que operar",
    "beats": [
-    "surpresa2a",
-    "surpresa2b",
-    "surpresa2c",
-    "mas",
-    "mas2"
+    "sozinho",
+    "nao-fecha",
+    "logo"
    ],
-   "descricao": "Bifurcação vista do alto, placas, o \"mas\" da Lupa",
-   "cenarios": [
-    "caminho com bifurcação (novo)",
-    "consultório"
-   ],
-   "inicio_s": 36.4,
-   "fim_s": 54.8,
-   "duracao_s": 18.4,
-   "frames": 552
+   "inicio_s_est": 28.8,
+   "fim_s_est": 44.1
   },
   {
    "id": "C4",
-   "nome": "Quando é urgência",
+   "nome": "Em casa",
    "beats": [
-    "pergunta2",
-    "surpresa3a",
-    "surpresa3b",
+    "dormir",
+    "mesmo-dia",
+    "piada2"
+   ],
+   "inicio_s_est": 44.1,
+   "fim_s_est": 53.9
+  },
+  {
+   "id": "C5",
+   "nome": "Alerta e fecho",
+   "beats": [
+    "urgencia",
     "cta",
-    "fecho"
+    "fecho",
+    "cartao-final"
    ],
-   "descricao": "Hérnia presa (pulso), pronto-socorro, CTA e aviso",
-   "cenarios": [
-    "consultório",
-    "esquema",
-    "pronto-socorro (novo ou do Ep. 06)"
-   ],
-   "inicio_s": 54.8,
-   "fim_s": 75.9,
-   "duracao_s": 21.1,
-   "frames": 633
+   "inicio_s_est": 53.9,
+   "fim_s_est": 72.5
   }
  ],
  "beats": [
   {
    "id": "gancho",
-   "quem": "nico",
-   "fala": "Tenho um caroço na virilha que quase não dói. Preciso operar?",
-   "callout": "PRECISO OPERAR?",
-   "inicio_s": 0.0,
-   "fim_s": 4.3,
-   "duracao_s": 4.3,
-   "cena": "QUADRO 0 = CAPA. Consultório. Nico de pé, mão direita sobre a virilha direita por cima da calça, cara de dúvida para a lente. Pergunta inteira no alto. Zeca desfocado ao fundo, encostado na parede.",
-   "plano": "PA (corta no meio da coxa: a mão na virilha fica no quadro)",
-   "angulo": "nível do olhar",
-   "movimento": "estático no quadro 0; push-in de 3% depois",
-   "lente": "35 mm",
-   "porque": "PA é o plano que mostra rosto e virilha juntos, sem close constrangedor",
-   "elenco": [
-    "nico_v4 (roupa casual)",
-    "zeca_v3 (fundo)"
+   "corte": "C1",
+   "fala_ref": "02-roteiro.json#gancho",
+   "quemFala": "pipo",
+   "callout": {
+    "chave": "gancho",
+    "posicao": "alto, y 170-300"
+   },
+   "popup": null,
+   "hud": null,
+   "medidor": null,
+   "adesivos": [
+    "capaPergunta",
+    "circuloCaroco"
    ],
-   "sfx": [
-    "zoom-sai baixo no quadro 0"
-   ],
-   "transicaoSaida": "corte seco",
-   "hud": "mini-silhueta do Nico no canto sup. direito com a virilha direita em menta"
+   "planos": [
+    {
+     "id": "1",
+     "plano": "PI do Pipo, com a Lupa entrando",
+     "angulo": "nível dos olhos do Pipo",
+     "movimento": "quadro 0 = capa, parado 1 s; depois dolly in de 5% em direção ao rosto e à cintura juntos",
+     "emCena": [
+      "pipo",
+      "lupa"
+     ],
+     "acao": "CAPA. Pipo de camiseta e bermuda no tapete, olhos arregalados, indicador apontando para o lado de baixo da barriga, por fora da roupa. Círculo 2D menta pulsa sobre a bermuda. A Lupa, de moletom, entra pela borda.",
+     "porque": "Na altura dele, o susto é de criança e o corpo inteiro vestido não constrange.",
+     "transicaoSaida": "corte seco",
+     "sfx": [
+      "identidade/trilha-a",
+      "identidade/zoom-entra"
+     ],
+     "entra_na_palavra": null,
+     "inicio_s_est": 0.0,
+     "fim_s_est": 3.3,
+     "duracao_s_est": 3.3
+    }
+   ]
   },
   {
-   "id": "acolhe",
-   "quem": "lupa",
-   "fala": "Calma, Nico. Primeiro, o médico confirma no exame se é hérnia.",
+   "id": "pergunta-lupa",
+   "corte": "C1",
+   "fala_ref": "02-roteiro.json#pergunta-lupa",
+   "quemFala": "lupa",
    "callout": null,
-   "inicio_s": 4.3,
-   "fim_s": 8.7,
-   "duracao_s": 4.4,
-   "cena": "Lupa entra pela esquerda e para ao lado do Nico (sem contato), indicando a maca com a mão aberta.",
-   "plano": "PM two-shot",
-   "angulo": "nível do olhar",
-   "movimento": "estático",
-   "lente": "35 mm",
-   "porque": "acalma e põe o médico no centro da decisão",
-   "elenco": [
-    "lupa_v3 (jaleco)",
-    "nico_v4"
-   ],
-   "sfx": [
-    "whoosh-low"
-   ],
-   "transicaoSaida": "corte seco"
-  },
-  {
-   "id": "parede",
-   "quem": "lupa",
-   "fala": "A parede da barriga é feita de camadas. Na virilha, tem um ponto mais fraco.",
-   "callout": "PONTO FRACO NA VIRILHA",
-   "inicio_s": 8.7,
-   "fim_s": 14.0,
-   "duracao_s": 5.3,
-   "cena": "MECANISMO 1 (páginas): a Lupa vira a lupa de lado na altura da virilha do Nico; corte para o esquema em fundo liso: uma fatia da parede da barriga vista de lado, camadas empilhadas (pele, gordura amarela-clara, músculos rosados em faixas, membrana menta de dentro). As camadas se abrem uma a uma como páginas de livro, presas numa lombada à esquerda. No fim, um ponto mais fino brilha suave (sem pulso).",
-   "plano": "PD do esquema",
-   "angulo": "nível do olhar (de lado)",
-   "movimento": "estático; cada página abre com um passo de 0,4 s",
-   "lente": "50 mm",
-   "porque": "de lado vemos a espessura de cada camada; as páginas mostram que a parede tem andares e onde ela é fina",
-   "elenco": [
-    "lupa_v3 (só mão e lente, no início)",
-    "esquema da parede (novo)"
-   ],
-   "sfx": [
-    "unfold a cada página",
-    "rotulo"
-   ],
-   "transicaoSaida": "continuidade",
-   "hud": "indicador: 1/3 · O QUE É"
-  },
-  {
-   "id": "o-que-e",
-   "quem": "lupa",
-   "fala": "Na hérnia, um pedacinho de dentro escapa por ali e vira o caroço.",
-   "callout": "HÉRNIA INGUINAL",
-   "inicio_s": 14.0,
-   "fim_s": 18.6,
-   "duracao_s": 4.6,
-   "cena": "Do lado de dentro, um dedinho bege-claro (gordura/intestino genérico, liso) empurra o ponto fino e atravessa as páginas; do lado de fora, a pele faz o caroço.",
-   "plano": "PD do esquema",
-   "angulo": "nível do olhar",
-   "movimento": "dolly in de 4% seguindo o dedinho",
-   "lente": "50 mm",
-   "porque": "a câmera acompanha o caminho do dedinho até virar o caroço que o Nico sente",
-   "elenco": [
-    "esquema da parede"
-   ],
-   "sfx": [
-    "whoosh-low curto",
-    "pop no caroço"
-   ],
-   "transicaoSaida": "corte seco"
-  },
-  {
-   "id": "surpresa1a",
-   "quem": "lupa",
-   "fala": "Por isso ele costuma crescer quando você fica em pé.",
-   "callout": "CRESCE EM PÉ",
-   "inicio_s": 18.6,
-   "fim_s": 22.4,
-   "duracao_s": 3.8,
-   "cena": "Nico de pé ao lado da maca. Popup redondo (canto sup. esquerdo) com o esquema: o dedinho cheio, caroço maior. Seta amarela para baixo (gravidade).",
-   "plano": "PI (corpo inteiro)",
-   "angulo": "nível do olhar",
-   "movimento": "estático",
-   "lente": "35 mm",
-   "porque": "corpo inteiro e de pé deixa claro que a posição importa",
-   "elenco": [
-    "nico_v4"
-   ],
-   "sfx": [
-    "rotulo",
-    "tick"
-   ],
-   "transicaoSaida": "continuidade (mesma cena, mesmo eixo)",
-   "popup": "esquema da virilha, canto sup. esquerdo",
-   "hud": "indicador: 2/3 · EM PÉ X DEITADO"
-  },
-  {
-   "id": "surpresa1b",
-   "quem": "lupa",
-   "fala": "Deitado, muitas vezes ele diminui: o pedacinho volta para dentro.",
-   "callout": "DEITADO, DIMINUI",
-   "inicio_s": 22.4,
-   "fim_s": 27.6,
-   "duracao_s": 5.2,
-   "cena": "MECANISMO 2 (câmera deita junto): Nico se deita na maca; a câmera faz roll de 90° acompanhando o corpo, então ele continua \"de pé\" no quadro enquanto a sala gira. A seta de gravidade agora aponta para a parede; no popup, o dedinho volta para dentro e o caroço some.",
-   "plano": "PI",
-   "angulo": "nível do olhar",
-   "movimento": "roll de 90° sincronizado com o deitar (1,2 s), depois estático",
-   "lente": "35 mm",
-   "porque": "o espectador vê o quarto girar, não o Nico: entende que o que mudou foi a gravidade",
-   "elenco": [
-    "nico_v4 (deitando)"
-   ],
-   "sfx": [
-    "whoosh no roll",
-    "tick no caroço sumindo"
-   ],
-   "transicaoSaida": "corte seco",
-   "popup": "esquema, mesmo lugar"
+   "popup": null,
+   "hud": null,
+   "medidor": null,
+   "adesivos": [],
+   "planos": [
+    {
+     "id": "2",
+     "plano": "PM two-shot",
+     "angulo": "nível dos olhos do Pipo",
+     "movimento": "estático; a Lupa entra no quadro ao ajoelhar",
+     "emCena": [
+      "lupa",
+      "pipo"
+     ],
+     "acao": "A Lupa se ajoelha (um joelho no tapete) até a altura dele. Olha para o círculo e depois para o Pipo.",
+     "porque": "A médica desce até a criança: a conversa fica sem susto.",
+     "transicaoSaida": "corte seco",
+     "sfx": [
+      "tap"
+     ],
+     "entra_na_palavra": null,
+     "inicio_s_est": 3.3,
+     "fim_s_est": 6.2,
+     "duracao_s_est": 2.9
+    }
+   ]
   },
   {
    "id": "piada",
-   "quem": "zeca",
-   "fala": "Aparece em pé e some no sofá? Esse caroço é igualzinho a mim!",
+   "corte": "C1",
+   "fala_ref": "02-roteiro.json#piada",
+   "quemFala": "pipo",
    "callout": null,
-   "inicio_s": 27.6,
-   "fim_s": 31.9,
-   "duracao_s": 4.3,
-   "cena": "Zeca encostado na parede, aponta para o Nico deitado; adesivo 2D de sofá pipoca ao lado dele. Popup só do Zeca.",
-   "plano": "PM",
-   "angulo": "contra-plongée leve (Zeca é alto)",
-   "movimento": "estático",
-   "lente": "35 mm",
-   "porque": "o Zeca grande e folgado no quadro combina com a piada de preguiça",
-   "elenco": [
-    "zeca_v3"
-   ],
-   "sfx": [
-    "pop no sofá"
-   ],
-   "transicaoSaida": "corte seco",
+   "popup": {
+    "quem": "pipo",
+    "posicao": "alto à direita, x 750-1040, y 340-620",
+    "obs": "só o Pipo; boca sincronizada"
+   },
+   "hud": null,
+   "medidor": null,
    "adesivos": [
-    "sofá 2D"
+    "carocinhoEspiando"
+   ],
+   "planos": [
+    {
+     "id": "3",
+     "plano": "PA do Pipo, no sofá",
+     "angulo": "nível dos olhos do Pipo",
+     "movimento": "estático",
+     "emCena": [
+      "pipo"
+     ],
+     "acao": "Pipo dá um pulinho e cai deitado no sofá, rindo. O círculo some ao deitar. Em 'esconde-esconde', o carocinho de desenho espia atrás da almofada.",
+     "porque": "Mostra a pista médica brincando.",
+     "transicaoSaida": "a lupa 2D cobre a passagem para a janela redonda",
+     "sfx": [
+      "pop",
+      "whoosh-low"
+     ],
+     "entra_na_palavra": null,
+     "inicio_s_est": 6.2,
+     "fim_s_est": 11.5,
+     "duracao_s_est": 5.2
+    }
    ]
   },
   {
-   "id": "resposta-piada",
-   "quem": "lupa",
-   "fala": "Pior que é, filho.",
-   "callout": null,
-   "inicio_s": 31.9,
-   "fim_s": 33.9,
-   "duracao_s": 2.0,
-   "cena": "Lupa olha o Zeca de canto de olho, meio sorriso; o adesivo do sofá ganha um \"zzz\".",
-   "plano": "PP",
-   "angulo": "nível do olhar",
-   "movimento": "estático",
-   "lente": "50 mm",
-   "porque": "olhar de mãe fecha a piada sem palavras extras",
-   "elenco": [
-    "lupa_v3"
-   ],
-   "sfx": [
-    "chime"
-   ],
-   "transicaoSaida": "corte seco",
+   "id": "nome",
+   "corte": "C2",
+   "fala_ref": "02-roteiro.json#nome",
+   "quemFala": "lupa",
+   "callout": {
+    "chave": "nome",
+    "posicao": "alto, y 170-300"
+   },
+   "popup": {
+    "quem": "lupa",
+    "posicao": "alto à direita, x 750-1040, y 340-620",
+    "obs": "boca sincronizada"
+   },
+   "hud": "etapa1",
+   "medidor": null,
    "adesivos": [
-    "zzz 2D"
+    "janelaRedonda",
+    "silhuetaVestida"
+   ],
+   "planos": [
+    {
+     "id": "4",
+     "plano": "janela redonda da lupa (2D, diâmetro 700, centro em x 500, y 870)",
+     "angulo": "frontal",
+     "movimento": "a janela nasce do aro da lupa e para; o resto fica desfocado atrás",
+     "emCena": [
+      "lupa",
+      "pipo",
+      "paredeBarriga"
+     ],
+     "acao": "A Lupa segura a lupa na frente da barriga, sem encostar. Na janela: bacia e alças do intestino (anatomia translúcida) atrás de uma parede de blocos, com a passagem fina. Sem genitais; o recorte termina acima deles.",
+     "porque": "A janela é redonda e não engole a tela: sabemos sempre que é a lupa dela.",
+     "transicaoSaida": "continuidade (mesma janela)",
+     "sfx": [
+      "unfold",
+      "identidade/rotulo"
+     ],
+     "entra_na_palavra": null,
+     "inicio_s_est": 11.5,
+     "fim_s_est": 16.1,
+     "duracao_s_est": 4.6
+    }
    ]
   },
   {
-   "id": "pergunta",
-   "quem": "nico",
-   "fala": "Tá, mas e aí? Opero ou não opero?",
+   "id": "passagem",
+   "corte": "C2",
+   "fala_ref": "02-roteiro.json#passagem",
+   "quemFala": "lupa",
+   "callout": {
+    "chave": "passagem",
+    "posicao": "alto, y 170-300"
+   },
+   "popup": {
+    "quem": "lupa",
+    "posicao": "alto à direita, x 750-1040, y 340-620",
+    "obs": "boca sincronizada"
+   },
+   "hud": "etapa1",
+   "medidor": null,
+   "adesivos": [
+    "janelaRedonda",
+    "linhaAntesDeNascer"
+   ],
+   "planos": [
+    {
+     "id": "5A",
+     "plano": "janela redonda da lupa (2D, diâmetro 700, centro em x 500, y 870)",
+     "angulo": "frontal",
+     "movimento": "estático",
+     "emCena": [
+      "paredeBarriga",
+      "passagem"
+     ],
+     "acao": "Linha menta tracejada mostra a passagem se fechando: é o que devia acontecer antes de nascer (rótulo ANTES DE NASCER).",
+     "porque": "Primeiro o normal, para o diferente ser entendido.",
+     "transicaoSaida": "continuidade",
+     "sfx": [
+      "tick"
+     ],
+     "entra_na_palavra": null,
+     "inicio_s_est": 16.1,
+     "fim_s_est": 19.6,
+     "duracao_s_est": 3.5
+    },
+    {
+     "id": "5B",
+     "plano": "janela redonda da lupa (2D, diâmetro 700, centro em x 500, y 870)",
+     "angulo": "3/4, câmera a 30° da parede",
+     "movimento": "gira 30° para o lado e para",
+     "emCena": [
+      "paredeBarriga",
+      "portinha"
+     ],
+     "acao": "Em 'Na sua', a linha se desfaz e aparece a portinha de vaivém entreaberta, que balança de leve.",
+     "porque": "De lado se vê que há um vão.",
+     "transicaoSaida": "corte seco",
+     "sfx": [
+      "tap"
+     ],
+     "entra_na_palavra": "Na sua",
+     "inicio_s_est": 19.6,
+     "fim_s_est": 23.1,
+     "duracao_s_est": 3.5
+    }
+   ]
+  },
+  {
+   "id": "forca-deita",
+   "corte": "C2",
+   "fala_ref": "02-roteiro.json#forca-deita",
+   "quemFala": "lupa",
+   "callout": {
+    "chave": "forca-deita",
+    "posicao": "alto, y 170-300"
+   },
+   "popup": null,
+   "hud": "etapa2",
+   "medidor": null,
+   "adesivos": [
+    "duasJanelas",
+    "setaPressao"
+   ],
+   "planos": [
+    {
+     "id": "6",
+     "plano": "duas janelas redondas empilhadas (diâmetro 440; centros em y 530 e y 990)",
+     "angulo": "frontal",
+     "movimento": "estático",
+     "emCena": [
+      "pipo",
+      "portinha",
+      "alca"
+     ],
+     "acao": "Em cima, FORÇA: mini Pipo vestido pula, seta de pressão, a portinha abre e um pedacinho bege sai; o contorno da roupa ganha o caroço. Embaixo, CALMO: mini Pipo deitado, o pedacinho desliza de volta. Primeiro a de cima, depois a de baixo.",
+     "porque": "No celular, em cima e embaixo compara melhor que lado a lado.",
+     "transicaoSaida": "corte seco",
+     "sfx": [
+      "pop",
+      "whoosh-low",
+      "drip"
+     ],
+     "entra_na_palavra": null,
+     "inicio_s_est": 23.1,
+     "fim_s_est": 28.8,
+     "duracao_s_est": 5.7
+    }
+   ]
+  },
+  {
+   "id": "sozinho",
+   "corte": "C3",
+   "fala_ref": "02-roteiro.json#sozinho",
+   "quemFala": "pipo",
    "callout": null,
-   "inicio_s": 33.9,
-   "fim_s": 36.4,
-   "duracao_s": 2.5,
-   "cena": "Nico senta na beirada da maca (pernas penduradas), levanta a mão.",
-   "plano": "PM",
-   "angulo": "nível do olhar",
-   "movimento": "estático",
-   "lente": "35 mm",
-   "porque": "volta à dúvida do espectador",
-   "elenco": [
-    "nico_v4"
-   ],
-   "sfx": [
-    "tick"
-   ],
-   "transicaoSaida": "corte seco para a bifurcação"
+   "popup": null,
+   "hud": null,
+   "medidor": null,
+   "adesivos": [],
+   "planos": [
+    {
+     "id": "7",
+     "plano": "PP do Pipo",
+     "angulo": "nível dos olhos do Pipo",
+     "movimento": "estático",
+     "emCena": [
+      "pipo"
+     ],
+     "acao": "Pipo com as mãos juntas perto do peito, sobrancelhas esperançosas.",
+     "porque": "O rosto carrega a pergunta.",
+     "transicaoSaida": "corte seco",
+     "sfx": [
+      "pop"
+     ],
+     "entra_na_palavra": null,
+     "inicio_s_est": 28.8,
+     "fim_s_est": 31.2,
+     "duracao_s_est": 2.4
+    }
+   ]
   },
   {
-   "id": "surpresa2a",
-   "quem": "lupa",
-   "fala": "Em homem sem sintoma, observar com o médico costuma ser seguro.",
-   "callout": "HOMEM SEM SINTOMA: PODE OBSERVAR",
-   "inicio_s": 36.4,
-   "fim_s": 40.9,
-   "duracao_s": 4.5,
-   "cena": "Caminho de blocos visto do alto com uma bifurcação. Nico (pequeno) caminha até ela. Placa: HOMEM SEM SINTOMA → OBSERVAR (caminho com marcos de consulta).",
-   "plano": "PG",
-   "angulo": "plongée forte (quase zenital, 70°)",
-   "movimento": "grua descendo devagar até a placa",
-   "lente": "28 mm",
-   "porque": "de cima, a decisão vira um mapa de caminhos fácil de ler",
-   "elenco": [
-    "nico_v4 (andando)"
+   "id": "nao-fecha",
+   "corte": "C3",
+   "fala_ref": "02-roteiro.json#nao-fecha",
+   "quemFala": "lupa",
+   "callout": {
+    "chave": "nao-fecha",
+    "posicao": "alto, y 170-300"
+   },
+   "popup": null,
+   "hud": "etapa3",
+   "medidor": null,
+   "adesivos": [
+    "janelaPequenaPortinha"
    ],
-   "sfx": [
-    "rotulo",
-    "tap nos passos"
-   ],
-   "transicaoSaida": "continuidade",
-   "hud": "indicador: 3/3 · OPERAR OU NÃO"
+   "planos": [
+    {
+     "id": "8",
+     "plano": "PM two-shot",
+     "angulo": "nível dos olhos do Pipo",
+     "movimento": "push-in de 4%",
+     "emCena": [
+      "lupa",
+      "pipo"
+     ],
+     "acao": "A Lupa, ajoelhada, pousa a mão no ombro dele e balança a cabeça com um sorriso calmo. Uma janela pequena no alto mostra a portinha ainda aberta.",
+     "porque": "A frase mais importante é dita de perto, com carinho e sem rodeio.",
+     "transicaoSaida": "corte seco",
+     "sfx": [
+      "tap"
+     ],
+     "entra_na_palavra": null,
+     "inicio_s_est": 31.2,
+     "fim_s_est": 37.0,
+     "duracao_s_est": 5.8
+    }
+   ]
   },
   {
-   "id": "surpresa2b",
-   "quem": "lupa",
-   "fala": "Se o caroço incomoda, a indicação passa a ser a cirurgia.",
+   "id": "logo",
+   "corte": "C3",
+   "fala_ref": "02-roteiro.json#logo",
+   "quemFala": "lupa",
+   "callout": {
+    "chave": "logo",
+    "posicao": "alto, y 170-300"
+   },
+   "popup": {
+    "quem": "lupa",
+    "posicao": "alto à direita, x 750-1040, y 340-620",
+    "obs": "boca sincronizada"
+   },
+   "hud": "etapa3",
+   "medidor": null,
+   "adesivos": [
+    "janelaRedonda",
+    "iconeMascara"
+   ],
+   "planos": [
+    {
+     "id": "9A",
+     "plano": "janela redonda da lupa (2D, diâmetro 700, centro em x 500, y 870)",
+     "angulo": "frontal",
+     "movimento": "estático",
+     "emCena": [
+      "paredeBarriga",
+      "portinha",
+      "iconeMascara"
+     ],
+     "acao": "O ícone 2D da máscara de anestesia aparece e o carocinho desenhado fecha os olhos, dormindo tranquilo.",
+     "porque": "Primeiro se sabe que ele dorme, depois se mexe na porta.",
+     "transicaoSaida": "continuidade",
+     "sfx": [
+      "beep"
+     ],
+     "entra_na_palavra": null,
+     "inicio_s_est": 37.0,
+     "fim_s_est": 40.2,
+     "duracao_s_est": 3.2
+    },
+    {
+     "id": "9B",
+     "plano": "janela redonda da lupa (2D, diâmetro 700, centro em x 500, y 870)",
+     "angulo": "3/4, 20°",
+     "movimento": "dolly in de 6% até o ponto",
+     "emCena": [
+      "maos",
+      "portinha"
+     ],
+     "acao": "Mãos enluvadas encostam a portinha e um ponto menta a prende. ÚNICO pulso de luz; a portinha se funde na parede. Sem incisão, sem agulha.",
+     "porque": "A mudança decisiva vista por inteiro, sem cirurgia realista.",
+     "transicaoSaida": "a janela fecha em círculo",
+     "sfx": [
+      "tap",
+      "identidade/pulso"
+     ],
+     "entra_na_palavra": "fecha",
+     "inicio_s_est": 40.2,
+     "fim_s_est": 44.1,
+     "duracao_s_est": 3.9
+    }
+   ]
+  },
+  {
+   "id": "dormir",
+   "corte": "C4",
+   "fala_ref": "02-roteiro.json#dormir",
+   "quemFala": "pipo",
    "callout": null,
-   "inicio_s": 40.9,
-   "fim_s": 45.0,
-   "duracao_s": 4.1,
-   "cena": "A placa gira: COM SINTOMA → OPERAR; a seta do caminho OPERAR acende em menta.",
-   "plano": "PD da placa",
-   "angulo": "nível do olhar",
-   "movimento": "estático",
-   "lente": "35 mm",
-   "porque": "a placa girando mostra que a resposta muda com o sintoma",
-   "elenco": [
-    "placas (novo)"
-   ],
-   "sfx": [
-    "tap na placa"
-   ],
-   "transicaoSaida": "continuidade"
+   "popup": null,
+   "hud": null,
+   "medidor": null,
+   "adesivos": [],
+   "planos": [
+    {
+     "id": "10",
+     "plano": "PM do Pipo",
+     "angulo": "leve plongée (10°)",
+     "movimento": "estático",
+     "emCena": [
+      "pipo"
+     ],
+     "acao": "Pipo abraça a almofada, queixo apoiado nela, boca pequena.",
+     "porque": "Um pouco de cima ele parece menor, na hora da preocupação.",
+     "transicaoSaida": "corte seco",
+     "sfx": [
+      "pop"
+     ],
+     "entra_na_palavra": null,
+     "inicio_s_est": 44.1,
+     "fim_s_est": 47.1,
+     "duracao_s_est": 3.0
+    }
+   ]
   },
   {
-   "id": "surpresa2c",
-   "quem": "lupa",
-   "fala": "Já em mulher, a recomendação é operar mesmo sem sintoma.",
-   "callout": "MULHER: OPERAR MESMO SEM SINTOMA",
-   "inicio_s": 45.0,
-   "fim_s": 49.0,
-   "duracao_s": 4.0,
-   "cena": "Segunda placa, MULHER: os dois caminhos se juntam em OPERAR (ícone 2D de mulher na placa; nenhum personagem novo).",
-   "plano": "PD da placa",
-   "angulo": "nível do olhar",
-   "movimento": "pan curto da primeira placa para a segunda",
-   "lente": "35 mm",
-   "porque": "lado a lado, homem e mulher se comparam num pan só",
-   "elenco": [
-    "placas"
+   "id": "mesmo-dia",
+   "corte": "C4",
+   "fala_ref": "02-roteiro.json#mesmo-dia",
+   "quemFala": "lupa",
+   "callout": {
+    "chave": "mesmo-dia",
+    "posicao": "alto, y 170-300"
+   },
+   "popup": null,
+   "hud": "etapa4",
+   "medidor": null,
+   "adesivos": [
+    "solNaJanela",
+    "curativoNaoMostrado"
    ],
-   "sfx": [
-    "rotulo",
-    "pop"
-   ],
-   "transicaoSaida": "corte seco"
+   "planos": [
+    {
+     "id": "11",
+     "plano": "PG da sala",
+     "angulo": "nível dos olhos do Pipo",
+     "movimento": "travelling lateral curto, da janela até o sofá",
+     "emCena": [
+      "pipo"
+     ],
+     "acao": "Pipo no sofá com cobertor. Pela janela, o sol anda um pouco e ainda é o mesmo dia.",
+     "porque": "A sala da capa volta: ele está em casa.",
+     "transicaoSaida": "continuidade",
+     "sfx": [
+      "whoosh"
+     ],
+     "entra_na_palavra": null,
+     "inicio_s_est": 47.1,
+     "fim_s_est": 51.7,
+     "duracao_s_est": 4.6
+    }
+   ]
   },
   {
-   "id": "mas",
-   "quem": "lupa",
-   "fala": "Mas observar não é esquecer.",
-   "callout": "OBSERVAR NÃO É ESQUECER",
-   "inicio_s": 49.0,
-   "fim_s": 51.2,
-   "duracao_s": 2.2,
-   "cena": "Consultório. Lupa firme e gentil, olhando para o Nico (e para a câmera).",
-   "plano": "PP",
-   "angulo": "nível do olhar",
-   "movimento": "dolly in de 4%",
-   "lente": "50 mm",
-   "porque": "o \"mas\" pede rosto perto",
-   "elenco": [
-    "lupa_v3"
-   ],
-   "sfx": [
-    "tick"
-   ],
-   "transicaoSaida": "corte seco"
-  },
-  {
-   "id": "mas2",
-   "quem": "lupa",
-   "fala": "Com o tempo, muita gente acaba precisando operar.",
+   "id": "piada2",
+   "corte": "C4",
+   "fala_ref": "02-roteiro.json#piada2",
+   "quemFala": "pipo",
    "callout": null,
-   "inicio_s": 51.2,
-   "fim_s": 54.8,
-   "duracao_s": 3.6,
-   "cena": "Volta à bifurcação vista do alto: o caminho OBSERVAR, com marcos de consulta, encontra o caminho OPERAR lá na frente.",
-   "plano": "PG",
-   "angulo": "zenital",
-   "movimento": "grua subindo (revela o encontro dos caminhos)",
-   "lente": "28 mm",
-   "porque": "subir a câmera mostra o que está mais à frente no tempo",
-   "elenco": [
-    "caminho (novo)"
+   "popup": {
+    "quem": "pipo",
+    "posicao": "alto à direita, x 750-1040, y 340-620",
+    "obs": "só o Pipo; boca sincronizada"
+   },
+   "hud": null,
+   "medidor": null,
+   "adesivos": [
+    "desenhoNaTv"
    ],
-   "sfx": [
-    "whoosh-low"
-   ],
-   "transicaoSaida": "corte seco"
+   "planos": [
+    {
+     "id": "12",
+     "plano": "PM do Pipo, TV de blocos na borda",
+     "angulo": "nível dos olhos do Pipo",
+     "movimento": "dolly in de 3%",
+     "emCena": [
+      "pipo"
+     ],
+     "acao": "Pipo levanta o controle (cotovelo na frente do corpo), a TV liga num desenho original com o carocinho personagem.",
+     "porque": "Alívio que o espectador sente junto.",
+     "transicaoSaida": "corte seco",
+     "sfx": [
+      "chime"
+     ],
+     "entra_na_palavra": null,
+     "inicio_s_est": 51.7,
+     "fim_s_est": 53.9,
+     "duracao_s_est": 2.2
+    }
+   ]
   },
   {
-   "id": "pergunta2",
-   "quem": "nico",
-   "fala": "E se ele ficar preso?",
-   "callout": null,
-   "inicio_s": 54.8,
-   "fim_s": 56.8,
-   "duracao_s": 2.0,
-   "cena": "Nico sentado na maca, sobrancelhas levantadas, mão na virilha.",
-   "plano": "PP",
-   "angulo": "plongée leve",
-   "movimento": "estático",
-   "lente": "50 mm",
-   "porque": "o medo pede rosto perto, visto um pouco de cima",
-   "elenco": [
-    "nico_v4"
+   "id": "urgencia",
+   "corte": "C5",
+   "fala_ref": "02-roteiro.json#urgencia",
+   "quemFala": "lupa",
+   "callout": {
+    "chave": "urgencia",
+    "posicao": "alto, y 170-300"
+   },
+   "popup": null,
+   "hud": null,
+   "medidor": null,
+   "adesivos": [
+    "circuloAmbar",
+    "quatroIcones",
+    "cruzMenta"
    ],
-   "sfx": [
-    "tick"
-   ],
-   "transicaoSaida": "corte seco"
-  },
-  {
-   "id": "surpresa3a",
-   "quem": "lupa",
-   "fala": "Hérnia presa ou estrangulada é urgência, e pede cirurgia logo.",
-   "callout": "PRESA: URGÊNCIA",
-   "inicio_s": 56.8,
-   "fim_s": 61.6,
-   "duracao_s": 4.8,
-   "cena": "Volta ao esquema das páginas: o ponto fraco aperta o dedinho como um cinto; o dedinho fica âmbar (ÚNICO PULSO DE LUZ do episódio) e um triângulo de alerta amarelo aparece. Sem vermelho, sem sangue.",
-   "plano": "PD do esquema",
-   "angulo": "nível do olhar",
-   "movimento": "estático",
-   "lente": "50 mm",
-   "porque": "a mudança de cor precisa de câmera parada; voltar ao mesmo esquema mostra o que mudou",
-   "elenco": [
-    "esquema da parede"
-   ],
-   "sfx": [
-    "pulso (único)",
-    "rotulo"
-   ],
-   "transicaoSaida": "corte seco"
-  },
-  {
-   "id": "surpresa3b",
-   "quem": "lupa",
-   "fala": "Caroço que não volta, com dor forte, enjoo ou vômito? Pronto-socorro na hora.",
-   "callout": "PRONTO-SOCORRO NA HORA",
-   "inicio_s": 61.6,
-   "fim_s": 67.0,
-   "duracao_s": 5.4,
-   "cena": "Entrada do pronto-socorro de blocos, cruz menta de brilho fixo; Lupa de pé aponta a porta.",
-   "plano": "PG",
-   "angulo": "contra-plongée leve",
-   "movimento": "dolly in de 4%",
-   "lente": "28 mm",
-   "porque": "de baixo, o prédio parece lugar de ajuda e firmeza",
-   "elenco": [
-    "lupa_v3"
-   ],
-   "sfx": [
-    "ding na cruz"
-   ],
-   "transicaoSaida": "corte seco"
+   "planos": [
+    {
+     "id": "13",
+     "plano": "PI do Pipo ao centro, ícones em volta",
+     "angulo": "nível dos olhos do Pipo",
+     "movimento": "estático",
+     "emCena": [
+      "pipo"
+     ],
+     "acao": "Pipo em pé, vestido e calmo. O círculo vira âmbar e para de pulsar. DURO, DOR, NÃO VOLTA e VÔMITO acendem um a um, dois de cada lado (y 420 a 1180). Em 'emergência', a cruz menta acende atrás.",
+     "porque": "Lista parada e legível; sem cena de sofrimento.",
+     "transicaoSaida": "corte seco",
+     "sfx": [
+      "tick",
+      "tick",
+      "tick",
+      "tick",
+      "ding"
+     ],
+     "entra_na_palavra": null,
+     "inicio_s_est": 53.9,
+     "fim_s_est": 59.5,
+     "duracao_s_est": 5.7
+    }
+   ]
   },
   {
    "id": "cta",
-   "quem": "zeca",
-   "fala": "Comente VIRILHA e mande pra quem vive adiando o médico!",
-   "callout": "COMENTE: VIRILHA",
-   "inicio_s": 67.0,
-   "fim_s": 70.9,
-   "duracao_s": 3.9,
-   "cena": "Consultório. Zeca aponta para uma caixa de comentário 2D no alto; Nico ri ao lado.",
-   "plano": "PM two-shot",
-   "angulo": "nível do olhar",
-   "movimento": "estático",
-   "lente": "35 mm",
-   "porque": "fim alegre; CTA só nos 2 últimos beats",
-   "elenco": [
-    "zeca_v3",
-    "nico_v4"
-   ],
-   "sfx": [
-    "pop",
-    "ding"
-   ],
-   "transicaoSaida": "corte seco",
+   "corte": "C5",
+   "fala_ref": "02-roteiro.json#cta",
+   "quemFala": "zeca",
+   "callout": {
+    "chave": "cta",
+    "posicao": "alto, y 170-300"
+   },
+   "popup": null,
+   "hud": null,
+   "medidor": null,
    "adesivos": [
-    "caixa de comentário 2D"
+    "caixaComentario"
+   ],
+   "planos": [
+    {
+     "id": "14A",
+     "plano": "PM (Zeca e Pipo)",
+     "angulo": "nível dos olhos do Pipo",
+     "movimento": "tilt curto do Pipo até o rosto do Zeca",
+     "emCena": [
+      "zeca",
+      "pipo"
+     ],
+     "acao": "O Zeca, alto, se abaixa dobrando os joelhos e bagunça o cabelo do Pipo com um giro de punho. Pipo ri.",
+     "porque": "A câmera na altura do caçula faz o irmão chegar de cima.",
+     "transicaoSaida": "corte seco",
+     "sfx": [
+      "pop",
+      "whoosh"
+     ],
+     "entra_na_palavra": null,
+     "inicio_s_est": 59.5,
+     "fim_s_est": 61.9,
+     "duracao_s_est": 2.4
+    },
+    {
+     "id": "14B",
+     "plano": "PA (Zeca e Pipo)",
+     "angulo": "nível dos olhos do Pipo",
+     "movimento": "estático",
+     "emCena": [
+      "zeca",
+      "pipo"
+     ],
+     "acao": "Zeca aponta para a caixa de comentário 2D, onde CAROÇO é digitado.",
+     "porque": "Caixa e gesto no mesmo quadro.",
+     "transicaoSaida": "corte seco",
+     "sfx": [
+      "type"
+     ],
+     "entra_na_palavra": null,
+     "inicio_s_est": 61.9,
+     "fim_s_est": 64.3,
+     "duracao_s_est": 2.4
+    }
    ]
   },
   {
    "id": "fecho",
-   "quem": "lupa",
-   "fala": "Este vídeo não substitui consulta médica. Quem decide é o seu cirurgião.",
+   "corte": "C5",
+   "fala_ref": "02-roteiro.json#fecho",
+   "quemFala": "lupa",
    "callout": null,
-   "inicio_s": 70.9,
-   "fim_s": 75.9,
-   "duracao_s": 5.0,
-   "cena": "Lupa acena com a lupa; Nico e Zeca ao fundo. Aviso escrito no alto (y 150 a 260).",
-   "plano": "PM",
-   "angulo": "nível do olhar",
-   "movimento": "dolly out leve",
-   "lente": "35 mm",
-   "porque": "fecho calmo com a médica no centro",
-   "elenco": [
-    "lupa_v3",
-    "nico_v4",
-    "zeca_v3"
+   "popup": null,
+   "hud": null,
+   "medidor": null,
+   "adesivos": [
+    "aviso"
    ],
-   "sfx": [
-    "marca"
+   "planos": [
+    {
+     "id": "15",
+     "plano": "PC (Lupa na frente, Pipo e Zeca ao fundo)",
+     "angulo": "nível dos olhos do Pipo",
+     "movimento": "dolly out de 8%",
+     "emCena": [
+      "lupa",
+      "pipo",
+      "zeca"
+     ],
+     "acao": "A Lupa acena com a lupa (movimento pequeno, do ombro); os dois acenam atrás. Aviso no alto (y 150 a 260).",
+     "porque": "A família inteira na sala encerra.",
+     "transicaoSaida": "fade para o cartão",
+     "sfx": [
+      "identidade/zoom-sai"
+     ],
+     "entra_na_palavra": null,
+     "inicio_s_est": 64.3,
+     "fim_s_est": 70.0,
+     "duracao_s_est": 5.7
+    }
+   ]
+  },
+  {
+   "id": "cartao-final",
+   "corte": "C5",
+   "fala_ref": null,
+   "quemFala": null,
+   "callout": null,
+   "popup": null,
+   "hud": null,
+   "medidor": null,
+   "adesivos": [
+    "cartaoPalavra",
+    "arroba",
+    "avisoIA"
    ],
-   "transicaoSaida": "fade curto no fim"
+   "planos": [
+    {
+     "id": "16",
+     "plano": "cartão 2D em tela cheia",
+     "angulo": "2D frontal",
+     "movimento": "estático; letras digitadas",
+     "emCena": [],
+     "acao": "HÉRNIA / HERNIA digitado em branco, sublinhado menta ondulado, linha branca e @suturaempixel (EN @sutureinpixels) com o aviso de IA.",
+     "porque": "Fecha o vídeo e assina o canal.",
+     "transicaoSaida": "fade suave para preto",
+     "sfx": [
+      "type",
+      "identidade/marca"
+     ],
+     "entra_na_palavra": null,
+     "inicio_s_est": 70.0,
+     "fim_s_est": 72.5,
+     "duracao_s_est": 2.5
+    }
+   ]
   }
  ],
+ "textos": {
+  "pt": {
+   "gancho": "CAROÇO NA VIRILHA?",
+   "nome": "HÉRNIA INGUINAL",
+   "passagem": "UMA PORTINHA QUE FICOU ABERTA",
+   "forca-deita": "SAI E VOLTA",
+   "nao-fecha": "CRIANÇA: TEM QUE OPERAR",
+   "logo": "FECHA LOGO",
+   "mesmo-dia": "CASA NO MESMO DIA",
+   "urgencia": "SINAIS DE EMERGÊNCIA",
+   "cta": "COMENTE: CAROÇO",
+   "etapa1": "1/4 · A portinha",
+   "etapa2": "2/4 · Sai e volta",
+   "etapa3": "3/4 · Fechar",
+   "etapa4": "4/4 · Em casa",
+   "antesDeNascer": "ANTES DE NASCER",
+   "forca": "FORÇA",
+   "calmo": "CALMO",
+   "duro": "DURO",
+   "dor": "DOR",
+   "naoVolta": "NÃO VOLTA",
+   "vomito": "VÔMITO",
+   "digitado": "CAROÇO",
+   "cartaoPalavra": "HÉRNIA",
+   "aviso": "Este vídeo não substitui consulta médica.",
+   "avisoIA": "Vídeo produzido com ferramentas de IA, com roteiro, direção e revisão humanos.",
+   "arroba": "@suturaempixel"
+  },
+  "en": {
+   "gancho": "A LUMP IN THE GROIN?",
+   "nome": "INGUINAL HERNIA",
+   "passagem": "A TINY DOOR LEFT OPEN",
+   "forca-deita": "OUT AND BACK IN",
+   "nao-fecha": "KIDS: IT NEEDS SURGERY",
+   "logo": "CLOSED SOON",
+   "mesmo-dia": "HOME THE SAME DAY",
+   "urgencia": "EMERGENCY SIGNS",
+   "cta": "COMMENT: LUMP",
+   "etapa1": "1/4 · The door",
+   "etapa2": "2/4 · Out and back",
+   "etapa3": "3/4 · Closing",
+   "etapa4": "4/4 · Home",
+   "antesDeNascer": "BEFORE BIRTH",
+   "forca": "PUSHING",
+   "calmo": "CALM",
+   "duro": "HARD",
+   "dor": "PAIN",
+   "naoVolta": "WON'T GO BACK",
+   "vomito": "VOMITING",
+   "digitado": "LUMP",
+   "cartaoPalavra": "HERNIA",
+   "aviso": "This video does not replace a medical consultation.",
+   "avisoIA": "Made with AI tools, with human script, direction and review.",
+   "arroba": "@sutureinpixels"
+  }
+ },
  "modelosNovos": [
   {
-   "nome": "esquema da parede da virilha em camadas (pele, gordura, músculos, membrana de dentro) que abrem como páginas, com ponto fino",
-   "paraBeat": [
-    "parede",
-    "o-que-e",
-    "surpresa3a"
-   ],
-   "origemPossivel": "modelagem própria (lâminas simples com dobradiça); BodyParts3D só como referência de espessura (CC BY 4.0, conferido em 2026-12-10)",
-   "existe": "não"
-  },
-  {
-   "nome": "\"dedinho\" (saco de hérnia genérico) com 3 estados: cheio, recolhido, apertado âmbar",
-   "paraBeat": [
-    "o-que-e",
-    "surpresa1a",
-    "surpresa1b",
-    "surpresa3a"
-   ],
-   "origemPossivel": "modelagem própria (forma de dedo de luva, morph)",
-   "existe": "não"
-  },
-  {
-   "nome": "caminho de blocos com bifurcação, marcos de consulta e placas giratórias (OBSERVAR, OPERAR, HOMEM SEM SINTOMA, COM SINTOMA, MULHER)",
-   "paraBeat": [
-    "surpresa2a",
-    "surpresa2b",
-    "surpresa2c",
-    "mas2"
-   ],
-   "origemPossivel": "modelagem própria (blocos) + texto 2D nas placas",
-   "existe": "não"
-  },
-  {
-   "nome": "entrada do pronto-socorro com cruz menta",
-   "paraBeat": [
-    "surpresa3b"
-   ],
-   "origemPossivel": "a do Ep. 06 se já estiver pronta; senão modelagem própria",
-   "existe": "previsto no Ep. 06"
-  },
-  {
-   "nome": "roll de câmera sincronizado com o deitar (rig de câmera presa ao quadril do Nico)",
-   "paraBeat": [
-    "surpresa1b"
-   ],
-   "origemPossivel": "código (R3F)",
-   "existe": "não"
-  },
-  {
-   "nome": "poses: Nico de pé com mão na virilha por cima da calça; Nico deitando (transição de pé para deitado em 1,2 s); Nico sentado na beirada; Zeca encostado na parede apontando; Lupa indicando a maca",
-   "paraBeat": [
+   "nome": "sala-da-casa-do-pipo",
+   "beats": [
     "gancho",
-    "surpresa1b",
-    "pergunta",
     "piada",
-    "acolhe"
+    "mesmo-dia",
+    "urgencia",
+    "fecho"
    ],
-   "origemPossivel": "poses por osso no Cast3D (nico_v4, zeca_v3, lupa_v3); deitar é o mais arriscado",
-   "existe": "não"
+   "referenciaVisual": "Sala de blocos: tapete, sofá com almofada e cobertor, TV, janela com sol; fundo azul-petróleo.",
+   "tipo": "novo"
   },
   {
-   "nome": "adesivos 2D: sofá, zzz, triângulo de alerta, seta de gravidade, ícone de mulher para placa, caixa de comentário; mini-silhueta do Nico",
-   "paraBeat": [
+   "nome": "poses-do-pipo-vestido",
+   "beats": [
+    "gancho",
     "piada",
-    "resposta-piada",
-    "surpresa3a",
-    "surpresa1a",
-    "surpresa2c",
-    "cta",
-    "gancho"
+    "sozinho",
+    "dormir",
+    "mesmo-dia",
+    "urgencia"
    ],
-   "origemPossivel": "código 2D (SVG); caixa de comentário do Ep. 06",
-   "existe": "parcial"
+   "referenciaVisual": "pipo_v3 com camiseta e bermuda: apontar por fora da roupa, pulinho, deitar, mãos juntas, abraçar almofada, erguer controle. Dedos dobrados em cópia local (malha rígida).",
+   "tipo": "ajuste"
+  },
+  {
+   "nome": "lupa-ajoelhada-de-moletom",
+   "beats": [
+    "pergunta-lupa",
+    "nome",
+    "nao-fecha"
+   ],
+   "referenciaVisual": "lupa_v3 com traje moletom; um joelho no chão; mão no ombro.",
+   "tipo": "ajuste"
+  },
+  {
+   "nome": "bacia-e-intestino-bp3d",
+   "beats": [
+    "nome",
+    "passagem",
+    "logo"
+   ],
+   "referenciaVisual": "BodyParts3D: ossos do quadril, sacro, alças do intestino delgado (já extraídos nos eps. 06 e 14), reduzidos para proporção de criança; músculos da parede do abdômen se existirem no pacote (conferir). Sem genitais.",
+   "tipo": "reaproveitar e conferir"
+  },
+  {
+   "nome": "parede-com-passagem-e-portinha",
+   "beats": [
+    "passagem",
+    "forca-deita",
+    "nao-fecha",
+    "logo"
+   ],
+   "referenciaVisual": "Parede de blocos translúcida sobre a anatomia, canal fino em diagonal (canal inguinal) e portinha de vaivém menta; alça bege que sai e volta.",
+   "tipo": "novo"
+  },
+  {
+   "nome": "mini-pipo-vestido",
+   "beats": [
+    "forca-deita"
+   ],
+   "referenciaVisual": "Versão pequena do pipo_v3 nas duas janelas: pulando e deitado.",
+   "tipo": "reaproveitar"
+  },
+  {
+   "nome": "mao-enluvada-e-ponto",
+   "beats": [
+    "logo"
+   ],
+   "referenciaVisual": "maos.glb; ponto menta que se desenha, sem agulha.",
+   "tipo": "ajuste"
+  },
+  {
+   "nome": "adesivos-2D",
+   "beats": [
+    "gancho",
+    "piada",
+    "logo",
+    "urgencia",
+    "cta",
+    "piada2"
+   ],
+   "referenciaVisual": "Círculo do caroço, carocinho com carinha, almofada, máscara de anestesia, quatro ícones de alerta, cruz menta, desenho da TV (original), caixa de comentário.",
+   "tipo": "novo"
   }
  ]
 }

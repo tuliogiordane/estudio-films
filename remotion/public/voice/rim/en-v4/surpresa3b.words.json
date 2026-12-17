@@ -1,0 +1,71 @@
+{
+ "text": "Shock waves, applied from outside the body, break the stone into tiny pieces.",
+ "duration": 5.2,
+ "words": [
+  {
+   "t": 0.0,
+   "d": 0.64,
+   "text": "Shock"
+  },
+  {
+   "t": 0.64,
+   "d": 0.4,
+   "text": "waves,"
+  },
+  {
+   "t": 1.04,
+   "d": 0.4,
+   "text": "applied"
+  },
+  {
+   "t": 1.44,
+   "d": 0.24,
+   "text": "from"
+  },
+  {
+   "t": 1.68,
+   "d": 0.44,
+   "text": "outside"
+  },
+  {
+   "t": 2.12,
+   "d": 0.2,
+   "text": "the"
+  },
+  {
+   "t": 2.32,
+   "d": 0.56,
+   "text": "body,"
+  },
+  {
+   "t": 2.88,
+   "d": 0.28,
+   "text": "break"
+  },
+  {
+   "t": 3.16,
+   "d": 0.2,
+   "text": "the"
+  },
+  {
+   "t": 3.36,
+   "d": 0.44,
+   "text": "stone"
+  },
+  {
+   "t": 3.8,
+   "d": 0.2,
+   "text": "into"
+  },
+  {
+   "t": 4.0,
+   "d": 0.48,
+   "text": "tiny"
+  },
+  {
+   "t": 4.48,
+   "d": 0.72,
+   "text": "pieces."
+  }
+ ]
+}

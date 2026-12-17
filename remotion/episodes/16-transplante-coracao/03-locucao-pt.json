@@ -1,0 +1,85 @@
+{
+ "modelo": "eleven_v4",
+ "nota": "Ep. 16 (transplante de coração) PT-BR. Falas tiradas de 02-roteiro.json (roteiro aprovado). Teto: 3.000 caracteres nos três episódios (16, 17 e 12), com as marcas.",
+ "vozes": {
+  "lupa": "GDzHdQOi6jjf8zaXhCYD",
+  "zeca": "71UaF1rBHO8vXlliAqQg"
+ },
+ "falas": [
+  {
+   "id": "gancho",
+   "quem": "zeca",
+   "texto_v4": "[curious] Mãe, enquanto trocam meu coração, quem faz o trabalho dele?"
+  },
+  {
+   "id": "nome",
+   "quem": "lupa",
+   "texto_v4": "[warm] Uma máquina, filho. No transplante de coração, ela assume."
+  },
+  {
+   "id": "maquina",
+   "quem": "lupa",
+   "texto_v4": "[calm] Ela faz o papel do coração e do pulmão."
+  },
+  {
+   "id": "piada",
+   "quem": "zeca",
+   "texto_v4": "[amused] Uma máquina que trabalha por mim? Ela faz minha lição também?"
+  },
+  {
+   "id": "resposta",
+   "quem": "lupa",
+   "texto_v4": "[amused] Boa tentativa. Essa continua sendo sua."
+  },
+  {
+   "id": "sai",
+   "quem": "lupa",
+   "texto_v4": "[calm] Com o sangue na máquina, o coração doente sai."
+  },
+  {
+   "id": "pressa",
+   "quem": "lupa",
+   "texto_v4": "[serious] O coração do doador não pode esperar: costuma ser usado em poucas horas."
+  },
+  {
+   "id": "entra",
+   "quem": "lupa",
+   "texto_v4": "[calm] Ele entra no mesmo lugar, e os vasos são costurados aos seus."
+  },
+  {
+   "id": "devolve",
+   "quem": "lupa",
+   "texto_v4": "[warm] Quando o coração novo bate, a máquina devolve o trabalho a ele."
+  },
+  {
+   "id": "internacao",
+   "quem": "lupa",
+   "texto_v4": "Depois, a internação costuma levar semanas."
+  },
+  {
+   "id": "remedio",
+   "quem": "lupa",
+   "texto_v4": "[calm] E remédio contra rejeição todo dia, pra vida toda."
+  },
+  {
+   "id": "piada2",
+   "quem": "zeca",
+   "texto_v4": "[amused] Até no fim de semana?"
+  },
+  {
+   "id": "resposta2",
+   "quem": "lupa",
+   "texto_v4": "[warm] Todo dia é todo dia, filho. E a equipe explica o seu plano."
+  },
+  {
+   "id": "cta",
+   "quem": "zeca",
+   "texto_v4": "[excited] Comenta BATIDA e manda pra quem tem um coração curioso!"
+  },
+  {
+   "id": "fecho",
+   "quem": "lupa",
+   "texto_v4": "[warm] Este vídeo não substitui consulta médica. Sutura em Pixel."
+  }
+ ]
+}

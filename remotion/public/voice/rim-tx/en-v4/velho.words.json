@@ -1,0 +1,61 @@
+{
+ "text": "Most of the time, the diseased kidneys stay where they are.",
+ "duration": 3.44,
+ "words": [
+  {
+   "t": 0.0,
+   "d": 0.36,
+   "text": "Most"
+  },
+  {
+   "t": 0.36,
+   "d": 0.12,
+   "text": "of"
+  },
+  {
+   "t": 0.48,
+   "d": 0.28,
+   "text": "the"
+  },
+  {
+   "t": 0.76,
+   "d": 0.44,
+   "text": "time,"
+  },
+  {
+   "t": 1.2,
+   "d": 0.16,
+   "text": "the"
+  },
+  {
+   "t": 1.36,
+   "d": 0.52,
+   "text": "diseased"
+  },
+  {
+   "t": 1.88,
+   "d": 0.52,
+   "text": "kidneys"
+  },
+  {
+   "t": 2.4,
+   "d": 0.24,
+   "text": "stay"
+  },
+  {
+   "t": 2.64,
+   "d": 0.16,
+   "text": "where"
+  },
+  {
+   "t": 2.8,
+   "d": 0.16,
+   "text": "they"
+  },
+  {
+   "t": 2.96,
+   "d": 0.48,
+   "text": "are."
+  }
+ ]
+}

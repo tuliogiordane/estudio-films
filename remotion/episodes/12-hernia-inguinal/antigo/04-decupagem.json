@@ -1,0 +1,642 @@
+{
+ "_nota": "Decupagem do Ep. 12 (hérnia inguinal), vertical 1080x1920, 30 fps, só PT. Gerada pela Direção (Opus) em 2026-12-10 a partir do 02-roteiro.json revisado. Tempos ESTIMADOS (~15,5 caracteres/s + 0,4 s). Plano legível em 04c-plano-direcao.md. Nada foi gerado nem renderizado.",
+ "formato": {
+  "plataformas": [
+   "youtube-shorts",
+   "instagram-reels",
+   "tiktok"
+  ],
+  "largura": 1080,
+  "altura": 1920,
+  "fps": 30,
+  "idioma_render": "pt"
+ },
+ "regras": {
+  "safeZone": "nada essencial abaixo de y 1380",
+  "legenda": "palavra a palavra, y 1240-1350",
+  "chamadasEAvisos": "alto, y 150-300",
+  "pulsoDeLuz": "um só, em surpresa3a (hérnia presa)",
+  "sangue": "nenhum; conteúdo da hérnia bege-claro, presa = âmbar",
+  "pudor": "Nico sempre vestido; virilha só por cima da calça ou no esquema",
+  "adereços": "só adesivo/popup 2D",
+  "movimento": "só humano; resolver com câmera",
+  "trilha": "A + efeitos de identidade; sem ambiente; mix -14 LUFS"
+ },
+ "elenco": {
+  "nico": "nico_v4, Marcio, paciente (roupa casual)",
+  "lupa": "lupa_v3, Raquel, jaleco",
+  "zeca": "zeca_v3, Andre Luiz, amigo do Nico e filho da Lupa; piada e CTA"
+ },
+ "mecanismoDeRevelacao": {
+  "nome": "Parede que abre como páginas + câmera que deita junto",
+  "resumo": "1) A parede da virilha vira um esquema de camadas vistas de lado que se abrem uma a uma como páginas de livro, revelando o ponto fino por onde um dedinho de dentro escapa e vira o caroço. 2) Quando o Nico deita, a câmera gira 90° junto com ele: ele parece parado e a sala gira, e a seta da gravidade explica por que o caroço volta. 3) A decisão é um mapa de caminhos visto do alto.",
+  "diferencaDosAnteriores": "Stent: túnel e grua. Apendicite: barriga de vidro zenital. Joelho (Ep. 11): janela fixa e desmontagem vertical. Aqui: camadas que abrem como páginas, roll de câmera e mapa de decisão; nenhum corpo translúcido, nenhum mergulho."
+ },
+ "duracaoEstimada_s": 75.9,
+ "cortes": [
+  {
+   "id": "C1",
+   "nome": "O caroço",
+   "beats": [
+    "gancho",
+    "acolhe",
+    "parede",
+    "o-que-e"
+   ],
+   "descricao": "Capa no consultório e o esquema das páginas: parede, ponto fraco, dedinho",
+   "cenarios": [
+    "cenario_sala_v1",
+    "esquema da parede (novo)"
+   ],
+   "inicio_s": 0.0,
+   "fim_s": 18.6,
+   "duracao_s": 18.6,
+   "frames": 558
+  },
+  {
+   "id": "C2",
+   "nome": "Em pé x deitado",
+   "beats": [
+    "surpresa1a",
+    "surpresa1b",
+    "piada",
+    "resposta-piada",
+    "pergunta"
+   ],
+   "descricao": "Nico de pé, deita com a câmera girando; piada do sofá; pergunta",
+   "cenarios": [
+    "cenario_sala_v1 (maca)"
+   ],
+   "inicio_s": 18.6,
+   "fim_s": 36.4,
+   "duracao_s": 17.8,
+   "frames": 534
+  },
+  {
+   "id": "C3",
+   "nome": "Operar ou observar",
+   "beats": [
+    "surpresa2a",
+    "surpresa2b",
+    "surpresa2c",
+    "mas",
+    "mas2"
+   ],
+   "descricao": "Bifurcação vista do alto, placas, o \"mas\" da Lupa",
+   "cenarios": [
+    "caminho com bifurcação (novo)",
+    "consultório"
+   ],
+   "inicio_s": 36.4,
+   "fim_s": 54.8,
+   "duracao_s": 18.4,
+   "frames": 552
+  },
+  {
+   "id": "C4",
+   "nome": "Quando é urgência",
+   "beats": [
+    "pergunta2",
+    "surpresa3a",
+    "surpresa3b",
+    "cta",
+    "fecho"
+   ],
+   "descricao": "Hérnia presa (pulso), pronto-socorro, CTA e aviso",
+   "cenarios": [
+    "consultório",
+    "esquema",
+    "pronto-socorro (novo ou do Ep. 06)"
+   ],
+   "inicio_s": 54.8,
+   "fim_s": 75.9,
+   "duracao_s": 21.1,
+   "frames": 633
+  }
+ ],
+ "beats": [
+  {
+   "id": "gancho",
+   "quem": "nico",
+   "fala": "Tenho um caroço na virilha que quase não dói. Preciso operar?",
+   "callout": "PRECISO OPERAR?",
+   "inicio_s": 0.0,
+   "fim_s": 4.3,
+   "duracao_s": 4.3,
+   "cena": "QUADRO 0 = CAPA. Consultório. Nico de pé, mão direita sobre a virilha direita por cima da calça, cara de dúvida para a lente. Pergunta inteira no alto. Zeca desfocado ao fundo, encostado na parede.",
+   "plano": "PA (corta no meio da coxa: a mão na virilha fica no quadro)",
+   "angulo": "nível do olhar",
+   "movimento": "estático no quadro 0; push-in de 3% depois",
+   "lente": "35 mm",
+   "porque": "PA é o plano que mostra rosto e virilha juntos, sem close constrangedor",
+   "elenco": [
+    "nico_v4 (roupa casual)",
+    "zeca_v3 (fundo)"
+   ],
+   "sfx": [
+    "zoom-sai baixo no quadro 0"
+   ],
+   "transicaoSaida": "corte seco",
+   "hud": "mini-silhueta do Nico no canto sup. direito com a virilha direita em menta"
+  },
+  {
+   "id": "acolhe",
+   "quem": "lupa",
+   "fala": "Calma, Nico. Primeiro, o médico confirma no exame se é hérnia.",
+   "callout": null,
+   "inicio_s": 4.3,
+   "fim_s": 8.7,
+   "duracao_s": 4.4,
+   "cena": "Lupa entra pela esquerda e para ao lado do Nico (sem contato), indicando a maca com a mão aberta.",
+   "plano": "PM two-shot",
+   "angulo": "nível do olhar",
+   "movimento": "estático",
+   "lente": "35 mm",
+   "porque": "acalma e põe o médico no centro da decisão",
+   "elenco": [
+    "lupa_v3 (jaleco)",
+    "nico_v4"
+   ],
+   "sfx": [
+    "whoosh-low"
+   ],
+   "transicaoSaida": "corte seco"
+  },
+  {
+   "id": "parede",
+   "quem": "lupa",
+   "fala": "A parede da barriga é feita de camadas. Na virilha, tem um ponto mais fraco.",
+   "callout": "PONTO FRACO NA VIRILHA",
+   "inicio_s": 8.7,
+   "fim_s": 14.0,
+   "duracao_s": 5.3,
+   "cena": "MECANISMO 1 (páginas): a Lupa vira a lupa de lado na altura da virilha do Nico; corte para o esquema em fundo liso: uma fatia da parede da barriga vista de lado, camadas empilhadas (pele, gordura amarela-clara, músculos rosados em faixas, membrana menta de dentro). As camadas se abrem uma a uma como páginas de livro, presas numa lombada à esquerda. No fim, um ponto mais fino brilha suave (sem pulso).",
+   "plano": "PD do esquema",
+   "angulo": "nível do olhar (de lado)",
+   "movimento": "estático; cada página abre com um passo de 0,4 s",
+   "lente": "50 mm",
+   "porque": "de lado vemos a espessura de cada camada; as páginas mostram que a parede tem andares e onde ela é fina",
+   "elenco": [
+    "lupa_v3 (só mão e lente, no início)",
+    "esquema da parede (novo)"
+   ],
+   "sfx": [
+    "unfold a cada página",
+    "rotulo"
+   ],
+   "transicaoSaida": "continuidade",
+   "hud": "indicador: 1/3 · O QUE É"
+  },
+  {
+   "id": "o-que-e",
+   "quem": "lupa",
+   "fala": "Na hérnia, um pedacinho de dentro escapa por ali e vira o caroço.",
+   "callout": "HÉRNIA INGUINAL",
+   "inicio_s": 14.0,
+   "fim_s": 18.6,
+   "duracao_s": 4.6,
+   "cena": "Do lado de dentro, um dedinho bege-claro (gordura/intestino genérico, liso) empurra o ponto fino e atravessa as páginas; do lado de fora, a pele faz o caroço.",
+   "plano": "PD do esquema",
+   "angulo": "nível do olhar",
+   "movimento": "dolly in de 4% seguindo o dedinho",
+   "lente": "50 mm",
+   "porque": "a câmera acompanha o caminho do dedinho até virar o caroço que o Nico sente",
+   "elenco": [
+    "esquema da parede"
+   ],
+   "sfx": [
+    "whoosh-low curto",
+    "pop no caroço"
+   ],
+   "transicaoSaida": "corte seco"
+  },
+  {
+   "id": "surpresa1a",
+   "quem": "lupa",
+   "fala": "Por isso ele costuma crescer quando você fica em pé.",
+   "callout": "CRESCE EM PÉ",
+   "inicio_s": 18.6,
+   "fim_s": 22.4,
+   "duracao_s": 3.8,
+   "cena": "Nico de pé ao lado da maca. Popup redondo (canto sup. esquerdo) com o esquema: o dedinho cheio, caroço maior. Seta amarela para baixo (gravidade).",
+   "plano": "PI (corpo inteiro)",
+   "angulo": "nível do olhar",
+   "movimento": "estático",
+   "lente": "35 mm",
+   "porque": "corpo inteiro e de pé deixa claro que a posição importa",
+   "elenco": [
+    "nico_v4"
+   ],
+   "sfx": [
+    "rotulo",
+    "tick"
+   ],
+   "transicaoSaida": "continuidade (mesma cena, mesmo eixo)",
+   "popup": "esquema da virilha, canto sup. esquerdo",
+   "hud": "indicador: 2/3 · EM PÉ X DEITADO"
+  },
+  {
+   "id": "surpresa1b",
+   "quem": "lupa",
+   "fala": "Deitado, muitas vezes ele diminui: o pedacinho volta para dentro.",
+   "callout": "DEITADO, DIMINUI",
+   "inicio_s": 22.4,
+   "fim_s": 27.6,
+   "duracao_s": 5.2,
+   "cena": "MECANISMO 2 (câmera deita junto): Nico se deita na maca; a câmera faz roll de 90° acompanhando o corpo, então ele continua \"de pé\" no quadro enquanto a sala gira. A seta de gravidade agora aponta para a parede; no popup, o dedinho volta para dentro e o caroço some.",
+   "plano": "PI",
+   "angulo": "nível do olhar",
+   "movimento": "roll de 90° sincronizado com o deitar (1,2 s), depois estático",
+   "lente": "35 mm",
+   "porque": "o espectador vê o quarto girar, não o Nico: entende que o que mudou foi a gravidade",
+   "elenco": [
+    "nico_v4 (deitando)"
+   ],
+   "sfx": [
+    "whoosh no roll",
+    "tick no caroço sumindo"
+   ],
+   "transicaoSaida": "corte seco",
+   "popup": "esquema, mesmo lugar"
+  },
+  {
+   "id": "piada",
+   "quem": "zeca",
+   "fala": "Aparece em pé e some no sofá? Esse caroço é igualzinho a mim!",
+   "callout": null,
+   "inicio_s": 27.6,
+   "fim_s": 31.9,
+   "duracao_s": 4.3,
+   "cena": "Zeca encostado na parede, aponta para o Nico deitado; adesivo 2D de sofá pipoca ao lado dele. Popup só do Zeca.",
+   "plano": "PM",
+   "angulo": "contra-plongée leve (Zeca é alto)",
+   "movimento": "estático",
+   "lente": "35 mm",
+   "porque": "o Zeca grande e folgado no quadro combina com a piada de preguiça",
+   "elenco": [
+    "zeca_v3"
+   ],
+   "sfx": [
+    "pop no sofá"
+   ],
+   "transicaoSaida": "corte seco",
+   "adesivos": [
+    "sofá 2D"
+   ]
+  },
+  {
+   "id": "resposta-piada",
+   "quem": "lupa",
+   "fala": "Pior que é, filho.",
+   "callout": null,
+   "inicio_s": 31.9,
+   "fim_s": 33.9,
+   "duracao_s": 2.0,
+   "cena": "Lupa olha o Zeca de canto de olho, meio sorriso; o adesivo do sofá ganha um \"zzz\".",
+   "plano": "PP",
+   "angulo": "nível do olhar",
+   "movimento": "estático",
+   "lente": "50 mm",
+   "porque": "olhar de mãe fecha a piada sem palavras extras",
+   "elenco": [
+    "lupa_v3"
+   ],
+   "sfx": [
+    "chime"
+   ],
+   "transicaoSaida": "corte seco",
+   "adesivos": [
+    "zzz 2D"
+   ]
+  },
+  {
+   "id": "pergunta",
+   "quem": "nico",
+   "fala": "Tá, mas e aí? Opero ou não opero?",
+   "callout": null,
+   "inicio_s": 33.9,
+   "fim_s": 36.4,
+   "duracao_s": 2.5,
+   "cena": "Nico senta na beirada da maca (pernas penduradas), levanta a mão.",
+   "plano": "PM",
+   "angulo": "nível do olhar",
+   "movimento": "estático",
+   "lente": "35 mm",
+   "porque": "volta à dúvida do espectador",
+   "elenco": [
+    "nico_v4"
+   ],
+   "sfx": [
+    "tick"
+   ],
+   "transicaoSaida": "corte seco para a bifurcação"
+  },
+  {
+   "id": "surpresa2a",
+   "quem": "lupa",
+   "fala": "Em homem sem sintoma, observar com o médico costuma ser seguro.",
+   "callout": "HOMEM SEM SINTOMA: PODE OBSERVAR",
+   "inicio_s": 36.4,
+   "fim_s": 40.9,
+   "duracao_s": 4.5,
+   "cena": "Caminho de blocos visto do alto com uma bifurcação. Nico (pequeno) caminha até ela. Placa: HOMEM SEM SINTOMA → OBSERVAR (caminho com marcos de consulta).",
+   "plano": "PG",
+   "angulo": "plongée forte (quase zenital, 70°)",
+   "movimento": "grua descendo devagar até a placa",
+   "lente": "28 mm",
+   "porque": "de cima, a decisão vira um mapa de caminhos fácil de ler",
+   "elenco": [
+    "nico_v4 (andando)"
+   ],
+   "sfx": [
+    "rotulo",
+    "tap nos passos"
+   ],
+   "transicaoSaida": "continuidade",
+   "hud": "indicador: 3/3 · OPERAR OU NÃO"
+  },
+  {
+   "id": "surpresa2b",
+   "quem": "lupa",
+   "fala": "Se o caroço incomoda, a indicação passa a ser a cirurgia.",
+   "callout": null,
+   "inicio_s": 40.9,
+   "fim_s": 45.0,
+   "duracao_s": 4.1,
+   "cena": "A placa gira: COM SINTOMA → OPERAR; a seta do caminho OPERAR acende em menta.",
+   "plano": "PD da placa",
+   "angulo": "nível do olhar",
+   "movimento": "estático",
+   "lente": "35 mm",
+   "porque": "a placa girando mostra que a resposta muda com o sintoma",
+   "elenco": [
+    "placas (novo)"
+   ],
+   "sfx": [
+    "tap na placa"
+   ],
+   "transicaoSaida": "continuidade"
+  },
+  {
+   "id": "surpresa2c",
+   "quem": "lupa",
+   "fala": "Já em mulher, a recomendação é operar mesmo sem sintoma.",
+   "callout": "MULHER: OPERAR MESMO SEM SINTOMA",
+   "inicio_s": 45.0,
+   "fim_s": 49.0,
+   "duracao_s": 4.0,
+   "cena": "Segunda placa, MULHER: os dois caminhos se juntam em OPERAR (ícone 2D de mulher na placa; nenhum personagem novo).",
+   "plano": "PD da placa",
+   "angulo": "nível do olhar",
+   "movimento": "pan curto da primeira placa para a segunda",
+   "lente": "35 mm",
+   "porque": "lado a lado, homem e mulher se comparam num pan só",
+   "elenco": [
+    "placas"
+   ],
+   "sfx": [
+    "rotulo",
+    "pop"
+   ],
+   "transicaoSaida": "corte seco"
+  },
+  {
+   "id": "mas",
+   "quem": "lupa",
+   "fala": "Mas observar não é esquecer.",
+   "callout": "OBSERVAR NÃO É ESQUECER",
+   "inicio_s": 49.0,
+   "fim_s": 51.2,
+   "duracao_s": 2.2,
+   "cena": "Consultório. Lupa firme e gentil, olhando para o Nico (e para a câmera).",
+   "plano": "PP",
+   "angulo": "nível do olhar",
+   "movimento": "dolly in de 4%",
+   "lente": "50 mm",
+   "porque": "o \"mas\" pede rosto perto",
+   "elenco": [
+    "lupa_v3"
+   ],
+   "sfx": [
+    "tick"
+   ],
+   "transicaoSaida": "corte seco"
+  },
+  {
+   "id": "mas2",
+   "quem": "lupa",
+   "fala": "Com o tempo, muita gente acaba precisando operar.",
+   "callout": null,
+   "inicio_s": 51.2,
+   "fim_s": 54.8,
+   "duracao_s": 3.6,
+   "cena": "Volta à bifurcação vista do alto: o caminho OBSERVAR, com marcos de consulta, encontra o caminho OPERAR lá na frente.",
+   "plano": "PG",
+   "angulo": "zenital",
+   "movimento": "grua subindo (revela o encontro dos caminhos)",
+   "lente": "28 mm",
+   "porque": "subir a câmera mostra o que está mais à frente no tempo",
+   "elenco": [
+    "caminho (novo)"
+   ],
+   "sfx": [
+    "whoosh-low"
+   ],
+   "transicaoSaida": "corte seco"
+  },
+  {
+   "id": "pergunta2",
+   "quem": "nico",
+   "fala": "E se ele ficar preso?",
+   "callout": null,
+   "inicio_s": 54.8,
+   "fim_s": 56.8,
+   "duracao_s": 2.0,
+   "cena": "Nico sentado na maca, sobrancelhas levantadas, mão na virilha.",
+   "plano": "PP",
+   "angulo": "plongée leve",
+   "movimento": "estático",
+   "lente": "50 mm",
+   "porque": "o medo pede rosto perto, visto um pouco de cima",
+   "elenco": [
+    "nico_v4"
+   ],
+   "sfx": [
+    "tick"
+   ],
+   "transicaoSaida": "corte seco"
+  },
+  {
+   "id": "surpresa3a",
+   "quem": "lupa",
+   "fala": "Hérnia presa ou estrangulada é urgência, e pede cirurgia logo.",
+   "callout": "PRESA: URGÊNCIA",
+   "inicio_s": 56.8,
+   "fim_s": 61.6,
+   "duracao_s": 4.8,
+   "cena": "Volta ao esquema das páginas: o ponto fraco aperta o dedinho como um cinto; o dedinho fica âmbar (ÚNICO PULSO DE LUZ do episódio) e um triângulo de alerta amarelo aparece. Sem vermelho, sem sangue.",
+   "plano": "PD do esquema",
+   "angulo": "nível do olhar",
+   "movimento": "estático",
+   "lente": "50 mm",
+   "porque": "a mudança de cor precisa de câmera parada; voltar ao mesmo esquema mostra o que mudou",
+   "elenco": [
+    "esquema da parede"
+   ],
+   "sfx": [
+    "pulso (único)",
+    "rotulo"
+   ],
+   "transicaoSaida": "corte seco"
+  },
+  {
+   "id": "surpresa3b",
+   "quem": "lupa",
+   "fala": "Caroço que não volta, com dor forte, enjoo ou vômito? Pronto-socorro na hora.",
+   "callout": "PRONTO-SOCORRO NA HORA",
+   "inicio_s": 61.6,
+   "fim_s": 67.0,
+   "duracao_s": 5.4,
+   "cena": "Entrada do pronto-socorro de blocos, cruz menta de brilho fixo; Lupa de pé aponta a porta.",
+   "plano": "PG",
+   "angulo": "contra-plongée leve",
+   "movimento": "dolly in de 4%",
+   "lente": "28 mm",
+   "porque": "de baixo, o prédio parece lugar de ajuda e firmeza",
+   "elenco": [
+    "lupa_v3"
+   ],
+   "sfx": [
+    "ding na cruz"
+   ],
+   "transicaoSaida": "corte seco"
+  },
+  {
+   "id": "cta",
+   "quem": "zeca",
+   "fala": "Comente VIRILHA e mande pra quem vive adiando o médico!",
+   "callout": "COMENTE: VIRILHA",
+   "inicio_s": 67.0,
+   "fim_s": 70.9,
+   "duracao_s": 3.9,
+   "cena": "Consultório. Zeca aponta para uma caixa de comentário 2D no alto; Nico ri ao lado.",
+   "plano": "PM two-shot",
+   "angulo": "nível do olhar",
+   "movimento": "estático",
+   "lente": "35 mm",
+   "porque": "fim alegre; CTA só nos 2 últimos beats",
+   "elenco": [
+    "zeca_v3",
+    "nico_v4"
+   ],
+   "sfx": [
+    "pop",
+    "ding"
+   ],
+   "transicaoSaida": "corte seco",
+   "adesivos": [
+    "caixa de comentário 2D"
+   ]
+  },
+  {
+   "id": "fecho",
+   "quem": "lupa",
+   "fala": "Este vídeo não substitui consulta médica. Quem decide é o seu cirurgião.",
+   "callout": null,
+   "inicio_s": 70.9,
+   "fim_s": 75.9,
+   "duracao_s": 5.0,
+   "cena": "Lupa acena com a lupa; Nico e Zeca ao fundo. Aviso escrito no alto (y 150 a 260).",
+   "plano": "PM",
+   "angulo": "nível do olhar",
+   "movimento": "dolly out leve",
+   "lente": "35 mm",
+   "porque": "fecho calmo com a médica no centro",
+   "elenco": [
+    "lupa_v3",
+    "nico_v4",
+    "zeca_v3"
+   ],
+   "sfx": [
+    "marca"
+   ],
+   "transicaoSaida": "fade curto no fim"
+  }
+ ],
+ "modelosNovos": [
+  {
+   "nome": "esquema da parede da virilha em camadas (pele, gordura, músculos, membrana de dentro) que abrem como páginas, com ponto fino",
+   "paraBeat": [
+    "parede",
+    "o-que-e",
+    "surpresa3a"
+   ],
+   "origemPossivel": "modelagem própria (lâminas simples com dobradiça); BodyParts3D só como referência de espessura (CC BY 4.0, conferido em 2026-12-10)",
+   "existe": "não"
+  },
+  {
+   "nome": "\"dedinho\" (saco de hérnia genérico) com 3 estados: cheio, recolhido, apertado âmbar",
+   "paraBeat": [
+    "o-que-e",
+    "surpresa1a",
+    "surpresa1b",
+    "surpresa3a"
+   ],
+   "origemPossivel": "modelagem própria (forma de dedo de luva, morph)",
+   "existe": "não"
+  },
+  {
+   "nome": "caminho de blocos com bifurcação, marcos de consulta e placas giratórias (OBSERVAR, OPERAR, HOMEM SEM SINTOMA, COM SINTOMA, MULHER)",
+   "paraBeat": [
+    "surpresa2a",
+    "surpresa2b",
+    "surpresa2c",
+    "mas2"
+   ],
+   "origemPossivel": "modelagem própria (blocos) + texto 2D nas placas",
+   "existe": "não"
+  },
+  {
+   "nome": "entrada do pronto-socorro com cruz menta",
+   "paraBeat": [
+    "surpresa3b"
+   ],
+   "origemPossivel": "a do Ep. 06 se já estiver pronta; senão modelagem própria",
+   "existe": "previsto no Ep. 06"
+  },
+  {
+   "nome": "roll de câmera sincronizado com o deitar (rig de câmera presa ao quadril do Nico)",
+   "paraBeat": [
+    "surpresa1b"
+   ],
+   "origemPossivel": "código (R3F)",
+   "existe": "não"
+  },
+  {
+   "nome": "poses: Nico de pé com mão na virilha por cima da calça; Nico deitando (transição de pé para deitado em 1,2 s); Nico sentado na beirada; Zeca encostado na parede apontando; Lupa indicando a maca",
+   "paraBeat": [
+    "gancho",
+    "surpresa1b",
+    "pergunta",
+    "piada",
+    "acolhe"
+   ],
+   "origemPossivel": "poses por osso no Cast3D (nico_v4, zeca_v3, lupa_v3); deitar é o mais arriscado",
+   "existe": "não"
+  },
+  {
+   "nome": "adesivos 2D: sofá, zzz, triângulo de alerta, seta de gravidade, ícone de mulher para placa, caixa de comentário; mini-silhueta do Nico",
+   "paraBeat": [
+    "piada",
+    "resposta-piada",
+    "surpresa3a",
+    "surpresa1a",
+    "surpresa2c",
+    "cta",
+    "gancho"
+   ],
+   "origemPossivel": "código 2D (SVG); caixa de comentário do Ep. 06",
+   "existe": "parcial"
+  }
+ ]
+}

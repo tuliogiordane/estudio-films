@@ -1,0 +1,24 @@
+{
+ "modelo": "eleven_v4",
+ "nota": "Versão em inglês da miopia (2026-12-14). Revisão de país: sem lei/direito/sistema de saúde. '18 anos' virou 'usually 18 or older' (idade mínima varia). Mesmas vozes do PT (Raquel, Marcio, André Luiz).",
+ "falas": [
+  {"id": "gancho", "quem": "nico", "texto": "[surprised] Lupa, can I ditch my contact lenses with a laser?"},
+  {"id": "acolhe", "quem": "lupa", "texto": "[warm] In many cases, yes. And nothing gets swapped inside the eye."},
+  {"id": "surpresa1a", "quem": "lupa", "texto": "[calm] Think of the eye as a cinema: the cornea is the window, the retina is the screen."},
+  {"id": "surpresa1b", "quem": "lupa", "texto": "In nearsightedness, the image gets sharp before it reaches the screen."},
+  {"id": "surpresa1c", "quem": "lupa", "texto": "The cause can be an eye that's too long, or a cornea that's too curved."},
+  {"id": "surpresa2a", "quem": "lupa", "texto": "[calm] The laser removes microscopic layers and makes its center flatter."},
+  {"id": "piada", "quem": "nico", "texto": "[amused] My eye has a map? Where's the 'you are here'?"},
+  {"id": "surpresa2b", "quem": "lupa", "texto": "With the new curve, focus lands right on the retina."},
+  {"id": "surpresa3a", "quem": "lupa", "texto": "[calm] In LASIK, a thin flap is opened on the cornea, the laser works underneath, and the flap goes back."},
+  {"id": "surpresa3b", "quem": "lupa", "texto": "In PRK, nothing is opened: the laser works right on the surface."},
+  {"id": "recuperacao", "quem": "lupa", "texto": "[calm] Vision improves within a few days, but it can take months to settle."},
+  {"id": "riscos1", "quem": "lupa", "texto": "Dry eyes and glare around lights at night are common, and usually fade."},
+  {"id": "riscos2", "quem": "lupa", "texto": "[serious] And if the prescription doesn't end up quite right, another surgery may be needed."},
+  {"id": "zeca", "quem": "zeca", "texto": "[excited] Mom, I want a laser in my eye too!"},
+  {"id": "candidato", "quem": "lupa", "texto": "[amused] Easy, kid: you usually need to be 18 or older, with a stable prescription for a year."},
+  {"id": "lente-exame", "quem": "lupa", "texto": "[calm] Nico, before the exam, stay out of your contacts for a while. The doctor will say how long."},
+  {"id": "cta", "quem": "nico", "texto": "[excited] Comment FOCUS and send this to anyone who's always squinting!"},
+  {"id": "fecho", "quem": "lupa", "texto": "[warm] This video does not replace a visit to an eye doctor. Suture in Pixels."}
+ ]
+}

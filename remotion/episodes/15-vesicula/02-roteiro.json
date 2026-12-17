@@ -1,0 +1,171 @@
+{
+  "_nota": "Roteiro do episódio 15 (vesícula sem bolsa: o que muda no caminho da bile), PT-BR e EN. Plataforma: youtube-shorts (1080x1920). Paciente: Nico (adulto, avental de paciente). Falas da Lupa e do Zeca. Fontes: sources/vesicula-sem-bolsa.md (consulta 2026-12-16). Revisado na Direção 1 (Opus, 2026-12-16): gancho sem a resposta 'Sim', 'pedra' antes de 'caminho', 'mais curto' e 'Prefira porções menores' saíram, gordura e diarreia reescritas com MedlinePlus 000117 e Augusta University; ver 03-direcao-roteiro.md. Sem voz gerada.",
+  "voices": {
+    "model": "eleven_v4",
+    "lupa": {
+      "nome": "Raquel",
+      "id": "GDzHdQOi6jjf8zaXhCYD"
+    },
+    "zeca": {
+      "nome": "Andre Luiz",
+      "id": "71UaF1rBHO8vXlliAqQg"
+    }
+  },
+  "baseRate": "+0%",
+  "cenasNovas": [
+    "gancho-nico: Nico de avental de paciente, sentado, sorrindo; ao lado da barriga dele, uma bolsinha verde de blocos flutua fora do corpo, com um ponto de interrogação; a pergunta inteira na tela nos 3 primeiros segundos.",
+    "bolsinha-figado: corte lateral em blocos; o fígado grande em cima e a bolsinha pequena logo abaixo, com contorno menta. Sem sangue.",
+    "fig-bile: fígado de blocos produz um fio de bile em tom verde-claro que desce até a bolsinha; a lupa segue o fio.",
+    "guarda-reservatorio: a bolsinha enche aos poucos de bile verde-clara, como uma caixa d'água; o nível sobe e para.",
+    "solta-refeicao: prato 2D com comida; a bolsinha aperta e solta um jato de bile para o intestino, no ritmo de uma refeição.",
+    "mapa-trajeto: diagrama tipo mapa de metrô, sem anatomia detalhada: estação FÍGADO, estação VESÍCULA e estação INTESTINO. Aparece pela primeira vez no beat 'pedra'. Sem a vesícula, a estação some e a linha menta vai direto do fígado ao intestino.",
+    "pedra-portao: no mapa-trajeto, a saída da estação da vesícula vira um portão; blocos cinza travam o portão e a linha para.",
+    "nico-sorriso: Nico em pé, roupa casual, sorriso; ao lado, um cartão 2D com a palavra VIDA em destaque menta.",
+    "gordura-prato: dois pratos 2D lado a lado; um com um pouco de gordura (menta), outro transbordando de gordura (cinza). Sem comida em close.",
+    "calendario-dias: calendário 2D; os dias passam em sequência e um ícone de barriga inquieta vai sumindo, sem número de dias.",
+    "zeca-comenta: Zeca de braço erguido, apontando para uma caixa de comentário 2D; ao fundo, o mapa-trajeto.",
+    "lupa-explica: Lupa de jaleco, lupa na mão, aponta para o mapa-trajeto; fundo azul-petróleo."
+  ],
+  "beats": [
+    {
+      "id": "gancho",
+      "estrutura": "gancho",
+      "quem": "lupa",
+      "scene": "gancho-nico",
+      "cena": "Quadro 0 = capa: Nico sorrindo de avental; a bolsinha verde flutua fora do corpo, ao lado da barriga, com um ponto de interrogação; a pergunta inteira na tela nos 3 primeiros segundos.",
+      "pt": "[curious] Dá para viver sem um órgão inteiro? Sem este aqui, dá.",
+      "en": "[curious] Can you live without a whole organ? Without this one, you can.",
+      "callout": {
+        "pt": "SEM UM ÓRGÃO?",
+        "en": "WITHOUT AN ORGAN?"
+      }
+    },
+    {
+      "id": "bolsinha",
+      "estrutura": "desenvolvimento",
+      "quem": "lupa",
+      "scene": "bolsinha-figado",
+      "cena": "Corte lateral em blocos; a bolsinha volta para o lugar e aparece em destaque logo abaixo do fígado.",
+      "pt": "[warm] É a vesícula, uma bolsinha logo abaixo do fígado.",
+      "en": "[warm] It's the gallbladder, a small pouch right under the liver.",
+      "callout": {
+        "pt": "BOLSINHA SOB O FÍGADO",
+        "en": "POUCH UNDER THE LIVER"
+      }
+    },
+    {
+      "id": "bile",
+      "estrutura": "desenvolvimento",
+      "quem": "lupa",
+      "scene": "fig-bile",
+      "cena": "O fígado produz um fio de bile que desce até a bolsinha; a lupa segue o fio.",
+      "pt": "[calm] O fígado produz a bile, um líquido que ajuda a digerir a gordura.",
+      "en": "[calm] The liver makes bile, a fluid that helps digest fat.",
+      "callout": {
+        "pt": "BILE",
+        "en": "BILE"
+      }
+    },
+    {
+      "id": "guarda",
+      "estrutura": "desenvolvimento",
+      "quem": "lupa",
+      "scene": "guarda-reservatorio",
+      "cena": "A bolsinha enche aos poucos de bile verde-clara, como uma caixa d'água; o nível sobe e para.",
+      "pt": "Entre as refeições, a vesícula guarda essa bile, como um reservatório.",
+      "en": "Between meals, the gallbladder stores it, like a reservoir.",
+      "callout": {
+        "pt": "RESERVATÓRIO",
+        "en": "RESERVOIR"
+      }
+    },
+    {
+      "id": "solta",
+      "estrutura": "desenvolvimento",
+      "quem": "lupa",
+      "scene": "solta-refeicao",
+      "cena": "Prato 2D com comida; a bolsinha aperta e solta um jato de bile para o intestino.",
+      "pt": "[warm] Quando você come, ela aperta e solta a bile no intestino.",
+      "en": "[warm] When you eat, it squeezes and sends the bile into the intestine."
+    },
+    {
+      "id": "pedra",
+      "estrutura": "problema",
+      "quem": "lupa",
+      "scene": "pedra-portao",
+      "cena": "O corte anatômico vira o mapa de metrô (FÍGADO, VESÍCULA, INTESTINO); a saída da estação VESÍCULA vira um portão; blocos cinza travam o portão e a linha para.",
+      "pt": "Às vezes, pedrinhas travam a saída da vesícula, e tirá-la costuma ajudar.",
+      "en": "Sometimes little stones block the gallbladder's exit, and removing it often helps.",
+      "callout": {
+        "pt": "SAÍDA TRAVADA",
+        "en": "BLOCKED EXIT"
+      }
+    },
+    {
+      "id": "caminho",
+      "estrutura": "revelação",
+      "quem": "lupa",
+      "scene": "mapa-trajeto",
+      "cena": "A estação VESÍCULA sai do mapa; a linha menta se refaz e vai direto do FÍGADO ao INTESTINO. Resposta visual ao gancho.",
+      "pt": "[calm] Sem a vesícula, a bile desce direto do fígado para o intestino, sem parada.",
+      "en": "[calm] Without it, bile flows straight from the liver to the intestine, with no stop.",
+      "callout": {
+        "pt": "CAMINHO DIRETO",
+        "en": "DIRECT ROUTE"
+      }
+    },
+    {
+      "id": "vida",
+      "estrutura": "solução",
+      "quem": "lupa",
+      "scene": "nico-sorriso",
+      "cena": "Nico em pé, sorrindo, roupa casual; cartão 2D com a palavra VIDA em destaque menta.",
+      "pt": "[warm] Para muita gente, a vida continua quase igual.",
+      "en": "[warm] For many people, life goes on almost the same."
+    },
+    {
+      "id": "gordura",
+      "estrutura": "mas",
+      "quem": "lupa",
+      "scene": "gordura-prato",
+      "cena": "Dois pratos 2D: um com um pouco de gordura (menta), outro transbordando de gordura (cinza).",
+      "pt": "[calm] Mas, no começo, muita gordura de uma vez pode cair mal.",
+      "en": "[calm] But at first, a lot of fat at once may not sit well.",
+      "callout": {
+        "pt": "GORDURA AOS POUCOS",
+        "en": "GO EASY ON FAT"
+      }
+    },
+    {
+      "id": "diarreia",
+      "estrutura": "mas",
+      "quem": "lupa",
+      "scene": "calendario-dias",
+      "cena": "Calendário 2D; os dias passam em sequência e o ícone de barriga inquieta vai sumindo, sem número de dias.",
+      "pt": "[warm] Diarreia também pode aparecer, e em geral passa com o tempo.",
+      "en": "[warm] Diarrhea can show up too, and it usually passes with time."
+    },
+    {
+      "id": "cta",
+      "estrutura": "fecho (CTA)",
+      "quem": "zeca",
+      "scene": "zeca-comenta",
+      "cena": "Zeca aponta para a caixa de comentário 2D, com o mapa ao fundo.",
+      "pt": "[excited] Comenta ÓRGÃO e manda pra quem já tirou a vesícula!",
+      "en": "[excited] Comment ORGAN and send this to someone who's had their gallbladder out!",
+      "callout": {
+        "pt": "COMENTE: ÓRGÃO",
+        "en": "COMMENT: ORGAN"
+      }
+    },
+    {
+      "id": "fecho",
+      "estrutura": "fecho",
+      "quem": "lupa",
+      "scene": "lupa-explica",
+      "cena": "A Lupa acena com a lupa. Aviso escrito no alto da tela.",
+      "pt": "[warm] Este vídeo é educativo e não substitui consulta médica. Sutura em Pixel.",
+      "en": "[warm] This video is educational and does not replace a doctor visit. Suture in Pixels."
+    }
+  ]
+}

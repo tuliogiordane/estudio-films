@@ -1,0 +1,51 @@
+{
+ "text": "It does the work of the heart and lungs.",
+ "duration": 2.64,
+ "words": [
+  {
+   "t": 0.08,
+   "d": 0.28,
+   "text": "It"
+  },
+  {
+   "t": 0.36,
+   "d": 0.2,
+   "text": "does"
+  },
+  {
+   "t": 0.56,
+   "d": 0.24,
+   "text": "the"
+  },
+  {
+   "t": 0.8,
+   "d": 0.24,
+   "text": "work"
+  },
+  {
+   "t": 1.04,
+   "d": 0.12,
+   "text": "of"
+  },
+  {
+   "t": 1.16,
+   "d": 0.12,
+   "text": "the"
+  },
+  {
+   "t": 1.28,
+   "d": 0.48,
+   "text": "heart"
+  },
+  {
+   "t": 1.76,
+   "d": 0.16,
+   "text": "and"
+  },
+  {
+   "t": 1.92,
+   "d": 0.72,
+   "text": "lungs."
+  }
+ ]
+}

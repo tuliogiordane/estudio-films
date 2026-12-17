@@ -1,0 +1,70 @@
+{
+ "modelo": "eleven_v4",
+ "nota": "Ep. 13 EN. Falas de 02-roteiro.json (campo en). Teto do EN: 1.400 caracteres.",
+ "vozes": {
+  "lupa": "GDzHdQOi6jjf8zaXhCYD",
+  "zeca": "71UaF1rBHO8vXlliAqQg"
+ },
+ "falas": [
+  {
+   "id": "gancho",
+   "quem": "lupa",
+   "texto_v4": "[curious] They operate on your brain while you talk. So why doesn't it hurt?"
+  },
+  {
+   "id": "nome",
+   "quem": "lupa",
+   "texto_v4": "[warm] It's an awake craniotomy: the patient stays conscious to help the team."
+  },
+  {
+   "id": "porque",
+   "quem": "lupa",
+   "texto_v4": "[calm] Because each part of the brain has a job: speaking, moving a hand, feeling."
+  },
+  {
+   "id": "tumor",
+   "quem": "lupa",
+   "texto_v4": "A tumor can grow near those areas. The goal is to remove as much as possible without harming them."
+  },
+  {
+   "id": "estimulo",
+   "quem": "lupa",
+   "texto_v4": "[calm] To find them, the surgeon sends a brief electrical pulse, one spot at a time."
+  },
+  {
+   "id": "tarefas",
+   "quem": "lupa",
+   "texto_v4": "Meanwhile, the patient counts, reads and names pictures."
+  },
+  {
+   "id": "marca",
+   "quem": "lupa",
+   "texto_v4": "[warm] If he stumbles over words or his hand moves on its own, that spot lights up and stays protected."
+  },
+  {
+   "id": "sem-receptor",
+   "quem": "lupa",
+   "texto_v4": "[warm] Here's the secret: brain tissue itself has no pain receptors."
+  },
+  {
+   "id": "anestesia",
+   "quem": "lupa",
+   "texto_v4": "[calm] But the scalp and the membrane around the brain are sensitive. So both are numbed before they're opened."
+  },
+  {
+   "id": "fases",
+   "quem": "lupa",
+   "texto_v4": "He has to be awake for the tests. Whether he sleeps at the start and end depends on the team."
+  },
+  {
+   "id": "cta",
+   "quem": "zeca",
+   "texto_v4": "[excited] Comment AWAKE and send this to someone who won't believe it!"
+  },
+  {
+   "id": "fecho",
+   "quem": "lupa",
+   "texto_v4": "[warm] This video does not replace a medical consultation. Suture in Pixels."
+  }
+ ]
+}

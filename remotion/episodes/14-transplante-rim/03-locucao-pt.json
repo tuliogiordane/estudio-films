@@ -1,0 +1,70 @@
+{
+ "modelo": "eleven_v4",
+ "nota": "Ep. 14 (transplante de rim) PT-BR. Falas tiradas de 02-roteiro.json (roteiro aprovado). Teto do Tulio: 1.900 caracteres somando os Eps. 14 e 15.",
+ "vozes": {
+  "lupa": "GDzHdQOi6jjf8zaXhCYD",
+  "zeca": "71UaF1rBHO8vXlliAqQg"
+ },
+ "falas": [
+  {
+   "id": "gancho",
+   "quem": "lupa",
+   "texto_v4": "[curious] Onde vai parar um rim novo, se os antigos continuam dentro de você?"
+  },
+  {
+   "id": "nome",
+   "quem": "lupa",
+   "texto_v4": "[warm] É o transplante de rim: o órgão novo vem de um doador."
+  },
+  {
+   "id": "velho",
+   "quem": "lupa",
+   "texto_v4": "Na maioria das vezes, os rins doentes ficam onde estão."
+  },
+  {
+   "id": "lugar",
+   "quem": "lupa",
+   "texto_v4": "Então o rim novo vai para a parte de baixo da barriga, na frente, perto da bacia."
+  },
+  {
+   "id": "caixa",
+   "quem": "lupa",
+   "texto_v4": "[calm] Antes, ele costuma esperar no gelo, numa solução fria."
+  },
+  {
+   "id": "vasos",
+   "quem": "lupa",
+   "texto_v4": "Ali passam os vasos que levam sangue para a perna. A artéria e a veia do rim novo são ligadas a eles."
+  },
+  {
+   "id": "ureter",
+   "quem": "lupa",
+   "texto_v4": "E o ureter, o tubo que leva a urina, é costurado na bexiga."
+  },
+  {
+   "id": "tempo",
+   "quem": "lupa",
+   "texto_v4": "A operação costuma durar de duas a quatro horas."
+  },
+  {
+   "id": "tres-rins",
+   "quem": "lupa",
+   "texto_v4": "[warm] Ou seja: em geral, a pessoa fica com três rins no corpo."
+  },
+  {
+   "id": "mas",
+   "quem": "lupa",
+   "texto_v4": "Mas os detalhes mudam de um caso para outro, e a equipe explica o plano."
+  },
+  {
+   "id": "cta",
+   "quem": "zeca",
+   "texto_v4": "[excited] Comenta TRÊS e manda pra quem nunca imaginou isso!"
+  },
+  {
+   "id": "fecho",
+   "quem": "lupa",
+   "texto_v4": "[warm] Este vídeo não substitui consulta médica. Sutura em Pixel."
+  }
+ ]
+}

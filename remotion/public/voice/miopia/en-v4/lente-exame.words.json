@@ -1,0 +1,96 @@
+{
+ "text": "Nico, before the exam, stay out of your contacts for a while. The doctor will say how long.",
+ "duration": 5.6,
+ "words": [
+  {
+   "t": 0.16,
+   "d": 0.72,
+   "text": "Nico,"
+  },
+  {
+   "t": 0.88,
+   "d": 0.36,
+   "text": "before"
+  },
+  {
+   "t": 1.24,
+   "d": 0.28,
+   "text": "the"
+  },
+  {
+   "t": 1.52,
+   "d": 0.56,
+   "text": "exam,"
+  },
+  {
+   "t": 2.08,
+   "d": 0.28,
+   "text": "stay"
+  },
+  {
+   "t": 2.36,
+   "d": 0.12,
+   "text": "out"
+  },
+  {
+   "t": 2.48,
+   "d": 0.16,
+   "text": "of"
+  },
+  {
+   "t": 2.64,
+   "d": 0.32,
+   "text": "your"
+  },
+  {
+   "t": 2.96,
+   "d": 0.32,
+   "text": "contacts"
+  },
+  {
+   "t": 3.28,
+   "d": 0.16,
+   "text": "for"
+  },
+  {
+   "t": 3.44,
+   "d": 0.08,
+   "text": "a"
+  },
+  {
+   "t": 3.52,
+   "d": 0.68,
+   "text": "while."
+  },
+  {
+   "t": 4.2,
+   "d": 0.2,
+   "text": "The"
+  },
+  {
+   "t": 4.4,
+   "d": 0.24,
+   "text": "doctor"
+  },
+  {
+   "t": 4.64,
+   "d": 0.16,
+   "text": "will"
+  },
+  {
+   "t": 4.8,
+   "d": 0.16,
+   "text": "say"
+  },
+  {
+   "t": 4.96,
+   "d": 0.16,
+   "text": "how"
+  },
+  {
+   "t": 5.12,
+   "d": 0.48,
+   "text": "long."
+  }
+ ]
+}

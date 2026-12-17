@@ -1,0 +1,56 @@
+{
+ "text": "Ouch! How can such a tiny stone hurt so much?",
+ "duration": 4.0,
+ "words": [
+  {
+   "t": 0.24,
+   "d": 0.96,
+   "text": "Ouch!"
+  },
+  {
+   "t": 1.2,
+   "d": 0.28,
+   "text": "How"
+  },
+  {
+   "t": 1.48,
+   "d": 0.2,
+   "text": "can"
+  },
+  {
+   "t": 1.68,
+   "d": 0.16,
+   "text": "such"
+  },
+  {
+   "t": 1.84,
+   "d": 0.24,
+   "text": "a"
+  },
+  {
+   "t": 2.08,
+   "d": 0.4,
+   "text": "tiny"
+  },
+  {
+   "t": 2.48,
+   "d": 0.48,
+   "text": "stone"
+  },
+  {
+   "t": 2.96,
+   "d": 0.32,
+   "text": "hurt"
+  },
+  {
+   "t": 3.28,
+   "d": 0.36,
+   "text": "so"
+  },
+  {
+   "t": 3.64,
+   "d": 0.36,
+   "text": "much?"
+  }
+ ]
+}

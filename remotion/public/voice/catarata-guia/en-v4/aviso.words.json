@@ -1,0 +1,71 @@
+{
+ "text": "This video is informational and does not replace a visit to your doctor.",
+ "duration": 4.356,
+ "words": [
+  {
+   "t": 0.12,
+   "d": 0.24,
+   "text": "This"
+  },
+  {
+   "t": 0.36,
+   "d": 0.4,
+   "text": "video"
+  },
+  {
+   "t": 0.76,
+   "d": 0.48,
+   "text": "is"
+  },
+  {
+   "t": 1.24,
+   "d": 0.64,
+   "text": "informational"
+  },
+  {
+   "t": 1.88,
+   "d": 0.2,
+   "text": "and"
+  },
+  {
+   "t": 2.08,
+   "d": 0.24,
+   "text": "does"
+  },
+  {
+   "t": 2.32,
+   "d": 0.32,
+   "text": "not"
+  },
+  {
+   "t": 2.64,
+   "d": 0.24,
+   "text": "replace"
+  },
+  {
+   "t": 2.88,
+   "d": 0.12,
+   "text": "a"
+  },
+  {
+   "t": 3.0,
+   "d": 0.32,
+   "text": "visit"
+  },
+  {
+   "t": 3.32,
+   "d": 0.16,
+   "text": "to"
+  },
+  {
+   "t": 3.48,
+   "d": 0.32,
+   "text": "your"
+  },
+  {
+   "t": 3.8,
+   "d": 0.556,
+   "text": "doctor."
+  }
+ ]
+}

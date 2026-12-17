@@ -1,0 +1,66 @@
+{
+ "text": "Às vezes, pedrinhas travam a saída da vesícula, e tirá-la costuma ajudar.",
+ "duration": 4.96,
+ "words": [
+  {
+   "t": 0.0,
+   "d": 0.4,
+   "text": "Às"
+  },
+  {
+   "t": 0.4,
+   "d": 0.48,
+   "text": "vezes,"
+  },
+  {
+   "t": 0.88,
+   "d": 0.64,
+   "text": "pedrinhas"
+  },
+  {
+   "t": 1.52,
+   "d": 0.44,
+   "text": "travam"
+  },
+  {
+   "t": 1.96,
+   "d": 0.12,
+   "text": "a"
+  },
+  {
+   "t": 2.08,
+   "d": 0.28,
+   "text": "saída"
+  },
+  {
+   "t": 2.36,
+   "d": 0.12,
+   "text": "da"
+  },
+  {
+   "t": 2.48,
+   "d": 0.84,
+   "text": "vesícula,"
+  },
+  {
+   "t": 3.32,
+   "d": 0.12,
+   "text": "e"
+  },
+  {
+   "t": 3.44,
+   "d": 0.6,
+   "text": "tirá-la"
+  },
+  {
+   "t": 4.04,
+   "d": 0.32,
+   "text": "costuma"
+  },
+  {
+   "t": 4.36,
+   "d": 0.6,
+   "text": "ajudar."
+  }
+ ]
+}

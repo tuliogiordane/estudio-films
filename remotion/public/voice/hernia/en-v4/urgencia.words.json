@@ -1,0 +1,66 @@
+{
+ "text": "But a hard, painful lump that won't go back, or vomiting? Emergency.",
+ "duration": 5.2,
+ "words": [
+  {
+   "t": 0.133,
+   "d": 0.107,
+   "text": "But"
+  },
+  {
+   "t": 0.24,
+   "d": 0.16,
+   "text": "a"
+  },
+  {
+   "t": 0.4,
+   "d": 0.64,
+   "text": "hard,"
+  },
+  {
+   "t": 1.04,
+   "d": 0.56,
+   "text": "painful"
+  },
+  {
+   "t": 1.6,
+   "d": 0.32,
+   "text": "lump"
+  },
+  {
+   "t": 1.92,
+   "d": 0.2,
+   "text": "that"
+  },
+  {
+   "t": 2.12,
+   "d": 0.28,
+   "text": "won't"
+  },
+  {
+   "t": 2.4,
+   "d": 0.24,
+   "text": "go"
+  },
+  {
+   "t": 2.64,
+   "d": 0.48,
+   "text": "back,"
+  },
+  {
+   "t": 3.12,
+   "d": 0.16,
+   "text": "or"
+  },
+  {
+   "t": 3.28,
+   "d": 1.32,
+   "text": "vomiting?"
+  },
+  {
+   "t": 4.6,
+   "d": 0.6,
+   "text": "Emergency."
+  }
+ ]
+}

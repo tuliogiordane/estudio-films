@@ -1,0 +1,61 @@
+{
+ "text": "Entre as refeições, a vesícula guarda essa bile, como um reservatório.",
+ "duration": 4.56,
+ "words": [
+  {
+   "t": 0.0,
+   "d": 0.28,
+   "text": "Entre"
+  },
+  {
+   "t": 0.28,
+   "d": 0.12,
+   "text": "as"
+  },
+  {
+   "t": 0.4,
+   "d": 0.84,
+   "text": "refeições,"
+  },
+  {
+   "t": 1.24,
+   "d": 0.12,
+   "text": "a"
+  },
+  {
+   "t": 1.36,
+   "d": 0.64,
+   "text": "vesícula"
+  },
+  {
+   "t": 2.0,
+   "d": 0.36,
+   "text": "guarda"
+  },
+  {
+   "t": 2.36,
+   "d": 0.2,
+   "text": "essa"
+  },
+  {
+   "t": 2.56,
+   "d": 0.6,
+   "text": "bile,"
+  },
+  {
+   "t": 3.16,
+   "d": 0.2,
+   "text": "como"
+  },
+  {
+   "t": 3.36,
+   "d": 0.16,
+   "text": "um"
+  },
+  {
+   "t": 3.52,
+   "d": 1.04,
+   "text": "reservatório."
+  }
+ ]
+}

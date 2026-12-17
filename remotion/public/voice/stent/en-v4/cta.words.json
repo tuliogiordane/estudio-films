@@ -1,0 +1,61 @@
+{
+ "text": "If you want to understand better, comment with the word HEART.",
+ "duration": 3.68,
+ "words": [
+  {
+   "t": 0.0,
+   "d": 0.2,
+   "text": "If"
+  },
+  {
+   "t": 0.2,
+   "d": 0.12,
+   "text": "you"
+  },
+  {
+   "t": 0.32,
+   "d": 0.2,
+   "text": "want"
+  },
+  {
+   "t": 0.52,
+   "d": 0.12,
+   "text": "to"
+  },
+  {
+   "t": 0.64,
+   "d": 0.56,
+   "text": "understand"
+  },
+  {
+   "t": 1.2,
+   "d": 0.84,
+   "text": "better,"
+  },
+  {
+   "t": 2.04,
+   "d": 0.28,
+   "text": "comment"
+  },
+  {
+   "t": 2.32,
+   "d": 0.12,
+   "text": "with"
+  },
+  {
+   "t": 2.44,
+   "d": 0.12,
+   "text": "the"
+  },
+  {
+   "t": 2.56,
+   "d": 0.56,
+   "text": "word"
+  },
+  {
+   "t": 3.12,
+   "d": 0.56,
+   "text": "HEART."
+  }
+ ]
+}

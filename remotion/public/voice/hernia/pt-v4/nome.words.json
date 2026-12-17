@@ -1,0 +1,46 @@
+{
+ "text": "Parece hérnia inguinal, filho. É comum em criança.",
+ "duration": 3.52,
+ "words": [
+  {
+   "t": 0.08,
+   "d": 0.48,
+   "text": "Parece"
+  },
+  {
+   "t": 0.56,
+   "d": 0.36,
+   "text": "hérnia"
+  },
+  {
+   "t": 0.92,
+   "d": 0.6,
+   "text": "inguinal,"
+  },
+  {
+   "t": 1.52,
+   "d": 0.72,
+   "text": "filho."
+  },
+  {
+   "t": 2.24,
+   "d": 0.2,
+   "text": "É"
+  },
+  {
+   "t": 2.44,
+   "d": 0.28,
+   "text": "comum"
+  },
+  {
+   "t": 2.72,
+   "d": 0.16,
+   "text": "em"
+  },
+  {
+   "t": 2.88,
+   "d": 0.64,
+   "text": "criança."
+  }
+ ]
+}

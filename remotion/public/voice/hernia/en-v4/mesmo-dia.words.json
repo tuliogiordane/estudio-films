@@ -1,0 +1,61 @@
+{
+ "text": "Most of the time, you go home the very same day.",
+ "duration": 3.36,
+ "words": [
+  {
+   "t": 0.16,
+   "d": 0.28,
+   "text": "Most"
+  },
+  {
+   "t": 0.44,
+   "d": 0.12,
+   "text": "of"
+  },
+  {
+   "t": 0.56,
+   "d": 0.28,
+   "text": "the"
+  },
+  {
+   "t": 0.84,
+   "d": 0.44,
+   "text": "time,"
+  },
+  {
+   "t": 1.28,
+   "d": 0.16,
+   "text": "you"
+  },
+  {
+   "t": 1.44,
+   "d": 0.16,
+   "text": "go"
+  },
+  {
+   "t": 1.6,
+   "d": 0.24,
+   "text": "home"
+  },
+  {
+   "t": 1.84,
+   "d": 0.24,
+   "text": "the"
+  },
+  {
+   "t": 2.08,
+   "d": 0.32,
+   "text": "very"
+  },
+  {
+   "t": 2.4,
+   "d": 0.32,
+   "text": "same"
+  },
+  {
+   "t": 2.72,
+   "d": 0.64,
+   "text": "day."
+  }
+ ]
+}

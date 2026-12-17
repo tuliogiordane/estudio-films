@@ -1,0 +1,884 @@
+{
+ "_nota": "Decupagem do Ep. 17 (transplante de cabelo, historinha do Nico). Produção em lote: sem aprovação plano a plano; ver 08-revisao-do-tulio.md. Nada de voz, imagem, render ou código foi gerado. Tempos ESTIMADOS.",
+ "formato": {
+  "plataformas": [
+   "youtube-shorts",
+   "instagram-reels",
+   "tiktok"
+  ],
+  "largura": 1080,
+  "altura": 1920,
+  "fps": 30,
+  "idiomas": [
+   "pt",
+   "en"
+  ],
+  "duracao_s_est": 71.5
+ },
+ "regras": {
+  "safeZone": "nada essencial abaixo de y 1380",
+  "legenda": "palavra a palavra, y 1240-1350",
+  "chamadas": "alto, y 170-300",
+  "hud": "alto à esquerda, y 90-150",
+  "popup": "alto à direita, x 750-1040, y 340-620; só quem o roteiro indica",
+  "capa": "quadro 0 = capa: só a pergunta curta e a imagem, centralizada, entre y 300 e y 1600 (essencial acima de y 1380)",
+  "sangue": "nenhum",
+  "movimento": "só humano: nenhuma junta além do real; se o gesto não couber, muda a câmera",
+  "trilha": "sfx/identidade/trilha-a.wav + efeitos de identidade, sem ambiente, -14 LUFS",
+  "planos": "beat acima de 6 s = 2 planos",
+  "pulsoDeLuz": "um só, em 'resistentes' (plano 7)",
+  "densidadeFinal": "moderada; entradas ainda levemente visíveis",
+  "pescoco": "virar no máximo 60°, ombros até 15°",
+  "cores": {
+   "doadorEResistencia": "#5fe3b5",
+   "nevoaDHT": "cinza"
+  }
+ },
+ "animacaoPtEn": {
+  "regra": "mesmo código, cenas e câmeras; só mudam textos (por chave) e áudio. Cada ação começa numa palavra-marca lida do words.json de cada idioma; entra_na_palavra está em PT e terá equivalente EN.",
+  "arquivoDeTextos": "na fase de código: src/episodes/cabelo17/text.ts, a partir do bloco 'textos'. Nenhum texto fixo nas cenas."
+ },
+ "fotografia": {
+  "assinatura": "a câmera é o espelho; para ensinar, dá a volta em órbita na cabeça (0° frente, 180° atrás) e olha a pele de lado",
+  "naoUsar": "mergulho de lupa, grua sobre pano, tela dividida, foco que segue o trabalho (ep. 16), prancha com pedestal (ep. 15), perfil parado de corpo (ep. 14)"
+ },
+ "elenco": {
+  "nico": "nico_v4, Marcio, com entradas",
+  "lupa": "lupa_v3, Raquel, jaleco",
+  "maos": "maos.glb, luva com pinça"
+ },
+ "cortes": [
+  {
+   "id": "C1",
+   "nome": "O espelho",
+   "beats": [
+    "gancho",
+    "nome",
+    "piada"
+   ],
+   "inicio_s_est": 0.0,
+   "fim_s_est": 15.4
+  },
+  {
+   "id": "C2",
+   "nome": "O hormônio",
+   "beats": [
+    "dht",
+    "resiste"
+   ],
+   "inicio_s_est": 15.4,
+   "fim_s_est": 24.7
+  },
+  {
+   "id": "C3",
+   "nome": "A mudança",
+   "beats": [
+    "planta",
+    "leva"
+   ],
+   "inicio_s_est": 24.7,
+   "fim_s_est": 34.7
+  },
+  {
+   "id": "C4",
+   "nome": "Cai e volta",
+   "beats": [
+    "queda",
+    "piada2",
+    "volta",
+    "final"
+   ],
+   "inicio_s_est": 34.7,
+   "fim_s_est": 50.9
+  },
+  {
+   "id": "C5",
+   "nome": "Fecho",
+   "beats": [
+    "caso",
+    "cta",
+    "fecho",
+    "cartao-final"
+   ],
+   "inicio_s_est": 50.9,
+   "fim_s_est": 71.5
+  }
+ ],
+ "beats": [
+  {
+   "id": "gancho",
+   "corte": "C1",
+   "fala_ref": "02-roteiro.json#gancho",
+   "quemFala": "nico",
+   "callout": {
+    "chave": "gancho",
+    "posicao": "alto, y 170-300"
+   },
+   "popup": null,
+   "hud": null,
+   "medidor": null,
+   "adesivos": [
+    "capaPergunta",
+    "molduraEspelho"
+   ],
+   "planos": [
+    {
+     "id": "1",
+     "plano": "PM, de dentro do espelho (o espelho é a câmera)",
+     "angulo": "nível do olhar",
+     "movimento": "quadro 0 = capa, parado 1 s; depois dolly in de 8% até a testa",
+     "emCena": [
+      "nico",
+      "lupa"
+     ],
+     "acao": "CAPA. Moldura do espelho em volta. Nico olha para a câmera e empurra a franja para cima com a palma na testa, mostrando as duas entradas, cara de preocupado. Atrás dele, a Lupa espia por cima do ombro com a lupa baixada.",
+     "porque": "O espectador é o espelho: vê as entradas como ele vê.",
+     "transicaoSaida": "corte seco",
+     "sfx": [
+      "identidade/trilha-a",
+      "identidade/zoom-entra"
+     ],
+     "entra_na_palavra": null,
+     "inicio_s_est": 0.0,
+     "fim_s_est": 5.1,
+     "duracao_s_est": 5.1
+    }
+   ]
+  },
+  {
+   "id": "nome",
+   "corte": "C1",
+   "fala_ref": "02-roteiro.json#nome",
+   "quemFala": "lupa",
+   "callout": {
+    "chave": "nome",
+    "posicao": "alto, y 170-300"
+   },
+   "popup": null,
+   "hud": "etapa1",
+   "medidor": null,
+   "adesivos": [
+    "canteiroMenta",
+    "cranioOccipital"
+   ],
+   "planos": [
+    {
+     "id": "2",
+     "plano": "PM da cabeça e ombros",
+     "angulo": "nível do olhar",
+     "movimento": "órbita de 180° em volta da cabeça, da frente até atrás, e para",
+     "emCena": [
+      "nico",
+      "lupa"
+     ],
+     "acao": "A câmera sai do espelho e dá a volta. Atrás, a faixa da parte de trás da cabeça (acima do pescoço) acende como um canteiro, com o osso occipital aparecendo de leve por dentro. A Lupa aponta com a lupa parada na altura da faixa.",
+     "porque": "Um só movimento ensina o mapa: frente em 0°, atrás em 180°.",
+     "transicaoSaida": "corte seco",
+     "sfx": [
+      "whoosh",
+      "identidade/rotulo"
+     ],
+     "entra_na_palavra": null,
+     "inicio_s_est": 5.1,
+     "fim_s_est": 10.8,
+     "duracao_s_est": 5.7
+    }
+   ]
+  },
+  {
+   "id": "piada",
+   "corte": "C1",
+   "fala_ref": "02-roteiro.json#piada",
+   "quemFala": "nico",
+   "callout": null,
+   "popup": {
+    "quem": "nico",
+    "posicao": "alto à direita, x 750-1040, y 340-620",
+    "obs": "só o Nico; boca sincronizada"
+   },
+   "hud": null,
+   "medidor": null,
+   "adesivos": [],
+   "planos": [
+    {
+     "id": "3",
+     "plano": "PM de costas, com o rosto no popup",
+     "angulo": "nível do olhar",
+     "movimento": "estático",
+     "emCena": [
+      "nico"
+     ],
+     "acao": "De costas, o Nico vira a cabeça para um lado e depois para o outro (no máximo 60°, ombros ajudam 15°) tentando ver a faixa. O popup mostra a cara dele de quem desistiu.",
+     "porque": "A piada é física: ele não consegue ver o que a câmera vê.",
+     "transicaoSaida": "match cut no canteiro, até os fios da frente",
+     "sfx": [
+      "pop"
+     ],
+     "entra_na_palavra": null,
+     "inicio_s_est": 10.8,
+     "fim_s_est": 15.4,
+     "duracao_s_est": 4.6
+    }
+   ]
+  },
+  {
+   "id": "dht",
+   "corte": "C2",
+   "fala_ref": "02-roteiro.json#dht",
+   "quemFala": "lupa",
+   "callout": {
+    "chave": "dht",
+    "posicao": "alto, y 170-300"
+   },
+   "popup": {
+    "quem": "lupa",
+    "posicao": "alto à direita, x 750-1040, y 340-620",
+    "obs": "boca sincronizada"
+   },
+   "hud": "etapa2",
+   "medidor": null,
+   "adesivos": [
+    "nevoaCinza",
+    "silhuetaCabeca"
+   ],
+   "planos": [
+    {
+     "id": "4A",
+     "plano": "PD da entrada (linha da frente do cabelo)",
+     "angulo": "plongée 30°",
+     "movimento": "dolly in reto até a pele",
+     "emCena": [
+      "nico"
+     ],
+     "acao": "Fios da frente em close; a névoa cinza chega de cima.",
+     "porque": "Mostra onde acontece antes de entrar na pele.",
+     "transicaoSaida": "match cut: o mesmo fio no corte da pele",
+     "sfx": [
+      "whoosh-low"
+     ],
+     "entra_na_palavra": null,
+     "inicio_s_est": 15.4,
+     "fim_s_est": 17.8,
+     "duracao_s_est": 2.3
+    },
+    {
+     "id": "4B",
+     "plano": "PD do corte do couro cabeludo (3 fios)",
+     "angulo": "nível do olhar (de lado)",
+     "movimento": "estático",
+     "emCena": [
+      "foliculos"
+     ],
+     "acao": "Corte lateral com camadas e três folículos. Em 'DHT' a névoa desce; em 'encolhendo' os folículos ficam menores e os fios mais finos, devagar.",
+     "porque": "De lado, o encolhimento é medido pelo próprio fio.",
+     "transicaoSaida": "corte seco",
+     "sfx": [
+      "drip",
+      "identidade/rotulo"
+     ],
+     "entra_na_palavra": "DHT",
+     "inicio_s_est": 17.8,
+     "fim_s_est": 21.2,
+     "duracao_s_est": 3.5
+    }
+   ]
+  },
+  {
+   "id": "resiste",
+   "corte": "C2",
+   "fala_ref": "02-roteiro.json#resiste",
+   "quemFala": "lupa",
+   "callout": {
+    "chave": "resiste",
+    "posicao": "alto, y 170-300"
+   },
+   "popup": {
+    "quem": "lupa",
+    "posicao": "alto à direita, x 750-1040, y 340-620",
+    "obs": "boca sincronizada"
+   },
+   "hud": "etapa2",
+   "medidor": null,
+   "adesivos": [
+    "escudoMenta"
+   ],
+   "planos": [
+    {
+     "id": "5",
+     "plano": "PD do corte do couro cabeludo de trás",
+     "angulo": "nível do olhar",
+     "movimento": "a câmera desliza para o lado e para no segundo corte",
+     "emCena": [
+      "foliculos"
+     ],
+     "acao": "Três folículos de trás ganham contorno menta; a névoa chega e escorre por fora. Fios no mesmo tamanho. Silhueta pequena marca 'atrás'.",
+     "porque": "Mesmo desenho do 4B: a diferença entre frente e trás salta.",
+     "transicaoSaida": "corte seco",
+     "sfx": [
+      "chime"
+     ],
+     "entra_na_palavra": null,
+     "inicio_s_est": 21.2,
+     "fim_s_est": 24.7,
+     "duracao_s_est": 3.5
+    }
+   ]
+  },
+  {
+   "id": "planta",
+   "corte": "C3",
+   "fala_ref": "02-roteiro.json#planta",
+   "quemFala": "lupa",
+   "callout": {
+    "chave": "planta",
+    "posicao": "alto, y 170-300"
+   },
+   "popup": null,
+   "hud": "etapa3",
+   "medidor": null,
+   "adesivos": [
+    "vasoDeBlocos",
+    "escudoMenta",
+    "rotaTracejada"
+   ],
+   "planos": [
+    {
+     "id": "6",
+     "plano": "PM da cabeça, de cima e de trás",
+     "angulo": "plongée 40°",
+     "movimento": "órbita de volta, de 180° a 0°, acompanhando o vaso",
+     "emCena": [
+      "nico",
+      "maos",
+      "vaso"
+     ],
+     "acao": "Uma pinça na mão enluvada tira poucas unidades do canteiro para o vaso de blocos (sem corte, sem furo visível). O vaso viaja por cima da cabeça num arco tracejado e, na frente, os fios descem nas entradas, um a um, com o escudo.",
+     "porque": "A órbita do 2 ao contrário é o próprio trajeto do transplante.",
+     "transicaoSaida": "corte seco",
+     "sfx": [
+      "tap",
+      "whoosh",
+      "tap"
+     ],
+     "entra_na_palavra": null,
+     "inicio_s_est": 24.7,
+     "fim_s_est": 30.4,
+     "duracao_s_est": 5.7
+    }
+   ]
+  },
+  {
+   "id": "leva",
+   "corte": "C3",
+   "fala_ref": "02-roteiro.json#leva",
+   "quemFala": "lupa",
+   "callout": {
+    "chave": "leva",
+    "posicao": "alto, y 170-300"
+   },
+   "popup": {
+    "quem": "lupa",
+    "posicao": "alto à direita, x 750-1040, y 340-620",
+    "obs": "boca sincronizada"
+   },
+   "hud": "etapa3",
+   "medidor": null,
+   "adesivos": [
+    "nevoaCinza",
+    "escudoMenta"
+   ],
+   "planos": [
+    {
+     "id": "7",
+     "plano": "PD do corte da frente (mesmo do 4B)",
+     "angulo": "nível do olhar (de lado)",
+     "movimento": "estático, depois dolly out de 4%",
+     "emCena": [
+      "foliculos"
+     ],
+     "acao": "A névoa desce de novo sobre a frente. Os fios antigos estão finos; os plantados, com escudo, ficam inteiros. ÚNICO pulso de luz em 'resistentes'.",
+     "porque": "Mesmo quadro do problema, agora com a resposta dentro.",
+     "transicaoSaida": "fade curto",
+     "sfx": [
+      "identidade/pulso"
+     ],
+     "entra_na_palavra": null,
+     "inicio_s_est": 30.4,
+     "fim_s_est": 34.7,
+     "duracao_s_est": 4.4
+    }
+   ]
+  },
+  {
+   "id": "queda",
+   "corte": "C4",
+   "fala_ref": "02-roteiro.json#queda",
+   "quemFala": "lupa",
+   "callout": {
+    "chave": "queda",
+    "posicao": "alto, y 170-300"
+   },
+   "popup": null,
+   "hud": "etapa4",
+   "medidor": null,
+   "adesivos": [
+    "folhasOutono"
+   ],
+   "planos": [
+    {
+     "id": "8",
+     "plano": "PD da entrada",
+     "angulo": "plongée 30°",
+     "movimento": "estático",
+     "emCena": [
+      "nico"
+     ],
+     "acao": "Os fios plantados se soltam e caem girando devagar, como folhas; a pele fica lisa com pontos menta onde está a raiz.",
+     "porque": "Sem alarme: a imagem é de estação, e a raiz continua ali.",
+     "transicaoSaida": "corte seco",
+     "sfx": [
+      "unfold"
+     ],
+     "entra_na_palavra": null,
+     "inicio_s_est": 34.7,
+     "fim_s_est": 39.3,
+     "duracao_s_est": 4.6
+    }
+   ]
+  },
+  {
+   "id": "piada2",
+   "corte": "C4",
+   "fala_ref": "02-roteiro.json#piada2",
+   "quemFala": "nico",
+   "callout": null,
+   "popup": {
+    "quem": "nico",
+    "posicao": "alto à direita, x 750-1040, y 340-620",
+    "obs": "só o Nico; boca sincronizada"
+   },
+   "hud": null,
+   "medidor": null,
+   "adesivos": [
+    "cartinhaTchau",
+    "fioComMochila"
+   ],
+   "planos": [
+    {
+     "id": "9",
+     "plano": "PM de dentro do espelho",
+     "angulo": "nível do olhar",
+     "movimento": "estático",
+     "emCena": [
+      "nico",
+      "lupa"
+     ],
+     "acao": "Volta ao enquadramento da capa: Nico de boca aberta, mãos apoiadas nas laterais da pia. Em 'demissão' pipoca a cartinha 'tchau' com um fio de mochila nas costas.",
+     "porque": "No espelho, o susto é de frente para quem assiste.",
+     "transicaoSaida": "continuidade",
+     "sfx": [
+      "pop",
+      "error"
+     ],
+     "entra_na_palavra": null,
+     "inicio_s_est": 39.3,
+     "fim_s_est": 42.8,
+     "duracao_s_est": 3.5
+    }
+   ]
+  },
+  {
+   "id": "volta",
+   "corte": "C4",
+   "fala_ref": "02-roteiro.json#volta",
+   "quemFala": "lupa",
+   "callout": {
+    "chave": "volta",
+    "posicao": "alto, y 170-300"
+   },
+   "popup": {
+    "quem": "lupa",
+    "posicao": "alto à direita, x 750-1040, y 340-620",
+    "obs": "boca sincronizada"
+   },
+   "hud": "etapa4",
+   "medidor": null,
+   "adesivos": [
+    "brotosMenta"
+   ],
+   "planos": [
+    {
+     "id": "10",
+     "plano": "PD do corte da frente",
+     "angulo": "nível do olhar (de lado)",
+     "movimento": "dolly in de 6% até o broto",
+     "emCena": [
+      "foliculos"
+     ],
+     "acao": "A raiz continua no lugar, em menta. Um broto nasce no mesmo ponto e atravessa a pele.",
+     "porque": "De lado se vê o que no espelho não dá: a raiz ficou.",
+     "transicaoSaida": "corte seco",
+     "sfx": [
+      "drip",
+      "chime"
+     ],
+     "entra_na_palavra": null,
+     "inicio_s_est": 42.8,
+     "fim_s_est": 47.1,
+     "duracao_s_est": 4.3
+    }
+   ]
+  },
+  {
+   "id": "final",
+   "corte": "C4",
+   "fala_ref": "02-roteiro.json#final",
+   "quemFala": "lupa",
+   "callout": {
+    "chave": "final",
+    "posicao": "alto, y 170-300"
+   },
+   "popup": null,
+   "hud": "etapa4",
+   "medidor": null,
+   "adesivos": [
+    "estacoes"
+   ],
+   "planos": [
+    {
+     "id": "11",
+     "plano": "PM de dentro do espelho",
+     "angulo": "nível do olhar",
+     "movimento": "estático; só a luz muda",
+     "emCena": [
+      "nico"
+     ],
+     "acao": "O Nico no mesmo lugar; a luz da janela passa de inverno a verão e a frente enche em três estágios, até uma densidade moderada, com um pouco das entradas ainda visível. Ele muda a cara para um meio sorriso.",
+     "porque": "Quadro travado é a comparação honesta de antes e depois.",
+     "transicaoSaida": "corte seco",
+     "sfx": [
+      "tick",
+      "tick",
+      "shimmer"
+     ],
+     "entra_na_palavra": null,
+     "inicio_s_est": 47.1,
+     "fim_s_est": 50.9,
+     "duracao_s_est": 3.8
+    }
+   ]
+  },
+  {
+   "id": "caso",
+   "corte": "C5",
+   "fala_ref": "02-roteiro.json#caso",
+   "quemFala": "lupa",
+   "callout": null,
+   "popup": null,
+   "hud": null,
+   "medidor": null,
+   "adesivos": [
+    "iconeAreaDoadora"
+   ],
+   "planos": [
+    {
+     "id": "12A",
+     "plano": "PP da Lupa, vasinhos menta ao fundo",
+     "angulo": "nível do olhar",
+     "movimento": "push-in de 3%",
+     "emCena": [
+      "lupa"
+     ],
+     "acao": "A Lupa segura a lupa de lado, à altura do peito, sem encobrir o rosto; fala para a câmera.",
+     "porque": "Ressalva se diz olho no olho.",
+     "transicaoSaida": "corte seco",
+     "sfx": [
+      "tap"
+     ],
+     "entra_na_palavra": null,
+     "inicio_s_est": 50.9,
+     "fim_s_est": 53.7,
+     "duracao_s_est": 2.8
+    },
+    {
+     "id": "12B",
+     "plano": "PM (Lupa e Nico de costas, meio de lado)",
+     "angulo": "nível do olhar",
+     "movimento": "estático",
+     "emCena": [
+      "lupa",
+      "nico"
+     ],
+     "acao": "Em 'área doadora', o canteiro atrás da cabeça do Nico acende de novo. A Lupa só olha para ele.",
+     "porque": "Liga a avaliação ao lugar que o espectador já conhece.",
+     "transicaoSaida": "corte seco",
+     "sfx": [
+      "identidade/rotulo"
+     ],
+     "entra_na_palavra": null,
+     "inicio_s_est": 53.7,
+     "fim_s_est": 57.2,
+     "duracao_s_est": 3.5
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "corte": "C5",
+   "fala_ref": "02-roteiro.json#cta",
+   "quemFala": "nico",
+   "callout": {
+    "chave": "cta",
+    "posicao": "alto, y 170-300"
+   },
+   "popup": null,
+   "hud": null,
+   "medidor": null,
+   "adesivos": [
+    "caixaComentario",
+    "canteiroDeFios"
+   ],
+   "planos": [
+    {
+     "id": "13A",
+     "plano": "PM (Nico)",
+     "angulo": "nível do olhar",
+     "movimento": "travelling lateral curto",
+     "emCena": [
+      "nico"
+     ],
+     "acao": "Nico ajeita a franja com as pontas dos dedos e aponta para a caixa de comentário 2D, onde RAIZ é digitada.",
+     "porque": "O convite sai do personagem da história.",
+     "transicaoSaida": "corte seco",
+     "sfx": [
+      "pop",
+      "type"
+     ],
+     "entra_na_palavra": null,
+     "inicio_s_est": 57.2,
+     "fim_s_est": 60.3,
+     "duracao_s_est": 3.1
+    },
+    {
+     "id": "13B",
+     "plano": "PM de dentro do espelho",
+     "angulo": "nível do olhar",
+     "movimento": "estático",
+     "emCena": [
+      "nico"
+     ],
+     "acao": "Em 'espelho', ele se confere de novo, vira a cabeça só um pouco e pisca.",
+     "porque": "Fecha a piada do espelho no próprio espelho.",
+     "transicaoSaida": "corte seco",
+     "sfx": [
+      "pop"
+     ],
+     "entra_na_palavra": null,
+     "inicio_s_est": 60.3,
+     "fim_s_est": 63.4,
+     "duracao_s_est": 3.1
+    }
+   ]
+  },
+  {
+   "id": "fecho",
+   "corte": "C5",
+   "fala_ref": "02-roteiro.json#fecho",
+   "quemFala": "lupa",
+   "callout": null,
+   "popup": null,
+   "hud": null,
+   "medidor": null,
+   "adesivos": [
+    "aviso"
+   ],
+   "planos": [
+    {
+     "id": "14",
+     "plano": "PC (Lupa na frente, Nico atrás)",
+     "angulo": "nível do olhar",
+     "movimento": "dolly out de 8%",
+     "emCena": [
+      "lupa",
+      "nico"
+     ],
+     "acao": "A Lupa acena com a mão da lupa (movimento pequeno, do ombro); Nico acena ao fundo. Aviso no alto (y 150 a 260).",
+     "porque": "Afastar encerra.",
+     "transicaoSaida": "fade para o cartão",
+     "sfx": [
+      "identidade/zoom-sai"
+     ],
+     "entra_na_palavra": null,
+     "inicio_s_est": 63.4,
+     "fim_s_est": 69.0,
+     "duracao_s_est": 5.6
+    }
+   ]
+  },
+  {
+   "id": "cartao-final",
+   "corte": "C5",
+   "fala_ref": null,
+   "quemFala": null,
+   "callout": null,
+   "popup": null,
+   "hud": null,
+   "medidor": null,
+   "adesivos": [
+    "cartaoPalavra",
+    "arroba",
+    "avisoIA"
+   ],
+   "planos": [
+    {
+     "id": "15",
+     "plano": "cartão 2D em tela cheia",
+     "angulo": "2D frontal",
+     "movimento": "estático; letras digitadas",
+     "emCena": [],
+     "acao": "CABELO / HAIR digitado em branco, sublinhado menta ondulado, linha branca e @suturaempixel (EN @sutureinpixels) com o aviso de IA.",
+     "porque": "Fecha o vídeo e assina o canal.",
+     "transicaoSaida": "fade suave para preto",
+     "sfx": [
+      "type",
+      "identidade/marca"
+     ],
+     "entra_na_palavra": null,
+     "inicio_s_est": 69.0,
+     "fim_s_est": 71.5,
+     "duracao_s_est": 2.5
+    }
+   ]
+  }
+ ],
+ "textos": {
+  "pt": {
+   "gancho": "A CALVÍCIE LEVA DE NOVO?",
+   "nome": "TRANSPLANTE DE CABELO",
+   "dht": "DHT: HORMÔNIO QUE ENCOLHE",
+   "resiste": "RESISTENTES AO DHT",
+   "planta": "DE TRÁS PARA A FRENTE",
+   "leva": "O FIO LEVA A RESISTÊNCIA",
+   "queda": "QUEDA NAS PRIMEIRAS SEMANAS",
+   "volta": "VOLTAM A CRESCER",
+   "final": "UM ANO OU MAIS",
+   "cta": "COMENTE: RAIZ",
+   "etapa1": "1/4 · De onde vem",
+   "etapa2": "2/4 · O hormônio",
+   "etapa3": "3/4 · A mudança",
+   "etapa4": "4/4 · Crescer",
+   "rotTras": "PARTE DE TRÁS",
+   "rotFrente": "FRENTE",
+   "cartinha": "TCHAU!",
+   "digitado": "RAIZ",
+   "cartaoPalavra": "CABELO",
+   "aviso": "Este vídeo não substitui consulta médica.",
+   "avisoIA": "Vídeo produzido com ferramentas de IA, com roteiro, direção e revisão humanos.",
+   "arroba": "@suturaempixel"
+  },
+  "en": {
+   "gancho": "WON'T BALDNESS TAKE IT TOO?",
+   "nome": "HAIR TRANSPLANT",
+   "dht": "DHT: THE SHRINKING HORMONE",
+   "resiste": "DHT-RESISTANT",
+   "planta": "FROM BACK TO FRONT",
+   "leva": "THE HAIR KEEPS ITS SHIELD",
+   "queda": "SHEDDING IN THE FIRST WEEKS",
+   "volta": "THEY GROW BACK",
+   "final": "A YEAR OR MORE",
+   "cta": "COMMENT: ROOTS",
+   "etapa1": "1/4 · Where from",
+   "etapa2": "2/4 · The hormone",
+   "etapa3": "3/4 · The move",
+   "etapa4": "4/4 · Regrowth",
+   "rotTras": "BACK OF THE HEAD",
+   "rotFrente": "FRONT",
+   "cartinha": "BYE!",
+   "digitado": "ROOTS",
+   "cartaoPalavra": "HAIR",
+   "aviso": "This video does not replace a medical consultation.",
+   "avisoIA": "Made with AI tools, with human script, direction and review.",
+   "arroba": "@sutureinpixels"
+  }
+ },
+ "modelosNovos": [
+  {
+   "nome": "nico-com-entradas-e-estados-do-cabelo",
+   "beats": [
+    "gancho",
+    "queda",
+    "piada2",
+    "final",
+    "cta"
+   ],
+   "referenciaVisual": "nico_v4: recuar a linha do cabelo nas têmporas e franja que se levanta; estados entradas, plantado, liso com pontos, brotos, cheio moderado.",
+   "tipo": "novo (cabelo)"
+  },
+  {
+   "nome": "banheiro-e-moldura-do-espelho",
+   "beats": [
+    "gancho",
+    "piada2",
+    "final"
+   ],
+   "referenciaVisual": "Parede de azulejo de blocos, pia embaixo (fora do essencial), janela que muda a luz, moldura do espelho em 2D.",
+   "tipo": "novo"
+  },
+  {
+   "nome": "cranio-bp3d-veu",
+   "beats": [
+    "nome"
+   ],
+   "referenciaVisual": "Ossos occipital, parietais e frontal do BodyParts3D, bem transparentes dentro da cabeça, só para situar 'atrás'.",
+   "tipo": "novo (extrair peças)"
+  },
+  {
+   "nome": "corte-do-couro-cabeludo-com-foliculos",
+   "beats": [
+    "dht",
+    "resiste",
+    "leva",
+    "volta"
+   ],
+   "referenciaVisual": "Bloco em corte: epiderme, derme, gordura, três folículos com bulbo, glândula sebácea, fios; tamanhos grande, fino e broto. Forma conferida em atlas de histologia; o BodyParts3D não tem folículo (conferir), então é feito por nós.",
+   "tipo": "novo"
+  },
+  {
+   "nome": "vaso-de-blocos-e-unidades",
+   "beats": [
+    "planta"
+   ],
+   "referenciaVisual": "Vasinho com 1 a 3 fios por unidade, cada um com a raiz; arco tracejado.",
+   "tipo": "novo"
+  },
+  {
+   "nome": "mao-com-pinca-fina",
+   "beats": [
+    "planta"
+   ],
+   "referenciaVisual": "maos.glb com pinça; pega a unidade sem atravessar o couro.",
+   "tipo": "ajuste"
+  },
+  {
+   "nome": "nevoa-dht-e-escudo",
+   "beats": [
+    "dht",
+    "resiste",
+    "leva"
+   ],
+   "referenciaVisual": "Névoa cinza de partículas macias; contorno menta na raiz.",
+   "tipo": "novo"
+  },
+  {
+   "nome": "adesivos-2D",
+   "beats": [
+    "piada2",
+    "queda",
+    "cta",
+    "caso"
+   ],
+   "referenciaVisual": "Cartinha 'tchau' com fio de mochila, folhas, vasinhos de fundo, caixa de comentário.",
+   "tipo": "novo"
+  }
+ ]
+}

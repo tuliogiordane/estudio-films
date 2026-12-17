@@ -1,0 +1,913 @@
+{
+ "_nota": "Decupagem do Ep. 13 (craniotomia acordada). AGUARDA o 'de acordo' do Tulio no 04c-plano-direcao.md. Nada de voz, imagem, render ou código foi gerado. Tempos são ESTIMATIVAS por número de caracteres (a maior entre PT e EN); os reais vêm da voz.",
+ "formato": {
+  "plataformas": [
+   "youtube-shorts",
+   "instagram-reels",
+   "tiktok"
+  ],
+  "largura": 1080,
+  "altura": 1920,
+  "fps": 30,
+  "idiomas": [
+   "pt",
+   "en"
+  ],
+  "duracao_s_est": 74.4
+ },
+ "regras": {
+  "safeZone": "nada essencial abaixo de y 1380",
+  "legenda": "palavra a palavra, y 1240-1350",
+  "chamadas": "alto, y 150-300",
+  "capa": "título, rostos e detalhe principal entre y 300 e y 1600",
+  "cores": {
+   "funcaoAcende": "#ffd84a",
+   "semDor": "#5fe3b5",
+   "toqueDoEstimulo": "branco",
+   "tumor": "cinza-arroxeado"
+  },
+  "pulsoDeLuz": "um só, no plano 7B",
+  "sangue": "nenhum",
+  "movimento": "só humano",
+  "ladoAnatomico": "hemisfério esquerdo exposto; a mão que se mexe é a DIREITA",
+  "planos": "beat acima de 6 s = 2 planos; se a voz real esticar um plano acima de 6 s, dividir de novo",
+  "trilha": "sfx/identidade/trilha-a.wav, sem ambiente, -14 LUFS"
+ },
+ "animacaoPtEn": {
+  "regra": "mesmo código, mesmas cenas e câmeras; só mudam textos e áudio. Cada plano começa/reage numa palavra-marca (cue) lida do words.json de cada idioma; 'entra_na_palavra' é dada em PT e terá equivalente EN.",
+  "arquivoDeTextos": "a criar na fase de código: src/episodes/craniotomia13/text.ts, copiando o bloco 'textos' abaixo. Nenhum texto fixo dentro das cenas."
+ },
+ "elenco": {
+  "nico": "nico_v4, paciente, sem voz",
+  "lupa": "lupa_v3, Raquel, jaleco",
+  "zeca": "zeca_v3, Andre Luiz, só no CTA",
+  "maos": "maos.glb, só luvas e estimulador"
+ },
+ "cortes": [
+  {
+   "id": "C1",
+   "nome": "Acordado",
+   "beats": [
+    "gancho",
+    "nome"
+   ],
+   "inicio_s_est": 0,
+   "fim_s_est": 10.5
+  },
+  {
+   "id": "C2",
+   "nome": "O mapa",
+   "beats": [
+    "porque",
+    "tumor",
+    "estimulo"
+   ],
+   "inicio_s_est": 10.5,
+   "fim_s_est": 29.8
+  },
+  {
+   "id": "C3",
+   "nome": "A conversa que protege",
+   "beats": [
+    "tarefas",
+    "marca"
+   ],
+   "inicio_s_est": 29.8,
+   "fim_s_est": 40.7
+  },
+  {
+   "id": "C4",
+   "nome": "Por que não dói",
+   "beats": [
+    "sem-receptor",
+    "anestesia"
+   ],
+   "inicio_s_est": 40.7,
+   "fim_s_est": 55.0
+  },
+  {
+   "id": "C5",
+   "nome": "Fases e fecho",
+   "beats": [
+    "fases",
+    "cta",
+    "fecho",
+    "cartao-final"
+   ],
+   "inicio_s_est": 55.0,
+   "fim_s_est": 74.4
+  }
+ ],
+ "beats": [
+  {
+   "id": "gancho",
+   "corte": "C1",
+   "fala_ref": "02-roteiro.json#gancho",
+   "quemFala": "lupa",
+   "callout": {
+    "chave": "gancho",
+    "posicao": "alto, y 210-300"
+   },
+   "popup": null,
+   "hud": null,
+   "adesivos": [
+    "capaTopo",
+    "gancho"
+   ],
+   "planos": [
+    {
+     "id": "1",
+     "duracao_s_est": 4.7,
+     "entra_na_palavra": null,
+     "plano": "PM",
+     "angulo": "plongée leve (20°), lado do rosto",
+     "movimento": "quadro 0 parado 1 s; depois dolly in lento até o rosto",
+     "emCena": [
+      "nico"
+     ],
+     "acao": "CAPA. Nico deitado sobre o lado direito, olhos abertos, falando (boca mexe, sem voz, balão 2D com reticências). Pano azul cobre o alto da cabeça; acima do pano, o mapa de luzes flutua como holograma diagramático.",
+     "cenario": "sala-acordada",
+     "sfx": [
+      "identidade/trilha-a",
+      "identidade/zoom-entra"
+     ],
+     "transicaoSaida": "corte seco",
+     "inicio_s_est": 0,
+     "fim_s_est": 4.7
+    }
+   ]
+  },
+  {
+   "id": "nome",
+   "corte": "C1",
+   "fala_ref": "02-roteiro.json#nome",
+   "quemFala": "lupa",
+   "callout": {
+    "chave": "nome",
+    "posicao": "alto, y 210-300"
+   },
+   "popup": {
+    "quem": "lupa",
+    "posicao": "inferior esquerdo, x 40-340, y 920-1220",
+    "obs": "só até a Lupa entrar em cena"
+   },
+   "hud": "etapa1",
+   "adesivos": [],
+   "planos": [
+    {
+     "id": "2",
+     "duracao_s_est": 5.8,
+     "entra_na_palavra": null,
+     "plano": "PC",
+     "angulo": "nível do olhar do paciente deitado",
+     "movimento": "arco de 25° em volta da cabeça",
+     "emCena": [
+      "nico",
+      "lupa"
+     ],
+     "acao": "Lupa entra do lado do rosto e aproxima a lupa da cabeça coberta (gesto de ombro e cotovelo). Nico olha para ela e pisca.",
+     "cenario": "sala-acordada",
+     "sfx": [
+      "whoosh",
+      "identidade/rotulo"
+     ],
+     "transicaoSaida": "grua por cima do pano (assinatura do episódio)",
+     "inicio_s_est": 4.7,
+     "fim_s_est": 10.5
+    }
+   ]
+  },
+  {
+   "id": "porque",
+   "corte": "C2",
+   "fala_ref": "02-roteiro.json#porque",
+   "quemFala": "lupa",
+   "callout": {
+    "chave": "porque",
+    "posicao": "alto, y 210-300"
+   },
+   "popup": {
+    "quem": "lupa",
+    "posicao": "inferior esquerdo, x 40-340, y 920-1220",
+    "obs": "boca sincronizada"
+   },
+   "hud": "etapa2 + mini-cabeça",
+   "adesivos": [
+    "iconeFala",
+    "iconeMao",
+    "iconeSentir"
+   ],
+   "planos": [
+    {
+     "id": "3",
+     "duracao_s_est": 5.5,
+     "entra_na_palavra": null,
+     "plano": "PG do mapa → PD",
+     "angulo": "zenital",
+     "movimento": "a grua passa por cima do pano e termina olhando reto para baixo; dolly in de 6%",
+     "emCena": [
+      "cerebroMapa"
+     ],
+     "acao": "Lado esquerdo do cérebro visto de cima, dentro do contorno da cabeça (nariz e orelha visíveis). As regiões acendem em amarelo, suavemente, nas palavras falar, mover e sentir; cada uma ganha um ícone.",
+     "cenario": "mapa-luzes",
+     "sfx": [
+      "identidade/zoom-entra",
+      "tick",
+      "tick",
+      "tick"
+     ],
+     "transicaoSaida": "corte seco, mesmo mapa",
+     "inicio_s_est": 10.5,
+     "fim_s_est": 16.0
+    }
+   ]
+  },
+  {
+   "id": "tumor",
+   "corte": "C2",
+   "fala_ref": "02-roteiro.json#tumor",
+   "quemFala": "lupa",
+   "callout": {
+    "chave": "tumor",
+    "posicao": "alto, y 210-300"
+   },
+   "popup": {
+    "quem": "lupa",
+    "posicao": "inferior esquerdo, x 40-340, y 920-1220",
+    "obs": "boca sincronizada"
+   },
+   "hud": "etapa2 + mini-cabeça",
+   "adesivos": [],
+   "planos": [
+    {
+     "id": "4A",
+     "duracao_s_est": 3.5,
+     "entra_na_palavra": null,
+     "plano": "PD",
+     "angulo": "zenital",
+     "movimento": "estático",
+     "emCena": [
+      "cerebroMapa",
+      "tumorBlocos"
+     ],
+     "acao": "Mancha cinza arroxeada de blocos cresce ao lado das três regiões acesas.",
+     "cenario": "mapa-luzes",
+     "sfx": [
+      "unfold"
+     ],
+     "transicaoSaida": "corte seco",
+     "inicio_s_est": 16.0,
+     "fim_s_est": 19.5
+    },
+    {
+     "id": "4B",
+     "duracao_s_est": 3.5,
+     "entra_na_palavra": "A meta",
+     "plano": "PPD (detalhe da borda)",
+     "angulo": "plongée 50°",
+     "movimento": "dolly in lento",
+     "emCena": [
+      "cerebroMapa",
+      "tumorBlocos"
+     ],
+     "acao": "A borda entre a mancha e as regiões acesas ganha contorno branco; a mancha encolhe um pouco, parando no contorno (esquema, não é o ato cirúrgico).",
+     "cenario": "mapa-luzes",
+     "sfx": [
+      "shimmer"
+     ],
+     "transicaoSaida": "whoosh",
+     "inicio_s_est": 19.5,
+     "fim_s_est": 23.0
+    }
+   ]
+  },
+  {
+   "id": "estimulo",
+   "corte": "C2",
+   "fala_ref": "02-roteiro.json#estimulo",
+   "quemFala": "lupa",
+   "callout": {
+    "chave": "estimulo",
+    "posicao": "alto, y 210-300"
+   },
+   "popup": null,
+   "hud": "etapa2",
+   "adesivos": [],
+   "planos": [
+    {
+     "id": "5A",
+     "duracao_s_est": 3.2,
+     "entra_na_palavra": null,
+     "plano": "PM",
+     "angulo": "contra-plongée leve (8°)",
+     "movimento": "estático",
+     "emCena": [
+      "lupa",
+      "cerebroMapa"
+     ],
+     "acao": "Lupa de jaleco aponta com a lupa para o mapa grande ao lado dela. Regiões escurecem para \"ainda não sabemos onde ficam\".",
+     "cenario": "lupa-explica",
+     "sfx": [
+      "pop"
+     ],
+     "transicaoSaida": "match cut no ponto apontado",
+     "inicio_s_est": 23.0,
+     "fim_s_est": 26.2
+    },
+    {
+     "id": "5B",
+     "duracao_s_est": 3.6,
+     "entra_na_palavra": "o cirurgião",
+     "plano": "PD",
+     "angulo": "plongée 45°",
+     "movimento": "estático, lente longa",
+     "emCena": [
+      "maos",
+      "estimulador",
+      "cerebroMapa"
+     ],
+     "acao": "Mão enluvada encosta o estimulador de duas pontas em um ponto de cada vez (3 toques); anel branco pequeno, sem clarão. Popup da Lupa volta aqui.",
+     "cenario": "mapa-luzes",
+     "sfx": [
+      "tap",
+      "tap",
+      "tap"
+     ],
+     "transicaoSaida": "grua desce pelo pano de volta ao rosto",
+     "inicio_s_est": 26.2,
+     "fim_s_est": 29.8
+    }
+   ]
+  },
+  {
+   "id": "tarefas",
+   "corte": "C3",
+   "fala_ref": "02-roteiro.json#tarefas",
+   "quemFala": "lupa",
+   "callout": {
+    "chave": "tarefas",
+    "posicao": "alto, y 210-300"
+   },
+   "popup": {
+    "quem": "lupa",
+    "posicao": "inferior esquerdo, x 40-340, y 920-1220",
+    "obs": "boca sincronizada"
+   },
+   "hud": "etapa2",
+   "adesivos": [
+    "balaoNumeros",
+    "balaoLe",
+    "balaoNomeia"
+   ],
+   "planos": [
+    {
+     "id": "6",
+     "duracao_s_est": 4.2,
+     "entra_na_palavra": null,
+     "plano": "PC por cima do ombro do tablet (OTS do aparelho)",
+     "angulo": "nível do olhar",
+     "movimento": "pan curto do tablet para o rosto",
+     "emCena": [
+      "nico",
+      "tablet"
+     ],
+     "acao": "Tablet em suporte mostra números, uma palavra curta e um desenho de banana. Nico conta, lê e nomeia: balões 2D na palavra correspondente.",
+     "cenario": "sala-acordada",
+     "sfx": [
+      "pop",
+      "pop",
+      "pop"
+     ],
+     "transicaoSaida": "corte seco",
+     "inicio_s_est": 29.8,
+     "fim_s_est": 34.0
+    }
+   ]
+  },
+  {
+   "id": "marca",
+   "corte": "C3",
+   "fala_ref": "02-roteiro.json#marca",
+   "quemFala": "lupa",
+   "callout": {
+    "chave": "marca",
+    "posicao": "alto, y 210-300"
+   },
+   "popup": {
+    "quem": "lupa",
+    "posicao": "inferior esquerdo, x 40-340, y 920-1220",
+    "obs": "só no 7B"
+   },
+   "hud": "etapa2",
+   "adesivos": [
+    "balaoTrava",
+    "bandeiraProtegida"
+   ],
+   "planos": [
+    {
+     "id": "7A",
+     "duracao_s_est": 3.4,
+     "entra_na_palavra": null,
+     "plano": "tela dividida pelo pano: mapa em cima, rosto e mão embaixo",
+     "angulo": "zenital em cima; nível do olhar embaixo",
+     "movimento": "estático",
+     "emCena": [
+      "nico",
+      "maos",
+      "estimulador",
+      "cerebroMapa"
+     ],
+     "acao": "Em cima o estimulador toca o ponto da fala e embaixo o balão trava em BANA...; o ponto acende. Em \"mão\", o estimulador toca a área motora e a mão DIREITA faz um pequeno movimento de punho (até 15°).",
+     "cenario": "divisao-pano",
+     "sfx": [
+      "tick",
+      "identidade/marca"
+     ],
+     "transicaoSaida": "o mapa cresce e ocupa a tela",
+     "inicio_s_est": 34.0,
+     "fim_s_est": 37.4
+    },
+    {
+     "id": "7B",
+     "duracao_s_est": 3.3,
+     "entra_na_palavra": "aquele ponto",
+     "plano": "PD",
+     "angulo": "zenital",
+     "movimento": "dolly in de 8%",
+     "emCena": [
+      "cerebroMapa"
+     ],
+     "acao": "O ponto amarelo recebe uma bandeirinha branca com escudo (área protegida). ÚNICO pulso de luz do vídeo.",
+     "cenario": "mapa-luzes",
+     "sfx": [
+      "identidade/pulso",
+      "ding"
+     ],
+     "transicaoSaida": "as luzes apagam uma a uma; o mapa vira neutro (match cut)",
+     "inicio_s_est": 37.4,
+     "fim_s_est": 40.7
+    }
+   ]
+  },
+  {
+   "id": "sem-receptor",
+   "corte": "C4",
+   "fala_ref": "02-roteiro.json#sem-receptor",
+   "quemFala": "lupa",
+   "callout": {
+    "chave": "semReceptor",
+    "posicao": "alto, y 210-300"
+   },
+   "popup": {
+    "quem": "lupa",
+    "posicao": "inferior esquerdo, x 40-340, y 920-1220",
+    "obs": "boca sincronizada"
+   },
+   "hud": "etapa3 + RECEPTORES DE DOR: 0",
+   "adesivos": [
+    "contadorZero"
+   ],
+   "planos": [
+    {
+     "id": "8",
+     "duracao_s_est": 5.1,
+     "entra_na_palavra": null,
+     "plano": "PPD (rasante sobre o tecido)",
+     "angulo": "plongée 30°",
+     "movimento": "travelling lateral rasante",
+     "emCena": [
+      "cerebroNeutro",
+      "lupaProp"
+     ],
+     "acao": "Cérebro neutro, sem luz amarela. A lupa passa sobre o tecido e dentro dela não aparece nenhuma \"antena\" de dor; um rastro menta marca por onde passou.",
+     "cenario": "mapa-luzes (neutro)",
+     "sfx": [
+      "shimmer-dull",
+      "identidade/rotulo"
+     ],
+     "transicaoSaida": "a câmera recua e as camadas descem sobre o cérebro (rewind visual)",
+     "inicio_s_est": 40.7,
+     "fim_s_est": 45.8
+    }
+   ]
+  },
+  {
+   "id": "anestesia",
+   "corte": "C4",
+   "fala_ref": "02-roteiro.json#anestesia",
+   "quemFala": "lupa",
+   "callout": {
+    "chave": "anestesia",
+    "posicao": "alto, y 210-300"
+   },
+   "popup": {
+    "quem": "lupa",
+    "posicao": "inferior esquerdo, x 40-340, y 920-1220",
+    "obs": "boca sincronizada"
+   },
+   "hud": "etapa3",
+   "adesivos": [
+    "rotuloCouro",
+    "rotuloMembrana",
+    "rotuloCerebro"
+   ],
+   "planos": [
+    {
+     "id": "9A",
+     "duracao_s_est": 4.4,
+     "entra_na_palavra": null,
+     "plano": "PD da cabeça",
+     "angulo": "zenital",
+     "movimento": "estático",
+     "emCena": [
+      "cabecaCamadas",
+      "nico"
+     ],
+     "acao": "No couro cabeludo aparecem as \"antenas\" de dor. Pontos menta surgem um a um numa linha curva e as antenas ficam menta e se deitam. Sem agulha, sem seringa.",
+     "cenario": "couro-anestesia",
+     "sfx": [
+      "rewind",
+      "tick",
+      "tick"
+     ],
+     "transicaoSaida": "o enquadramento gira para o perfil com as camadas",
+     "inicio_s_est": 45.8,
+     "fim_s_est": 50.2
+    },
+    {
+     "id": "9B",
+     "duracao_s_est": 4.8,
+     "entra_na_palavra": "membrana",
+     "plano": "PM das camadas em corte (maquete explodida)",
+     "angulo": "nível (perfil reto)",
+     "movimento": "pedestal sobe acompanhando as camadas",
+     "emCena": [
+      "cabecaCamadas"
+     ],
+     "acao": "Couro e osso sobem juntos como a tampa de uma maquete. A membrana aparece com antenas, fica menta e só então sobe, revelando o cérebro neutro, sem antenas.",
+     "cenario": "couro-anestesia",
+     "sfx": [
+      "unfold",
+      "identidade/marca",
+      "unfold"
+     ],
+     "transicaoSaida": "whoosh",
+     "inicio_s_est": 50.2,
+     "fim_s_est": 55.0
+    }
+   ]
+  },
+  {
+   "id": "fases",
+   "corte": "C5",
+   "fala_ref": "02-roteiro.json#fases",
+   "quemFala": "lupa",
+   "callout": {
+    "chave": "fases",
+    "posicao": "alto, y 210-300"
+   },
+   "popup": {
+    "quem": "lupa",
+    "posicao": "inferior esquerdo, x 40-340, y 920-1220",
+    "obs": "boca sincronizada"
+   },
+   "hud": "etapa4",
+   "adesivos": [
+    "luaSol"
+   ],
+   "planos": [
+    {
+     "id": "10A",
+     "duracao_s_est": 3.7,
+     "entra_na_palavra": null,
+     "plano": "PP",
+     "angulo": "nível do olhar do paciente",
+     "movimento": "estático",
+     "emCena": [
+      "nico",
+      "linhaTempo"
+     ],
+     "acao": "Nico acordado, sorrindo; acima, a linha do tempo de três blocos com o do meio aceso e fixo (ACORDADO / TESTES).",
+     "cenario": "sala-acordada",
+     "sfx": [
+      "pop"
+     ],
+     "transicaoSaida": "a linha do tempo cresce (match cut)",
+     "inicio_s_est": 55.0,
+     "fim_s_est": 58.7
+    },
+    {
+     "id": "10B",
+     "duracao_s_est": 3.8,
+     "entra_na_palavra": "No começo",
+     "plano": "2D em tela cheia",
+     "angulo": "frontal",
+     "movimento": "estático",
+     "emCena": [
+      "linhaTempo"
+     ],
+     "acao": "Blocos do começo e do fim alternam entre dormindo (olho fechado, lua) e acordado (olho aberto, sol), tracejados. O do meio não muda.",
+     "cenario": "acorda-dorme",
+     "sfx": [
+      "tick",
+      "tick",
+      "tick"
+     ],
+     "transicaoSaida": "whip pan",
+     "inicio_s_est": 58.7,
+     "fim_s_est": 62.5
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "corte": "C5",
+   "fala_ref": "02-roteiro.json#cta",
+   "quemFala": "zeca",
+   "callout": {
+    "chave": "cta",
+    "posicao": "alto, y 210-300"
+   },
+   "popup": null,
+   "hud": null,
+   "adesivos": [
+    "caixaComentario"
+   ],
+   "planos": [
+    {
+     "id": "11",
+     "duracao_s_est": 4.5,
+     "entra_na_palavra": null,
+     "plano": "PA",
+     "angulo": "nível do olhar, leve 3/4",
+     "movimento": "estático com push-in de 3%",
+     "emCena": [
+      "zeca",
+      "cerebroMapa"
+     ],
+     "acao": "Zeca, sorrindo de boca aberta, aponta com o braço (ombro e cotovelo) para a caixa de comentário 2D; mapa ao fundo, discreto.",
+     "cenario": "mapa-luzes (fundo)",
+     "sfx": [
+      "pop",
+      "chime"
+     ],
+     "transicaoSaida": "corte seco",
+     "inicio_s_est": 62.5,
+     "fim_s_est": 67.0
+    }
+   ]
+  },
+  {
+   "id": "fecho",
+   "corte": "C5",
+   "fala_ref": "02-roteiro.json#fecho",
+   "quemFala": "lupa",
+   "callout": {
+    "chave": "aviso",
+    "posicao": "alto, y 210-300"
+   },
+   "popup": null,
+   "hud": null,
+   "adesivos": [
+    "aviso"
+   ],
+   "planos": [
+    {
+     "id": "12",
+     "duracao_s_est": 4.9,
+     "entra_na_palavra": null,
+     "plano": "PM",
+     "angulo": "nível do olhar",
+     "movimento": "dolly out lento",
+     "emCena": [
+      "lupa",
+      "nico"
+     ],
+     "acao": "Lupa acena com a lupa (gesto curto de cotovelo, sem girar o punho); atrás, Nico na maca, curativo não aparece: a cabeça segue coberta.",
+     "cenario": "sala-acordada",
+     "sfx": [
+      "identidade/marca"
+     ],
+     "transicaoSaida": "fade para o cartão final",
+     "inicio_s_est": 67.0,
+     "fim_s_est": 71.9
+    }
+   ]
+  },
+  {
+   "id": "cartao-final",
+   "corte": "C5",
+   "fala_ref": null,
+   "quemFala": null,
+   "callout": null,
+   "popup": null,
+   "hud": null,
+   "adesivos": [
+    "arroba",
+    "avisoIA"
+   ],
+   "planos": [
+    {
+     "id": "13",
+     "duracao_s_est": 2.5,
+     "entra_na_palavra": null,
+     "plano": "cartão 2D",
+     "angulo": "frontal",
+     "movimento": "estático (parado 2 s depois do @)",
+     "emCena": [],
+     "acao": "Palavra ACORDADO/AWAKE digitada, linha menta ondulada, @ do canal e aviso de IA; fade suave.",
+     "cenario": "cartao-marca",
+     "sfx": [
+      "type",
+      "identidade/marca"
+     ],
+     "transicaoSaida": "fim",
+     "inicio_s_est": 71.9,
+     "fim_s_est": 74.4
+    }
+   ]
+  }
+ ],
+ "textos": {
+  "pt": {
+   "capaTopo": "CÉREBRO OPERADO, VOCÊ ACORDADO",
+   "nome": "CRANIOTOMIA ACORDADA",
+   "porque": "CADA ÁREA, UMA FUNÇÃO",
+   "tumor": "TIRAR O MÁXIMO, COM CUIDADO",
+   "estimulo": "ESTÍMULO CURTO",
+   "tarefas": "CONTA, LÊ E NOMEIA",
+   "marca": "ÁREA PROTEGIDA",
+   "semReceptor": "SEM RECEPTOR DE DOR",
+   "anestesia": "ANESTESIA ANTES DE ABRIR",
+   "fases": "ACORDADO NOS TESTES",
+   "cta": "COMENTE: ACORDADO",
+   "gancho": "COMO NÃO DÓI?",
+   "etapa1": "1/4 · Acordado",
+   "etapa2": "2/4 · Mapa",
+   "etapa3": "3/4 · Sem dor",
+   "etapa4": "4/4 · Fases",
+   "falar": "FALAR",
+   "mover": "MOVER A MÃO",
+   "sentir": "SENTIR",
+   "tumorRotulo": "TUMOR",
+   "contadorZero": "RECEPTORES DE DOR: 0",
+   "balaoNumeros": "1, 2, 3...",
+   "balaoLe": "CASA",
+   "balaoNomeia": "BANANA!",
+   "balaoTrava": "BANA...",
+   "couro": "COURO CABELUDO",
+   "membrana": "MEMBRANA",
+   "cerebro": "CÉREBRO",
+   "dormindo": "DORMINDO",
+   "acordado": "ACORDADO",
+   "testes": "TESTES",
+   "comeco": "COMEÇO",
+   "fim": "FIM",
+   "aviso": "Este vídeo não substitui consulta médica.",
+   "avisoIA": "Vídeo produzido com ferramentas de IA, com roteiro, direção e revisão humanos.",
+   "arroba": "@suturaempixel",
+   "cartaoPalavra": "ACORDADO"
+  },
+  "en": {
+   "capaTopo": "BRAIN SURGERY, WIDE AWAKE",
+   "nome": "AWAKE CRANIOTOMY",
+   "porque": "EACH AREA, ONE JOB",
+   "tumor": "REMOVE AS MUCH AS IS SAFE",
+   "estimulo": "BRIEF PULSE",
+   "tarefas": "COUNTS, READS AND NAMES",
+   "marca": "PROTECTED AREA",
+   "semReceptor": "NO PAIN RECEPTORS",
+   "anestesia": "NUMBED BEFORE OPENING",
+   "fases": "AWAKE FOR THE TESTS",
+   "cta": "COMMENT: AWAKE",
+   "gancho": "WHY DOESN'T IT HURT?",
+   "etapa1": "1/4 · Awake",
+   "etapa2": "2/4 · Mapping",
+   "etapa3": "3/4 · No pain",
+   "etapa4": "4/4 · Stages",
+   "falar": "SPEAKING",
+   "mover": "MOVING A HAND",
+   "sentir": "FEELING",
+   "tumorRotulo": "TUMOR",
+   "contadorZero": "PAIN RECEPTORS: 0",
+   "balaoNumeros": "1, 2, 3...",
+   "balaoLe": "HOUSE",
+   "balaoNomeia": "BANANA!",
+   "balaoTrava": "BANA...",
+   "couro": "SCALP",
+   "membrana": "MEMBRANE",
+   "cerebro": "BRAIN",
+   "dormindo": "ASLEEP",
+   "acordado": "AWAKE",
+   "testes": "TESTS",
+   "comeco": "START",
+   "fim": "END",
+   "aviso": "This video does not replace a medical consultation.",
+   "avisoIA": "Made with AI tools, with human script, direction and review.",
+   "arroba": "@sutureinpixels",
+   "cartaoPalavra": "AWAKE"
+  }
+ },
+ "modelosNovos": [
+  {
+   "nome": "sala-acordada (mesa cirúrgica, apoio de cabeça, apoio de braço, travesseiros)",
+   "beats": [
+    "gancho",
+    "nome",
+    "tarefas",
+    "fases",
+    "fecho"
+   ],
+   "referenciaVisual": "Nico deitado sobre o lado direito, braço direito apoiado à frente do peito, visível do lado do rosto. Azul-petróleo, lâmpada cirúrgica suave. Conferir antes se a mesa do ep. 07 v2 serve.",
+   "tipo": "novo (verificar reaproveitamento)"
+  },
+  {
+   "nome": "pano-cirurgico-tenda",
+   "beats": [
+    "gancho",
+    "nome",
+    "porque",
+    "marca"
+   ],
+   "referenciaVisual": "Pano azul em tenda que separa o rosto (lado da conversa) do topo da cabeça (lado da cirurgia); borda arredondada, sem sangue.",
+   "tipo": "novo"
+  },
+  {
+   "nome": "cerebro-mapa (hemisfério esquerdo em blocos arredondados)",
+   "beats": [
+    "gancho",
+    "porque",
+    "tumor",
+    "estimulo",
+    "marca",
+    "cta"
+   ],
+   "referenciaVisual": "Vista lateral esquerda como um mapa noturno: giros em blocos, sulco central marcado; três regiões acendem separadas (fala: frontal inferior; mover a mão: faixa à frente do sulco central; sentir: faixa logo atrás). Amarelo #ffd84a = função. Contorno da cabeça com nariz e orelha.",
+   "tipo": "novo"
+  },
+  {
+   "nome": "cerebro-neutro (mesma malha, material sem brilho)",
+   "beats": [
+    "sem-receptor",
+    "anestesia"
+   ],
+   "referenciaVisual": "Bege-rosado neutro, sem amarelo; menta #5fe3b5 só para 'sem dor'.",
+   "tipo": "variação"
+  },
+  {
+   "nome": "tumor-blocos",
+   "beats": [
+    "tumor"
+   ],
+   "referenciaVisual": "Aglomerado cinza-arroxeado irregular, encostado nas regiões sem sobrepor; cresce e encolhe por escala.",
+   "tipo": "novo"
+  },
+  {
+   "nome": "estimulador-duas-pontas",
+   "beats": [
+    "estimulo",
+    "marca"
+   ],
+   "referenciaVisual": "Haste fina clara com duas pontas rombas, na mão enluvada (maos.glb); nada pontiagudo.",
+   "tipo": "novo"
+  },
+  {
+   "nome": "cabeca-camadas (maquete explodida)",
+   "beats": [
+    "anestesia"
+   ],
+   "referenciaVisual": "Couro (com cabelo), osso fino, membrana e cérebro em calotas que sobem em eixo vertical; bordas lisas, sem corte visível nem sangue.",
+   "tipo": "novo"
+  },
+  {
+   "nome": "antena-de-dor (receptor estilizado)",
+   "beats": [
+    "sem-receptor",
+    "anestesia"
+   ],
+   "referenciaVisual": "Pequena antena com bolinha, repetida no couro e na membrana; ausente no tecido cerebral. Fica menta e se deita quando anestesiada.",
+   "tipo": "novo"
+  },
+  {
+   "nome": "tablet-em-suporte",
+   "beats": [
+    "tarefas"
+   ],
+   "referenciaVisual": "Tela clara inclinada em braço articulado; conteúdo 2D: números, palavra, banana.",
+   "tipo": "novo"
+  },
+  {
+   "nome": "adesivos e HUD 2D novos",
+   "beats": [
+    "porque",
+    "tarefas",
+    "marca",
+    "sem-receptor",
+    "fases",
+    "cta"
+   ],
+   "referenciaVisual": "Ícones fala/mão/sentir, balões, banana, bandeirinha com escudo, contador, linha do tempo com lua e sol, caixa de comentário.",
+   "tipo": "2D"
+  }
+ ]
+}

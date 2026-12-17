@@ -1,0 +1,76 @@
+{
+ "text": "Because each part of the brain has a job: speaking, moving a hand, feeling.",
+ "duration": 5.44,
+ "words": [
+  {
+   "t": 0.08,
+   "d": 0.4,
+   "text": "Because"
+  },
+  {
+   "t": 0.48,
+   "d": 0.24,
+   "text": "each"
+  },
+  {
+   "t": 0.72,
+   "d": 0.2,
+   "text": "part"
+  },
+  {
+   "t": 0.92,
+   "d": 0.12,
+   "text": "of"
+  },
+  {
+   "t": 1.04,
+   "d": 0.24,
+   "text": "the"
+  },
+  {
+   "t": 1.28,
+   "d": 0.24,
+   "text": "brain"
+  },
+  {
+   "t": 1.52,
+   "d": 0.12,
+   "text": "has"
+  },
+  {
+   "t": 1.64,
+   "d": 0.12,
+   "text": "a"
+  },
+  {
+   "t": 1.76,
+   "d": 0.8,
+   "text": "job:"
+  },
+  {
+   "t": 2.56,
+   "d": 1.04,
+   "text": "speaking,"
+  },
+  {
+   "t": 3.6,
+   "d": 0.2,
+   "text": "moving"
+  },
+  {
+   "t": 3.8,
+   "d": 0.12,
+   "text": "a"
+  },
+  {
+   "t": 3.92,
+   "d": 0.88,
+   "text": "hand,"
+  },
+  {
+   "t": 4.8,
+   "d": 0.64,
+   "text": "feeling."
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "text": "Se a fala trava ou a mão se mexe sozinha, aquele ponto acende e fica protegido.",
+ "duration": 5.52,
+ "words": [
+  {
+   "t": 0.08,
+   "d": 0.12,
+   "text": "Se"
+  },
+  {
+   "t": 0.2,
+   "d": 0.12,
+   "text": "a"
+  },
+  {
+   "t": 0.32,
+   "d": 0.32,
+   "text": "fala"
+  },
+  {
+   "t": 0.64,
+   "d": 0.64,
+   "text": "trava"
+  },
+  {
+   "t": 1.28,
+   "d": 0.133,
+   "text": "ou"
+  },
+  {
+   "t": 1.413,
+   "d": 0.107,
+   "text": "a"
+  },
+  {
+   "t": 1.52,
+   "d": 0.24,
+   "text": "mão"
+  },
+  {
+   "t": 1.76,
+   "d": 0.16,
+   "text": "se"
+  },
+  {
+   "t": 1.92,
+   "d": 0.28,
+   "text": "mexe"
+  },
+  {
+   "t": 2.2,
+   "d": 0.8,
+   "text": "sozinha,"
+  },
+  {
+   "t": 3.0,
+   "d": 0.36,
+   "text": "aquele"
+  },
+  {
+   "t": 3.36,
+   "d": 0.28,
+   "text": "ponto"
+  },
+  {
+   "t": 3.64,
+   "d": 0.6,
+   "text": "acende"
+  },
+  {
+   "t": 4.24,
+   "d": 0.16,
+   "text": "e"
+  },
+  {
+   "t": 4.4,
+   "d": 0.24,
+   "text": "fica"
+  },
+  {
+   "t": 4.64,
+   "d": 0.88,
+   "text": "protegido."
+  }
+ ]
+}

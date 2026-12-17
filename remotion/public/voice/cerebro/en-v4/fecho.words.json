@@ -1,0 +1,61 @@
+{
+ "text": "This video does not replace a medical consultation. Suture in Pixels.",
+ "duration": 5.12,
+ "words": [
+  {
+   "t": 0.08,
+   "d": 0.24,
+   "text": "This"
+  },
+  {
+   "t": 0.32,
+   "d": 0.4,
+   "text": "video"
+  },
+  {
+   "t": 0.72,
+   "d": 0.32,
+   "text": "does"
+  },
+  {
+   "t": 1.04,
+   "d": 0.24,
+   "text": "not"
+  },
+  {
+   "t": 1.28,
+   "d": 0.44,
+   "text": "replace"
+  },
+  {
+   "t": 1.72,
+   "d": 0.12,
+   "text": "a"
+  },
+  {
+   "t": 1.84,
+   "d": 0.4,
+   "text": "medical"
+  },
+  {
+   "t": 2.24,
+   "d": 1.44,
+   "text": "consultation."
+  },
+  {
+   "t": 3.68,
+   "d": 0.48,
+   "text": "Suture"
+  },
+  {
+   "t": 4.16,
+   "d": 0.16,
+   "text": "in"
+  },
+  {
+   "t": 4.32,
+   "d": 0.8,
+   "text": "Pixels."
+  }
+ ]
+}

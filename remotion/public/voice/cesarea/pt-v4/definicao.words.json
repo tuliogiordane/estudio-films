@@ -1,0 +1,76 @@
+{
+ "text": "Na cesárea, o bebê nasce por um corte na barriga e outro no útero.",
+ "duration": 4.56,
+ "words": [
+  {
+   "t": 0.08,
+   "d": 0.16,
+   "text": "Na"
+  },
+  {
+   "t": 0.24,
+   "d": 0.8,
+   "text": "cesárea,"
+  },
+  {
+   "t": 1.04,
+   "d": 0.08,
+   "text": "o"
+  },
+  {
+   "t": 1.12,
+   "d": 0.32,
+   "text": "bebê"
+  },
+  {
+   "t": 1.44,
+   "d": 0.4,
+   "text": "nasce"
+  },
+  {
+   "t": 1.84,
+   "d": 0.16,
+   "text": "por"
+  },
+  {
+   "t": 2.0,
+   "d": 0.12,
+   "text": "um"
+  },
+  {
+   "t": 2.12,
+   "d": 0.36,
+   "text": "corte"
+  },
+  {
+   "t": 2.48,
+   "d": 0.16,
+   "text": "na"
+  },
+  {
+   "t": 2.64,
+   "d": 0.64,
+   "text": "barriga"
+  },
+  {
+   "t": 3.28,
+   "d": 0.16,
+   "text": "e"
+  },
+  {
+   "t": 3.44,
+   "d": 0.4,
+   "text": "outro"
+  },
+  {
+   "t": 3.84,
+   "d": 0.16,
+   "text": "no"
+  },
+  {
+   "t": 4.0,
+   "d": 0.56,
+   "text": "útero."
+  }
+ ]
+}

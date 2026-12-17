@@ -1,254 +1,173 @@
-# Ep. 12 (hérnia inguinal): Plano de Direção
+# Ep. 12 (hérnia inguinal em criança): Plano de Decupagem e Direção
 
-Data: 2026-12-10 · **PLANO PARA APROVAÇÃO DO TULIO. Nada foi gerado** (sem voz, sem render, sem mexer em `src/`).
-Base: `02-roteiro.json` revisado (19 falas, 1.031 caracteres), `03-direcao-roteiro.md`, `fotografia.md`.
-Formato: vertical 1080x1920, 30 fps, só PT. Vozes: Lupa = Raquel, Nico = Marcio, Zeca = Andre Luiz. Trilha A + efeitos de identidade, sem som ambiente.
-Duração estimada: **~76 s** (pode ir de 72 a 85 s quando a voz sair). Detalhes técnicos em `04-decupagem.json`.
+Data: 2026-12-16 · **Produção em lote: segue sem aprovação plano a plano; as escolhas estão em `08-revisao-do-tulio.md`. Nada foi gerado** (sem voz, imagem, render ou código).
+Base: `02-roteiro.json` (aprovado), `03-direcao-roteiro.md`, `fotografia.md`. Detalhes técnicos em `04-decupagem.json`.
+Formato: vertical 1080x1920, 30 fps, PT e EN com a mesma animação (textos por chave). Lupa = Raquel, Pipo = Nandinha, Zeca = Andre Luiz. Trilha A e efeitos do canal, sem ambiente.
+Duração **estimada: ~72 s** (o tempo real vem da voz).
 
-Regras em tudo: nada essencial abaixo de y1380; legenda em y 1240 a 1350; chamadas e aviso no alto; sem sangue (o conteúdo da hérnia é bege-claro; presa = âmbar); **Nico sempre vestido**, virilha só por cima da calça ou no esquema; **um único pulso de luz** (a hérnia presa); adereços só em adesivo ou popup 2D; movimento só humano; quadro 0 = capa.
+Regras em tudo: nada essencial abaixo de y1380; legenda em y1240 a 1350; chamadas e aviso no alto; capa entre y300 e y1600; sem sangue; adereços só em 2D; um único pulso de luz (plano 9B); movimento só humano.
 
 ---
 
-## 1. Tabela-resumo (19 cenas, 4 cortes)
+## 1. A ideia visual: "na altura do Pipo"
 
-| # | Cena (fala) | Quem | Plano e câmera | Tempo |
+- **A câmera tem a altura de uma criança.** A Lupa precisa ajoelhar para entrar no quadro, o Zeca precisa se abaixar.
+- **A janela redonda** é a lupa dela: o corpo por dentro só aparece ali, e a sala continua atrás.
+- **A portinha** é o personagem do problema: aberta, vaivém, um ponto menta, parede lisa.
+- **Em cima FORÇA, embaixo CALMO:** a comparação em duas janelas empilhadas.
+- **Sem repetir:** não há lente que vira a tela inteira, grua, perfil parado, prancha, foco trocando nem órbita.
+
+---
+
+## 2. Tabela-resumo
+
+| # | Fala | Plano e ângulo | Câmera | Tempo (s) |
 |---|---|---|---|---|
-| **C1 · O caroço (~19 s)** | | | | |
-| 1 | gancho: "Tenho um caroço na virilha que quase não dói. Preciso operar?" | Nico | PA (corta no meio da coxa: a mão na virilha fica no quadro), nível do olhar, estático no quadro 0; push-in de 3% depois | 0,0 a 4,3 s |
-| 2 | acolhe: "Calma, Nico. Primeiro, o médico confirma no exame se é hérnia." | Lupa | PM two-shot, nível do olhar, estático | 4,3 a 8,7 s |
-| 3 | parede: "A parede da barriga é feita de camadas. Na virilha, tem um ponto mais fraco." | Lupa | PD do esquema, nível do olhar (de lado), estático; cada página abre com um passo de 0,4 s | 8,7 a 14,0 s |
-| 4 | o-que-e: "Na hérnia, um pedacinho de dentro escapa por ali e vira o caroço." | Lupa | PD do esquema, nível do olhar, dolly in de 4% seguindo o dedinho | 14,0 a 18,6 s |
-| **C2 · Em pé x deitado (~18 s)** | | | | |
-| 5 | surpresa1a: "Por isso ele costuma crescer quando você fica em pé." | Lupa | PI (corpo inteiro), nível do olhar, estático | 18,6 a 22,4 s |
-| 6 | surpresa1b: "Deitado, muitas vezes ele diminui: o pedacinho volta para dentro." | Lupa | PI, nível do olhar, roll de 90° sincronizado com o deitar (1,2 s), depois estático | 22,4 a 27,6 s |
-| 7 | piada: "Aparece em pé e some no sofá? Esse caroço é igualzinho a mim!" | Zeca | PM, contra-plongée leve (Zeca é alto), estático | 27,6 a 31,9 s |
-| 8 | resposta-piada: "Pior que é, filho." | Lupa | PP, nível do olhar, estático | 31,9 a 33,9 s |
-| 9 | pergunta: "Tá, mas e aí? Opero ou não opero?" | Nico | PM, nível do olhar, estático | 33,9 a 36,4 s |
-| **C3 · Operar ou observar (~18 s)** | | | | |
-| 10 | surpresa2a: "Em homem sem sintoma, observar com o médico costuma ser seguro." | Lupa | PG, plongée forte (quase zenital, 70°), grua descendo devagar até a placa | 36,4 a 40,9 s |
-| 11 | surpresa2b: "Se o caroço incomoda, a indicação passa a ser a cirurgia." | Lupa | PD da placa, nível do olhar, estático | 40,9 a 45,0 s |
-| 12 | surpresa2c: "Já em mulher, a recomendação é operar mesmo sem sintoma." | Lupa | PD da placa, nível do olhar, pan curto da primeira placa para a segunda | 45,0 a 49,0 s |
-| 13 | mas: "Mas observar não é esquecer." | Lupa | PP, nível do olhar, dolly in de 4% | 49,0 a 51,2 s |
-| 14 | mas2: "Com o tempo, muita gente acaba precisando operar." | Lupa | PG, zenital, grua subindo (revela o encontro dos caminhos) | 51,2 a 54,8 s |
-| **C4 · Quando é urgência (~21 s)** | | | | |
-| 15 | pergunta2: "E se ele ficar preso?" | Nico | PP, plongée leve, estático | 54,8 a 56,8 s |
-| 16 | surpresa3a: "Hérnia presa ou estrangulada é urgência, e pede cirurgia logo." | Lupa | PD do esquema, nível do olhar, estático | 56,8 a 61,6 s |
-| 17 | surpresa3b: "Caroço que não volta, com dor forte, enjoo ou vômito? Pronto-socorro na hora." | Lupa | PG, contra-plongée leve, dolly in de 4% | 61,6 a 67,0 s |
-| 18 | cta: "Comente VIRILHA e mande pra quem vive adiando o médico!" | Zeca | PM two-shot, nível do olhar, estático | 67,0 a 70,9 s |
-| 19 | fecho: "Este vídeo não substitui consulta médica. Quem decide é o seu cirurgião." | Lupa | PM, nível do olhar, dolly out leve | 70,9 a 75,9 s |
+| **C1 · O caroço** | | | | |
+| 1 | gancho | PI do Pipo, com a Lupa entrando · nível dos olhos do Pipo | quadro 0 = capa, parado 1 s; depois dolly in de 5% em direção ao rosto e à cintura juntos | 0,0 a 3,3 |
+| 2 | pergunta-lupa | PM two-shot · nível dos olhos do Pipo | estático; a Lupa entra no quadro ao ajoelhar | 3,3 a 6,2 |
+| 3 | piada | PA do Pipo, no sofá · nível dos olhos do Pipo | estático | 6,2 a 11,5 |
+| **C2 · A portinha** | | | | |
+| 4 | nome | janela redonda da lupa (2D, diâmetro 700, centro em x 500, y 870) · frontal | a janela nasce do aro da lupa e para; o resto fica desfocado atrás | 11,5 a 16,1 |
+| 5A | passagem | janela redonda da lupa (2D, diâmetro 700, centro em x 500, y 870) · frontal | estático | 16,1 a 19,6 |
+| 5B | passagem | janela redonda da lupa (2D, diâmetro 700, centro em x 500, y 870) · 3/4, câmera a 30° da parede | gira 30° para o lado e para | 19,6 a 23,1 |
+| 6 | forca-deita | duas janelas redondas empilhadas (diâmetro 440; centros em y 530 e y 990) · frontal | estático | 23,1 a 28,8 |
+| **C3 · Tem que operar** | | | | |
+| 7 | sozinho | PP do Pipo · nível dos olhos do Pipo | estático | 28,8 a 31,2 |
+| 8 | nao-fecha | PM two-shot · nível dos olhos do Pipo | push-in de 4% | 31,2 a 37,0 |
+| 9A | logo | janela redonda da lupa (2D, diâmetro 700, centro em x 500, y 870) · frontal | estático | 37,0 a 40,2 |
+| 9B | logo | janela redonda da lupa (2D, diâmetro 700, centro em x 500, y 870) · 3/4, 20° | dolly in de 6% até o ponto | 40,2 a 44,1 |
+| **C4 · Em casa** | | | | |
+| 10 | dormir | PM do Pipo · leve plongée (10°) | estático | 44,1 a 47,1 |
+| 11 | mesmo-dia | PG da sala · nível dos olhos do Pipo | travelling lateral curto, da janela até o sofá | 47,1 a 51,7 |
+| 12 | piada2 | PM do Pipo, TV de blocos na borda · nível dos olhos do Pipo | dolly in de 3% | 51,7 a 53,9 |
+| **C5 · Alerta e fecho** | | | | |
+| 13 | urgencia | PI do Pipo ao centro, ícones em volta · nível dos olhos do Pipo | estático | 53,9 a 59,5 |
+| 14A | cta | PM (Zeca e Pipo) · nível dos olhos do Pipo | tilt curto do Pipo até o rosto do Zeca | 59,5 a 61,9 |
+| 14B | cta | PA (Zeca e Pipo) · nível dos olhos do Pipo | estático | 61,9 a 64,3 |
+| 15 | fecho | PC (Lupa na frente, Pipo e Zeca ao fundo) · nível dos olhos do Pipo | dolly out de 8% | 64,3 a 70,0 |
+| 16 | cartao-final | cartão 2D em tela cheia · 2D frontal | estático; letras digitadas | 70,0 a 72,5 |
 
 ---
 
-## 2. O mecanismo de revelação: "Páginas da parede + câmera que deita junto"
-
-**Como funciona**
-1. **Páginas.** A Lupa vira a lupa de lado na altura da virilha do Nico (o gesto aponta para onde está a hérnia). Corte para um esquema em fundo liso: a parede da barriga vista de lado, em camadas empilhadas. As camadas **abrem uma a uma, como páginas de livro**, até aparecer o **ponto fino**. Por ele, um "dedinho" bege-claro de dentro empurra e vira o caroço.
-2. **A câmera deita junto.** Quando o Nico se deita, a câmera **gira 90° com ele** (roll). Ele parece parado; quem gira é a sala. Uma seta amarela de gravidade muda de direção, e o caroço volta para dentro no popup. Isso explica o "cresce em pé, diminui deitado" sem palavra extra.
-3. **Mapa de caminhos.** A decisão vira uma bifurcação vista do alto, com placas que giram (HOMEM SEM SINTOMA → OBSERVAR; COM SINTOMA → OPERAR; MULHER → OPERAR). No "mas", a câmera sobe e mostra que o caminho OBSERVAR encontra o OPERAR lá na frente.
-
-**Por que esta escolha**
-- **A hérnia é um problema de parede**, não de órgão: mostrar a espessura das camadas é o jeito mais claro de mostrar o ponto fraco.
-- **O caroço depende da gravidade:** girar a câmera com o corpo faz o espectador sentir a gravidade mudar.
-- **Diferente dos anteriores:** Stent = túnel e grua; Apendicite = barriga de vidro vista de cima; Joelho (Ep. 11) = janela parada e desmontagem vertical. Aqui não há corpo translúcido nem mergulho: são **páginas**, **roll** e **mapa**.
-- **Sem sangue e sem constrangimento:** esquema limpo, Nico vestido.
-
-**Pulso de luz único:** na cena 16 (o dedinho apertado fica âmbar).
-
----
-
-## 3. Os cortes
-
-| Corte | Cenas | Duração | Cenário |
-|---|---|---|---|
-| **C1 · O caroço** | 1 a 4 | ~18,6 s | Capa no consultório e o esquema das páginas: parede, ponto fraco, dedinho |
-| **C2 · Em pé x deitado** | 5 a 9 | ~17,8 s | Nico de pé, deita com a câmera girando; piada do sofá; pergunta |
-| **C3 · Operar ou observar** | 10 a 14 | ~18,4 s | Bifurcação vista do alto, placas, o "mas" da Lupa |
-| **C4 · Quando é urgência** | 15 a 19 | ~21,1 s | Hérnia presa (pulso), pronto-socorro, CTA e aviso |
-
----
-
-## 4. Cena a cena
-
-Legenda: **Montagem** · **Direção** · **Foto** (plano, ângulo, câmera, lente, por quê) · **Rótulo e som**. Popups e chamadas acima de y1380.
+## 3. Cena a cena
 
 ### C1 · O caroço
 
-**1 · gancho (Nico, 4,3 s):** "Tenho um caroço na virilha que quase não dói. Preciso operar?"
-| | |
-|---|---|
-| Montagem | 0,0 a 4,3 s. Sai: corte seco |
-| Direção | QUADRO 0 = CAPA. Consultório. Nico de pé, mão direita sobre a virilha direita por cima da calça, cara de dúvida para a lente. Pergunta inteira no alto. Zeca desfocado ao fundo, encostado na parede. |
-| Foto | **PA (corta no meio da coxa: a mão na virilha fica no quadro), nível do olhar.** Estático no quadro 0; push-in de 3% depois. Lente 35 mm. Por que: PA é o plano que mostra rosto e virilha juntos, sem close constrangedor |
-| Rótulo e som | **PRECISO OPERAR?**. HUD: mini-silhueta do Nico no canto sup. direito com a virilha direita em menta. Som: `zoom-sai baixo no quadro 0` |
+**1 · gancho** (pipo): "Mãe, que caroço é esse na minha virilha?"
+- **Direção:** CAPA. Pipo de camiseta e bermuda no tapete, olhos arregalados, indicador apontando para o lado de baixo da barriga, por fora da roupa. Círculo 2D menta pulsa sobre a bermuda. A Lupa, de moletom, entra pela borda.
+- **Fotografia:** PI do Pipo, com a Lupa entrando · nível dos olhos do Pipo · quadro 0 = capa, parado 1 s; depois dolly in de 5% em direção ao rosto e à cintura juntos. **Por quê:** Na altura dele, o susto é de criança e o corpo inteiro vestido não constrange. Saída: corte seco.
 
-**2 · acolhe (Lupa, 4,4 s):** "Calma, Nico. Primeiro, o médico confirma no exame se é hérnia."
-| | |
-|---|---|
-| Montagem | 4,3 a 8,7 s. Sai: corte seco |
-| Direção | Lupa entra pela esquerda e para ao lado do Nico (sem contato), indicando a maca com a mão aberta. |
-| Foto | **PM two-shot, nível do olhar.** Estático. Lente 35 mm. Por que: acalma e põe o médico no centro da decisão |
-| Rótulo e som | Sem rótulo. Som: `whoosh-low` |
+**2 · pergunta-lupa** (lupa): "Ele aparece quando você faz força?"
+- **Direção:** A Lupa se ajoelha (um joelho no tapete) até a altura dele. Olha para o círculo e depois para o Pipo.
+- **Fotografia:** PM two-shot · nível dos olhos do Pipo · estático; a Lupa entra no quadro ao ajoelhar. **Por quê:** A médica desce até a criança: a conversa fica sem susto. Saída: corte seco.
 
-**3 · parede (Lupa, 5,3 s):** "A parede da barriga é feita de camadas. Na virilha, tem um ponto mais fraco."
-| | |
-|---|---|
-| Montagem | 8,7 a 14,0 s. Sai: continuidade |
-| Direção | MECANISMO 1 (páginas): a Lupa vira a lupa de lado na altura da virilha do Nico; corte para o esquema em fundo liso: uma fatia da parede da barriga vista de lado, camadas empilhadas (pele, gordura amarela-clara, músculos rosados em faixas, membrana menta de dentro). As camadas se abrem uma a uma como páginas de livro, presas numa lombada à esquerda. No fim, um ponto mais fino brilha suave (sem pulso). |
-| Foto | **PD do esquema, nível do olhar (de lado).** Estático; cada página abre com um passo de 0,4 s. Lente 50 mm. Por que: de lado vemos a espessura de cada camada; as páginas mostram que a parede tem andares e onde ela é fina |
-| Rótulo e som | **PONTO FRACO NA VIRILHA**. HUD: indicador: 1/3 · O QUE É. Som: `unfold a cada página`, `rotulo` |
+**3 · piada** (pipo): "Sim! E some quando eu deito. Ele brinca de esconde-esconde?"
+- **Direção:** Pipo dá um pulinho e cai deitado no sofá, rindo. O círculo some ao deitar. Em 'esconde-esconde', o carocinho de desenho espia atrás da almofada.
+- **Fotografia:** PA do Pipo, no sofá · nível dos olhos do Pipo · estático. **Por quê:** Mostra a pista médica brincando. Saída: a lupa 2D cobre a passagem para a janela redonda.
 
-**4 · o-que-e (Lupa, 4,6 s):** "Na hérnia, um pedacinho de dentro escapa por ali e vira o caroço."
-| | |
-|---|---|
-| Montagem | 14,0 a 18,6 s. Sai: corte seco |
-| Direção | Do lado de dentro, um dedinho bege-claro (gordura/intestino genérico, liso) empurra o ponto fino e atravessa as páginas; do lado de fora, a pele faz o caroço. |
-| Foto | **PD do esquema, nível do olhar.** Dolly in de 4% seguindo o dedinho. Lente 50 mm. Por que: a câmera acompanha o caminho do dedinho até virar o caroço que o Nico sente |
-| Rótulo e som | **HÉRNIA INGUINAL**. Som: `whoosh-low curto`, `pop no caroço` |
+### C2 · A portinha
 
-### C2 · Em pé x deitado
+**4 · nome** (lupa): "Parece hérnia inguinal, filho. É comum em criança."
+- **Direção:** A Lupa segura a lupa na frente da barriga, sem encostar. Na janela: bacia e alças do intestino (anatomia translúcida) atrás de uma parede de blocos, com a passagem fina. Sem genitais; o recorte termina acima deles.
+- **Fotografia:** janela redonda da lupa (2D, diâmetro 700, centro em x 500, y 870) · frontal · a janela nasce do aro da lupa e para; o resto fica desfocado atrás. **Por quê:** A janela é redonda e não engole a tela: sabemos sempre que é a lupa dela. Saída: continuidade (mesma janela).
 
-**5 · surpresa1a (Lupa, 3,8 s):** "Por isso ele costuma crescer quando você fica em pé."
-| | |
-|---|---|
-| Montagem | 18,6 a 22,4 s. Sai: continuidade (mesma cena, mesmo eixo) |
-| Direção | Nico de pé ao lado da maca. Popup redondo (canto sup. esquerdo) com o esquema: o dedinho cheio, caroço maior. Seta amarela para baixo (gravidade). |
-| Foto | **PI (corpo inteiro), nível do olhar.** Estático. Lente 35 mm. Por que: corpo inteiro e de pé deixa claro que a posição importa |
-| Rótulo e som | **CRESCE EM PÉ**. HUD: indicador: 2/3 · EM PÉ X DEITADO. Popup: esquema da virilha, canto sup. esquerdo. Som: `rotulo`, `tick` |
+**5A e 5B · passagem** (lupa): "Antes de nascer, uma passagem aqui deveria fechar. Na sua, ficou uma portinha aberta."
+- **Direção:** 5A: Linha menta tracejada mostra a passagem se fechando: é o que devia acontecer antes de nascer (rótulo ANTES DE NASCER).
+- **Fotografia:** janela redonda da lupa (2D, diâmetro 700, centro em x 500, y 870) · frontal · estático. **Por quê:** Primeiro o normal, para o diferente ser entendido. Saída: continuidade.
+- **Direção:** 5B: Em 'Na sua', a linha se desfaz e aparece a portinha de vaivém entreaberta, que balança de leve.
+- **Fotografia:** janela redonda da lupa (2D, diâmetro 700, centro em x 500, y 870) · 3/4, câmera a 30° da parede · gira 30° para o lado e para. **Por quê:** De lado se vê que há um vão. Saída: corte seco.
 
-**6 · surpresa1b (Lupa, 5,2 s):** "Deitado, muitas vezes ele diminui: o pedacinho volta para dentro."
-| | |
-|---|---|
-| Montagem | 22,4 a 27,6 s. Sai: corte seco |
-| Direção | MECANISMO 2 (câmera deita junto): Nico se deita na maca; a câmera faz roll de 90° acompanhando o corpo, então ele continua "de pé" no quadro enquanto a sala gira. A seta de gravidade agora aponta para a parede; no popup, o dedinho volta para dentro e o caroço some. |
-| Foto | **PI, nível do olhar.** Roll de 90° sincronizado com o deitar (1,2 s), depois estático. Lente 35 mm. Por que: o espectador vê o quarto girar, não o Nico: entende que o que mudou foi a gravidade |
-| Rótulo e som | **DEITADO, DIMINUI**. Popup: esquema, mesmo lugar. Som: `whoosh no roll`, `tick no caroço sumindo` |
+**6 · forca-deita** (lupa): "Com força ou choro, um pedacinho escapa. Deitado e calmo, ele volta."
+- **Direção:** Em cima, FORÇA: mini Pipo vestido pula, seta de pressão, a portinha abre e um pedacinho bege sai; o contorno da roupa ganha o caroço. Embaixo, CALMO: mini Pipo deitado, o pedacinho desliza de volta. Primeiro a de cima, depois a de baixo.
+- **Fotografia:** duas janelas redondas empilhadas (diâmetro 440; centros em y 530 e y 990) · frontal · estático. **Por quê:** No celular, em cima e embaixo compara melhor que lado a lado. Saída: corte seco.
 
-**7 · piada (Zeca, 4,3 s):** "Aparece em pé e some no sofá? Esse caroço é igualzinho a mim!"
-| | |
-|---|---|
-| Montagem | 27,6 a 31,9 s. Sai: corte seco |
-| Direção | Zeca encostado na parede, aponta para o Nico deitado; adesivo 2D de sofá pipoca ao lado dele. Popup só do Zeca. |
-| Foto | **PM, contra-plongée leve (Zeca é alto).** Estático. Lente 35 mm. Por que: o Zeca grande e folgado no quadro combina com a piada de preguiça |
-| Rótulo e som | Sem rótulo. Adesivos: sofá 2D. Som: `pop no sofá` |
+### C3 · Tem que operar
 
-**8 · resposta-piada (Lupa, 2,0 s):** "Pior que é, filho."
-| | |
-|---|---|
-| Montagem | 31,9 a 33,9 s. Sai: corte seco |
-| Direção | Lupa olha o Zeca de canto de olho, meio sorriso; o adesivo do sofá ganha um "zzz". |
-| Foto | **PP, nível do olhar.** Estático. Lente 50 mm. Por que: olhar de mãe fecha a piada sem palavras extras |
-| Rótulo e som | Sem rótulo. Adesivos: zzz 2D. Som: `chime` |
+**7 · sozinho** (pipo): "Então ele vai embora sozinho?"
+- **Direção:** Pipo com as mãos juntas perto do peito, sobrancelhas esperançosas.
+- **Fotografia:** PP do Pipo · nível dos olhos do Pipo · estático. **Por quê:** O rosto carrega a pergunta. Saída: corte seco.
 
-**9 · pergunta (Nico, 2,5 s):** "Tá, mas e aí? Opero ou não opero?"
-| | |
-|---|---|
-| Montagem | 33,9 a 36,4 s. Sai: corte seco para a bifurcação |
-| Direção | Nico senta na beirada da maca (pernas penduradas), levanta a mão. |
-| Foto | **PM, nível do olhar.** Estático. Lente 35 mm. Por que: volta à dúvida do espectador |
-| Rótulo e som | Sem rótulo. Som: `tick` |
+**8 · nao-fecha** (lupa): "Não, filho. Em criança, a hérnia não some com o tempo: tem que operar."
+- **Direção:** A Lupa, ajoelhada, pousa a mão no ombro dele e balança a cabeça com um sorriso calmo. Uma janela pequena no alto mostra a portinha ainda aberta.
+- **Fotografia:** PM two-shot · nível dos olhos do Pipo · push-in de 4%. **Por quê:** A frase mais importante é dita de perto, com carinho e sem rodeio. Saída: corte seco.
 
-### C3 · Operar ou observar
+**9A e 9B · logo** (lupa): "E costuma ser logo: com anestesia, o cirurgião fecha a portinha por um corte pequeno."
+- **Direção:** 9A: O ícone 2D da máscara de anestesia aparece e o carocinho desenhado fecha os olhos, dormindo tranquilo.
+- **Fotografia:** janela redonda da lupa (2D, diâmetro 700, centro em x 500, y 870) · frontal · estático. **Por quê:** Primeiro se sabe que ele dorme, depois se mexe na porta. Saída: continuidade.
+- **Direção:** 9B: Mãos enluvadas encostam a portinha e um ponto menta a prende. ÚNICO pulso de luz; a portinha se funde na parede. Sem incisão, sem agulha.
+- **Fotografia:** janela redonda da lupa (2D, diâmetro 700, centro em x 500, y 870) · 3/4, 20° · dolly in de 6% até o ponto. **Por quê:** A mudança decisiva vista por inteiro, sem cirurgia realista. Saída: a janela fecha em círculo.
 
-**10 · surpresa2a (Lupa, 4,5 s):** "Em homem sem sintoma, observar com o médico costuma ser seguro."
-| | |
-|---|---|
-| Montagem | 36,4 a 40,9 s. Sai: continuidade |
-| Direção | Caminho de blocos visto do alto com uma bifurcação. Nico (pequeno) caminha até ela. Placa: HOMEM SEM SINTOMA → OBSERVAR (caminho com marcos de consulta). |
-| Foto | **PG, plongée forte (quase zenital, 70°).** Grua descendo devagar até a placa. Lente 28 mm. Por que: de cima, a decisão vira um mapa de caminhos fácil de ler |
-| Rótulo e som | **HOMEM SEM SINTOMA: PODE OBSERVAR**. HUD: indicador: 3/3 · OPERAR OU NÃO. Som: `rotulo`, `tap nos passos` |
+### C4 · Em casa
 
-**11 · surpresa2b (Lupa, 4,1 s):** "Se o caroço incomoda, a indicação passa a ser a cirurgia."
-| | |
-|---|---|
-| Montagem | 40,9 a 45,0 s. Sai: continuidade |
-| Direção | A placa gira: COM SINTOMA → OPERAR; a seta do caminho OPERAR acende em menta. |
-| Foto | **PD da placa, nível do olhar.** Estático. Lente 35 mm. Por que: a placa girando mostra que a resposta muda com o sintoma |
-| Rótulo e som | Sem rótulo. Som: `tap na placa` |
+**10 · dormir** (pipo): "E eu vou ter que dormir no hospital?"
+- **Direção:** Pipo abraça a almofada, queixo apoiado nela, boca pequena.
+- **Fotografia:** PM do Pipo · leve plongée (10°) · estático. **Por quê:** Um pouco de cima ele parece menor, na hora da preocupação. Saída: corte seco.
 
-**12 · surpresa2c (Lupa, 4,0 s):** "Já em mulher, a recomendação é operar mesmo sem sintoma."
-| | |
-|---|---|
-| Montagem | 45,0 a 49,0 s. Sai: corte seco |
-| Direção | Segunda placa, MULHER: os dois caminhos se juntam em OPERAR (ícone 2D de mulher na placa; nenhum personagem novo). |
-| Foto | **PD da placa, nível do olhar.** Pan curto da primeira placa para a segunda. Lente 35 mm. Por que: lado a lado, homem e mulher se comparam num pan só |
-| Rótulo e som | **MULHER: OPERAR MESMO SEM SINTOMA**. Som: `rotulo`, `pop` |
+**11 · mesmo-dia** (lupa): "Na maioria das vezes, você volta pra casa no mesmo dia."
+- **Direção:** Pipo no sofá com cobertor. Pela janela, o sol anda um pouco e ainda é o mesmo dia.
+- **Fotografia:** PG da sala · nível dos olhos do Pipo · travelling lateral curto, da janela até o sofá. **Por quê:** A sala da capa volta: ele está em casa. Saída: continuidade.
 
-**13 · mas (Lupa, 2,2 s):** "Mas observar não é esquecer."
-| | |
-|---|---|
-| Montagem | 49,0 a 51,2 s. Sai: corte seco |
-| Direção | Consultório. Lupa firme e gentil, olhando para o Nico (e para a câmera). |
-| Foto | **PP, nível do olhar.** Dolly in de 4%. Lente 50 mm. Por que: o "mas" pede rosto perto |
-| Rótulo e som | **OBSERVAR NÃO É ESQUECER**. Som: `tick` |
+**12 · piada2** (pipo): "A tempo do desenho!"
+- **Direção:** Pipo levanta o controle (cotovelo na frente do corpo), a TV liga num desenho original com o carocinho personagem.
+- **Fotografia:** PM do Pipo, TV de blocos na borda · nível dos olhos do Pipo · dolly in de 3%. **Por quê:** Alívio que o espectador sente junto. Saída: corte seco.
 
-**14 · mas2 (Lupa, 3,6 s):** "Com o tempo, muita gente acaba precisando operar."
-| | |
-|---|---|
-| Montagem | 51,2 a 54,8 s. Sai: corte seco |
-| Direção | Volta à bifurcação vista do alto: o caminho OBSERVAR, com marcos de consulta, encontra o caminho OPERAR lá na frente. |
-| Foto | **PG, zenital.** Grua subindo (revela o encontro dos caminhos). Lente 28 mm. Por que: subir a câmera mostra o que está mais à frente no tempo |
-| Rótulo e som | Sem rótulo. Som: `whoosh-low` |
+### C5 · Alerta e fecho
 
-### C4 · Quando é urgência
+**13 · urgencia** (lupa): "Mas caroço duro, com dor, que não volta, ou vômito? É emergência."
+- **Direção:** Pipo em pé, vestido e calmo. O círculo vira âmbar e para de pulsar. DURO, DOR, NÃO VOLTA e VÔMITO acendem um a um, dois de cada lado (y 420 a 1180). Em 'emergência', a cruz menta acende atrás.
+- **Fotografia:** PI do Pipo ao centro, ícones em volta · nível dos olhos do Pipo · estático. **Por quê:** Lista parada e legível; sem cena de sofrimento. Saída: corte seco.
 
-**15 · pergunta2 (Nico, 2,0 s):** "E se ele ficar preso?"
-| | |
-|---|---|
-| Montagem | 54,8 a 56,8 s. Sai: corte seco |
-| Direção | Nico sentado na maca, sobrancelhas levantadas, mão na virilha. |
-| Foto | **PP, plongée leve.** Estático. Lente 50 mm. Por que: o medo pede rosto perto, visto um pouco de cima |
-| Rótulo e som | Sem rótulo. Som: `tick` |
+**14A e 14B · cta** (zeca): "Comenta CAROÇO e manda pra quem tem um Pipo em casa!"
+- **Direção:** 14A: O Zeca, alto, se abaixa dobrando os joelhos e bagunça o cabelo do Pipo com um giro de punho. Pipo ri.
+- **Fotografia:** PM (Zeca e Pipo) · nível dos olhos do Pipo · tilt curto do Pipo até o rosto do Zeca. **Por quê:** A câmera na altura do caçula faz o irmão chegar de cima. Saída: corte seco.
+- **Direção:** 14B: Zeca aponta para a caixa de comentário 2D, onde CAROÇO é digitado.
+- **Fotografia:** PA (Zeca e Pipo) · nível dos olhos do Pipo · estático. **Por quê:** Caixa e gesto no mesmo quadro. Saída: corte seco.
 
-**16 · surpresa3a (Lupa, 4,8 s):** "Hérnia presa ou estrangulada é urgência, e pede cirurgia logo."
-| | |
-|---|---|
-| Montagem | 56,8 a 61,6 s. Sai: corte seco |
-| Direção | Volta ao esquema das páginas: o ponto fraco aperta o dedinho como um cinto; o dedinho fica âmbar (ÚNICO PULSO DE LUZ do episódio) e um triângulo de alerta amarelo aparece. Sem vermelho, sem sangue. |
-| Foto | **PD do esquema, nível do olhar.** Estático. Lente 50 mm. Por que: a mudança de cor precisa de câmera parada; voltar ao mesmo esquema mostra o que mudou |
-| Rótulo e som | **PRESA: URGÊNCIA**. Som: `pulso (único)`, `rotulo` |
+**15 · fecho** (lupa): "Este vídeo não substitui consulta médica. Sutura em Pixel."
+- **Direção:** A Lupa acena com a lupa (movimento pequeno, do ombro); os dois acenam atrás. Aviso no alto (y 150 a 260).
+- **Fotografia:** PC (Lupa na frente, Pipo e Zeca ao fundo) · nível dos olhos do Pipo · dolly out de 8%. **Por quê:** A família inteira na sala encerra. Saída: fade para o cartão.
 
-**17 · surpresa3b (Lupa, 5,4 s):** "Caroço que não volta, com dor forte, enjoo ou vômito? Pronto-socorro na hora."
-| | |
-|---|---|
-| Montagem | 61,6 a 67,0 s. Sai: corte seco |
-| Direção | Entrada do pronto-socorro de blocos, cruz menta de brilho fixo; Lupa de pé aponta a porta. |
-| Foto | **PG, contra-plongée leve.** Dolly in de 4%. Lente 28 mm. Por que: de baixo, o prédio parece lugar de ajuda e firmeza |
-| Rótulo e som | **PRONTO-SOCORRO NA HORA**. Som: `ding na cruz` |
-
-**18 · cta (Zeca, 3,9 s):** "Comente VIRILHA e mande pra quem vive adiando o médico!"
-| | |
-|---|---|
-| Montagem | 67,0 a 70,9 s. Sai: corte seco |
-| Direção | Consultório. Zeca aponta para uma caixa de comentário 2D no alto; Nico ri ao lado. |
-| Foto | **PM two-shot, nível do olhar.** Estático. Lente 35 mm. Por que: fim alegre; CTA só nos 2 últimos beats |
-| Rótulo e som | **COMENTE: VIRILHA**. Adesivos: caixa de comentário 2D. Som: `pop`, `ding` |
-
-**19 · fecho (Lupa, 5,0 s):** "Este vídeo não substitui consulta médica. Quem decide é o seu cirurgião."
-| | |
-|---|---|
-| Montagem | 70,9 a 75,9 s. Sai: fade curto no fim |
-| Direção | Lupa acena com a lupa; Nico e Zeca ao fundo. Aviso escrito no alto (y 150 a 260). |
-| Foto | **PM, nível do olhar.** Dolly out leve. Lente 35 mm. Por que: fecho calmo com a médica no centro |
-| Rótulo e som | Sem rótulo. Som: `marca` |
+**16 · cartão final:** HÉRNIA / HERNIA digitado em branco, sublinhado menta ondulado, linha branca e @suturaempixel (EN @sutureinpixels) com o aviso de IA.
 
 ---
 
-## 5. O que existe e o que falta modelar
-Já existe: Nico v4, Lupa v3, Zeca v3, `cenario_sala_v1` (maca), popups redondos, caixa de comentário (Ep. 06). A entrada do pronto-socorro está prevista no Ep. 06.
-Falta (ver `modelosNovos[]`): **esquema da parede em páginas**, **dedinho** (3 estados), **caminho com bifurcação e placas**, **roll de câmera** preso ao quadril do Nico, **poses** (Nico com mão na virilha, Nico deitando, Nico sentado, Zeca encostado apontando) e adesivos (sofá, zzz, alerta, seta de gravidade).
+## 4. Capa
 
-## 6. Testes antes de renderizar
-| Risco | Teste em quadro isolado |
+Quadro 0 = plano 1. Só a pergunta **CAROÇO NA VIRILHA?** (EN: **A LUMP IN THE GROIN?**), em duas linhas, centralizada, y 330 a 540. Pipo inteiro, vestido, com o círculo menta sobre a bermuda, e a Lupa na borda, em y 600 a 1350. Sem HUD, popup, legenda ou título extra. Embutida no MP4.
+
+## 5. Popups, textos e PT/EN
+
+- **Popup do Pipo** nas duas piadas (3 e 12). **Popup da Lupa** nas janelas grandes (4, 5 e 9); no 6 não há popup, para as duas janelas caberem.
+- **Indicador de etapa** no alto à esquerda; silhueta pequena e vestida do corpo, com o lado marcado, quando a janela está aberta.
+- **Textos:** todos por chave em `04-decupagem.json` (`textos.pt` e `textos.en`), que vira `text.ts` na fase de código.
+- **Uma só animação:** cada ação começa numa palavra-marca de cada idioma; o plano estica ou encolhe com a voz. Plano acima de 6 s se divide.
+
+## 6. Modelos novos (a Direção/Modelagem constrói)
+
+1. **sala-da-casa-do-pipo** (novo; gancho, piada, mesmo-dia, urgencia, fecho): Sala de blocos: tapete, sofá com almofada e cobertor, TV, janela com sol; fundo azul-petróleo.
+2. **poses-do-pipo-vestido** (ajuste; gancho, piada, sozinho, dormir, mesmo-dia, urgencia): pipo_v3 com camiseta e bermuda: apontar por fora da roupa, pulinho, deitar, mãos juntas, abraçar almofada, erguer controle. Dedos dobrados em cópia local (malha rígida).
+3. **lupa-ajoelhada-de-moletom** (ajuste; pergunta-lupa, nome, nao-fecha): lupa_v3 com traje moletom; um joelho no chão; mão no ombro.
+4. **bacia-e-intestino-bp3d** (reaproveitar e conferir; nome, passagem, logo): BodyParts3D: ossos do quadril, sacro, alças do intestino delgado (já extraídos nos eps. 06 e 14), reduzidos para proporção de criança; músculos da parede do abdômen se existirem no pacote (conferir). Sem genitais.
+5. **parede-com-passagem-e-portinha** (novo; passagem, forca-deita, nao-fecha, logo): Parede de blocos translúcida sobre a anatomia, canal fino em diagonal (canal inguinal) e portinha de vaivém menta; alça bege que sai e volta.
+6. **mini-pipo-vestido** (reaproveitar; forca-deita): Versão pequena do pipo_v3 nas duas janelas: pulando e deitado.
+7. **mao-enluvada-e-ponto** (ajuste; logo): maos.glb; ponto menta que se desenha, sem agulha.
+8. **adesivos-2D** (novo; gancho, piada, logo, urgencia, cta, piada2): Círculo do caroço, carocinho com carinha, almofada, máscara de anestesia, quatro ícones de alerta, cruz menta, desenho da TV (original), caixa de comentário.
+
+## 7. Análise prévia: takes, câmera, corpo e riscos
+
+- **Takes:** sala (1 a 3, 7, 8, 10 a 15) e janela da lupa (4 a 6, 9). A janela é uma segunda cena 3D mascarada em círculo, desenhada por cima da sala.
+- **Câmera:** uma altura só (olhos do pipo_v3, a medir); o que muda é distância e um tilt ou travelling curto.
+- **Corpo 3D:** medir joelho e ombro da Lupa ajoelhada, mão no ombro e a mão do Zeca no cabelo.
+- **Anatomia:** o BodyParts3D é de adulto; na criança o canal é curto. O desenho é didático e estilizado, com ossos e alças reais só para orientar.
+
+| Risco | Como evitar e testar em quadro isolado |
 |---|---|
-| Mão do Nico na virilha parecer gesto impróprio | capa em 2 versões: mão espalmada de lado na virilha x dois dedos apontando; escolher a mais neutra |
-| Nico deitando (transição de pé → deitado) | 4 quadros (0, 0,4, 0,8, 1,2 s); conferir joelho, quadril e pernas fora da maca |
-| Roll da câmera enjoar | testar 1,2 s e 1,8 s; se enjoar, trocar por corte seco com o popup |
-| Páginas atravessando umas às outras | 3 quadros (fechado, meio, aberto) |
-| Lado certo (virilha direita do Nico = esquerda da tela) | mini-silhueta conferida |
-| Safe zone | máscara y1380 em todos |
-
-## 7. Riscos e dúvidas para o Tulio
-1. **Pose da capa.** Mão na virilha é o gesto natural do tema, mas pode soar estranho. **Recomendo** mão espalmada de lado, por cima da calça, com PA (sem close). Alternativa: Nico apontando com dois dedos.
-2. **Roll de 90°.** É o movimento novo do episódio. **Recomendo** 1,2 s com whoosh; se ficar enjoativo no teste, corte seco.
-3. **Mulher no mapa.** Uso só um ícone 2D na placa (sem personagem novo). Ok, ou prefere uma personagem do elenco?
-4. **Pronto-socorro.** Se o do Ep. 06 já estiver modelado, reaproveito; senão, faço um igual de estilo.
+| Imagem constrangedora com criança | Sempre vestido, sem close na virilha, sem toque, sem genitais; a Direção confere cada still da sala e da janela. |
+| Cotovelo da Lupa dobrando para dentro ou lupa atravessando o Pipo | Lupa em pose fixa por plano, afastada da barriga; só o ombro gira. Zoom no cotovelo nos planos 2, 4, 8 e 15. |
+| Joelho da Lupa afundando no tapete ou pernas cruzando | Still de lado no 2 e no 8; se falhar, Lupa sentada no banquinho. |
+| Mão do Zeca atravessando o cabelo do Pipo | Mão parando na superfície; se falhar, só o gesto perto, com o cabelo mexendo. |
+| Mão no ombro, abraço na almofada e controle atravessando corpo | Quadros isolados com zoom; simplificar a pose se preciso. |
+| Pipo atravessando sofá ou cobertor | Cobertor cobre as pernas; deitar mostrado em 3 quadros-chave. |
+| Janela redonda pequena demais no 6 | Still no tamanho do celular; a de baixo termina em y 1210, acima da legenda. |
+| Bacia de adulto parecer errada em criança | Escalar por partes e simplificar; revisão da Direção. |

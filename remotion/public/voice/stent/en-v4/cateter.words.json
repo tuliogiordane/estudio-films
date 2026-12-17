@@ -1,0 +1,71 @@
+{
+ "text": "A thin catheter travels up the arteries of the arm to the heart.",
+ "duration": 4.0,
+ "words": [
+  {
+   "t": 0.0,
+   "d": 0.16,
+   "text": "A"
+  },
+  {
+   "t": 0.16,
+   "d": 0.32,
+   "text": "thin"
+  },
+  {
+   "t": 0.48,
+   "d": 0.64,
+   "text": "catheter"
+  },
+  {
+   "t": 1.12,
+   "d": 0.48,
+   "text": "travels"
+  },
+  {
+   "t": 1.6,
+   "d": 0.24,
+   "text": "up"
+  },
+  {
+   "t": 1.84,
+   "d": 0.16,
+   "text": "the"
+  },
+  {
+   "t": 2.0,
+   "d": 0.44,
+   "text": "arteries"
+  },
+  {
+   "t": 2.44,
+   "d": 0.12,
+   "text": "of"
+  },
+  {
+   "t": 2.56,
+   "d": 0.16,
+   "text": "the"
+  },
+  {
+   "t": 2.72,
+   "d": 0.48,
+   "text": "arm"
+  },
+  {
+   "t": 3.2,
+   "d": 0.12,
+   "text": "to"
+  },
+  {
+   "t": 3.32,
+   "d": 0.12,
+   "text": "the"
+  },
+  {
+   "t": 3.44,
+   "d": 0.56,
+   "text": "heart."
+  }
+ ]
+}

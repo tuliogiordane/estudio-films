@@ -1,0 +1,41 @@
+{
+ "text": "It comes suddenly, strong, and in waves.",
+ "duration": 3.52,
+ "words": [
+  {
+   "t": 0.137,
+   "d": 0.103,
+   "text": "It"
+  },
+  {
+   "t": 0.24,
+   "d": 0.32,
+   "text": "comes"
+  },
+  {
+   "t": 0.56,
+   "d": 0.96,
+   "text": "suddenly,"
+  },
+  {
+   "t": 1.52,
+   "d": 0.88,
+   "text": "strong,"
+  },
+  {
+   "t": 2.4,
+   "d": 0.24,
+   "text": "and"
+  },
+  {
+   "t": 2.64,
+   "d": 0.16,
+   "text": "in"
+  },
+  {
+   "t": 2.8,
+   "d": 0.72,
+   "text": "waves."
+  }
+ ]
+}

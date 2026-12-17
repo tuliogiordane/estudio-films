@@ -1,0 +1,76 @@
+{
+ "text": "A equipe tira um pouco deles e planta onde o cabelo é mais ralo.",
+ "duration": 4.16,
+ "words": [
+  {
+   "t": 0.0,
+   "d": 0.16,
+   "text": "A"
+  },
+  {
+   "t": 0.16,
+   "d": 0.48,
+   "text": "equipe"
+  },
+  {
+   "t": 0.64,
+   "d": 0.32,
+   "text": "tira"
+  },
+  {
+   "t": 0.96,
+   "d": 0.133,
+   "text": "um"
+  },
+  {
+   "t": 1.093,
+   "d": 0.267,
+   "text": "pouco"
+  },
+  {
+   "t": 1.36,
+   "d": 0.56,
+   "text": "deles"
+  },
+  {
+   "t": 1.92,
+   "d": 0.2,
+   "text": "e"
+  },
+  {
+   "t": 2.12,
+   "d": 0.48,
+   "text": "planta"
+  },
+  {
+   "t": 2.6,
+   "d": 0.147,
+   "text": "onde"
+  },
+  {
+   "t": 2.747,
+   "d": 0.053,
+   "text": "o"
+  },
+  {
+   "t": 2.8,
+   "d": 0.373,
+   "text": "cabelo"
+  },
+  {
+   "t": 3.173,
+   "d": 0.067,
+   "text": "é"
+  },
+  {
+   "t": 3.24,
+   "d": 0.28,
+   "text": "mais"
+  },
+  {
+   "t": 3.52,
+   "d": 0.64,
+   "text": "ralo."
+  }
+ ]
+}

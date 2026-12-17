@@ -1,0 +1,66 @@
+{
+ "text": "The ureter, the tube that carries urine, is sewn into the bladder.",
+ "duration": 4.32,
+ "words": [
+  {
+   "t": 0.0,
+   "d": 0.24,
+   "text": "The"
+  },
+  {
+   "t": 0.24,
+   "d": 0.8,
+   "text": "ureter,"
+  },
+  {
+   "t": 1.04,
+   "d": 0.16,
+   "text": "the"
+  },
+  {
+   "t": 1.2,
+   "d": 0.24,
+   "text": "tube"
+  },
+  {
+   "t": 1.44,
+   "d": 0.16,
+   "text": "that"
+  },
+  {
+   "t": 1.6,
+   "d": 0.4,
+   "text": "carries"
+  },
+  {
+   "t": 2.0,
+   "d": 0.76,
+   "text": "urine,"
+  },
+  {
+   "t": 2.76,
+   "d": 0.2,
+   "text": "is"
+  },
+  {
+   "t": 2.96,
+   "d": 0.44,
+   "text": "sewn"
+  },
+  {
+   "t": 3.4,
+   "d": 0.16,
+   "text": "into"
+  },
+  {
+   "t": 3.56,
+   "d": 0.12,
+   "text": "the"
+  },
+  {
+   "t": 3.68,
+   "d": 0.64,
+   "text": "bladder."
+  }
+ ]
+}

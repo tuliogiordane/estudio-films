@@ -1,0 +1,31 @@
+{
+ "text": "Então ele vai embora sozinho?",
+ "duration": 2.24,
+ "words": [
+  {
+   "t": 0.267,
+   "d": 0.213,
+   "text": "Então"
+  },
+  {
+   "t": 0.48,
+   "d": 0.2,
+   "text": "ele"
+  },
+  {
+   "t": 0.68,
+   "d": 0.24,
+   "text": "vai"
+  },
+  {
+   "t": 0.92,
+   "d": 0.36,
+   "text": "embora"
+  },
+  {
+   "t": 1.28,
+   "d": 0.96,
+   "text": "sozinho?"
+  }
+ ]
+}

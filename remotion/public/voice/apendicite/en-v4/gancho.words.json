@@ -1,0 +1,71 @@
+{
+ "text": "Mom, Pipo is complaining about a strange belly ache. Could it be appendicitis?",
+ "duration": 5.28,
+ "words": [
+  {
+   "t": 0.16,
+   "d": 0.72,
+   "text": "Mom,"
+  },
+  {
+   "t": 0.88,
+   "d": 0.32,
+   "text": "Pipo"
+  },
+  {
+   "t": 1.2,
+   "d": 0.16,
+   "text": "is"
+  },
+  {
+   "t": 1.36,
+   "d": 0.48,
+   "text": "complaining"
+  },
+  {
+   "t": 1.84,
+   "d": 0.16,
+   "text": "about"
+  },
+  {
+   "t": 2.0,
+   "d": 0.2,
+   "text": "a"
+  },
+  {
+   "t": 2.2,
+   "d": 0.44,
+   "text": "strange"
+  },
+  {
+   "t": 2.64,
+   "d": 0.44,
+   "text": "belly"
+  },
+  {
+   "t": 3.08,
+   "d": 0.6,
+   "text": "ache."
+  },
+  {
+   "t": 3.68,
+   "d": 0.12,
+   "text": "Could"
+  },
+  {
+   "t": 3.8,
+   "d": 0.12,
+   "text": "it"
+  },
+  {
+   "t": 3.92,
+   "d": 0.24,
+   "text": "be"
+  },
+  {
+   "t": 4.16,
+   "d": 1.12,
+   "text": "appendicitis?"
+  }
+ ]
+}

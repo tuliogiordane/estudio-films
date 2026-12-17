@@ -1,0 +1,76 @@
+{
+ "text": "Or a very thin tube goes up the urine's own path to the stone.",
+ "duration": 4.56,
+ "words": [
+  {
+   "t": 0.0,
+   "d": 0.56,
+   "text": "Or"
+  },
+  {
+   "t": 0.56,
+   "d": 0.16,
+   "text": "a"
+  },
+  {
+   "t": 0.72,
+   "d": 0.4,
+   "text": "very"
+  },
+  {
+   "t": 1.12,
+   "d": 0.32,
+   "text": "thin"
+  },
+  {
+   "t": 1.44,
+   "d": 0.4,
+   "text": "tube"
+  },
+  {
+   "t": 1.84,
+   "d": 0.32,
+   "text": "goes"
+  },
+  {
+   "t": 2.16,
+   "d": 0.2,
+   "text": "up"
+  },
+  {
+   "t": 2.36,
+   "d": 0.12,
+   "text": "the"
+  },
+  {
+   "t": 2.48,
+   "d": 0.6,
+   "text": "urine's"
+  },
+  {
+   "t": 3.08,
+   "d": 0.2,
+   "text": "own"
+  },
+  {
+   "t": 3.28,
+   "d": 0.4,
+   "text": "path"
+  },
+  {
+   "t": 3.68,
+   "d": 0.12,
+   "text": "to"
+  },
+  {
+   "t": 3.8,
+   "d": 0.12,
+   "text": "the"
+  },
+  {
+   "t": 3.92,
+   "d": 0.64,
+   "text": "stone."
+  }
+ ]
+}

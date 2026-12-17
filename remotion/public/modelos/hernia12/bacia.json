@@ -1,0 +1,28 @@
+{
+ "_nota": "Ep. 12: pontos no espaço do pipo_v3.glb (metros; x = esquerda, y = cima, z = frente). Canal inguinal do lado direito do Pipo.",
+ "eias": [
+  -0.07592,
+  0.55453,
+  0.01161
+ ],
+ "tuberculoPubico": [
+  -0.00933,
+  0.4653,
+  0.01171
+ ],
+ "anelProfundo": [
+  -0.04396,
+  0.52426,
+  0.00996
+ ],
+ "anelSuperficial": [
+  -0.01646,
+  0.47786,
+  0.01426
+ ],
+ "centroBacia": [
+  0.0,
+  0.5125,
+  -0.01715
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "text": "You did well to bring your brother right away, son.",
+ "duration": 2.88,
+ "words": [
+  {
+   "t": 0.08,
+   "d": 0.16,
+   "text": "You"
+  },
+  {
+   "t": 0.24,
+   "d": 0.32,
+   "text": "did"
+  },
+  {
+   "t": 0.56,
+   "d": 0.32,
+   "text": "well"
+  },
+  {
+   "t": 0.88,
+   "d": 0.16,
+   "text": "to"
+  },
+  {
+   "t": 1.04,
+   "d": 0.16,
+   "text": "bring"
+  },
+  {
+   "t": 1.2,
+   "d": 0.12,
+   "text": "your"
+  },
+  {
+   "t": 1.32,
+   "d": 0.4,
+   "text": "brother"
+  },
+  {
+   "t": 1.72,
+   "d": 0.28,
+   "text": "right"
+  },
+  {
+   "t": 2.0,
+   "d": 0.32,
+   "text": "away,"
+  },
+  {
+   "t": 2.32,
+   "d": 0.56,
+   "text": "son."
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "text": "Quando o coração novo bate, a máquina devolve o trabalho a ele.",
+ "duration": 4.4,
+ "words": [
+  {
+   "t": 0.08,
+   "d": 0.267,
+   "text": "Quando"
+  },
+  {
+   "t": 0.347,
+   "d": 0.053,
+   "text": "o"
+  },
+  {
+   "t": 0.4,
+   "d": 0.56,
+   "text": "coração"
+  },
+  {
+   "t": 0.96,
+   "d": 0.4,
+   "text": "novo"
+  },
+  {
+   "t": 1.36,
+   "d": 0.76,
+   "text": "bate,"
+  },
+  {
+   "t": 2.12,
+   "d": 0.2,
+   "text": "a"
+  },
+  {
+   "t": 2.32,
+   "d": 0.48,
+   "text": "máquina"
+  },
+  {
+   "t": 2.8,
+   "d": 0.52,
+   "text": "devolve"
+  },
+  {
+   "t": 3.32,
+   "d": 0.08,
+   "text": "o"
+  },
+  {
+   "t": 3.4,
+   "d": 0.4,
+   "text": "trabalho"
+  },
+  {
+   "t": 3.8,
+   "d": 0.12,
+   "text": "a"
+  },
+  {
+   "t": 3.92,
+   "d": 0.48,
+   "text": "ele."
+  }
+ ]
+}

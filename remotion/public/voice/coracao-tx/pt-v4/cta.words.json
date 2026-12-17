@@ -1,0 +1,56 @@
+{
+ "text": "Comenta BATIDA e manda pra quem tem um coração curioso!",
+ "duration": 3.28,
+ "words": [
+  {
+   "t": 0.08,
+   "d": 0.48,
+   "text": "Comenta"
+  },
+  {
+   "t": 0.56,
+   "d": 0.48,
+   "text": "BATIDA"
+  },
+  {
+   "t": 1.04,
+   "d": 0.2,
+   "text": "e"
+  },
+  {
+   "t": 1.24,
+   "d": 0.2,
+   "text": "manda"
+  },
+  {
+   "t": 1.44,
+   "d": 0.133,
+   "text": "pra"
+  },
+  {
+   "t": 1.573,
+   "d": 0.147,
+   "text": "quem"
+  },
+  {
+   "t": 1.72,
+   "d": 0.08,
+   "text": "tem"
+  },
+  {
+   "t": 1.8,
+   "d": 0.12,
+   "text": "um"
+  },
+  {
+   "t": 1.92,
+   "d": 0.48,
+   "text": "coração"
+  },
+  {
+   "t": 2.4,
+   "d": 0.88,
+   "text": "curioso!"
+  }
+ ]
+}

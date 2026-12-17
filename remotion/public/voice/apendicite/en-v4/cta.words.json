@@ -1,0 +1,61 @@
+{
+ "text": "Comment BELLY and send this to anyone who looks after kids!",
+ "duration": 3.28,
+ "words": [
+  {
+   "t": 0.08,
+   "d": 0.32,
+   "text": "Comment"
+  },
+  {
+   "t": 0.4,
+   "d": 0.4,
+   "text": "BELLY"
+  },
+  {
+   "t": 0.8,
+   "d": 0.24,
+   "text": "and"
+  },
+  {
+   "t": 1.04,
+   "d": 0.16,
+   "text": "send"
+  },
+  {
+   "t": 1.2,
+   "d": 0.28,
+   "text": "this"
+  },
+  {
+   "t": 1.48,
+   "d": 0.2,
+   "text": "to"
+  },
+  {
+   "t": 1.68,
+   "d": 0.4,
+   "text": "anyone"
+  },
+  {
+   "t": 2.08,
+   "d": 0.16,
+   "text": "who"
+  },
+  {
+   "t": 2.24,
+   "d": 0.16,
+   "text": "looks"
+  },
+  {
+   "t": 2.4,
+   "d": 0.32,
+   "text": "after"
+  },
+  {
+   "t": 2.72,
+   "d": 0.56,
+   "text": "kids!"
+  }
+ ]
+}

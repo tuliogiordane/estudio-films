@@ -1,0 +1,61 @@
+{
+ "text": "Imagine someone replacing a lens inside your eye, while you're awake?",
+ "duration": 4.173,
+ "words": [
+  {
+   "t": 0.03,
+   "d": 0.48,
+   "text": "Imagine"
+  },
+  {
+   "t": 0.51,
+   "d": 0.4,
+   "text": "someone"
+  },
+  {
+   "t": 0.91,
+   "d": 0.48,
+   "text": "replacing"
+  },
+  {
+   "t": 1.39,
+   "d": 0.16,
+   "text": "a"
+  },
+  {
+   "t": 1.55,
+   "d": 0.52,
+   "text": "lens"
+  },
+  {
+   "t": 2.07,
+   "d": 0.28,
+   "text": "inside"
+  },
+  {
+   "t": 2.35,
+   "d": 0.16,
+   "text": "your"
+  },
+  {
+   "t": 2.51,
+   "d": 0.64,
+   "text": "eye,"
+  },
+  {
+   "t": 3.15,
+   "d": 0.24,
+   "text": "while"
+  },
+  {
+   "t": 3.39,
+   "d": 0.16,
+   "text": "you're"
+  },
+  {
+   "t": 3.55,
+   "d": 0.623,
+   "text": "awake?"
+  }
+ ]
+}

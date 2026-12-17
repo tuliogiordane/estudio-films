@@ -1,0 +1,46 @@
+{
+ "text": "The standard treatment is removing the appendix: appendectomy.",
+ "duration": 4.0,
+ "words": [
+  {
+   "t": 0.137,
+   "d": 0.223,
+   "text": "The"
+  },
+  {
+   "t": 0.36,
+   "d": 0.28,
+   "text": "standard"
+  },
+  {
+   "t": 0.64,
+   "d": 0.56,
+   "text": "treatment"
+  },
+  {
+   "t": 1.2,
+   "d": 0.16,
+   "text": "is"
+  },
+  {
+   "t": 1.36,
+   "d": 0.44,
+   "text": "removing"
+  },
+  {
+   "t": 1.8,
+   "d": 0.12,
+   "text": "the"
+  },
+  {
+   "t": 1.92,
+   "d": 1.04,
+   "text": "appendix:"
+  },
+  {
+   "t": 2.96,
+   "d": 1.04,
+   "text": "appendectomy."
+  }
+ ]
+}

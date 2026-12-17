@@ -1,0 +1,66 @@
+{
+ "text": "Este vídeo é educativo e não substitui consulta médica. Sutura em Pixel.",
+ "duration": 5.68,
+ "words": [
+  {
+   "t": 0.267,
+   "d": 0.133,
+   "text": "Este"
+  },
+  {
+   "t": 0.4,
+   "d": 0.36,
+   "text": "vídeo"
+  },
+  {
+   "t": 0.76,
+   "d": 0.16,
+   "text": "é"
+  },
+  {
+   "t": 0.92,
+   "d": 0.76,
+   "text": "educativo"
+  },
+  {
+   "t": 1.68,
+   "d": 0.24,
+   "text": "e"
+  },
+  {
+   "t": 1.92,
+   "d": 0.24,
+   "text": "não"
+  },
+  {
+   "t": 2.16,
+   "d": 0.56,
+   "text": "substitui"
+  },
+  {
+   "t": 2.72,
+   "d": 0.48,
+   "text": "consulta"
+  },
+  {
+   "t": 3.2,
+   "d": 0.96,
+   "text": "médica."
+  },
+  {
+   "t": 4.16,
+   "d": 0.56,
+   "text": "Sutura"
+  },
+  {
+   "t": 4.72,
+   "d": 0.16,
+   "text": "em"
+  },
+  {
+   "t": 4.88,
+   "d": 0.8,
+   "text": "Pixel."
+  }
+ ]
+}

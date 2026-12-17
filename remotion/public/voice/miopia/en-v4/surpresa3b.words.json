@@ -1,0 +1,66 @@
+{
+ "text": "In PRK, nothing is opened: the laser works right on the surface.",
+ "duration": 4.88,
+ "words": [
+  {
+   "t": 0.0,
+   "d": 0.24,
+   "text": "In"
+  },
+  {
+   "t": 0.24,
+   "d": 1.2,
+   "text": "PRK,"
+  },
+  {
+   "t": 1.44,
+   "d": 0.4,
+   "text": "nothing"
+  },
+  {
+   "t": 1.84,
+   "d": 0.16,
+   "text": "is"
+  },
+  {
+   "t": 2.0,
+   "d": 0.76,
+   "text": "opened:"
+  },
+  {
+   "t": 2.76,
+   "d": 0.12,
+   "text": "the"
+  },
+  {
+   "t": 2.88,
+   "d": 0.4,
+   "text": "laser"
+  },
+  {
+   "t": 3.28,
+   "d": 0.4,
+   "text": "works"
+  },
+  {
+   "t": 3.68,
+   "d": 0.24,
+   "text": "right"
+  },
+  {
+   "t": 3.92,
+   "d": 0.12,
+   "text": "on"
+  },
+  {
+   "t": 4.04,
+   "d": 0.12,
+   "text": "the"
+  },
+  {
+   "t": 4.16,
+   "d": 0.72,
+   "text": "surface."
+  }
+ ]
+}

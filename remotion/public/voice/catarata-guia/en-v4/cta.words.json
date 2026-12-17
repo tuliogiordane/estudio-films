@@ -1,0 +1,56 @@
+{
+ "text": "If you want to understand more, comment the word LENS.",
+ "duration": 3.781,
+ "words": [
+  {
+   "t": 0.107,
+   "d": 0.2,
+   "text": "If"
+  },
+  {
+   "t": 0.307,
+   "d": 0.12,
+   "text": "you"
+  },
+  {
+   "t": 0.427,
+   "d": 0.2,
+   "text": "want"
+  },
+  {
+   "t": 0.627,
+   "d": 0.12,
+   "text": "to"
+  },
+  {
+   "t": 0.747,
+   "d": 0.56,
+   "text": "understand"
+  },
+  {
+   "t": 1.307,
+   "d": 0.64,
+   "text": "more,"
+  },
+  {
+   "t": 1.947,
+   "d": 0.4,
+   "text": "comment"
+  },
+  {
+   "t": 2.347,
+   "d": 0.16,
+   "text": "the"
+  },
+  {
+   "t": 2.507,
+   "d": 0.56,
+   "text": "word"
+  },
+  {
+   "t": 3.067,
+   "d": 0.715,
+   "text": "LENS."
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "text": "He has to be awake for the tests. Whether he sleeps at the start and end depends on the team.",
+ "duration": 5.6,
+ "words": [
+  {
+   "t": 0.0,
+   "d": 0.24,
+   "text": "He"
+  },
+  {
+   "t": 0.24,
+   "d": 0.32,
+   "text": "has"
+  },
+  {
+   "t": 0.56,
+   "d": 0.12,
+   "text": "to"
+  },
+  {
+   "t": 0.68,
+   "d": 0.12,
+   "text": "be"
+  },
+  {
+   "t": 0.8,
+   "d": 0.36,
+   "text": "awake"
+  },
+  {
+   "t": 1.16,
+   "d": 0.12,
+   "text": "for"
+  },
+  {
+   "t": 1.28,
+   "d": 0.08,
+   "text": "the"
+  },
+  {
+   "t": 1.36,
+   "d": 0.96,
+   "text": "tests."
+  },
+  {
+   "t": 2.32,
+   "d": 0.24,
+   "text": "Whether"
+  },
+  {
+   "t": 2.56,
+   "d": 0.28,
+   "text": "he"
+  },
+  {
+   "t": 2.84,
+   "d": 0.24,
+   "text": "sleeps"
+  },
+  {
+   "t": 3.08,
+   "d": 0.12,
+   "text": "at"
+  },
+  {
+   "t": 3.2,
+   "d": 0.28,
+   "text": "the"
+  },
+  {
+   "t": 3.48,
+   "d": 0.28,
+   "text": "start"
+  },
+  {
+   "t": 3.76,
+   "d": 0.16,
+   "text": "and"
+  },
+  {
+   "t": 3.92,
+   "d": 0.4,
+   "text": "end"
+  },
+  {
+   "t": 4.32,
+   "d": 0.44,
+   "text": "depends"
+  },
+  {
+   "t": 4.76,
+   "d": 0.12,
+   "text": "on"
+  },
+  {
+   "t": 4.88,
+   "d": 0.08,
+   "text": "the"
+  },
+  {
+   "t": 4.96,
+   "d": 0.64,
+   "text": "team."
+  }
+ ]
+}

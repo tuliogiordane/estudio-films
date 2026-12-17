@@ -1,0 +1,46 @@
+{
+ "text": "The pain usually starts near the belly button.",
+ "duration": 2.88,
+ "words": [
+  {
+   "t": 0.16,
+   "d": 0.16,
+   "text": "The"
+  },
+  {
+   "t": 0.32,
+   "d": 0.4,
+   "text": "pain"
+  },
+  {
+   "t": 0.72,
+   "d": 0.48,
+   "text": "usually"
+  },
+  {
+   "t": 1.2,
+   "d": 0.4,
+   "text": "starts"
+  },
+  {
+   "t": 1.6,
+   "d": 0.16,
+   "text": "near"
+  },
+  {
+   "t": 1.76,
+   "d": 0.16,
+   "text": "the"
+  },
+  {
+   "t": 1.92,
+   "d": 0.24,
+   "text": "belly"
+  },
+  {
+   "t": 2.16,
+   "d": 0.72,
+   "text": "button."
+  }
+ ]
+}

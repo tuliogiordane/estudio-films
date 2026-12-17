@@ -1,0 +1,46 @@
+{
+ "text": "Relax, that's normal. Months later, they grow back.",
+ "duration": 3.84,
+ "words": [
+  {
+   "t": 0.16,
+   "d": 0.88,
+   "text": "Relax,"
+  },
+  {
+   "t": 1.04,
+   "d": 0.48,
+   "text": "that's"
+  },
+  {
+   "t": 1.52,
+   "d": 0.64,
+   "text": "normal."
+  },
+  {
+   "t": 2.16,
+   "d": 0.32,
+   "text": "Months"
+  },
+  {
+   "t": 2.48,
+   "d": 0.48,
+   "text": "later,"
+  },
+  {
+   "t": 2.96,
+   "d": 0.24,
+   "text": "they"
+  },
+  {
+   "t": 3.2,
+   "d": 0.16,
+   "text": "grow"
+  },
+  {
+   "t": 3.36,
+   "d": 0.48,
+   "text": "back."
+  }
+ ]
+}

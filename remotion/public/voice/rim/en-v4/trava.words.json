@@ -1,0 +1,81 @@
+{
+ "text": "When it gets stuck along the way, urine can't flow properly, and the pain begins.",
+ "duration": 5.12,
+ "words": [
+  {
+   "t": 0.0,
+   "d": 0.2,
+   "text": "When"
+  },
+  {
+   "t": 0.2,
+   "d": 0.12,
+   "text": "it"
+  },
+  {
+   "t": 0.32,
+   "d": 0.24,
+   "text": "gets"
+  },
+  {
+   "t": 0.56,
+   "d": 0.32,
+   "text": "stuck"
+  },
+  {
+   "t": 0.88,
+   "d": 0.28,
+   "text": "along"
+  },
+  {
+   "t": 1.16,
+   "d": 0.12,
+   "text": "the"
+  },
+  {
+   "t": 1.28,
+   "d": 0.64,
+   "text": "way,"
+  },
+  {
+   "t": 1.92,
+   "d": 0.52,
+   "text": "urine"
+  },
+  {
+   "t": 2.44,
+   "d": 0.28,
+   "text": "can't"
+  },
+  {
+   "t": 2.72,
+   "d": 0.32,
+   "text": "flow"
+  },
+  {
+   "t": 3.04,
+   "d": 0.76,
+   "text": "properly,"
+  },
+  {
+   "t": 3.8,
+   "d": 0.12,
+   "text": "and"
+  },
+  {
+   "t": 3.92,
+   "d": 0.16,
+   "text": "the"
+  },
+  {
+   "t": 4.08,
+   "d": 0.32,
+   "text": "pain"
+  },
+  {
+   "t": 4.4,
+   "d": 0.72,
+   "text": "begins."
+  }
+ ]
+}

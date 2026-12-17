@@ -1,0 +1,61 @@
+{
+ "text": "Mas febre, calafrio ou dor forte demais pedem atendimento na hora.",
+ "duration": 5.28,
+ "words": [
+  {
+   "t": 0.08,
+   "d": 0.32,
+   "text": "Mas"
+  },
+  {
+   "t": 0.4,
+   "d": 0.72,
+   "text": "febre,"
+  },
+  {
+   "t": 1.12,
+   "d": 0.8,
+   "text": "calafrio"
+  },
+  {
+   "t": 1.92,
+   "d": 0.16,
+   "text": "ou"
+  },
+  {
+   "t": 2.08,
+   "d": 0.32,
+   "text": "dor"
+  },
+  {
+   "t": 2.4,
+   "d": 0.44,
+   "text": "forte"
+  },
+  {
+   "t": 2.84,
+   "d": 0.52,
+   "text": "demais"
+  },
+  {
+   "t": 3.36,
+   "d": 0.32,
+   "text": "pedem"
+  },
+  {
+   "t": 3.68,
+   "d": 0.64,
+   "text": "atendimento"
+  },
+  {
+   "t": 4.32,
+   "d": 0.24,
+   "text": "na"
+  },
+  {
+   "t": 4.56,
+   "d": 0.72,
+   "text": "hora."
+  }
+ ]
+}

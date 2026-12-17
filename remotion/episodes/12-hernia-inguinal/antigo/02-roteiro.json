@@ -1,0 +1,269 @@
+{
+  "_nota": "Roteiro do episódio 12 (hérnia inguinal), REVISADO pela Direção (Opus) em 2026-12-10 após auditoria de fatos: ver 03-direcao-roteiro.md. Paciente: Nico (adulto, o 'você' do canal). Lupa explica. Zeca (filho da Lupa, amigo do Nico) faz a única piada e o CTA. Só PT-BR. Cada fato tem 2 fontes lidas (sources/hernia-inguinal.md). Validar com --platform tiktok. Vozes: ElevenLabs eleven_v4 (Nico = Marcio, aprovado em 2026-12-08). Pendente: revisão de um cirurgião geral antes de publicar.",
+  "voices": {
+    "model": "eleven_v4",
+    "lupa": {
+      "nome": "Raquel",
+      "id": "GDzHdQOi6jjf8zaXhCYD"
+    },
+    "zeca": {
+      "nome": "Andre Luiz",
+      "id": "71UaF1rBHO8vXlliAqQg"
+    },
+    "nico": {
+      "nome": "Marcio - Viral Hook Narrator",
+      "id": "plASsyS7JE6GCAvx9uIc",
+      "nota": "Escolhido pelo Tulio em 2026-12-08 (memória locucao-final-elevenlabs). Precisa estar em My Voices para a API."
+    }
+  },
+  "baseRate": "+0%",
+  "mecanismoDeRevelacao": "Parede que abre como páginas de livro + câmera que deita junto com o Nico. A parede da virilha é mostrada como camadas empilhadas, vistas de lado, que se abrem uma a uma como páginas; no ponto fraco, um 'dedinho' de dentro empurra e vira o caroço. Quando o Nico deita, a câmera gira junto com ele (roll de 90°), e a seta da gravidade mostra o caroço voltando. Detalhes em 04c-plano-direcao.md.",
+  "cenasNovas": [
+    "nico-consultorio: Nico de pé no consultório da Lupa, mão sobre a virilha direita por cima da calça; Zeca encostado na parede.",
+    "parede-paginas: fatia da parede da barriga na virilha, de lado: pele, gordura, músculos e a membrana de dentro, em camadas que se abrem como páginas; o ponto fraco e o 'dedinho' que escapa.",
+    "nico-maca-roll: Nico de pé ao lado da maca e depois deitado; câmera gira junto (roll); seta de gravidade.",
+    "bifurcacao: caminho de blocos com bifurcação e placas OBSERVAR e OPERAR; Nico caminha até a bifurcação.",
+    "anel-apertado: o mesmo esquema de camadas, com o ponto fraco apertando o 'dedinho' (cor âmbar, sem sangue) e ícone de alerta.",
+    "pronto-socorro: entrada de pronto-socorro de blocos, cruz menta (modelo previsto no Ep. 06)."
+  ],
+  "beats": [
+    {
+      "id": "gancho",
+      "estrutura": "gancho",
+      "quem": "nico",
+      "scene": "nico-consultorio",
+      "cena": "Quadro 0 = capa: Nico de pé, mão sobre a virilha por cima da calça, cara de dúvida para a câmera. Pergunta inteira no alto.",
+      "pt": "[worried] Tenho um caroço na virilha que quase não dói. Preciso operar?",
+      "callout": {
+        "pt": "PRECISO OPERAR?"
+      },
+      "fontes": [
+        "H2",
+        "H4"
+      ]
+    },
+    {
+      "id": "acolhe",
+      "estrutura": "desenvolvimento",
+      "quem": "lupa",
+      "scene": "nico-consultorio",
+      "cena": "Lupa entra no quadro, calma, e indica a maca.",
+      "pt": "[warm] Calma, Nico. Primeiro, o médico confirma no exame se é hérnia.",
+      "fontes": [
+        "H1",
+        "H5"
+      ]
+    },
+    {
+      "id": "parede",
+      "estrutura": "problema",
+      "quem": "lupa",
+      "scene": "parede-paginas",
+      "cena": "A lupa da Lupa para de lado sobre a virilha; corte para a fatia da parede vista de lado. As camadas se abrem uma a uma, como páginas.",
+      "pt": "[calm] A parede da barriga é feita de camadas. Na virilha, tem um ponto mais fraco.",
+      "callout": {
+        "pt": "PONTO FRACO NA VIRILHA"
+      },
+      "fontes": [
+        "H2",
+        "H5",
+        "H3"
+      ]
+    },
+    {
+      "id": "o-que-e",
+      "estrutura": "problema",
+      "quem": "lupa",
+      "scene": "parede-paginas",
+      "cena": "Um 'dedinho' bege-claro de dentro empurra o ponto fraco e forma o caroço sob a pele.",
+      "pt": "Na hérnia, um pedacinho de dentro escapa por ali e vira o caroço.",
+      "callout": {
+        "pt": "HÉRNIA INGUINAL"
+      },
+      "fontes": [
+        "H2",
+        "H5"
+      ]
+    },
+    {
+      "id": "surpresa1a",
+      "estrutura": "surpresa 1",
+      "quem": "lupa",
+      "scene": "nico-maca-roll",
+      "cena": "Nico de pé ao lado da maca; mini-esquema da virilha no popup mostra o caroço cheio.",
+      "pt": "[curious] Por isso ele costuma crescer quando você fica em pé.",
+      "callout": {
+        "pt": "CRESCE EM PÉ"
+      },
+      "fontes": [
+        "H2",
+        "H4"
+      ]
+    },
+    {
+      "id": "surpresa1b",
+      "estrutura": "surpresa 1",
+      "quem": "lupa",
+      "scene": "nico-maca-roll",
+      "cena": "Nico deita; a câmera gira junto com ele. Seta de gravidade; no popup, o dedinho volta para dentro.",
+      "pt": "Deitado, muitas vezes ele diminui: o pedacinho volta para dentro.",
+      "callout": {
+        "pt": "DEITADO, DIMINUI"
+      },
+      "fontes": [
+        "H2",
+        "H3"
+      ]
+    },
+    {
+      "id": "piada",
+      "estrutura": "piada",
+      "quem": "zeca",
+      "scene": "nico-consultorio",
+      "cena": "Zeca, encostado na parede, aponta o Nico deitado; adesivo 2D de sofá pipoca. Popup só do Zeca.",
+      "pt": "[mischievously] Aparece em pé e some no sofá? Esse caroço é igualzinho a mim!"
+    },
+    {
+      "id": "resposta-piada",
+      "estrutura": "piada",
+      "quem": "lupa",
+      "scene": "nico-consultorio",
+      "cena": "Lupa olha para o Zeca de canto de olho, meio sorriso.",
+      "pt": "[amused] Pior que é, filho."
+    },
+    {
+      "id": "pergunta",
+      "estrutura": "desenvolvimento",
+      "quem": "nico",
+      "scene": "nico-consultorio",
+      "cena": "Nico senta na maca, mão levantada.",
+      "pt": "[curious] Tá, mas e aí? Opero ou não opero?"
+    },
+    {
+      "id": "surpresa2a",
+      "estrutura": "surpresa 2",
+      "quem": "lupa",
+      "scene": "bifurcacao",
+      "cena": "Caminho de blocos com bifurcação. Placa HOMEM SEM SINTOMA aponta para OBSERVAR.",
+      "pt": "[calm] Em homem sem sintoma, observar com o médico costuma ser seguro.",
+      "callout": {
+        "pt": "HOMEM SEM SINTOMA: PODE OBSERVAR"
+      },
+      "fontes": [
+        "H1",
+        "H2",
+        "H5"
+      ]
+    },
+    {
+      "id": "surpresa2b",
+      "estrutura": "surpresa 2",
+      "quem": "lupa",
+      "scene": "bifurcacao",
+      "cena": "A placa vira: COM SINTOMA aponta para OPERAR.",
+      "pt": "Se o caroço incomoda, a indicação passa a ser a cirurgia.",
+      "fontes": [
+        "H1",
+        "H2"
+      ]
+    },
+    {
+      "id": "surpresa2c",
+      "estrutura": "surpresa 2",
+      "quem": "lupa",
+      "scene": "bifurcacao",
+      "cena": "Segunda placa, MULHER: os dois caminhos se juntam em OPERAR.",
+      "pt": "[serious] Já em mulher, a recomendação é operar mesmo sem sintoma.",
+      "callout": {
+        "pt": "MULHER: OPERAR MESMO SEM SINTOMA"
+      },
+      "fontes": [
+        "H1",
+        "H2",
+        "H5"
+      ]
+    },
+    {
+      "id": "mas",
+      "estrutura": "mas",
+      "quem": "lupa",
+      "scene": "nico-consultorio",
+      "cena": "Corte para a Lupa em primeiro plano, firme e gentil.",
+      "pt": "[warm] Mas observar não é esquecer.",
+      "callout": {
+        "pt": "OBSERVAR NÃO É ESQUECER"
+      }
+    },
+    {
+      "id": "mas2",
+      "estrutura": "mas",
+      "quem": "lupa",
+      "scene": "bifurcacao",
+      "cena": "Volta à bifurcação vista do alto: o caminho OBSERVAR tem marcos de consulta e, lá na frente, encontra o caminho OPERAR.",
+      "pt": "Com o tempo, muita gente acaba precisando operar.",
+      "fontes": [
+        "H1",
+        "H5"
+      ]
+    },
+    {
+      "id": "pergunta2",
+      "estrutura": "desenvolvimento",
+      "quem": "nico",
+      "scene": "nico-consultorio",
+      "cena": "Nico, sentado na maca, sobrancelhas levantadas.",
+      "pt": "[worried] E se ele ficar preso?"
+    },
+    {
+      "id": "surpresa3a",
+      "estrutura": "surpresa 3",
+      "quem": "lupa",
+      "scene": "anel-apertado",
+      "cena": "Esquema da parede: o ponto fraco aperta o dedinho, que fica âmbar (ÚNICO PULSO DE LUZ); ícone de alerta. Sem sangue.",
+      "pt": "[serious] Hérnia presa ou estrangulada é urgência, e pede cirurgia logo.",
+      "callout": {
+        "pt": "PRESA: URGÊNCIA"
+      },
+      "fontes": [
+        "H1",
+        "H2",
+        "H3"
+      ]
+    },
+    {
+      "id": "surpresa3b",
+      "estrutura": "surpresa 3",
+      "quem": "lupa",
+      "scene": "pronto-socorro",
+      "cena": "Entrada do pronto-socorro de blocos, cruz menta de brilho fixo; Lupa aponta a porta.",
+      "pt": "Caroço que não volta, com dor forte, enjoo ou vômito? Pronto-socorro na hora.",
+      "callout": {
+        "pt": "PRONTO-SOCORRO NA HORA"
+      },
+      "fontes": [
+        "H3",
+        "H4",
+        "H5"
+      ]
+    },
+    {
+      "id": "cta",
+      "estrutura": "fecho (CTA)",
+      "quem": "zeca",
+      "scene": "nico-consultorio",
+      "cena": "Zeca aponta para uma caixa de comentário 2D no alto.",
+      "pt": "[excited] Comente VIRILHA e mande pra quem vive adiando o médico!",
+      "callout": {
+        "pt": "COMENTE: VIRILHA"
+      }
+    },
+    {
+      "id": "fecho",
+      "estrutura": "fecho",
+      "quem": "lupa",
+      "scene": "lupa-final",
+      "cena": "Lupa acena com a lupa; Nico e Zeca ao fundo. Aviso escrito no ALTO (y 150 a 260).",
+      "pt": "[warm] Este vídeo não substitui consulta médica. Quem decide é o seu cirurgião."
+    }
+  ]
+}

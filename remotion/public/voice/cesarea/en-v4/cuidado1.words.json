@@ -1,0 +1,71 @@
+{
+ "text": "And the team should care for you with respect from start to finish.",
+ "duration": 3.92,
+ "words": [
+  {
+   "t": 0.133,
+   "d": 0.107,
+   "text": "And"
+  },
+  {
+   "t": 0.24,
+   "d": 0.2,
+   "text": "the"
+  },
+  {
+   "t": 0.44,
+   "d": 0.2,
+   "text": "team"
+  },
+  {
+   "t": 0.64,
+   "d": 0.36,
+   "text": "should"
+  },
+  {
+   "t": 1.0,
+   "d": 0.2,
+   "text": "care"
+  },
+  {
+   "t": 1.2,
+   "d": 0.24,
+   "text": "for"
+  },
+  {
+   "t": 1.44,
+   "d": 0.16,
+   "text": "you"
+  },
+  {
+   "t": 1.6,
+   "d": 0.4,
+   "text": "with"
+  },
+  {
+   "t": 2.0,
+   "d": 0.44,
+   "text": "respect"
+  },
+  {
+   "t": 2.44,
+   "d": 0.2,
+   "text": "from"
+  },
+  {
+   "t": 2.64,
+   "d": 0.48,
+   "text": "start"
+  },
+  {
+   "t": 3.12,
+   "d": 0.16,
+   "text": "to"
+  },
+  {
+   "t": 3.28,
+   "d": 0.64,
+   "text": "finish."
+  }
+ ]
+}

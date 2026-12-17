@@ -1,0 +1,76 @@
+{
+ "text": "Antes de nascer, uma passagem aqui deveria fechar. Na sua, ficou uma portinha aberta.",
+ "duration": 6.48,
+ "words": [
+  {
+   "t": 0.08,
+   "d": 0.36,
+   "text": "Antes"
+  },
+  {
+   "t": 0.44,
+   "d": 0.12,
+   "text": "de"
+  },
+  {
+   "t": 0.56,
+   "d": 0.92,
+   "text": "nascer,"
+  },
+  {
+   "t": 1.48,
+   "d": 0.24,
+   "text": "uma"
+  },
+  {
+   "t": 1.72,
+   "d": 0.44,
+   "text": "passagem"
+  },
+  {
+   "t": 2.16,
+   "d": 0.4,
+   "text": "aqui"
+  },
+  {
+   "t": 2.56,
+   "d": 0.52,
+   "text": "deveria"
+  },
+  {
+   "t": 3.08,
+   "d": 0.96,
+   "text": "fechar."
+  },
+  {
+   "t": 4.04,
+   "d": 0.16,
+   "text": "Na"
+  },
+  {
+   "t": 4.2,
+   "d": 0.707,
+   "text": "sua,"
+  },
+  {
+   "t": 4.907,
+   "d": 0.213,
+   "text": "ficou"
+  },
+  {
+   "t": 5.12,
+   "d": 0.28,
+   "text": "uma"
+  },
+  {
+   "t": 5.4,
+   "d": 0.36,
+   "text": "portinha"
+  },
+  {
+   "t": 5.76,
+   "d": 0.72,
+   "text": "aberta."
+  }
+ ]
+}

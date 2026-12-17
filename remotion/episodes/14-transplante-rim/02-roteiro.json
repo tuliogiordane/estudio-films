@@ -1,0 +1,176 @@
+{
+  "_nota": "Roteiro do episódio 14 (transplante de rim), PT-BR e EN. Plataforma: youtube-shorts (1080x1920). Paciente: Nico (adulto, avental de paciente), sem fala. Falas só da Lupa e do Zeca. Fontes: sources/transplante-rim.md (consulta 2026-12-16). Revisado na Direção 1 (Opus, 2026-12-16): gancho no plural (os dois rins antigos), vasos 'que levam sangue para a perna' (St George's), gelo com 'costuma', saíram 'internacao' e 'resumo', entrou 'tres-rins'; ver 03-direcao-roteiro.md. Sem voz gerada.",
+  "voices": {
+    "model": "eleven_v4",
+    "lupa": {
+      "nome": "Raquel",
+      "id": "GDzHdQOi6jjf8zaXhCYD"
+    },
+    "zeca": {
+      "nome": "Andre Luiz",
+      "id": "71UaF1rBHO8vXlliAqQg"
+    }
+  },
+  "baseRate": "+0%",
+  "cenasNovas": [
+    "corpo-transparente: Nico de corpo translúcido (bodyOpacity), cabeça opaca; os dois rins doentes aparecem apagados no lugar, no alto e atrás, perto da coluna, sem sangue.",
+    "rim-novo-baixo: trajeto curvo em menta que sai de fora do corpo e entra na parte de baixo e da frente da barriga de Nico, perto do osso da bacia.",
+    "caixa-gelada: caixa térmica de blocos com gelo (ícones de floco); o rim aparece como forma cinza-rosada dentro, sem sangue.",
+    "vasos-perna: vista 2D da pelve com dois tubos menta (artéria e veia) que descem para a perna; os vasos do rim novo encostam neles, em tons de diagrama.",
+    "ureter-bexiga: tubo fino (ureter) ligado a uma bexiga de blocos; setas indicam o fluxo da urina.",
+    "relogio-cirurgia: relógio 2D com o intervalo de duas a quatro horas destacado em amarelo.",
+    "tres-rins: Nico translúcido em plano inteiro; os dois rins antigos apagados no alto e o novo, menta, embaixo; os três contornos acendem um de cada vez, com contador 1, 2, 3.",
+    "cta-caixa: Zeca aponta para a caixa de comentário 2D, com os três rins de blocos ao fundo.",
+    "lupa-explica: Lupa de jaleco, lupa na mão, fundo azul-petróleo."
+  ],
+  "beats": [
+    {
+      "id": "gancho",
+      "estrutura": "gancho",
+      "quem": "lupa",
+      "scene": "corpo-transparente",
+      "cena": "Capa: Nico de corpo translúcido, os dois rins apagados no lugar; a caixa térmica fechada ao lado; a pergunta inteira na tela nos 3 primeiros segundos.",
+      "pt": "[curious] Onde vai parar um rim novo, se os antigos continuam dentro de você?",
+      "en": "[curious] Where does a new kidney go, if your old ones stay inside you?",
+      "callout": {
+        "pt": "ONDE VAI O RIM NOVO?",
+        "en": "WHERE DOES THE NEW KIDNEY GO?"
+      }
+    },
+    {
+      "id": "nome",
+      "estrutura": "desenvolvimento",
+      "quem": "lupa",
+      "scene": "lupa-explica",
+      "cena": "A Lupa entra ao lado da caixa térmica fechada e bate de leve na tampa com a lupa.",
+      "pt": "[warm] É o transplante de rim: o órgão novo vem de um doador.",
+      "en": "[warm] It's a kidney transplant: the new organ comes from a donor.",
+      "callout": {
+        "pt": "TRANSPLANTE DE RIM",
+        "en": "KIDNEY TRANSPLANT"
+      }
+    },
+    {
+      "id": "velho",
+      "estrutura": "desenvolvimento",
+      "quem": "lupa",
+      "scene": "corpo-transparente",
+      "cena": "A lente da Lupa passa pelas costas de Nico translúcido: os dois rins apagados, no alto, perto da coluna, ficam no lugar e não mudam de cor.",
+      "pt": "Na maioria das vezes, os rins doentes ficam onde estão.",
+      "en": "Most of the time, the diseased kidneys stay where they are."
+    },
+    {
+      "id": "lugar",
+      "estrutura": "revelação",
+      "quem": "lupa",
+      "scene": "rim-novo-baixo",
+      "cena": "O rim novo sai da lateral e desce numa curva menta até a parte de baixo e da frente da barriga, perto do osso da bacia (sem rótulo de lado).",
+      "pt": "Então o rim novo vai para a parte de baixo da barriga, na frente, perto da bacia.",
+      "en": "So the new kidney goes into the lower belly, at the front, near the hip bone.",
+      "callout": {
+        "pt": "PARTE DE BAIXO DA BARRIGA",
+        "en": "LOWER BELLY"
+      }
+    },
+    {
+      "id": "caixa",
+      "estrutura": "desenvolvimento",
+      "quem": "lupa",
+      "scene": "caixa-gelada",
+      "cena": "A tampa da caixa térmica abre: floquinhos de gelo e o rim dentro, em cor neutra, sem sangue.",
+      "pt": "[calm] Antes, ele costuma esperar no gelo, numa solução fria.",
+      "en": "[calm] Before that, it usually waits on ice, in a cold solution.",
+      "callout": {
+        "pt": "GUARDADO NO GELO",
+        "en": "KEPT ON ICE"
+      }
+    },
+    {
+      "id": "vasos",
+      "estrutura": "solução",
+      "quem": "lupa",
+      "scene": "vasos-perna",
+      "cena": "Vista 2D da pelve; dois tubos menta descem para a perna; a artéria e a veia do rim novo encostam neles, um de cada vez.",
+      "pt": "Ali passam os vasos que levam sangue para a perna. A artéria e a veia do rim novo são ligadas a eles.",
+      "en": "Right there run the blood vessels to the leg. The new kidney's artery and vein are joined to them.",
+      "callout": {
+        "pt": "VASOS DA PERNA",
+        "en": "VESSELS TO THE LEG"
+      }
+    },
+    {
+      "id": "ureter",
+      "estrutura": "solução",
+      "quem": "lupa",
+      "scene": "ureter-bexiga",
+      "cena": "Tubo fino (ureter) é levado até uma bexiga de blocos; setas menta mostram a urina indo para a bexiga.",
+      "pt": "E o ureter, o tubo que leva a urina, é costurado na bexiga.",
+      "en": "The ureter, the tube that carries urine, is sewn into the bladder.",
+      "callout": {
+        "pt": "URETER NA BEXIGA",
+        "en": "URETER TO BLADDER"
+      }
+    },
+    {
+      "id": "tempo",
+      "estrutura": "desenvolvimento",
+      "quem": "lupa",
+      "scene": "relogio-cirurgia",
+      "cena": "Relógio 2D; o intervalo de duas a quatro horas acende em amarelo.",
+      "pt": "A operação costuma durar de duas a quatro horas.",
+      "en": "The operation usually takes two to four hours.",
+      "callout": {
+        "pt": "DUAS A QUATRO HORAS",
+        "en": "TWO TO FOUR HOURS"
+      }
+    },
+    {
+      "id": "tres-rins",
+      "estrutura": "revelação",
+      "quem": "lupa",
+      "scene": "tres-rins",
+      "cena": "Nico translúcido em plano inteiro: os dois rins antigos apagados no alto e o novo, menta, embaixo; os três contornos acendem um de cada vez (1, 2, 3). Resposta visual final ao gancho.",
+      "pt": "[warm] Ou seja: em geral, a pessoa fica com três rins no corpo.",
+      "en": "[warm] In other words, most people end up with three kidneys.",
+      "callout": {
+        "pt": "TRÊS RINS",
+        "en": "THREE KIDNEYS"
+      }
+    },
+    {
+      "id": "mas",
+      "estrutura": "mas",
+      "quem": "lupa",
+      "scene": "lupa-explica",
+      "cena": "A Lupa ao lado do corpo translúcido de Nico, com os três rins ainda marcados; ela baixa a lupa.",
+      "pt": "Mas os detalhes mudam de um caso para outro, e a equipe explica o plano.",
+      "en": "But the details vary from case to case, and the team explains the plan.",
+      "callout": {
+        "pt": "DEPENDE DO CASO",
+        "en": "IT DEPENDS ON THE CASE"
+      }
+    },
+    {
+      "id": "cta",
+      "estrutura": "fecho (CTA)",
+      "quem": "zeca",
+      "scene": "cta-caixa",
+      "cena": "Zeca aponta para a caixa de comentário 2D, com os três rins de blocos ao fundo.",
+      "pt": "[excited] Comenta TRÊS e manda pra quem nunca imaginou isso!",
+      "en": "[excited] Comment THREE and send this to someone who never imagined it!",
+      "callout": {
+        "pt": "COMENTE: TRÊS",
+        "en": "COMMENT: THREE"
+      }
+    },
+    {
+      "id": "fecho",
+      "estrutura": "fecho",
+      "quem": "lupa",
+      "scene": "lupa-explica",
+      "cena": "A Lupa acena com a lupa. Aviso escrito no alto (y 150 a 260).",
+      "pt": "[warm] Este vídeo não substitui consulta médica. Sutura em Pixel.",
+      "en": "[warm] This video does not replace a medical consultation. Suture in Pixels."
+    }
+  ]
+}

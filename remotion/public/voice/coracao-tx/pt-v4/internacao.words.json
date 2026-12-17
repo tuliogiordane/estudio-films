@@ -1,0 +1,36 @@
+{
+ "text": "Depois, a internação costuma levar semanas.",
+ "duration": 3.52,
+ "words": [
+  {
+   "t": 0.0,
+   "d": 0.92,
+   "text": "Depois,"
+  },
+  {
+   "t": 0.92,
+   "d": 0.2,
+   "text": "a"
+  },
+  {
+   "t": 1.12,
+   "d": 0.56,
+   "text": "internação"
+  },
+  {
+   "t": 1.68,
+   "d": 0.4,
+   "text": "costuma"
+  },
+  {
+   "t": 2.08,
+   "d": 0.4,
+   "text": "levar"
+  },
+  {
+   "t": 2.48,
+   "d": 1.04,
+   "text": "semanas."
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "text": "Comment LUMP and send this to anyone with a Pipo at home!",
+ "duration": 3.44,
+ "words": [
+  {
+   "t": 0.08,
+   "d": 0.4,
+   "text": "Comment"
+  },
+  {
+   "t": 0.48,
+   "d": 0.44,
+   "text": "LUMP"
+  },
+  {
+   "t": 0.92,
+   "d": 0.2,
+   "text": "and"
+  },
+  {
+   "t": 1.12,
+   "d": 0.16,
+   "text": "send"
+  },
+  {
+   "t": 1.28,
+   "d": 0.28,
+   "text": "this"
+  },
+  {
+   "t": 1.56,
+   "d": 0.2,
+   "text": "to"
+  },
+  {
+   "t": 1.76,
+   "d": 0.4,
+   "text": "anyone"
+  },
+  {
+   "t": 2.16,
+   "d": 0.12,
+   "text": "with"
+  },
+  {
+   "t": 2.28,
+   "d": 0.12,
+   "text": "a"
+  },
+  {
+   "t": 2.4,
+   "d": 0.36,
+   "text": "Pipo"
+  },
+  {
+   "t": 2.76,
+   "d": 0.12,
+   "text": "at"
+  },
+  {
+   "t": 2.88,
+   "d": 0.56,
+   "text": "home!"
+  }
+ ]
+}

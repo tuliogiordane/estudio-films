@@ -1,260 +1,251 @@
 {
-  "_nota": "Roteiro do episódio 12 (hérnia inguinal), REVISADO pela Direção (Opus) em 2026-12-10 após auditoria de fatos: ver 03-direcao-roteiro.md. Paciente: Nico (adulto, o 'você' do canal). Lupa explica. Zeca (filho da Lupa, amigo do Nico) faz a única piada e o CTA. Só PT-BR. Cada fato tem 2 fontes lidas (sources/hernia-inguinal.md). Validar com --platform tiktok. Vozes: ElevenLabs eleven_v4 (Nico = Marcio, aprovado em 2026-12-08). Pendente: revisão de um cirurgião geral antes de publicar.",
+  "_nota": "Roteiro do episódio 12 (hérnia inguinal), PT-BR e EN, versão 3 com historinha (pedido do Tulio, 2026-12-16): o PIPO (6 anos) descobre um caroço na virilha e a Lupa, mãe e médica, diagnostica. FATOS REFEITOS PARA CRIANÇA: a versão 2 era de adulto ('homem sem sintoma pode esperar', 'mulher opera'), o que não vale para criança (H3 e H4 já excluíam crianças da espera). Em criança: a passagem que devia fechar antes do nascimento ficou aberta; o caroço aparece com força ou choro e some com a criança calma ou deitada; não fecha sozinha; a cirurgia costuma ser marcada logo depois do diagnóstico, com anestesia e corte pequeno, e a criança costuma voltar para casa no mesmo dia; caroço duro, dolorido, que não volta, ou com vômito, é emergência. Fontes pediátricas P1 a P4 (Seattle Children's, Boston Children's, CHOP, Nemours KidsHealth), abertas em 2026-12-16; ver sources/hernia-inguinal.md e 03-direcao-roteiro.md. Versão 2 (adulto) em antigo/02-roteiro-v2-adulto.json; versão 1 em antigo/02-roteiro.json. Plataforma: youtube-shorts (1080x1920). Pipo SEMPRE vestido (camiseta e bermuda); nada da região exposta: o caroço é um destaque gráfico menta/âmbar por cima da roupa, ou anatomia translúcida estilizada dentro da lente da lupa. Sem voz gerada. Sem sangue, sem país/lei/preço.",
   "voices": {
     "model": "eleven_v4",
     "lupa": {
       "nome": "Raquel",
       "id": "GDzHdQOi6jjf8zaXhCYD"
     },
+    "pipo": {
+      "nome": "Nandinha",
+      "id": "2X9Z76WMMBAwEqPIZQjd"
+    },
     "zeca": {
       "nome": "Andre Luiz",
       "id": "71UaF1rBHO8vXlliAqQg"
-    },
-    "nico": {
-      "nome": "Marcio - Viral Hook Narrator",
-      "id": "plASsyS7JE6GCAvx9uIc",
-      "nota": "Escolhido pelo Tulio em 2026-12-08 (memória locucao-final-elevenlabs). Precisa estar em My Voices para a API."
     }
   },
   "baseRate": "+0%",
-  "mecanismoDeRevelacao": "Parede que abre como páginas de livro + câmera que deita junto com o Nico. A parede da virilha é mostrada como camadas empilhadas, vistas de lado, que se abrem uma a uma como páginas; no ponto fraco, um 'dedinho' de dentro empurra e vira o caroço. Quando o Nico deita, a câmera gira junto com ele (roll de 90°), e a seta da gravidade mostra o caroço voltando. Detalhes em 04c-plano-direcao.md.",
   "cenasNovas": [
-    "nico-consultorio: Nico de pé no consultório da Lupa, mão sobre a virilha direita por cima da calça; Zeca encostado na parede.",
-    "parede-paginas: fatia da parede da barriga na virilha, de lado: pele, gordura, músculos e a membrana de dentro, em camadas que se abrem como páginas; o ponto fraco e o 'dedinho' que escapa.",
-    "nico-maca-roll: Nico de pé ao lado da maca e depois deitado; câmera gira junto (roll); seta de gravidade.",
-    "bifurcacao: caminho de blocos com bifurcação e placas OBSERVAR e OPERAR; Nico caminha até a bifurcação.",
-    "anel-apertado: o mesmo esquema de camadas, com o ponto fraco apertando o 'dedinho' (cor âmbar, sem sangue) e ícone de alerta.",
-    "pronto-socorro: entrada de pronto-socorro de blocos, cruz menta (modelo previsto no Ep. 06)."
+    "sala-pipo: capa; sala da casa de blocos, Pipo de camiseta e bermuda, de pé no tapete depois de brincar, aponta para a virilha por cima da bermuda, olhos arregalados; um círculo 2D menta pulsa sobre a roupa marcando o caroço. Lupa entra em quadro de moletom.",
+    "esconde-popup: popup só do Pipo, rindo; adesivo 2D de um caroço de desenho com carinha espiando atrás de uma almofada.",
+    "lente-passagem: a Lupa ajoelha ao lado do Pipo (vestido) e encosta a lupa por cima da bermuda; dentro da lente, anatomia translúcida estilizada (sem genitais): parede de blocos da barriga com uma passagem fina. Na mesma lente, a passagem ganha uma portinha de vaivém entreaberta (cena portinha).",
+    "forca-deita: lado a lado na lente: com força (Pipo pula, seta de pressão) a portinha abre e o pedacinho sai; com o Pipo deitado no sofá, calmo, ele escorrega de volta.",
+    "fecha-portinha: Mãos enluvadas fecham a portinha com um ponto menta (sem incisão realista, sem sangue); a portinha some na parede. Único pulso de luz do vídeo.",
+    "casa-desenho: Pipo no sofá de casa com cobertor, controle remoto na mão, TV de blocos ligada num desenho; janela com o mesmo dia.",
+    "alerta-caroco: o círculo 2D sobre a bermuda fica âmbar e firme; ícones 2D acendem um a um (duro, dor, não volta, vômito); entrada de emergência de blocos com cruz menta ao fundo.",
+    "cta-pipo: Zeca entra no quadro, bagunça o cabelo do Pipo e aponta para a caixa de comentário 2D; Pipo ri.",
+    "lupa-final: Lupa acena com a lupa; Pipo e Zeca ao fundo.",
+    "portinha: dentro da lente, a passagem que devia ter fechado vira uma portinha de vaivém entreaberta."
   ],
   "beats": [
     {
       "id": "gancho",
       "estrutura": "gancho",
-      "quem": "nico",
-      "scene": "nico-consultorio",
-      "cena": "Quadro 0 = capa: Nico de pé, mão sobre a virilha por cima da calça, cara de dúvida para a câmera. Pergunta inteira no alto.",
-      "pt": "[worried] Tenho um caroço na virilha que quase não dói. Preciso operar?",
+      "quem": "pipo",
+      "scene": "sala-pipo",
+      "cena": "Capa: Pipo vestido, de pé na sala, aponta para a virilha por cima da bermuda; o círculo menta pulsa sobre a roupa. Pergunta inteira na tela nos 3 primeiros segundos.",
+      "pt": "[surprised] Mãe, que caroço é esse na minha virilha?",
+      "en": "[surprised] Mom, what's this lump in my groin?",
       "callout": {
-        "pt": "PRECISO OPERAR?"
+        "pt": "CAROÇO NA VIRILHA?",
+        "en": "A LUMP IN THE GROIN?"
       },
       "fontes": [
-        "H2",
-        "H4"
+        "P1",
+        "P2",
+        "P4"
       ]
     },
     {
-      "id": "acolhe",
-      "estrutura": "desenvolvimento",
+      "id": "pergunta-lupa",
+      "estrutura": "investigação",
       "quem": "lupa",
-      "scene": "nico-consultorio",
-      "cena": "Lupa entra no quadro, calma, e indica a maca.",
-      "pt": "[warm] Calma, Nico. Primeiro, o médico confirma no exame se é hérnia.",
+      "scene": "sala-pipo",
+      "cena": "A Lupa ajoelha na altura do Pipo, calma, e olha para o círculo menta sobre a bermuda.",
+      "pt": "[calm] Ele aparece quando você faz força?",
+      "en": "[calm] Does it show up when you push hard?",
+      "callout": null,
       "fontes": [
-        "H1",
-        "H5"
-      ]
-    },
-    {
-      "id": "parede",
-      "estrutura": "problema",
-      "quem": "lupa",
-      "scene": "parede-paginas",
-      "cena": "A lupa da Lupa para de lado sobre a virilha; corte para a fatia da parede vista de lado. As camadas se abrem uma a uma, como páginas.",
-      "pt": "[calm] A parede da barriga é feita de camadas. Na virilha, tem um ponto mais fraco.",
-      "callout": {
-        "pt": "PONTO FRACO NA VIRILHA"
-      },
-      "fontes": [
-        "H2",
-        "H5",
-        "H3"
-      ]
-    },
-    {
-      "id": "o-que-e",
-      "estrutura": "problema",
-      "quem": "lupa",
-      "scene": "parede-paginas",
-      "cena": "Um 'dedinho' bege-claro de dentro empurra o ponto fraco e forma o caroço sob a pele.",
-      "pt": "Na hérnia, um pedacinho de dentro escapa por ali e vira o caroço.",
-      "callout": {
-        "pt": "HÉRNIA INGUINAL"
-      },
-      "fontes": [
-        "H2",
-        "H5"
-      ]
-    },
-    {
-      "id": "surpresa1a",
-      "estrutura": "surpresa 1",
-      "quem": "lupa",
-      "scene": "nico-maca-roll",
-      "cena": "Nico de pé ao lado da maca; mini-esquema da virilha no popup mostra o caroço cheio.",
-      "pt": "[curious] Por isso ele costuma crescer quando você fica em pé.",
-      "callout": {
-        "pt": "CRESCE EM PÉ"
-      },
-      "fontes": [
-        "H2",
-        "H4"
-      ]
-    },
-    {
-      "id": "surpresa1b",
-      "estrutura": "surpresa 1",
-      "quem": "lupa",
-      "scene": "nico-maca-roll",
-      "cena": "Nico deita; a câmera gira junto com ele. Seta de gravidade; no popup, o dedinho volta para dentro.",
-      "pt": "Deitado, muitas vezes ele diminui: o pedacinho volta para dentro.",
-      "callout": {
-        "pt": "DEITADO, DIMINUI"
-      },
-      "fontes": [
-        "H2",
-        "H3"
+        "P1",
+        "P3",
+        "P4"
       ]
     },
     {
       "id": "piada",
-      "estrutura": "piada",
-      "quem": "zeca",
-      "scene": "nico-consultorio",
-      "cena": "Zeca, encostado na parede, aponta o Nico deitado; adesivo 2D de sofá pipoca. Popup só do Zeca.",
-      "pt": "[mischievously] Aparece em pé e some no sofá? Esse caroço é igualzinho a mim!"
+      "estrutura": "piada 1",
+      "quem": "pipo",
+      "scene": "esconde-popup",
+      "cena": "Popup só do Pipo, rindo; o adesivo do caroço espiando atrás da almofada pipoca em 'esconde-esconde'.",
+      "pt": "[amused] Sim! E some quando eu deito. Ele brinca de esconde-esconde?",
+      "en": "[amused] Yep! And it hides when I lie down. Is it playing hide-and-seek?",
+      "callout": null,
+      "fontes": [
+        "P1",
+        "P2"
+      ]
     },
     {
-      "id": "resposta-piada",
-      "estrutura": "piada",
+      "id": "nome",
+      "estrutura": "revelação",
       "quem": "lupa",
-      "scene": "nico-consultorio",
-      "cena": "Lupa olha para o Zeca de canto de olho, meio sorriso.",
-      "pt": "[amused] Pior que é, filho."
-    },
-    {
-      "id": "pergunta",
-      "estrutura": "desenvolvimento",
-      "quem": "nico",
-      "scene": "nico-consultorio",
-      "cena": "Nico senta na maca, mão levantada.",
-      "pt": "[curious] Tá, mas e aí? Opero ou não opero?"
-    },
-    {
-      "id": "surpresa2a",
-      "estrutura": "surpresa 2",
-      "quem": "lupa",
-      "scene": "bifurcacao",
-      "cena": "Caminho de blocos com bifurcação. Placa HOMEM SEM SINTOMA aponta para OBSERVAR.",
-      "pt": "[calm] Em homem sem sintoma, observar com o médico costuma ser seguro.",
+      "scene": "lente-passagem",
+      "cena": "A Lupa encosta a lupa por cima da bermuda; dentro da lente, a parede de blocos da barriga, translúcida e estilizada.",
+      "pt": "[warm] Parece hérnia inguinal, filho. É comum em criança.",
+      "en": "[warm] Looks like an inguinal hernia, sweetie. Common in kids.",
       "callout": {
-        "pt": "HOMEM SEM SINTOMA: PODE OBSERVAR"
+        "pt": "HÉRNIA INGUINAL",
+        "en": "INGUINAL HERNIA"
       },
       "fontes": [
-        "H1",
-        "H2",
-        "H5"
+        "P4",
+        "P2"
       ]
     },
     {
-      "id": "surpresa2b",
-      "estrutura": "surpresa 2",
+      "id": "passagem",
+      "estrutura": "problema",
       "quem": "lupa",
-      "scene": "bifurcacao",
-      "cena": "A placa vira: COM SINTOMA aponta para OPERAR.",
-      "pt": "Se o caroço incomoda, a indicação passa a ser a cirurgia.",
-      "fontes": [
-        "H1",
-        "H2"
-      ]
-    },
-    {
-      "id": "surpresa2c",
-      "estrutura": "surpresa 2",
-      "quem": "lupa",
-      "scene": "bifurcacao",
-      "cena": "Segunda placa, MULHER: os dois caminhos se juntam em OPERAR.",
-      "pt": "[serious] Já em mulher, a recomendação é operar mesmo sem sintoma.",
+      "scene": "portinha",
+      "cena": "Na lente, uma passagem fina atravessa a parede; uma linha menta mostra que ela devia se fechar antes do nascimento; na do Pipo, ela vira uma portinha de vaivém entreaberta.",
+      "pt": "[calm] Antes de nascer, uma passagem aqui deveria fechar. Na sua, ficou uma portinha aberta.",
+      "en": "[calm] Before birth, a passage here should close. Yours left a tiny door open.",
       "callout": {
-        "pt": "MULHER: OPERAR MESMO SEM SINTOMA"
+        "pt": "UMA PORTINHA QUE FICOU ABERTA",
+        "en": "A TINY DOOR LEFT OPEN"
       },
       "fontes": [
-        "H1",
-        "H2",
-        "H5"
+        "P1",
+        "P4",
+        "P3",
+        "P2"
       ]
     },
     {
-      "id": "mas",
-      "estrutura": "mas",
+      "id": "forca-deita",
+      "estrutura": "surpresa 1 (resposta à piada)",
       "quem": "lupa",
-      "scene": "nico-consultorio",
-      "cena": "Corte para a Lupa em primeiro plano, firme e gentil.",
-      "pt": "[warm] Mas observar não é esquecer.",
+      "scene": "forca-deita",
+      "cena": "Na lente, lado a lado: Pipo pulando (seta de pressão), a portinha abre e um pedacinho bege de dentro sai e forma o caroço; Pipo deitado no sofá e o pedacinho escorrega de volta.",
+      "pt": "[curious] Com força ou choro, um pedacinho escapa. Deitado e calmo, ele volta.",
+      "en": "[curious] Push or cry, and a bit pops out. Calm and lying down, it slips back.",
       "callout": {
-        "pt": "OBSERVAR NÃO É ESQUECER"
-      }
-    },
-    {
-      "id": "mas2",
-      "estrutura": "mas",
-      "quem": "lupa",
-      "scene": "bifurcacao",
-      "cena": "Volta à bifurcação vista do alto: o caminho OBSERVAR tem marcos de consulta e, lá na frente, encontra o caminho OPERAR.",
-      "pt": "Com o tempo, muita gente acaba precisando operar.",
+        "pt": "SAI E VOLTA",
+        "en": "OUT AND BACK IN"
+      },
       "fontes": [
-        "H1",
-        "H5"
+        "P1",
+        "P2",
+        "P4"
       ]
     },
     {
-      "id": "pergunta2",
-      "estrutura": "desenvolvimento",
-      "quem": "nico",
-      "scene": "nico-consultorio",
-      "cena": "Nico, sentado na maca, sobrancelhas levantadas.",
-      "pt": "[worried] E se ele ficar preso?"
+      "id": "sozinho",
+      "estrutura": "pergunta",
+      "quem": "pipo",
+      "scene": "sala-pipo",
+      "cena": "Pipo, esperançoso, segura as mãos junto ao peito.",
+      "pt": "[curious] Então ele vai embora sozinho?",
+      "en": "[curious] So will it go away by itself?",
+      "callout": null
     },
     {
-      "id": "surpresa3a",
+      "id": "nao-fecha",
+      "estrutura": "surpresa 2",
+      "quem": "lupa",
+      "scene": "lupa-final",
+      "cena": "Lupa de frente para o Pipo, calma e firme, mão no ombro dele; na lente, a portinha ainda aberta.",
+      "pt": "[warm] Não, filho. Em criança, a hérnia não some com o tempo: tem que operar.",
+      "en": "[warm] No, sweetie. In kids, a hernia doesn't fix itself: it needs surgery.",
+      "callout": {
+        "pt": "CRIANÇA: TEM QUE OPERAR",
+        "en": "KIDS: IT NEEDS SURGERY"
+      },
+      "fontes": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ]
+    },
+    {
+      "id": "logo",
+      "estrutura": "desenvolvimento",
+      "quem": "lupa",
+      "scene": "fecha-portinha",
+      "cena": "Na lente, Mãos enluvadas fecham a portinha com um ponto menta (sem incisão realista, sem sangue); ela some na parede. Único pulso de luz do vídeo. Ícone 2D de máscara de anestesia no canto.",
+      "pt": "[calm] E costuma ser logo: com anestesia, o cirurgião fecha a portinha por um corte pequeno.",
+      "en": "[calm] Usually soon: under anesthesia, a surgeon closes the door through a small cut.",
+      "callout": {
+        "pt": "FECHA LOGO",
+        "en": "CLOSED SOON"
+      },
+      "fontes": [
+        "P1",
+        "P2",
+        "P4"
+      ]
+    },
+    {
+      "id": "dormir",
+      "estrutura": "pergunta",
+      "quem": "pipo",
+      "scene": "sala-pipo",
+      "cena": "Pipo abraça a almofada, preocupado.",
+      "pt": "[worried] E eu vou ter que dormir no hospital?",
+      "en": "[worried] Do I have to sleep at the hospital?",
+      "callout": null
+    },
+    {
+      "id": "mesmo-dia",
       "estrutura": "surpresa 3",
       "quem": "lupa",
-      "scene": "anel-apertado",
-      "cena": "Esquema da parede: o ponto fraco aperta o dedinho, que fica âmbar (ÚNICO PULSO DE LUZ); ícone de alerta. Sem sangue.",
-      "pt": "[serious] Hérnia presa ou estrangulada é urgência, e pede cirurgia logo.",
+      "scene": "casa-desenho",
+      "cena": "Pipo no sofá de casa, com cobertor; a janela mostra o mesmo dia.",
+      "pt": "[warm] Na maioria das vezes, você volta pra casa no mesmo dia.",
+      "en": "[warm] Most of the time, you go home the very same day.",
       "callout": {
-        "pt": "PRESA: URGÊNCIA"
+        "pt": "CASA NO MESMO DIA",
+        "en": "HOME THE SAME DAY"
       },
       "fontes": [
-        "H1",
-        "H2",
-        "H3"
+        "P1",
+        "P2",
+        "P3",
+        "P4"
       ]
     },
     {
-      "id": "surpresa3b",
-      "estrutura": "surpresa 3",
+      "id": "piada2",
+      "estrutura": "piada 2",
+      "quem": "pipo",
+      "scene": "casa-desenho",
+      "cena": "Pipo levanta o controle remoto, feliz; a TV de blocos liga num desenho.",
+      "pt": "[excited] A tempo do desenho!",
+      "en": "[excited] Just in time for cartoons!",
+      "callout": null
+    },
+    {
+      "id": "urgencia",
+      "estrutura": "alerta",
       "quem": "lupa",
-      "scene": "pronto-socorro",
-      "cena": "Entrada do pronto-socorro de blocos, cruz menta de brilho fixo; Lupa aponta a porta.",
-      "pt": "Caroço que não volta, com dor forte, enjoo ou vômito? Pronto-socorro na hora.",
+      "scene": "alerta-caroco",
+      "cena": "O círculo 2D sobre a bermuda fica âmbar e firme; os ícones acendem um a um (duro, dor, não volta, vômito); a cruz menta da entrada de emergência ao fundo.",
+      "pt": "[serious] Mas caroço duro, com dor, que não volta, ou vômito? É emergência.",
+      "en": "[serious] But a hard, painful lump that won't go back, or vomiting? Emergency.",
       "callout": {
-        "pt": "PRONTO-SOCORRO NA HORA"
+        "pt": "SINAIS DE EMERGÊNCIA",
+        "en": "EMERGENCY SIGNS"
       },
       "fontes": [
-        "H3",
-        "H4",
-        "H5"
+        "P2",
+        "P3",
+        "P1",
+        "H1"
       ]
     },
     {
       "id": "cta",
       "estrutura": "fecho (CTA)",
       "quem": "zeca",
-      "scene": "nico-consultorio",
-      "cena": "Zeca aponta para uma caixa de comentário 2D no alto.",
-      "pt": "[excited] Comente VIRILHA e mande pra quem vive adiando o médico!",
+      "scene": "cta-pipo",
+      "cena": "Zeca entra, bagunça o cabelo do Pipo e aponta para a caixa de comentário 2D; Pipo ri.",
+      "pt": "[excited] Comenta CAROÇO e manda pra quem tem um Pipo em casa!",
+      "en": "[excited] Comment LUMP and send this to anyone with a Pipo at home!",
       "callout": {
-        "pt": "COMENTE: VIRILHA"
+        "pt": "COMENTE: CAROÇO",
+        "en": "COMMENT: LUMP"
       }
     },
     {
@@ -262,8 +253,9 @@
       "estrutura": "fecho",
       "quem": "lupa",
       "scene": "lupa-final",
-      "cena": "Lupa acena com a lupa; Nico e Zeca ao fundo. Aviso escrito no ALTO (y 150 a 260).",
-      "pt": "[warm] Este vídeo não substitui consulta médica. Quem decide é o seu cirurgião."
+      "cena": "A Lupa acena com a lupa; Pipo e Zeca ao fundo. Aviso escrito no ALTO (y 150 a 260).",
+      "pt": "[warm] Este vídeo não substitui consulta médica. Sutura em Pixel.",
+      "en": "[warm] This video does not replace a medical consultation. Suture in Pixels."
     }
   ]
 }

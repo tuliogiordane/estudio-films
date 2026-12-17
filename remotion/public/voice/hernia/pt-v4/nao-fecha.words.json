@@ -1,0 +1,76 @@
+{
+ "text": "Não, filho. Em criança, a hérnia não some com o tempo: tem que operar.",
+ "duration": 5.28,
+ "words": [
+  {
+   "t": 0.16,
+   "d": 0.48,
+   "text": "Não,"
+  },
+  {
+   "t": 0.64,
+   "d": 0.72,
+   "text": "filho."
+  },
+  {
+   "t": 1.36,
+   "d": 0.24,
+   "text": "Em"
+  },
+  {
+   "t": 1.6,
+   "d": 0.64,
+   "text": "criança,"
+  },
+  {
+   "t": 2.24,
+   "d": 0.16,
+   "text": "a"
+  },
+  {
+   "t": 2.4,
+   "d": 0.4,
+   "text": "hérnia"
+  },
+  {
+   "t": 2.8,
+   "d": 0.4,
+   "text": "não"
+  },
+  {
+   "t": 3.2,
+   "d": 0.2,
+   "text": "some"
+  },
+  {
+   "t": 3.4,
+   "d": 0.12,
+   "text": "com"
+  },
+  {
+   "t": 3.52,
+   "d": 0.24,
+   "text": "o"
+  },
+  {
+   "t": 3.76,
+   "d": 0.64,
+   "text": "tempo:"
+  },
+  {
+   "t": 4.4,
+   "d": 0.12,
+   "text": "tem"
+  },
+  {
+   "t": 4.52,
+   "d": 0.2,
+   "text": "que"
+  },
+  {
+   "t": 4.72,
+   "d": 0.56,
+   "text": "operar."
+  }
+ ]
+}

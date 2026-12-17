@@ -1,0 +1,86 @@
+{
+ "text": "Others are so small they don't hurt at all, and only show up on a scan.",
+ "duration": 4.32,
+ "words": [
+  {
+   "t": 0.0,
+   "d": 0.52,
+   "text": "Others"
+  },
+  {
+   "t": 0.52,
+   "d": 0.24,
+   "text": "are"
+  },
+  {
+   "t": 0.76,
+   "d": 0.2,
+   "text": "so"
+  },
+  {
+   "t": 0.96,
+   "d": 0.4,
+   "text": "small"
+  },
+  {
+   "t": 1.36,
+   "d": 0.2,
+   "text": "they"
+  },
+  {
+   "t": 1.56,
+   "d": 0.2,
+   "text": "don't"
+  },
+  {
+   "t": 1.76,
+   "d": 0.2,
+   "text": "hurt"
+  },
+  {
+   "t": 1.96,
+   "d": 0.12,
+   "text": "at"
+  },
+  {
+   "t": 2.08,
+   "d": 0.6,
+   "text": "all,"
+  },
+  {
+   "t": 2.68,
+   "d": 0.24,
+   "text": "and"
+  },
+  {
+   "t": 2.92,
+   "d": 0.2,
+   "text": "only"
+  },
+  {
+   "t": 3.12,
+   "d": 0.24,
+   "text": "show"
+  },
+  {
+   "t": 3.36,
+   "d": 0.12,
+   "text": "up"
+  },
+  {
+   "t": 3.48,
+   "d": 0.08,
+   "text": "on"
+  },
+  {
+   "t": 3.56,
+   "d": 0.12,
+   "text": "a"
+  },
+  {
+   "t": 3.68,
+   "d": 0.64,
+   "text": "scan."
+  }
+ ]
+}

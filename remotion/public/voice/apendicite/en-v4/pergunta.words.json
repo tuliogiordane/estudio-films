@@ -1,0 +1,31 @@
+{
+ "text": "And what is the appendix?",
+ "duration": 2.08,
+ "words": [
+  {
+   "t": 0.08,
+   "d": 0.48,
+   "text": "And"
+  },
+  {
+   "t": 0.56,
+   "d": 0.24,
+   "text": "what"
+  },
+  {
+   "t": 0.8,
+   "d": 0.16,
+   "text": "is"
+  },
+  {
+   "t": 0.96,
+   "d": 0.32,
+   "text": "the"
+  },
+  {
+   "t": 1.28,
+   "d": 0.8,
+   "text": "appendix?"
+  }
+ ]
+}

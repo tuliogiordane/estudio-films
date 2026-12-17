@@ -1,0 +1,61 @@
+{
+ "text": "First, the eye is numbed with drops. You usually stay awake.",
+ "duration": 4.758,
+ "words": [
+  {
+   "t": 0.853,
+   "d": 0.64,
+   "text": "First,"
+  },
+  {
+   "t": 1.493,
+   "d": 0.16,
+   "text": "the"
+  },
+  {
+   "t": 1.653,
+   "d": 0.24,
+   "text": "eye"
+  },
+  {
+   "t": 1.893,
+   "d": 0.16,
+   "text": "is"
+  },
+  {
+   "t": 2.053,
+   "d": 0.32,
+   "text": "numbed"
+  },
+  {
+   "t": 2.373,
+   "d": 0.16,
+   "text": "with"
+  },
+  {
+   "t": 2.533,
+   "d": 0.8,
+   "text": "drops."
+  },
+  {
+   "t": 3.333,
+   "d": 0.24,
+   "text": "You"
+  },
+  {
+   "t": 3.573,
+   "d": 0.4,
+   "text": "usually"
+  },
+  {
+   "t": 3.973,
+   "d": 0.24,
+   "text": "stay"
+  },
+  {
+   "t": 4.213,
+   "d": 0.545,
+   "text": "awake."
+  }
+ ]
+}

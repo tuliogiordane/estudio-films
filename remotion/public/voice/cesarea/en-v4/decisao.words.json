@@ -1,0 +1,66 @@
+{
+ "text": "Natural birth or C-section: the decision is talked through with the obstetrician.",
+ "duration": 5.04,
+ "words": [
+  {
+   "t": 0.16,
+   "d": 0.4,
+   "text": "Natural"
+  },
+  {
+   "t": 0.56,
+   "d": 0.48,
+   "text": "birth"
+  },
+  {
+   "t": 1.04,
+   "d": 0.24,
+   "text": "or"
+  },
+  {
+   "t": 1.28,
+   "d": 1.08,
+   "text": "C-section:"
+  },
+  {
+   "t": 2.36,
+   "d": 0.28,
+   "text": "the"
+  },
+  {
+   "t": 2.64,
+   "d": 0.32,
+   "text": "decision"
+  },
+  {
+   "t": 2.96,
+   "d": 0.2,
+   "text": "is"
+  },
+  {
+   "t": 3.16,
+   "d": 0.28,
+   "text": "talked"
+  },
+  {
+   "t": 3.44,
+   "d": 0.32,
+   "text": "through"
+  },
+  {
+   "t": 3.76,
+   "d": 0.12,
+   "text": "with"
+  },
+  {
+   "t": 3.88,
+   "d": 0.12,
+   "text": "the"
+  },
+  {
+   "t": 4.0,
+   "d": 1.04,
+   "text": "obstetrician."
+  }
+ ]
+}

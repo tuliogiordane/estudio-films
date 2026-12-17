@@ -1,0 +1,61 @@
+{
+ "text": "Now, the new lens takes the place of the cloudy one.",
+ "duration": 3.389,
+ "words": [
+  {
+   "t": 0.11,
+   "d": 0.64,
+   "text": "Now,"
+  },
+  {
+   "t": 0.75,
+   "d": 0.16,
+   "text": "the"
+  },
+  {
+   "t": 0.91,
+   "d": 0.24,
+   "text": "new"
+  },
+  {
+   "t": 1.15,
+   "d": 0.4,
+   "text": "lens"
+  },
+  {
+   "t": 1.55,
+   "d": 0.24,
+   "text": "takes"
+  },
+  {
+   "t": 1.79,
+   "d": 0.2,
+   "text": "the"
+  },
+  {
+   "t": 1.99,
+   "d": 0.2,
+   "text": "place"
+  },
+  {
+   "t": 2.19,
+   "d": 0.12,
+   "text": "of"
+  },
+  {
+   "t": 2.31,
+   "d": 0.2,
+   "text": "the"
+  },
+  {
+   "t": 2.51,
+   "d": 0.32,
+   "text": "cloudy"
+  },
+  {
+   "t": 2.83,
+   "d": 0.559,
+   "text": "one."
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "text": "Aunt Bel, what's a C-section? Where does the baby come out?",
+ "duration": 4.24,
+ "words": [
+  {
+   "t": 0.08,
+   "d": 0.32,
+   "text": "Aunt"
+  },
+  {
+   "t": 0.4,
+   "d": 0.72,
+   "text": "Bel,"
+  },
+  {
+   "t": 1.12,
+   "d": 0.32,
+   "text": "what's"
+  },
+  {
+   "t": 1.44,
+   "d": 0.16,
+   "text": "a"
+  },
+  {
+   "t": 1.6,
+   "d": 1.2,
+   "text": "C-section?"
+  },
+  {
+   "t": 2.8,
+   "d": 0.16,
+   "text": "Where"
+  },
+  {
+   "t": 2.96,
+   "d": 0.2,
+   "text": "does"
+  },
+  {
+   "t": 3.16,
+   "d": 0.2,
+   "text": "the"
+  },
+  {
+   "t": 3.36,
+   "d": 0.24,
+   "text": "baby"
+  },
+  {
+   "t": 3.6,
+   "d": 0.32,
+   "text": "come"
+  },
+  {
+   "t": 3.92,
+   "d": 0.32,
+   "text": "out?"
+  }
+ ]
+}

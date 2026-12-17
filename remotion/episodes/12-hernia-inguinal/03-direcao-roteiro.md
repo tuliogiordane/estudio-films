@@ -1,66 +1,52 @@
-# Ep. 12 (hérnia inguinal): Direção 1 (auditoria de fatos e roteiro)
+# Direção: roteiro v3 com historinha (Ep. 12, hérnia inguinal em criança)
 
-Data: 2026-12-10 · Diretor: Opus 5.5 · Arquivo auditado: `02-roteiro.json` do Haiku (15 falas, ~75 s).
-Formato: Shorts, Reels e TikTok, vertical, só PT. Fontes: `sources/hernia-inguinal.md` (H1 a H5).
+Data: 2026-12-16. Formato: YouTube Shorts vertical 1080x1920 (serve Reels/TikTok), PT-BR e EN.
+Versões anteriores: v2 adulto em `antigo/02-roteiro-v2-adulto.json` e `antigo/03-direcao-roteiro-v2-adulto.md`; v1 em `antigo/02-roteiro.json`.
 
-## Veredito: APROVADO COM AJUSTES (ajustes já aplicados no `02-roteiro.json`)
+## Pedido do Tulio
+O **Pipo (6 anos)** descobre um caroço na virilha e a **Lupa**, mãe e médica, diagnostica. Complemento: deixar claro que, **como o Pipo é criança, tem que operar**, numa fala direta, sem rodeio e sem assustar.
 
-Os fatos centrais (homem sem sintoma pode observar; mulher opera; presa é urgência) estão certos e batem com a **Sociedade Brasileira de Hérnia** (H1). Mas o roteiro **nunca dizia o que é hérnia**, não dizia que o diagnóstico é do médico, e a piada **repetia a do Ep. 06** (dar nome ao órgão). Roteiro novo: 19 falas, 1.031 caracteres sem marcas, ~85 s no validador (0 erros, 0 avisos).
+## Correção médica principal
+A v2 era de adulto ("homem sem sintoma pode esperar", "mulher opera mesmo sem sintoma"). **Em criança isso é errado:** a hérnia não fecha sozinha e a cirurgia é o tratamento, em geral marcada logo depois do diagnóstico. H3 (Kaiser) e H4 (HealthLinkBC) já diziam que a espera não vale para crianças. A causa também é outra: em criança não é "ponto fraco do músculo", é uma **passagem que deveria ter fechado antes do nascimento e ficou aberta**. Tudo de adulto saiu; ficaram o caroço que aparece com força e some deitado e os sinais de emergência.
 
-## 1. Auditoria de fatos (páginas abertas hoje)
+Fala direta pedida pelo Tulio (beat `nao-fecha`): "Não, filho. Em criança, a hérnia não some com o tempo: **tem que operar**." EN: "No, sweetie. In kids, a hernia doesn't fix itself: it needs surgery." Seguida, sem susto, de "costuma ser logo... corte pequeno" e "volta pra casa no mesmo dia".
 
-| # | Fato | Situação | O que mudou |
+## Fontes pediátricas abertas hoje (2026-12-16)
+- **P1 Seattle Children's:** "The sac is supposed to seal shut just before birth"; "When your child is relaxed or resting, the hernia may seem to hide"; "will not go away if left alone"; "We recommend your child have surgery soon, probably within a few weeks"; "Most often, your child can go home the same day"; incarcerada: "the bulge is always present and is likely painful", cirurgia na hora.
+- **P2 Boston Children's:** swelling "may get smaller or go away when your baby relaxes"; "Most of the time, an inguinal hernia requires surgery"; crianças maiores: surgery "soon after the hernia is discovered"; "small incision"; pode ir para casa no mesmo dia; procurar atendimento imediato com "a hard lump in the groin", vômito verde, choro sem consolo.
+- **P3 CHOP:** "the inguinal canal fails to completely close during fetal development"; "will not resolve on their own"; "Surgery is required"; "usually a day surgery"; emergência: hérnia presa que não volta, caroço firme e dolorido.
+- **P4 Nemours KidsHealth** (revisão médica março de 2024): canais "should close before birth"; caroço cresce com pressão e diminui com a criança calma e deitada; "don't close on their own"; "one of the most common types of surgery done on kids"; anestesia, corte pequeno (alguns cirurgiões usam laparoscopia); casa "a few hours after surgery".
+- Adulto que continua valendo como apoio: **H1 NIDDK** (vômito entre os sinais de hérnia presa).
+
+## Conferência fato a fato
+| Beat | Fala | Fontes | Status |
 |---|---|---|---|
-| 1 | Caroço na virilha, quase sem dor | OK (H2, H4) | Mantido |
-| 2 | Cresce em pé | OK (H2, H4) | Tirei "no trabalho ou andando" (não está nas fontes desse jeito) |
-| 3 | Deitado diminui, volta para dentro | OK com ressalva (H2, H3) | "muitas vezes" (nem toda hérnia volta) |
-| 4 | Homem sem sintoma: observar | OK (H1, H2, H5) | "observar **com o médico** costuma ser seguro" (H1 diz "alternativa segura", não "o médico só observa") |
-| 5 | Com sintoma: cirurgia | OK (H1, H2) | Mantido |
-| 6 | Mulher: cirurgia mesmo sem sintoma | OK (H1, H2, H5) | Mantido, sem repetir "indicação" da fala anterior |
-| 7 | Presa ou estrangulada: urgência, cirurgia logo | OK (H1, H2, H3) | Mantido, mais curto |
-| 8 | Dor forte que não volta, náusea ou vômito: pronto-socorro | OK (H3, H4, H5) | Mantido |
-| 9 | "Depende de duas coisas: homem ou mulher, e se incomoda" | **Corrigir** | Simplificava demais e pulava o diagnóstico. Virou "Primeiro, o médico confirma no exame se é hérnia" (H1, H5) |
-| 10 | **Novo:** ponto fraco da parede na virilha; um pedacinho de dentro escapa e vira o caroço | OK (H2, H5, H3) | Faltava explicar a doença |
-| 11 | **Novo (o "mas"):** observar não é esquecer; com o tempo, muita gente acaba operando | OK (H1 ~70% em 2 anos; H5 "a maioria") | O número 70% ficou fora (só H1) |
-| 12 | "Em mulheres... por que?" | Fora | Só H1 explica (hérnia femoral); fica para o médico revisor |
+| gancho | Caroço na virilha | P1, P2, P4 | OK |
+| pergunta-lupa / piada | Aparece com força; some deitado | P1, P2, P4 | OK (a piada do esconde-esconde é a própria descrição de P1: "may seem to hide") |
+| nome | Hérnia inguinal; comum em criança | P4, P2 | OK |
+| passagem | Antes de nascer, uma passagem deveria fechar; ficou aberta | P1, P4, P3, P2 | **Novo** (causa pediátrica) |
+| forca-deita | Com força ou choro sai; deitado e calmo volta | P1, P2, P4 | OK ("choro": P2) |
+| nao-fecha | Em criança não some com o tempo: tem que operar | P1, P2, P3, P4 | **Novo** (pedido do Tulio) |
+| logo | Costuma ser logo; anestesia; cirurgião fecha por um corte pequeno | P1, P2, P4 | OK. "Logo" vale para o Pipo (6 anos); em recém-nascido o médico pode esperar ele crescer (P2): fora do roteiro |
+| mesmo-dia | Na maioria das vezes, casa no mesmo dia | P1, P2, P3, P4 | OK (prematuros podem dormir no hospital: fora) |
+| urgencia | Duro, com dor, não volta, ou vômito: emergência | P2, P3, P1, H1 | OK |
 
-Continuam **sem confirmação** e fora: tela/malha, técnicas, recuperação, "4 horas", "não melhora sozinha" (só H5).
-**Fonte brasileira:** H1 (SBH, 2019) é a principal. Nenhuma cartilha de hospital universitário brasileiro encontrada.
+Saiu da v2: "homem sem sintoma pode esperar", "esperar não é ignorar", "com sintoma opera", "mulher opera", "ponto fraco do músculo", esforço/tosse/peso (substituído por força/choro).
 
-## 2. Outras correções
+## Cuidado de imagem (obrigatório)
+Pipo **sempre vestido** (camiseta e bermuda). O caroço é um **círculo gráfico 2D por cima da roupa**; o interior aparece só **dentro da lente da lupa**, como anatomia translúcida estilizada (parede de blocos, passagem, portinha), sem genitais e sem nada constrangedor. Cirurgia só pelas Mãos fechando a portinha com um ponto menta, sem incisão realista nem sangue.
 
-| Item | Antes | Agora |
-|---|---|---|
-| Elenco | Zeca "aponta para o caroço na virilha dele" (o Zeca não é o paciente); voz do Nico "a definir" | O caroço é só do Nico. Zeca é amigo e filho da Lupa ("Pior que é, filho"). Voz do Nico = **Marcio** (aprovada em 2026-12-08) |
-| Piada | Dar nome ao caroço ("Gustavo") = mesma piada do Pipo no Ep. 06 | Nova (ver 3) |
-| Fala de transição | "a pergunta certa não é só sobre o caroço, e sim sobre você" (vaga) | Cortada; entrou o Nico perguntando "Opero ou não opero?" |
-| Redundância | "cirurgia / indicação" em falas seguidas | Trocado |
-| 5 falas no mesmo cenário | decisão em sequência | O "mas" volta para a Lupa em primeiro plano |
-| Aviso | "no rodapé" | No alto (y 150 a 260) |
-| Falas > 6 s | "Esse caroço aparece... no trabalho ou andando" (~7 s) | Todas abaixo de 5,4 s |
+## Checagens
+- **Piadas:** esconde-esconde (Pipo) e "A tempo do desenho!" (Pipo, ao saber que volta no mesmo dia); CTA do Zeca: "manda pra quem tem um Pipo em casa!".
+- **Sem repetição em falas seguidas:** "sozinho" do Pipo é respondido sem "sozinha" ("não some com o tempo"); EN "go away by itself" → "doesn't fix itself"; "operar" (`nao-fecha`) e a fala seguinte não usam "operação/cirurgia"; "força" em `pergunta-lupa` e `forca-deita` separados por duas falas.
+- **Sem país/lei/preço.**
+- **Validador** (PT e EN): 0 erros; avisos: duração 70 s (acima da faixa ideal 30-60 do validador, no limite do alvo 60-70) e título não informado.
 
-## 3. Piada (uma só)
-Escolhida, ligada à surpresa 1 (em pé x deitado):
-- **Zeca:** "Aparece em pé e some no sofá? Esse caroço é igualzinho a mim!" **Lupa:** "Pior que é, filho."
+## Caracteres de fala (sem as marcas de emoção)
+PT 805 + EN 804 = **1.609** (v2: PT 682 + EN 725 = 1.407). Duração estimada: **70 s**.
 
-Três alternativas:
-1. **Zeca:** "Então é um caroço que bate ponto: chega em pé e vai embora deitado!" **Lupa:** "Só que ele não tira férias sozinho, filho."
-2. **Zeca:** "Nico, seu caroço brinca de esconde-esconde!" **Lupa:** "E o médico sempre acha, filho." (reforça o exame)
-3. **Zeca:** "Deitou, sumiu? Vou passar o dia deitado, então!" **Lupa:** "Isso não é tratamento, filho."
-
-## 4. Checagens
-- Gancho com pergunta e "você" na tela em 1 a 3 s: OK. CTA nos 2 últimos beats: OK. Aviso de saúde: OK.
-- Sem sangue: o "pedacinho" é bege-claro, a hérnia presa fica âmbar com um ícone de alerta; sem órgão aberto, sem cor de sangue.
-- Pudor: a virilha aparece só por cima da calça (Nico vestido) e no esquema de camadas, nunca o corpo nu.
-- Não incentiva adiar: o "mas" diz que observar é com o médico e que muitos acabam operando.
-
-## 5. Revisão médica necessária antes de publicar
-Um **cirurgião geral (de preferência membro da SBH)** deve conferir:
-1. "Observar com o médico costuma ser seguro" para homem sem sintoma (H1 fala de pouco sintomáticos e com comorbidades).
-2. "Muita gente acaba precisando operar" como resumo dos ~70% da H1.
-3. A simplificação "um pedacinho de dentro escapa por um ponto fraco" (o esquema mostra gordura/intestino de forma genérica).
-4. Se vale dizer por que mulheres operam mesmo sem sintoma.
-
-## 6. Dúvidas para o dono
-1. Piada: manter a do sofá ou trocar por uma das 3?
-2. O Zeca entra no consultório com o Nico como amigo (sem ser paciente). Ok?
+## Pendências para o Tulio
+1. Aprovar a metáfora "portinha que ficou aberta" (herdada da porta de vaivém da v2, agora com a causa certa).
+2. Revisão de **cirurgião pediátrico** antes de publicar; nenhuma fonte brasileira (SBP, CIPE) foi lida.
+3. `01-pesquisa.md`, `04-decupagem.json`, `04c-plano-direcao.md` e `06-roteiro-e-decupagem.md` são de versões antigas (adulto); a decupagem tem de ser refeita a partir deste roteiro.
+4. Se precisar baixar de 70 s, o primeiro corte sugerido é `pergunta-lupa` (o Pipo pode descobrir sozinho que some quando deita).

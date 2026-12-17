@@ -1,0 +1,81 @@
+{
+ "text": "The cause can be an eye that's too long, or a cornea that's too curved.",
+ "duration": 4.56,
+ "words": [
+  {
+   "t": 0.0,
+   "d": 0.32,
+   "text": "The"
+  },
+  {
+   "t": 0.32,
+   "d": 0.24,
+   "text": "cause"
+  },
+  {
+   "t": 0.56,
+   "d": 0.16,
+   "text": "can"
+  },
+  {
+   "t": 0.72,
+   "d": 0.16,
+   "text": "be"
+  },
+  {
+   "t": 0.88,
+   "d": 0.16,
+   "text": "an"
+  },
+  {
+   "t": 1.04,
+   "d": 0.32,
+   "text": "eye"
+  },
+  {
+   "t": 1.36,
+   "d": 0.28,
+   "text": "that's"
+  },
+  {
+   "t": 1.64,
+   "d": 0.2,
+   "text": "too"
+  },
+  {
+   "t": 1.84,
+   "d": 0.68,
+   "text": "long,"
+  },
+  {
+   "t": 2.52,
+   "d": 0.2,
+   "text": "or"
+  },
+  {
+   "t": 2.72,
+   "d": 0.16,
+   "text": "a"
+  },
+  {
+   "t": 2.88,
+   "d": 0.48,
+   "text": "cornea"
+  },
+  {
+   "t": 3.36,
+   "d": 0.32,
+   "text": "that's"
+  },
+  {
+   "t": 3.68,
+   "d": 0.16,
+   "text": "too"
+  },
+  {
+   "t": 3.84,
+   "d": 0.72,
+   "text": "curved."
+  }
+ ]
+}

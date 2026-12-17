@@ -1,0 +1,86 @@
+{
+ "text": "So the new kidney goes into the lower belly, at the front, near the hip bone.",
+ "duration": 4.56,
+ "words": [
+  {
+   "t": 0.0,
+   "d": 0.24,
+   "text": "So"
+  },
+  {
+   "t": 0.24,
+   "d": 0.16,
+   "text": "the"
+  },
+  {
+   "t": 0.4,
+   "d": 0.16,
+   "text": "new"
+  },
+  {
+   "t": 0.56,
+   "d": 0.4,
+   "text": "kidney"
+  },
+  {
+   "t": 0.96,
+   "d": 0.32,
+   "text": "goes"
+  },
+  {
+   "t": 1.28,
+   "d": 0.24,
+   "text": "into"
+  },
+  {
+   "t": 1.52,
+   "d": 0.16,
+   "text": "the"
+  },
+  {
+   "t": 1.68,
+   "d": 0.32,
+   "text": "lower"
+  },
+  {
+   "t": 2.0,
+   "d": 0.64,
+   "text": "belly,"
+  },
+  {
+   "t": 2.64,
+   "d": 0.12,
+   "text": "at"
+  },
+  {
+   "t": 2.76,
+   "d": 0.12,
+   "text": "the"
+  },
+  {
+   "t": 2.88,
+   "d": 0.64,
+   "text": "front,"
+  },
+  {
+   "t": 3.52,
+   "d": 0.2,
+   "text": "near"
+  },
+  {
+   "t": 3.72,
+   "d": 0.16,
+   "text": "the"
+  },
+  {
+   "t": 3.88,
+   "d": 0.28,
+   "text": "hip"
+  },
+  {
+   "t": 4.16,
+   "d": 0.4,
+   "text": "bone."
+  }
+ ]
+}

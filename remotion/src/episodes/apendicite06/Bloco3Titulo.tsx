@@ -50,10 +50,12 @@ const Cam: React.FC<{ position: V3; target: V3; fov: number }> = ({ position, ta
 /** Ajustes da Lupa (metros do mundo; o grupo aplica CAST_SCALE). */
 export type AjusteC13 = { rotY: number; vidro: V3; normal: V3; polo: V3; lado: V3; torcao: number; rolo: number; cam: { position: V3; target: V3; fov: number } };
 const AJ: AjusteC13 = {
-  rotY: 0.9,
-  vidro: [0.65, 3.2, 0.3],
-  normal: [0.6, 0.6, 0.3],
-  polo: [0.2, -1, -0.6],
+  // 2026-12-14 (revisão do Tulio): sem levantar o braço; a Lupa fica em pé, de frente, com o braço relaxado ao lado do corpo,
+  // olhando para o espectador.
+  rotY: 0.0,
+  vidro: [0.75, 1.9, 0.35],
+  normal: [0.3, 0.2, 1],
+  polo: [0.3, -1, -0.4],
   lado: [0, 0, 0],
   torcao: 0,
   rolo: 1.2,
@@ -111,10 +113,12 @@ export const B3Titulo: React.FC<{ legenda?: boolean; aj?: Partial<AjusteC13>; lo
   // Lupa: calma, olha para a palavra; boca pela fala
   const cues = visemesFromWords(fala.words, FPS);
   const resp = Math.sin((f / FPS) * 0.5 * 2 * Math.PI);
-  const base: Morphs = { smile: 0.5, browUp: 0.25, lookUp: 0.7, lookRight: 0.35, blink: autoBlink(f, FPS, 31) };
+  const base: Morphs = { smile: 0.5, browUp: 0.25, lookUp: 0, lookRight: 0, blink: autoBlink(f, FPS, 31) };
   const morphs = falando(base, f, cues);
   const olha = lerp(f, 0, 20, 0, 1);
-  const pose: Pose = { spine: [0.6 * resp, 0, 0], neck: [0, 0, 0], head: [-12 * olha, 10 * olha, 0] };
+  const pose: Pose = { spine: [0.6 * resp, 0, 0], neck: [0, 0, 0], head: [-2 * olha, 0, 0] };
+  // 2026-12-14 (revisão do Tulio): nesta cena a Lupa só fala com o público: braços naturais ao lado do corpo, sem a lupa na mão.
+  const esconderLupa = (root: THREE.Object3D) => { root.traverse((o) => { if (o.name.startsWith("mag_")) o.visible = false; }); };
   const posar = (root: THREE.Object3D) => {
     const r = segurarLupa(root, new THREE.Vector3(...aj.vidro), new THREE.Vector3(...aj.normal), aj.polo, aj.lado, { torcao: aj.torcao, rolo: aj.rolo });
     if (log) {
@@ -142,7 +146,7 @@ export const B3Titulo: React.FC<{ legenda?: boolean; aj?: Partial<AjusteC13>; lo
           <directionalLight position={[2.5, 6, 6]} intensity={1.45} color="#fffaf0" />
           <directionalLight position={[-4, 3, 2]} intensity={0.35} color="#5fe3b5" />
           <group scale={CAST_SCALE}>
-            <Cast3D id="lupa_v3" scale={1.3} rotY={aj.rotY} morphs={morphs} pose={pose} onPosed={posar} />
+            <Cast3D id="lupa_v3" scale={1.3} rotY={aj.rotY} morphs={morphs} pose={pose} onPosed={esconderLupa} />
           </group>
         </ThreeCanvas>
       </AbsoluteFill>

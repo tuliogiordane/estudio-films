@@ -1,0 +1,61 @@
+{
+ "text": "Every day means every day, kiddo. The team explains your plan.",
+ "duration": 4.32,
+ "words": [
+  {
+   "t": 0.16,
+   "d": 0.32,
+   "text": "Every"
+  },
+  {
+   "t": 0.48,
+   "d": 0.32,
+   "text": "day"
+  },
+  {
+   "t": 0.8,
+   "d": 0.56,
+   "text": "means"
+  },
+  {
+   "t": 1.36,
+   "d": 0.4,
+   "text": "every"
+  },
+  {
+   "t": 1.76,
+   "d": 0.32,
+   "text": "day,"
+  },
+  {
+   "t": 2.08,
+   "d": 0.8,
+   "text": "kiddo."
+  },
+  {
+   "t": 2.88,
+   "d": 0.2,
+   "text": "The"
+  },
+  {
+   "t": 3.08,
+   "d": 0.24,
+   "text": "team"
+  },
+  {
+   "t": 3.32,
+   "d": 0.36,
+   "text": "explains"
+  },
+  {
+   "t": 3.68,
+   "d": 0.16,
+   "text": "your"
+  },
+  {
+   "t": 3.84,
+   "d": 0.48,
+   "text": "plan."
+  }
+ ]
+}

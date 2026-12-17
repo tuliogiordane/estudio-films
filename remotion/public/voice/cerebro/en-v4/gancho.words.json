@@ -1,0 +1,71 @@
+{
+ "text": "They operate on your brain while you talk. So why doesn't it hurt?",
+ "duration": 4.4,
+ "words": [
+  {
+   "t": 0.08,
+   "d": 0.32,
+   "text": "They"
+  },
+  {
+   "t": 0.4,
+   "d": 0.44,
+   "text": "operate"
+  },
+  {
+   "t": 0.84,
+   "d": 0.12,
+   "text": "on"
+  },
+  {
+   "t": 0.96,
+   "d": 0.36,
+   "text": "your"
+  },
+  {
+   "t": 1.32,
+   "d": 0.28,
+   "text": "brain"
+  },
+  {
+   "t": 1.6,
+   "d": 0.16,
+   "text": "while"
+  },
+  {
+   "t": 1.76,
+   "d": 0.32,
+   "text": "you"
+  },
+  {
+   "t": 2.08,
+   "d": 0.72,
+   "text": "talk."
+  },
+  {
+   "t": 2.8,
+   "d": 0.48,
+   "text": "So"
+  },
+  {
+   "t": 3.28,
+   "d": 0.16,
+   "text": "why"
+  },
+  {
+   "t": 3.44,
+   "d": 0.24,
+   "text": "doesn't"
+  },
+  {
+   "t": 3.68,
+   "d": 0.16,
+   "text": "it"
+  },
+  {
+   "t": 3.84,
+   "d": 0.56,
+   "text": "hurt?"
+  }
+ ]
+}

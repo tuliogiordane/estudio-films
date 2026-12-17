@@ -1,0 +1,76 @@
+{
+ "text": "Usually not. In a transplant, the hair comes from the back of the head.",
+ "duration": 4.64,
+ "words": [
+  {
+   "t": 0.24,
+   "d": 0.48,
+   "text": "Usually"
+  },
+  {
+   "t": 0.72,
+   "d": 0.8,
+   "text": "not."
+  },
+  {
+   "t": 1.52,
+   "d": 0.12,
+   "text": "In"
+  },
+  {
+   "t": 1.64,
+   "d": 0.12,
+   "text": "a"
+  },
+  {
+   "t": 1.76,
+   "d": 0.88,
+   "text": "transplant,"
+  },
+  {
+   "t": 2.64,
+   "d": 0.2,
+   "text": "the"
+  },
+  {
+   "t": 2.84,
+   "d": 0.2,
+   "text": "hair"
+  },
+  {
+   "t": 3.04,
+   "d": 0.32,
+   "text": "comes"
+  },
+  {
+   "t": 3.36,
+   "d": 0.2,
+   "text": "from"
+  },
+  {
+   "t": 3.56,
+   "d": 0.24,
+   "text": "the"
+  },
+  {
+   "t": 3.8,
+   "d": 0.16,
+   "text": "back"
+  },
+  {
+   "t": 3.96,
+   "d": 0.12,
+   "text": "of"
+  },
+  {
+   "t": 4.08,
+   "d": 0.24,
+   "text": "the"
+  },
+  {
+   "t": 4.32,
+   "d": 0.32,
+   "text": "head."
+  }
+ ]
+}

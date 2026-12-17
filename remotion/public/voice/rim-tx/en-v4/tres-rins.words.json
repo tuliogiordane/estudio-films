@@ -1,0 +1,56 @@
+{
+ "text": "In other words, most people end up with three kidneys.",
+ "duration": 3.6,
+ "words": [
+  {
+   "t": 0.16,
+   "d": 0.24,
+   "text": "In"
+  },
+  {
+   "t": 0.4,
+   "d": 0.16,
+   "text": "other"
+  },
+  {
+   "t": 0.56,
+   "d": 0.8,
+   "text": "words,"
+  },
+  {
+   "t": 1.36,
+   "d": 0.4,
+   "text": "most"
+  },
+  {
+   "t": 1.76,
+   "d": 0.24,
+   "text": "people"
+  },
+  {
+   "t": 2.0,
+   "d": 0.16,
+   "text": "end"
+  },
+  {
+   "t": 2.16,
+   "d": 0.28,
+   "text": "up"
+  },
+  {
+   "t": 2.44,
+   "d": 0.24,
+   "text": "with"
+  },
+  {
+   "t": 2.68,
+   "d": 0.2,
+   "text": "three"
+  },
+  {
+   "t": 2.88,
+   "d": 0.72,
+   "text": "kidneys."
+  }
+ ]
+}

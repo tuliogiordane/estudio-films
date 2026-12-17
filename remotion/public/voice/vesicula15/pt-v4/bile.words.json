@@ -1,0 +1,71 @@
+{
+ "text": "O fígado produz a bile, um líquido que ajuda a digerir a gordura.",
+ "duration": 4.48,
+ "words": [
+  {
+   "t": 0.137,
+   "d": 0.103,
+   "text": "O"
+  },
+  {
+   "t": 0.24,
+   "d": 0.48,
+   "text": "fígado"
+  },
+  {
+   "t": 0.72,
+   "d": 0.36,
+   "text": "produz"
+  },
+  {
+   "t": 1.08,
+   "d": 0.12,
+   "text": "a"
+  },
+  {
+   "t": 1.2,
+   "d": 0.72,
+   "text": "bile,"
+  },
+  {
+   "t": 1.92,
+   "d": 0.16,
+   "text": "um"
+  },
+  {
+   "t": 2.08,
+   "d": 0.44,
+   "text": "líquido"
+  },
+  {
+   "t": 2.52,
+   "d": 0.12,
+   "text": "que"
+  },
+  {
+   "t": 2.64,
+   "d": 0.36,
+   "text": "ajuda"
+  },
+  {
+   "t": 3.0,
+   "d": 0.08,
+   "text": "a"
+  },
+  {
+   "t": 3.08,
+   "d": 0.48,
+   "text": "digerir"
+  },
+  {
+   "t": 3.56,
+   "d": 0.08,
+   "text": "a"
+  },
+  {
+   "t": 3.64,
+   "d": 0.84,
+   "text": "gordura."
+  }
+ ]
+}

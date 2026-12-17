@@ -1,0 +1,56 @@
+{
+ "text": "Lupa, can I ditch my contact lenses with a laser?",
+ "duration": 3.44,
+ "words": [
+  {
+   "t": 0.16,
+   "d": 0.72,
+   "text": "Lupa,"
+  },
+  {
+   "t": 0.88,
+   "d": 0.24,
+   "text": "can"
+  },
+  {
+   "t": 1.12,
+   "d": 0.2,
+   "text": "I"
+  },
+  {
+   "t": 1.32,
+   "d": 0.28,
+   "text": "ditch"
+  },
+  {
+   "t": 1.6,
+   "d": 0.36,
+   "text": "my"
+  },
+  {
+   "t": 1.96,
+   "d": 0.28,
+   "text": "contact"
+  },
+  {
+   "t": 2.24,
+   "d": 0.4,
+   "text": "lenses"
+  },
+  {
+   "t": 2.64,
+   "d": 0.12,
+   "text": "with"
+  },
+  {
+   "t": 2.76,
+   "d": 0.12,
+   "text": "a"
+  },
+  {
+   "t": 2.88,
+   "d": 0.56,
+   "text": "laser?"
+  }
+ ]
+}

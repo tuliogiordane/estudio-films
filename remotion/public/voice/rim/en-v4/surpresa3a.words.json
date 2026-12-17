@@ -1,0 +1,61 @@
+{
+ "text": "If it's bigger, it can be treated without a big cut.",
+ "duration": 3.44,
+ "words": [
+  {
+   "t": 0.08,
+   "d": 0.16,
+   "text": "If"
+  },
+  {
+   "t": 0.24,
+   "d": 0.24,
+   "text": "it's"
+  },
+  {
+   "t": 0.48,
+   "d": 0.72,
+   "text": "bigger,"
+  },
+  {
+   "t": 1.2,
+   "d": 0.16,
+   "text": "it"
+  },
+  {
+   "t": 1.36,
+   "d": 0.16,
+   "text": "can"
+  },
+  {
+   "t": 1.52,
+   "d": 0.12,
+   "text": "be"
+  },
+  {
+   "t": 1.64,
+   "d": 0.36,
+   "text": "treated"
+  },
+  {
+   "t": 2.0,
+   "d": 0.427,
+   "text": "without"
+  },
+  {
+   "t": 2.427,
+   "d": 0.053,
+   "text": "a"
+  },
+  {
+   "t": 2.48,
+   "d": 0.24,
+   "text": "big"
+  },
+  {
+   "t": 2.72,
+   "d": 0.72,
+   "text": "cut."
+  }
+ ]
+}

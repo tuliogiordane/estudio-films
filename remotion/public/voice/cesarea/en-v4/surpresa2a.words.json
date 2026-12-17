@@ -1,0 +1,101 @@
+{
+ "text": "Most of the time, yes. The anesthesia goes in the back and numbs the lower half of the body.",
+ "duration": 6.0,
+ "words": [
+  {
+   "t": 0.16,
+   "d": 0.28,
+   "text": "Most"
+  },
+  {
+   "t": 0.44,
+   "d": 0.12,
+   "text": "of"
+  },
+  {
+   "t": 0.56,
+   "d": 0.28,
+   "text": "the"
+  },
+  {
+   "t": 0.84,
+   "d": 0.52,
+   "text": "time,"
+  },
+  {
+   "t": 1.36,
+   "d": 0.8,
+   "text": "yes."
+  },
+  {
+   "t": 2.16,
+   "d": 0.16,
+   "text": "The"
+  },
+  {
+   "t": 2.32,
+   "d": 0.6,
+   "text": "anesthesia"
+  },
+  {
+   "t": 2.92,
+   "d": 0.2,
+   "text": "goes"
+  },
+  {
+   "t": 3.12,
+   "d": 0.16,
+   "text": "in"
+  },
+  {
+   "t": 3.28,
+   "d": 0.24,
+   "text": "the"
+  },
+  {
+   "t": 3.52,
+   "d": 0.24,
+   "text": "back"
+  },
+  {
+   "t": 3.76,
+   "d": 0.32,
+   "text": "and"
+  },
+  {
+   "t": 4.08,
+   "d": 0.28,
+   "text": "numbs"
+  },
+  {
+   "t": 4.36,
+   "d": 0.12,
+   "text": "the"
+  },
+  {
+   "t": 4.48,
+   "d": 0.32,
+   "text": "lower"
+  },
+  {
+   "t": 4.8,
+   "d": 0.24,
+   "text": "half"
+  },
+  {
+   "t": 5.04,
+   "d": 0.12,
+   "text": "of"
+  },
+  {
+   "t": 5.16,
+   "d": 0.12,
+   "text": "the"
+  },
+  {
+   "t": 5.28,
+   "d": 0.72,
+   "text": "body."
+  }
+ ]
+}

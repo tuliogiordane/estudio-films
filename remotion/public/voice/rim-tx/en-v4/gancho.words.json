@@ -1,0 +1,71 @@
+{
+ "text": "Where does a new kidney go, if your old ones stay inside you?",
+ "duration": 3.92,
+ "words": [
+  {
+   "t": 0.16,
+   "d": 0.24,
+   "text": "Where"
+  },
+  {
+   "t": 0.4,
+   "d": 0.12,
+   "text": "does"
+  },
+  {
+   "t": 0.52,
+   "d": 0.12,
+   "text": "a"
+  },
+  {
+   "t": 0.64,
+   "d": 0.24,
+   "text": "new"
+  },
+  {
+   "t": 0.88,
+   "d": 0.52,
+   "text": "kidney"
+  },
+  {
+   "t": 1.4,
+   "d": 0.44,
+   "text": "go,"
+  },
+  {
+   "t": 1.84,
+   "d": 0.28,
+   "text": "if"
+  },
+  {
+   "t": 2.12,
+   "d": 0.24,
+   "text": "your"
+  },
+  {
+   "t": 2.36,
+   "d": 0.24,
+   "text": "old"
+  },
+  {
+   "t": 2.6,
+   "d": 0.24,
+   "text": "ones"
+  },
+  {
+   "t": 2.84,
+   "d": 0.36,
+   "text": "stay"
+  },
+  {
+   "t": 3.2,
+   "d": 0.32,
+   "text": "inside"
+  },
+  {
+   "t": 3.52,
+   "d": 0.4,
+   "text": "you?"
+  }
+ ]
+}

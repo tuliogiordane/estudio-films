@@ -1,0 +1,31 @@
+{
+ "text": "Just in time for cartoons!",
+ "duration": 2.16,
+ "words": [
+  {
+   "t": 0.16,
+   "d": 0.32,
+   "text": "Just"
+  },
+  {
+   "t": 0.48,
+   "d": 0.16,
+   "text": "in"
+  },
+  {
+   "t": 0.64,
+   "d": 0.24,
+   "text": "time"
+  },
+  {
+   "t": 0.88,
+   "d": 0.16,
+   "text": "for"
+  },
+  {
+   "t": 1.04,
+   "d": 1.12,
+   "text": "cartoons!"
+  }
+ ]
+}

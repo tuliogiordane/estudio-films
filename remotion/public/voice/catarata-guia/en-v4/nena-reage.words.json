@@ -1,0 +1,51 @@
+{
+ "text": "Awake? Replacing a lens? Explain that to me properly.",
+ "duration": 4.188,
+ "words": [
+  {
+   "t": 0.307,
+   "d": 0.685,
+   "text": "Awake?"
+  },
+  {
+   "t": 0.992,
+   "d": 0.567,
+   "text": "Replacing"
+  },
+  {
+   "t": 1.559,
+   "d": 0.142,
+   "text": "a"
+  },
+  {
+   "t": 1.7,
+   "d": 1.016,
+   "text": "lens?"
+  },
+  {
+   "t": 2.716,
+   "d": 0.366,
+   "text": "Explain"
+  },
+  {
+   "t": 3.082,
+   "d": 0.142,
+   "text": "that"
+  },
+  {
+   "t": 3.224,
+   "d": 0.106,
+   "text": "to"
+  },
+  {
+   "t": 3.33,
+   "d": 0.319,
+   "text": "me"
+  },
+  {
+   "t": 3.649,
+   "d": 0.539,
+   "text": "properly."
+  }
+ ]
+}

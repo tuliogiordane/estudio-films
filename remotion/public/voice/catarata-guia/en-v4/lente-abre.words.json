@@ -1,0 +1,51 @@
+{
+ "text": "It unfolds inside the capsule, usually behind the iris.",
+ "duration": 4.144,
+ "words": [
+  {
+   "t": 0.313,
+   "d": 0.28,
+   "text": "It"
+  },
+  {
+   "t": 0.593,
+   "d": 0.64,
+   "text": "unfolds"
+  },
+  {
+   "t": 1.233,
+   "d": 0.24,
+   "text": "inside"
+  },
+  {
+   "t": 1.473,
+   "d": 0.12,
+   "text": "the"
+  },
+  {
+   "t": 1.593,
+   "d": 1.04,
+   "text": "capsule,"
+  },
+  {
+   "t": 2.633,
+   "d": 0.32,
+   "text": "usually"
+  },
+  {
+   "t": 2.953,
+   "d": 0.32,
+   "text": "behind"
+  },
+  {
+   "t": 3.273,
+   "d": 0.16,
+   "text": "the"
+  },
+  {
+   "t": 3.433,
+   "d": 0.711,
+   "text": "iris."
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "modelo": "eleven_v4",
+ "nota": "Cesarea EN (2026-12-15). 3 falas reescritas e aprovadas pelo Tulio (cuidado3, surpresa3a, surpresa3b). Mesmas vozes do PT.",
+ "vozes": {
+  "lupa": "GDzHdQOi6jjf8zaXhCYD",
+  "pipo": "2X9Z76WMMBAwEqPIZQjd",
+  "bel": "n2a9VtkZLl8j1FSXHsL7"
+ },
+ "falas": [
+  {
+   "id": "gancho",
+   "quem": "pipo",
+   "texto_v4": "[surprised] Aunt Bel, what's a C-section? Where does the baby come out?"
+  },
+  {
+   "id": "bel-passa",
+   "quem": "bel",
+   "texto_v4": "[amused] Ask your mom, she's the doctor!"
+  },
+  {
+   "id": "definicao",
+   "quem": "lupa",
+   "texto_v4": "[warm] In a C-section, the baby is born through one cut in the belly and another in the uterus."
+  },
+  {
+   "id": "surpresa1a",
+   "quem": "lupa",
+   "texto_v4": "[calm] The skin cut is usually horizontal, low down, almost at the bikini line."
+  },
+  {
+   "id": "surpresa1b",
+   "quem": "lupa",
+   "texto_v4": "The uterus too: usually, the opening is at the bottom."
+  },
+  {
+   "id": "pergunta-bel",
+   "quem": "bel",
+   "texto_v4": "[curious] And will I be awake?"
+  },
+  {
+   "id": "surpresa2a",
+   "quem": "lupa",
+   "texto_v4": "[calm] Most of the time, yes. The anesthesia goes in the back and numbs the lower half of the body."
+  },
+  {
+   "id": "surpresa2b",
+   "quem": "lupa",
+   "texto_v4": "You may feel some tugging, but no pain."
+  },
+  {
+   "id": "piada",
+   "quem": "pipo",
+   "texto_v4": "[amused] Tugging without pain? Like Mom pulling me out of bed!"
+  },
+  {
+   "id": "cuidado1",
+   "quem": "lupa",
+   "texto_v4": "[warm] And the team should care for you with respect from start to finish."
+  },
+  {
+   "id": "cuidado2",
+   "quem": "lupa",
+   "texto_v4": "[calm] In practice: explain each step first, listen to the mother, and protect her privacy."
+  },
+  {
+   "id": "cuidado3",
+   "quem": "lupa",
+   "texto_v4": "[warm] Many hospitals let her have a support person by her side. Ask the hospital ahead of time."
+  },
+  {
+   "id": "nascimento",
+   "quem": "lupa",
+   "texto_v4": "[warm] Then the baby comes out through the opening, and is lifted up for you to see."
+  },
+  {
+   "id": "duracao",
+   "quem": "lupa",
+   "texto_v4": "The whole surgery takes about an hour."
+  },
+  {
+   "id": "surpresa3a",
+   "quem": "lupa",
+   "texto_v4": "[calm] Without a medical reason, some mothers ask for a C-section, well informed of the risks. Rules vary by hospital and country."
+  },
+  {
+   "id": "surpresa3b",
+   "quem": "lupa",
+   "texto_v4": "But in a low-risk pregnancy, doctors usually wait for 39 full weeks."
+  },
+  {
+   "id": "decisao",
+   "quem": "lupa",
+   "texto_v4": "[warm] Natural birth or C-section: the decision is talked through with the obstetrician."
+  },
+  {
+   "id": "cta",
+   "quem": "pipo",
+   "texto_v4": "[excited] Comment BABY and send this to someone about to get a little cousin!"
+  },
+  {
+   "id": "fecho",
+   "quem": "lupa",
+   "texto_v4": "[warm] This video does not replace medical care. Suture in Pixels."
+  }
+ ]
+}

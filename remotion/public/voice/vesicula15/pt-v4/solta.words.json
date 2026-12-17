@@ -1,0 +1,61 @@
+{
+ "text": "Quando você come, ela aperta e solta a bile no intestino.",
+ "duration": 4.24,
+ "words": [
+  {
+   "t": 0.067,
+   "d": 0.213,
+   "text": "Quando"
+  },
+  {
+   "t": 0.28,
+   "d": 0.36,
+   "text": "você"
+  },
+  {
+   "t": 0.64,
+   "d": 0.68,
+   "text": "come,"
+  },
+  {
+   "t": 1.32,
+   "d": 0.2,
+   "text": "ela"
+  },
+  {
+   "t": 1.52,
+   "d": 0.64,
+   "text": "aperta"
+  },
+  {
+   "t": 2.16,
+   "d": 0.24,
+   "text": "e"
+  },
+  {
+   "t": 2.4,
+   "d": 0.4,
+   "text": "solta"
+  },
+  {
+   "t": 2.8,
+   "d": 0.12,
+   "text": "a"
+  },
+  {
+   "t": 2.92,
+   "d": 0.24,
+   "text": "bile"
+  },
+  {
+   "t": 3.16,
+   "d": 0.12,
+   "text": "no"
+  },
+  {
+   "t": 3.28,
+   "d": 0.96,
+   "text": "intestino."
+  }
+ ]
+}

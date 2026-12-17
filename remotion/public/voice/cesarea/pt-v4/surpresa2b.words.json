@@ -1,0 +1,46 @@
+{
+ "text": "Dá para sentir uns puxões, mas sem dor.",
+ "duration": 3.04,
+ "words": [
+  {
+   "t": 0.0,
+   "d": 0.24,
+   "text": "Dá"
+  },
+  {
+   "t": 0.24,
+   "d": 0.16,
+   "text": "para"
+  },
+  {
+   "t": 0.4,
+   "d": 0.4,
+   "text": "sentir"
+  },
+  {
+   "t": 0.8,
+   "d": 0.16,
+   "text": "uns"
+  },
+  {
+   "t": 0.96,
+   "d": 0.96,
+   "text": "puxões,"
+  },
+  {
+   "t": 1.92,
+   "d": 0.44,
+   "text": "mas"
+  },
+  {
+   "t": 2.36,
+   "d": 0.16,
+   "text": "sem"
+  },
+  {
+   "t": 2.52,
+   "d": 0.52,
+   "text": "dor."
+  }
+ ]
+}

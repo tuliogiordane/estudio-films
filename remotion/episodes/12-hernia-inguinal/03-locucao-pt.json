@@ -1,0 +1,86 @@
+{
+ "modelo": "eleven_v4",
+ "nota": "Ep. 12 (hérnia inguinal) PT-BR. Falas tiradas de 02-roteiro.json (roteiro aprovado). Teto: 3.000 caracteres nos três episódios (16, 17 e 12), com as marcas.",
+ "vozes": {
+  "lupa": "GDzHdQOi6jjf8zaXhCYD",
+  "pipo": "2X9Z76WMMBAwEqPIZQjd",
+  "zeca": "71UaF1rBHO8vXlliAqQg"
+ },
+ "falas": [
+  {
+   "id": "gancho",
+   "quem": "pipo",
+   "texto_v4": "[surprised] Mãe, que caroço é esse na minha virilha?"
+  },
+  {
+   "id": "pergunta-lupa",
+   "quem": "lupa",
+   "texto_v4": "[calm] Ele aparece quando você faz força?"
+  },
+  {
+   "id": "piada",
+   "quem": "pipo",
+   "texto_v4": "[amused] Sim! E some quando eu deito. Ele brinca de esconde-esconde?"
+  },
+  {
+   "id": "nome",
+   "quem": "lupa",
+   "texto_v4": "[warm] Parece hérnia inguinal, filho. É comum em criança."
+  },
+  {
+   "id": "passagem",
+   "quem": "lupa",
+   "texto_v4": "[calm] Antes de nascer, uma passagem aqui deveria fechar. Na sua, ficou uma portinha aberta."
+  },
+  {
+   "id": "forca-deita",
+   "quem": "lupa",
+   "texto_v4": "[curious] Com força ou choro, um pedacinho escapa. Deitado e calmo, ele volta."
+  },
+  {
+   "id": "sozinho",
+   "quem": "pipo",
+   "texto_v4": "[curious] Então ele vai embora sozinho?"
+  },
+  {
+   "id": "nao-fecha",
+   "quem": "lupa",
+   "texto_v4": "[warm] Não, filho. Em criança, a hérnia não some com o tempo: tem que operar."
+  },
+  {
+   "id": "logo",
+   "quem": "lupa",
+   "texto_v4": "[calm] E costuma ser logo: com anestesia, o cirurgião fecha a portinha por um corte pequeno."
+  },
+  {
+   "id": "dormir",
+   "quem": "pipo",
+   "texto_v4": "[worried] E eu vou ter que dormir no hospital?"
+  },
+  {
+   "id": "mesmo-dia",
+   "quem": "lupa",
+   "texto_v4": "[warm] Na maioria das vezes, você volta pra casa no mesmo dia."
+  },
+  {
+   "id": "piada2",
+   "quem": "pipo",
+   "texto_v4": "[excited] A tempo do desenho!"
+  },
+  {
+   "id": "urgencia",
+   "quem": "lupa",
+   "texto_v4": "[serious] Mas caroço duro, com dor, que não volta, ou vômito? É emergência."
+  },
+  {
+   "id": "cta",
+   "quem": "zeca",
+   "texto_v4": "[excited] Comenta CAROÇO e manda pra quem tem um Pipo em casa!"
+  },
+  {
+   "id": "fecho",
+   "quem": "lupa",
+   "texto_v4": "[warm] Este vídeo não substitui consulta médica. Sutura em Pixel."
+  }
+ ]
+}

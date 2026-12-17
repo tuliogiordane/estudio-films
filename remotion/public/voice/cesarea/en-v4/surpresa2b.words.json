@@ -1,0 +1,46 @@
+{
+ "text": "You may feel some tugging, but no pain.",
+ "duration": 2.72,
+ "words": [
+  {
+   "t": 0.0,
+   "d": 0.28,
+   "text": "You"
+  },
+  {
+   "t": 0.28,
+   "d": 0.24,
+   "text": "may"
+  },
+  {
+   "t": 0.52,
+   "d": 0.24,
+   "text": "feel"
+  },
+  {
+   "t": 0.76,
+   "d": 0.16,
+   "text": "some"
+  },
+  {
+   "t": 0.92,
+   "d": 0.8,
+   "text": "tugging,"
+  },
+  {
+   "t": 1.72,
+   "d": 0.2,
+   "text": "but"
+  },
+  {
+   "t": 1.92,
+   "d": 0.24,
+   "text": "no"
+  },
+  {
+   "t": 2.16,
+   "d": 0.56,
+   "text": "pain."
+  }
+ ]
+}

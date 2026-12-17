@@ -1,0 +1,66 @@
+{
+ "text": "A machine that works for me? Can it do my homework too?",
+ "duration": 3.6,
+ "words": [
+  {
+   "t": 0.08,
+   "d": 0.16,
+   "text": "A"
+  },
+  {
+   "t": 0.24,
+   "d": 0.48,
+   "text": "machine"
+  },
+  {
+   "t": 0.72,
+   "d": 0.28,
+   "text": "that"
+  },
+  {
+   "t": 1.0,
+   "d": 0.2,
+   "text": "works"
+  },
+  {
+   "t": 1.2,
+   "d": 0.16,
+   "text": "for"
+  },
+  {
+   "t": 1.36,
+   "d": 0.64,
+   "text": "me?"
+  },
+  {
+   "t": 2.0,
+   "d": 0.2,
+   "text": "Can"
+  },
+  {
+   "t": 2.2,
+   "d": 0.12,
+   "text": "it"
+  },
+  {
+   "t": 2.32,
+   "d": 0.16,
+   "text": "do"
+  },
+  {
+   "t": 2.48,
+   "d": 0.24,
+   "text": "my"
+  },
+  {
+   "t": 2.72,
+   "d": 0.4,
+   "text": "homework"
+  },
+  {
+   "t": 3.12,
+   "d": 0.48,
+   "text": "too?"
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "text": "É a craniotomia acordada: o paciente fica consciente para ajudar a equipe.",
+ "duration": 5.12,
+ "words": [
+  {
+   "t": 0.08,
+   "d": 0.12,
+   "text": "É"
+  },
+  {
+   "t": 0.2,
+   "d": 0.12,
+   "text": "a"
+  },
+  {
+   "t": 0.32,
+   "d": 0.72,
+   "text": "craniotomia"
+  },
+  {
+   "t": 1.04,
+   "d": 1.0,
+   "text": "acordada:"
+  },
+  {
+   "t": 2.04,
+   "d": 0.12,
+   "text": "o"
+  },
+  {
+   "t": 2.16,
+   "d": 0.56,
+   "text": "paciente"
+  },
+  {
+   "t": 2.72,
+   "d": 0.36,
+   "text": "fica"
+  },
+  {
+   "t": 3.08,
+   "d": 0.68,
+   "text": "consciente"
+  },
+  {
+   "t": 3.76,
+   "d": 0.16,
+   "text": "para"
+  },
+  {
+   "t": 3.92,
+   "d": 0.36,
+   "text": "ajudar"
+  },
+  {
+   "t": 4.28,
+   "d": 0.16,
+   "text": "a"
+  },
+  {
+   "t": 4.44,
+   "d": 0.68,
+   "text": "equipe."
+  }
+ ]
+}

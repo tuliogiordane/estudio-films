@@ -1,0 +1,46 @@
+{
+ "text": "E eu vou ter que dormir no hospital?",
+ "duration": 2.48,
+ "words": [
+  {
+   "t": 0.16,
+   "d": 0.16,
+   "text": "E"
+  },
+  {
+   "t": 0.32,
+   "d": 0.16,
+   "text": "eu"
+  },
+  {
+   "t": 0.48,
+   "d": 0.24,
+   "text": "vou"
+  },
+  {
+   "t": 0.72,
+   "d": 0.16,
+   "text": "ter"
+  },
+  {
+   "t": 0.88,
+   "d": 0.12,
+   "text": "que"
+  },
+  {
+   "t": 1.0,
+   "d": 0.32,
+   "text": "dormir"
+  },
+  {
+   "t": 1.32,
+   "d": 0.4,
+   "text": "no"
+  },
+  {
+   "t": 1.72,
+   "d": 0.76,
+   "text": "hospital?"
+  }
+ ]
+}

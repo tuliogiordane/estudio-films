@@ -1,0 +1,174 @@
+{
+  "_nota": "Roteiro do episódio 13 (craniotomia acordada), PT-BR e EN. Plataforma: youtube-shorts (1080x1920; o mesmo render serve Reels/TikTok). Paciente: Nico (adulto, avental de paciente). Só falas da Lupa e do Zeca (sem fala do paciente). Fontes: sources/craniotomia-acordada.md (consulta 2026-12-16) + S6/S7 citadas em 03-direcao-roteiro.md. Revisado na Direção 1 (Opus, 2026-12-16): ver 03-direcao-roteiro.md. Sem voz gerada.",
+  "voices": {
+    "model": "eleven_v4",
+    "lupa": {
+      "nome": "Raquel",
+      "id": "GDzHdQOi6jjf8zaXhCYD"
+    },
+    "zeca": {
+      "nome": "Andre Luiz",
+      "id": "71UaF1rBHO8vXlliAqQg"
+    }
+  },
+  "baseRate": "+0%",
+  "cenasNovas": [
+    "cabeca-mapa: Nico deitado de lado, cabeça coberta por pano azul; a Lupa aproxima a lupa da cabeça (visão externa, sem sangue).",
+    "mapa-luzes: cérebro de blocos visto de cima como mapa de luzes; cada região acende quando estimulada (fala ou movimento da mão).",
+    "paciente-tarefas: Nico acordado, deitado; tela 2D com uma figura e números; mão de Nico levanta de leve quando pedido.",
+    "cerebro-sem-dor: corte simples do cérebro em cor neutra; a lupa passa por dentro e o tecido não acende nenhum sinal de dor.",
+    "couro-anestesia: vista de cima da cabeça de Nico; pontos menta na linha da incisão, sinalizando o anestésico.",
+    "acorda-dorme: linha do tempo 2D com três blocos (dormindo, acordado, dormindo); o bloco do meio acende em amarelo.",
+    "lupa-explica: Lupa de jaleco, lupa na mão, aponta para o mapa de luzes; fundo azul-petróleo."
+  ],
+  "beats": [
+    {
+      "id": "gancho",
+      "estrutura": "gancho",
+      "quem": "lupa",
+      "scene": "cabeca-mapa",
+      "cena": "Quadro 0 = capa: Nico de lado, cabeça coberta por pano azul; a pergunta inteira na tela nos 3 primeiros segundos.",
+      "pt": "[curious] Operam seu cérebro enquanto você conversa. Como não dói?",
+      "en": "[curious] They operate on your brain while you talk. So why doesn't it hurt?",
+      "callout": {
+        "pt": "COMO NÃO DÓI?",
+        "en": "WHY DOESN'T IT HURT?"
+      }
+    },
+    {
+      "id": "nome",
+      "estrutura": "desenvolvimento",
+      "quem": "lupa",
+      "scene": "cabeca-mapa",
+      "cena": "A Lupa aproxima a lupa da cabeça coberta; Nico acordado, de olhos abertos.",
+      "pt": "[warm] É a craniotomia acordada: o paciente fica consciente para ajudar a equipe.",
+      "en": "[warm] It's an awake craniotomy: the patient stays conscious to help the team.",
+      "callout": {
+        "pt": "CRANIOTOMIA ACORDADA",
+        "en": "AWAKE CRANIOTOMY"
+      }
+    },
+    {
+      "id": "porque",
+      "estrutura": "desenvolvimento",
+      "quem": "lupa",
+      "scene": "mapa-luzes",
+      "cena": "Cérebro de blocos em mapa de luzes; regiões ainda apagadas, cada uma com um ícone (fala, mão, sensação).",
+      "pt": "[calm] Porque cada área do cérebro cuida de algo: falar, mover a mão, sentir.",
+      "en": "[calm] Because each part of the brain has a job: speaking, moving a hand, feeling.",
+      "callout": {
+        "pt": "CADA ÁREA, UMA FUNÇÃO",
+        "en": "EACH AREA, ONE JOB"
+      }
+    },
+    {
+      "id": "tumor",
+      "estrutura": "problema",
+      "quem": "lupa",
+      "scene": "mapa-luzes",
+      "cena": "Uma mancha de blocos cinza encosta nas regiões acesas; o contorno das regiões fica visível.",
+      "pt": "Um tumor pode crescer perto dessas áreas. A meta é tirar o máximo sem ferir nenhuma delas.",
+      "en": "A tumor can grow near those areas. The goal is to remove as much as possible without harming them.",
+      "callout": {
+        "pt": "TIRAR O MÁXIMO, COM CUIDADO",
+        "en": "REMOVE AS MUCH AS IS SAFE"
+      }
+    },
+    {
+      "id": "estimulo",
+      "estrutura": "solução",
+      "quem": "lupa",
+      "scene": "lupa-explica",
+      "cena": "A Lupa aponta para o mapa com a lupa; um ponto menta pisca de leve em uma região, um ponto de cada vez.",
+      "pt": "[calm] Para achar essas áreas, o cirurgião dá um estímulo elétrico curto, um ponto de cada vez.",
+      "en": "[calm] To find them, the surgeon sends a brief electrical pulse, one spot at a time.",
+      "callout": {
+        "pt": "ESTÍMULO CURTO",
+        "en": "BRIEF PULSE"
+      }
+    },
+    {
+      "id": "tarefas",
+      "estrutura": "desenvolvimento",
+      "quem": "lupa",
+      "scene": "paciente-tarefas",
+      "cena": "Nico acordado; tela 2D com uma figura e números; balões 2D mostram o que ele diz (sem voz do paciente).",
+      "pt": "Enquanto isso, o paciente conta, lê e nomeia figuras.",
+      "en": "Meanwhile, the patient counts, reads and names pictures."
+    },
+    {
+      "id": "marca",
+      "estrutura": "solução",
+      "quem": "lupa",
+      "scene": "mapa-luzes",
+      "cena": "O balão de fala de Nico para no meio (ou a mão dele dá um pequeno movimento sozinha); o ponto estimulado acende e fica marcado no mapa.",
+      "pt": "[warm] Se a fala trava ou a mão se mexe sozinha, aquele ponto acende e fica protegido.",
+      "en": "[warm] If he stumbles over words or his hand moves on its own, that spot lights up and stays protected.",
+      "callout": {
+        "pt": "ÁREA PROTEGIDA",
+        "en": "PROTECTED AREA"
+      }
+    },
+    {
+      "id": "sem-receptor",
+      "estrutura": "surpresa 1",
+      "quem": "lupa",
+      "scene": "cerebro-sem-dor",
+      "cena": "Corte simples do cérebro em cor neutra; a lupa passa por dentro e o tecido não acende nenhum sinal de dor (usar um código de cor diferente do mapa de funções, para não confundir 'acender' com 'doer').",
+      "pt": "[warm] O segredo: o tecido do próprio cérebro não tem receptores de dor.",
+      "en": "[warm] Here's the secret: brain tissue itself has no pain receptors.",
+      "callout": {
+        "pt": "SEM RECEPTOR DE DOR",
+        "en": "NO PAIN RECEPTORS"
+      }
+    },
+    {
+      "id": "anestesia",
+      "estrutura": "surpresa 1",
+      "quem": "lupa",
+      "scene": "couro-anestesia",
+      "cena": "Vista de cima da cabeça; primeiro o couro cabeludo, depois a membrana sobre o cérebro ganham cor menta, cada um antes de ser aberto; pontos menta na linha da incisão, sinalizando o anestésico.",
+      "pt": "[calm] Mas o couro cabeludo e a membrana em volta do cérebro são sensíveis. Por isso, recebem anestesia antes de serem abertos.",
+      "en": "[calm] But the scalp and the membrane around the brain are sensitive. So both are numbed before they're opened.",
+      "callout": {
+        "pt": "ANESTESIA ANTES DE ABRIR",
+        "en": "NUMBED BEFORE OPENING"
+      }
+    },
+    {
+      "id": "fases",
+      "estrutura": "desenvolvimento",
+      "quem": "lupa",
+      "scene": "acorda-dorme",
+      "cena": "Linha do tempo: bloco do meio 'acordado' aceso em amarelo e fixo; os blocos do começo e do fim alternam entre 'dormindo' e 'acordado' (tracejados), mostrando que varia.",
+      "pt": "Ele precisa estar acordado nos testes. No começo e no fim, pode dormir ou não: depende da equipe.",
+      "en": "He has to be awake for the tests. Whether he sleeps at the start and end depends on the team.",
+      "callout": {
+        "pt": "ACORDADO NOS TESTES",
+        "en": "AWAKE FOR THE TESTS"
+      }
+    },
+    {
+      "id": "cta",
+      "estrutura": "fecho (CTA)",
+      "quem": "zeca",
+      "scene": "mapa-luzes",
+      "cena": "Zeca aponta para a caixa de comentário 2D, com o mapa de luzes ao fundo.",
+      "pt": "[excited] Comenta ACORDADO e manda pra quem não ia acreditar nisso!",
+      "en": "[excited] Comment AWAKE and send this to someone who won't believe it!",
+      "callout": {
+        "pt": "COMENTE: ACORDADO",
+        "en": "COMMENT: AWAKE"
+      }
+    },
+    {
+      "id": "fecho",
+      "estrutura": "fecho",
+      "quem": "lupa",
+      "scene": "lupa-explica",
+      "cena": "A Lupa acena com a lupa. Aviso escrito no alto (y 150 a 260).",
+      "pt": "[warm] Este vídeo não substitui consulta médica. Sutura em Pixel.",
+      "en": "[warm] This video does not replace a medical consultation. Suture in Pixels."
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+ "text": "To find them, the surgeon sends a brief electrical pulse, one spot at a time.",
+ "duration": 5.36,
+ "words": [
+  {
+   "t": 0.137,
+   "d": 0.103,
+   "text": "To"
+  },
+  {
+   "t": 0.24,
+   "d": 0.32,
+   "text": "find"
+  },
+  {
+   "t": 0.56,
+   "d": 0.56,
+   "text": "them,"
+  },
+  {
+   "t": 1.12,
+   "d": 0.16,
+   "text": "the"
+  },
+  {
+   "t": 1.28,
+   "d": 0.4,
+   "text": "surgeon"
+  },
+  {
+   "t": 1.68,
+   "d": 0.32,
+   "text": "sends"
+  },
+  {
+   "t": 2.0,
+   "d": 0.24,
+   "text": "a"
+  },
+  {
+   "t": 2.24,
+   "d": 0.32,
+   "text": "brief"
+  },
+  {
+   "t": 2.56,
+   "d": 0.4,
+   "text": "electrical"
+  },
+  {
+   "t": 2.96,
+   "d": 0.88,
+   "text": "pulse,"
+  },
+  {
+   "t": 3.84,
+   "d": 0.24,
+   "text": "one"
+  },
+  {
+   "t": 4.08,
+   "d": 0.4,
+   "text": "spot"
+  },
+  {
+   "t": 4.48,
+   "d": 0.107,
+   "text": "at"
+  },
+  {
+   "t": 4.587,
+   "d": 0.053,
+   "text": "a"
+  },
+  {
+   "t": 4.64,
+   "d": 0.72,
+   "text": "time."
+  }
+ ]
+}

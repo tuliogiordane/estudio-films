@@ -1,0 +1,56 @@
+{
+ "text": "Here's the secret: brain tissue itself has no pain receptors.",
+ "duration": 4.64,
+ "words": [
+  {
+   "t": 0.16,
+   "d": 0.32,
+   "text": "Here's"
+  },
+  {
+   "t": 0.48,
+   "d": 0.16,
+   "text": "the"
+  },
+  {
+   "t": 0.64,
+   "d": 0.96,
+   "text": "secret:"
+  },
+  {
+   "t": 1.6,
+   "d": 0.32,
+   "text": "brain"
+  },
+  {
+   "t": 1.92,
+   "d": 0.32,
+   "text": "tissue"
+  },
+  {
+   "t": 2.24,
+   "d": 0.8,
+   "text": "itself"
+  },
+  {
+   "t": 3.04,
+   "d": 0.24,
+   "text": "has"
+  },
+  {
+   "t": 3.28,
+   "d": 0.32,
+   "text": "no"
+  },
+  {
+   "t": 3.6,
+   "d": 0.24,
+   "text": "pain"
+  },
+  {
+   "t": 3.84,
+   "d": 0.8,
+   "text": "receptors."
+  }
+ ]
+}

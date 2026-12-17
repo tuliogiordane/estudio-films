@@ -59,10 +59,12 @@ const AJ: AjusteC6 = {
   rotY: 1.5,
   vidro: [0.43, 1.1, -0.45],
   normal: [0, -1, 0],
-  polo: [0.5, 0.2, 1],
+  // 2026-12-14 (revisão do Tulio): cotovelo para baixo (antes apontava para cima e para a frente e o braço parecia torcido);
+  // `rolo` compensa a nova torção do antebraço e mantém o vidro à vista sobre a barriga do Pipo.
+  polo: [0.2, -1, 0.6],
   lado: [0, 0, 0],
   torcao: 0,
-  rolo: 0,
+  rolo: -1.5,
   esq: [0.15, 0.9, 0.05],
   poloEsq: [0.5, 0.5, -0.5],
 };

@@ -1,0 +1,46 @@
+{
+ "text": "Para muita gente, a vida continua quase igual.",
+ "duration": 3.68,
+ "words": [
+  {
+   "t": 0.08,
+   "d": 0.24,
+   "text": "Para"
+  },
+  {
+   "t": 0.32,
+   "d": 0.4,
+   "text": "muita"
+  },
+  {
+   "t": 0.72,
+   "d": 0.72,
+   "text": "gente,"
+  },
+  {
+   "t": 1.44,
+   "d": 0.16,
+   "text": "a"
+  },
+  {
+   "t": 1.6,
+   "d": 0.24,
+   "text": "vida"
+  },
+  {
+   "t": 1.84,
+   "d": 0.72,
+   "text": "continua"
+  },
+  {
+   "t": 2.56,
+   "d": 0.4,
+   "text": "quase"
+  },
+  {
+   "t": 2.96,
+   "d": 0.72,
+   "text": "igual."
+  }
+ ]
+}

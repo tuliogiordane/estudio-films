@@ -1,0 +1,51 @@
+{
+ "text": "When it becomes inflamed, sometimes with infection, it's appendicitis.",
+ "duration": 4.88,
+ "words": [
+  {
+   "t": 0.08,
+   "d": 0.16,
+   "text": "When"
+  },
+  {
+   "t": 0.24,
+   "d": 0.16,
+   "text": "it"
+  },
+  {
+   "t": 0.4,
+   "d": 0.44,
+   "text": "becomes"
+  },
+  {
+   "t": 0.84,
+   "d": 0.92,
+   "text": "inflamed,"
+  },
+  {
+   "t": 1.76,
+   "d": 0.56,
+   "text": "sometimes"
+  },
+  {
+   "t": 2.32,
+   "d": 0.16,
+   "text": "with"
+  },
+  {
+   "t": 2.48,
+   "d": 0.96,
+   "text": "infection,"
+  },
+  {
+   "t": 3.44,
+   "d": 0.32,
+   "text": "it's"
+  },
+  {
+   "t": 3.76,
+   "d": 1.12,
+   "text": "appendicitis."
+  }
+ ]
+}

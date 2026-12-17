@@ -1,0 +1,101 @@
+{
+ "text": "If he stumbles over words or his hand moves on its own, that spot lights up and stays protected.",
+ "duration": 6.32,
+ "words": [
+  {
+   "t": 0.08,
+   "d": 0.24,
+   "text": "If"
+  },
+  {
+   "t": 0.32,
+   "d": 0.16,
+   "text": "he"
+  },
+  {
+   "t": 0.48,
+   "d": 0.4,
+   "text": "stumbles"
+  },
+  {
+   "t": 0.88,
+   "d": 0.32,
+   "text": "over"
+  },
+  {
+   "t": 1.2,
+   "d": 0.56,
+   "text": "words"
+  },
+  {
+   "t": 1.76,
+   "d": 0.24,
+   "text": "or"
+  },
+  {
+   "t": 2.0,
+   "d": 0.36,
+   "text": "his"
+  },
+  {
+   "t": 2.36,
+   "d": 0.2,
+   "text": "hand"
+  },
+  {
+   "t": 2.56,
+   "d": 0.24,
+   "text": "moves"
+  },
+  {
+   "t": 2.8,
+   "d": 0.16,
+   "text": "on"
+  },
+  {
+   "t": 2.96,
+   "d": 0.16,
+   "text": "its"
+  },
+  {
+   "t": 3.12,
+   "d": 0.64,
+   "text": "own,"
+  },
+  {
+   "t": 3.76,
+   "d": 0.32,
+   "text": "that"
+  },
+  {
+   "t": 4.08,
+   "d": 0.32,
+   "text": "spot"
+  },
+  {
+   "t": 4.4,
+   "d": 0.4,
+   "text": "lights"
+  },
+  {
+   "t": 4.8,
+   "d": 0.28,
+   "text": "up"
+  },
+  {
+   "t": 5.08,
+   "d": 0.2,
+   "text": "and"
+  },
+  {
+   "t": 5.28,
+   "d": 0.32,
+   "text": "stays"
+  },
+  {
+   "t": 5.6,
+   "d": 0.72,
+   "text": "protected."
+  }
+ ]
+}

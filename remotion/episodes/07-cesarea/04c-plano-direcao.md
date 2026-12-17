@@ -2,7 +2,7 @@
 
 Data: 2026-12-10 · **APROVADO PELO TULIO com ajustes (2026-12-10). Nada foi gerado** (sem voz, sem render, sem mexer em `src/`).
 Base: `02-roteiro.json` v2 (19 falas, 1145 caracteres), `03-direcao-roteiro.md`, `04-decupagem.json`, `fotografia.md`.
-Formato: TikTok vertical 1080x1920, 30 fps, só PT. Vozes: Lupa = Raquel, Pipo = Nandinha, Bel = **a definir**. Trilha A + efeitos originais, sem ambiente. Duração estimada: **~88 s** (o tempo real vem da voz).
+Formato: TikTok vertical 1080x1920, 30 fps, só PT. Vozes: Lupa = Raquel, Pipo = Nandinha, Bel = **Sofia**. Trilha A + efeitos originais, sem ambiente. Duração estimada: **~88 s** (o tempo real vem da voz).
 
 Regras: nada essencial abaixo de y1380; legenda em y 1240 a 1350; chamadas e avisos no alto (y 150 a 300); **sem sangue, sem bisturi, sem sutura, sem agulha em close**; adereços só em popup 2D; **um único pulso de luz** (bebê acima do pano); movimento só humano; quadro 0 = capa. Cenas no centro cirúrgico são "como vai ser" (selo no canto e borda clara arredondada), porque a conversa acontece no pré-natal.
 

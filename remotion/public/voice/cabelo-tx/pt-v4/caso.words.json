@@ -1,0 +1,76 @@
+{
+ "text": "Cada cabeça é diferente: a equipe avalia a área doadora e explica o plano.",
+ "duration": 4.96,
+ "words": [
+  {
+   "t": 0.067,
+   "d": 0.253,
+   "text": "Cada"
+  },
+  {
+   "t": 0.32,
+   "d": 0.44,
+   "text": "cabeça"
+  },
+  {
+   "t": 0.76,
+   "d": 0.147,
+   "text": "é"
+  },
+  {
+   "t": 0.907,
+   "d": 0.933,
+   "text": "diferente:"
+  },
+  {
+   "t": 1.84,
+   "d": 0.08,
+   "text": "a"
+  },
+  {
+   "t": 1.92,
+   "d": 0.4,
+   "text": "equipe"
+  },
+  {
+   "t": 2.32,
+   "d": 0.44,
+   "text": "avalia"
+  },
+  {
+   "t": 2.76,
+   "d": 0.12,
+   "text": "a"
+  },
+  {
+   "t": 2.88,
+   "d": 0.24,
+   "text": "área"
+  },
+  {
+   "t": 3.12,
+   "d": 0.64,
+   "text": "doadora"
+  },
+  {
+   "t": 3.76,
+   "d": 0.2,
+   "text": "e"
+  },
+  {
+   "t": 3.96,
+   "d": 0.36,
+   "text": "explica"
+  },
+  {
+   "t": 4.32,
+   "d": 0.12,
+   "text": "o"
+  },
+  {
+   "t": 4.44,
+   "d": 0.52,
+   "text": "plano."
+  }
+ ]
+}

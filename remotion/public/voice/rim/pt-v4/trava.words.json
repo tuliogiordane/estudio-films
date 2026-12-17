@@ -1,0 +1,76 @@
+{
+ "text": "Quando ela trava no caminho, a urina não passa direito, e vem a dor.",
+ "duration": 4.48,
+ "words": [
+  {
+   "t": 0.0,
+   "d": 0.24,
+   "text": "Quando"
+  },
+  {
+   "t": 0.24,
+   "d": 0.24,
+   "text": "ela"
+  },
+  {
+   "t": 0.48,
+   "d": 0.4,
+   "text": "trava"
+  },
+  {
+   "t": 0.88,
+   "d": 0.213,
+   "text": "no"
+  },
+  {
+   "t": 1.093,
+   "d": 0.547,
+   "text": "caminho,"
+  },
+  {
+   "t": 1.64,
+   "d": 0.12,
+   "text": "a"
+  },
+  {
+   "t": 1.76,
+   "d": 0.4,
+   "text": "urina"
+  },
+  {
+   "t": 2.16,
+   "d": 0.28,
+   "text": "não"
+  },
+  {
+   "t": 2.44,
+   "d": 0.2,
+   "text": "passa"
+  },
+  {
+   "t": 2.64,
+   "d": 0.84,
+   "text": "direito,"
+  },
+  {
+   "t": 3.48,
+   "d": 0.12,
+   "text": "e"
+  },
+  {
+   "t": 3.6,
+   "d": 0.2,
+   "text": "vem"
+  },
+  {
+   "t": 3.8,
+   "d": 0.12,
+   "text": "a"
+  },
+  {
+   "t": 3.92,
+   "d": 0.56,
+   "text": "dor."
+  }
+ ]
+}

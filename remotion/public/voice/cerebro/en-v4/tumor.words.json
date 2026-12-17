@@ -1,0 +1,101 @@
+{
+ "text": "A tumor can grow near those areas. The goal is to remove as much as possible without harming them.",
+ "duration": 6.0,
+ "words": [
+  {
+   "t": 0.0,
+   "d": 0.16,
+   "text": "A"
+  },
+  {
+   "t": 0.16,
+   "d": 0.4,
+   "text": "tumor"
+  },
+  {
+   "t": 0.56,
+   "d": 0.16,
+   "text": "can"
+  },
+  {
+   "t": 0.72,
+   "d": 0.32,
+   "text": "grow"
+  },
+  {
+   "t": 1.04,
+   "d": 0.28,
+   "text": "near"
+  },
+  {
+   "t": 1.32,
+   "d": 0.4,
+   "text": "those"
+  },
+  {
+   "t": 1.72,
+   "d": 0.68,
+   "text": "areas."
+  },
+  {
+   "t": 2.4,
+   "d": 0.24,
+   "text": "The"
+  },
+  {
+   "t": 2.64,
+   "d": 0.24,
+   "text": "goal"
+  },
+  {
+   "t": 2.88,
+   "d": 0.16,
+   "text": "is"
+  },
+  {
+   "t": 3.04,
+   "d": 0.24,
+   "text": "to"
+  },
+  {
+   "t": 3.28,
+   "d": 0.24,
+   "text": "remove"
+  },
+  {
+   "t": 3.52,
+   "d": 0.24,
+   "text": "as"
+  },
+  {
+   "t": 3.76,
+   "d": 0.24,
+   "text": "much"
+  },
+  {
+   "t": 4.0,
+   "d": 0.16,
+   "text": "as"
+  },
+  {
+   "t": 4.16,
+   "d": 0.56,
+   "text": "possible"
+  },
+  {
+   "t": 4.72,
+   "d": 0.48,
+   "text": "without"
+  },
+  {
+   "t": 5.2,
+   "d": 0.4,
+   "text": "harming"
+  },
+  {
+   "t": 5.6,
+   "d": 0.4,
+   "text": "them."
+  }
+ ]
+}

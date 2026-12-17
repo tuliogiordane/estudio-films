@@ -1,0 +1,66 @@
+{
+ "text": "It's an awake craniotomy: the patient stays conscious to help the team.",
+ "duration": 4.48,
+ "words": [
+  {
+   "t": 0.08,
+   "d": 0.2,
+   "text": "It's"
+  },
+  {
+   "t": 0.28,
+   "d": 0.16,
+   "text": "an"
+  },
+  {
+   "t": 0.44,
+   "d": 0.44,
+   "text": "awake"
+  },
+  {
+   "t": 0.88,
+   "d": 1.08,
+   "text": "craniotomy:"
+  },
+  {
+   "t": 1.96,
+   "d": 0.12,
+   "text": "the"
+  },
+  {
+   "t": 2.08,
+   "d": 0.36,
+   "text": "patient"
+  },
+  {
+   "t": 2.44,
+   "d": 0.52,
+   "text": "stays"
+  },
+  {
+   "t": 2.96,
+   "d": 0.32,
+   "text": "conscious"
+  },
+  {
+   "t": 3.28,
+   "d": 0.16,
+   "text": "to"
+  },
+  {
+   "t": 3.44,
+   "d": 0.2,
+   "text": "help"
+  },
+  {
+   "t": 3.64,
+   "d": 0.12,
+   "text": "the"
+  },
+  {
+   "t": 3.76,
+   "d": 0.72,
+   "text": "team."
+  }
+ ]
+}

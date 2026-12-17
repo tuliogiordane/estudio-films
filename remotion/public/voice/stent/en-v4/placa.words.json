@@ -1,0 +1,71 @@
+{
+ "text": "Over the years, fat and cholesterol build up on the wall: that's plaque.",
+ "duration": 4.64,
+ "words": [
+  {
+   "t": 0.0,
+   "d": 0.28,
+   "text": "Over"
+  },
+  {
+   "t": 0.28,
+   "d": 0.2,
+   "text": "the"
+  },
+  {
+   "t": 0.48,
+   "d": 0.64,
+   "text": "years,"
+  },
+  {
+   "t": 1.12,
+   "d": 0.36,
+   "text": "fat"
+  },
+  {
+   "t": 1.48,
+   "d": 0.12,
+   "text": "and"
+  },
+  {
+   "t": 1.6,
+   "d": 0.72,
+   "text": "cholesterol"
+  },
+  {
+   "t": 2.32,
+   "d": 0.32,
+   "text": "build"
+  },
+  {
+   "t": 2.64,
+   "d": 0.12,
+   "text": "up"
+  },
+  {
+   "t": 2.76,
+   "d": 0.12,
+   "text": "on"
+  },
+  {
+   "t": 2.88,
+   "d": 0.16,
+   "text": "the"
+  },
+  {
+   "t": 3.04,
+   "d": 0.76,
+   "text": "wall:"
+  },
+  {
+   "t": 3.8,
+   "d": 0.2,
+   "text": "that's"
+  },
+  {
+   "t": 4.0,
+   "d": 0.64,
+   "text": "plaque."
+  }
+ ]
+}

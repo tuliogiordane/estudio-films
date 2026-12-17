@@ -1,0 +1,46 @@
+{
+ "text": "Inside the eye there is a natural lens.",
+ "duration": 3.783,
+ "words": [
+  {
+   "t": 0.907,
+   "d": 0.56,
+   "text": "Inside"
+  },
+  {
+   "t": 1.467,
+   "d": 0.16,
+   "text": "the"
+  },
+  {
+   "t": 1.627,
+   "d": 0.48,
+   "text": "eye"
+  },
+  {
+   "t": 2.107,
+   "d": 0.24,
+   "text": "there"
+  },
+  {
+   "t": 2.347,
+   "d": 0.16,
+   "text": "is"
+  },
+  {
+   "t": 2.507,
+   "d": 0.28,
+   "text": "a"
+  },
+  {
+   "t": 2.787,
+   "d": 0.28,
+   "text": "natural"
+  },
+  {
+   "t": 3.067,
+   "d": 0.716,
+   "text": "lens."
+  }
+ ]
+}

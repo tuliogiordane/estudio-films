@@ -1,0 +1,91 @@
+{
+ "text": "Um tumor pode crescer perto dessas áreas. A meta é tirar o máximo sem ferir nenhuma delas.",
+ "duration": 6.56,
+ "words": [
+  {
+   "t": 0.0,
+   "d": 0.2,
+   "text": "Um"
+  },
+  {
+   "t": 0.2,
+   "d": 0.52,
+   "text": "tumor"
+  },
+  {
+   "t": 0.72,
+   "d": 0.24,
+   "text": "pode"
+  },
+  {
+   "t": 0.96,
+   "d": 0.52,
+   "text": "crescer"
+  },
+  {
+   "t": 1.48,
+   "d": 0.36,
+   "text": "perto"
+  },
+  {
+   "t": 1.84,
+   "d": 0.32,
+   "text": "dessas"
+  },
+  {
+   "t": 2.16,
+   "d": 0.76,
+   "text": "áreas."
+  },
+  {
+   "t": 2.92,
+   "d": 0.12,
+   "text": "A"
+  },
+  {
+   "t": 3.04,
+   "d": 0.48,
+   "text": "meta"
+  },
+  {
+   "t": 3.52,
+   "d": 0.08,
+   "text": "é"
+  },
+  {
+   "t": 3.6,
+   "d": 0.4,
+   "text": "tirar"
+  },
+  {
+   "t": 4.0,
+   "d": 0.12,
+   "text": "o"
+  },
+  {
+   "t": 4.12,
+   "d": 0.6,
+   "text": "máximo"
+  },
+  {
+   "t": 4.72,
+   "d": 0.32,
+   "text": "sem"
+  },
+  {
+   "t": 5.04,
+   "d": 0.32,
+   "text": "ferir"
+  },
+  {
+   "t": 5.36,
+   "d": 0.6,
+   "text": "nenhuma"
+  },
+  {
+   "t": 5.96,
+   "d": 0.6,
+   "text": "delas."
+  }
+ ]
+}

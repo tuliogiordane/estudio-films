@@ -1,0 +1,224 @@
+{
+  "_nota": "Roteiro do episódio 16 (transplante de coração), PT-BR e EN. Revisado pela Direção 1 (Opus) em 2026-12-16: três beats que repetiam 'a máquina assume' viraram dois; saíram a bandeja fria (gelo, imagem do Ep. 14), a faixa de horas (uma fonte só; linha do tempo do Ep. 13) e o beat repetido do fluxo; entrou o clímax 'a máquina devolve o trabalho' (MedlinePlus, Duke, Cedars-Sinai); poucas horas do doador e internação ficaram com imagens próprias. Ver 03-direcao-roteiro.md. Plataforma: youtube-shorts (1080x1920). Paciente: Nico (adulto, avental de paciente), sem fala. Falas da Lupa e do Zeca (só CTA). Fontes: sources/transplante-coracao.md (consulta 2026-12-16). Sem voz gerada.",
+  "voices": {
+    "model": "eleven_v4",
+    "lupa": {
+      "nome": "Raquel",
+      "id": "GDzHdQOi6jjf8zaXhCYD"
+    },
+    "zeca": {
+      "nome": "Andre Luiz",
+      "id": "71UaF1rBHO8vXlliAqQg"
+    }
+  },
+  "baseRate": "+0%",
+  "cenasNovas": [
+    "peito-anel: plano fechado do peito de Nico em plongée, só o tórax translúcido (não o corpo inteiro, que foi a imagem do Ep. 14); coração em modelo anatômico real (BodyParts3D), cor neutra, com um anel de luz menta que corre por ele: o 'trabalho' do coração.",
+    "maquina-bomba: máquina de blocos ao lado da mesa, com bomba que gira e oxigenador (bolhas menta de oxigênio); o anel de luz desvia do peito, passa por ela e volta ao corpo. Sem líquido vermelho.",
+    "coracao-sai: com o anel correndo só pela máquina, o coração antigo perde o brilho e sai do peito, para fora do quadro.",
+    "coracao-entra: o coração do doador (cor neutra) desce até o mesmo espaço; contorno tracejado menta marca o encaixe.",
+    "costura-fios: vista de perto dos vasos; fios finos menta desenham os pontos ao longo da borda, um de cada vez.",
+    "doador-pressa: o coração do doador com um contorno menta que se esvazia devagar, como carga de luz; sem relógio, gelo ou caixa (Ep. 14).",
+    "devolve-anel: o coração novo dá a primeira batida (único pulso de luz do vídeo); o anel menta sai da máquina, volta a correr pelo coração novo, e a máquina apaga e para.",
+    "noites-leito: Nico sentado na cama de blocos; luas acendem na janela, uma a uma (sem calendário, Ep. 15).",
+    "cta-bomba: Zeca aponta para a caixa de comentário 2D, com a máquina apagada ao fundo.",
+    "lupa-explica: Lupa de jaleco, lupa na mão, fundo azul-petróleo."
+  ],
+  "beats": [
+    {
+      "id": "gancho",
+      "estrutura": "gancho",
+      "quem": "lupa",
+      "scene": "peito-anel",
+      "cena": "Capa: peito translúcido de Nico, o coração com o anel menta correndo por ele. A pergunta inteira na tela nos 3 primeiros segundos.",
+      "pt": "[curious] Enquanto trocam o seu coração, quem faz o trabalho dele?",
+      "en": "[curious] While they replace your heart, who does its job?",
+      "callout": {
+        "pt": "QUEM FAZ O TRABALHO DELE?",
+        "en": "WHO DOES ITS JOB?"
+      },
+      "fontes": [
+        "S1",
+        "S6"
+      ]
+    },
+    {
+      "id": "nome",
+      "estrutura": "revelação",
+      "quem": "lupa",
+      "scene": "maquina-bomba",
+      "cena": "A Lupa entra de jaleco ao lado da máquina de blocos; o anel menta desvia do peito e passa a correr por ela.",
+      "pt": "[warm] No transplante de coração, quem assume é uma máquina.",
+      "en": "[warm] In a heart transplant, a machine takes over.",
+      "callout": {
+        "pt": "TRANSPLANTE DE CORAÇÃO",
+        "en": "HEART TRANSPLANT"
+      },
+      "fontes": [
+        "S1",
+        "S2",
+        "S6"
+      ]
+    },
+    {
+      "id": "maquina",
+      "estrutura": "revelação",
+      "quem": "lupa",
+      "scene": "maquina-bomba",
+      "cena": "Plano detalhe da máquina: a bomba gira e o oxigenador solta bolhas menta; o anel volta ao corpo.",
+      "pt": "[calm] Ela faz o papel do coração e do pulmão: bombeia o sangue e põe oxigênio nele.",
+      "en": "[calm] It stands in for the heart and lungs: it pumps the blood and adds oxygen to it.",
+      "callout": {
+        "pt": "MÁQUINA CORAÇÃO-PULMÃO",
+        "en": "HEART-LUNG MACHINE"
+      },
+      "fontes": [
+        "S6",
+        "S3",
+        "S2"
+      ]
+    },
+    {
+      "id": "sai",
+      "estrutura": "desenvolvimento",
+      "quem": "lupa",
+      "scene": "coracao-sai",
+      "cena": "Com o anel correndo só pela máquina, o coração antigo perde o brilho e sai do peito.",
+      "pt": "Com o sangue desviado para ela, o coração doente é retirado.",
+      "en": "With the blood rerouted through it, the diseased heart is removed.",
+      "callout": {
+        "pt": "CORAÇÃO DOENTE SAI",
+        "en": "THE OLD HEART COMES OUT"
+      },
+      "fontes": [
+        "S2",
+        "S1",
+        "S6"
+      ]
+    },
+    {
+      "id": "pressa",
+      "estrutura": "surpresa",
+      "quem": "lupa",
+      "scene": "doador-pressa",
+      "cena": "O coração do doador chega ao quadro com um contorno menta que vai se esvaziando devagar, como uma carga de luz (sem relógio, sem gelo, sem caixa: essas imagens já foram do Ep. 14).",
+      "pt": "[serious] O coração do doador não pode esperar muito: costuma ser usado em poucas horas.",
+      "en": "[serious] The donor heart can't wait long: it's usually used within a few hours.",
+      "callout": {
+        "pt": "POUCAS HORAS",
+        "en": "A FEW HOURS"
+      },
+      "fontes": [
+        "S2",
+        "S4"
+      ]
+    },
+    {
+      "id": "entra",
+      "estrutura": "desenvolvimento",
+      "quem": "lupa",
+      "scene": "coracao-entra",
+      "cena": "O coração do doador desce até o mesmo espaço; contorno tracejado menta marca o encaixe.",
+      "pt": "O coração do doador entra no mesmo lugar.",
+      "en": "The donor heart goes into the same spot.",
+      "callout": {
+        "pt": "NO MESMO LUGAR",
+        "en": "IN THE SAME SPOT"
+      },
+      "fontes": [
+        "S1",
+        "S2",
+        "S6"
+      ]
+    },
+    {
+      "id": "costura",
+      "estrutura": "solução",
+      "quem": "lupa",
+      "scene": "costura-fios",
+      "cena": "Vista de perto dos vasos; fios finos menta desenham os pontos, um de cada vez, ao longo da borda.",
+      "pt": "[calm] Depois, os vasos dele são costurados aos seus.",
+      "en": "[calm] Then its blood vessels are stitched to yours.",
+      "callout": {
+        "pt": "VASOS COSTURADOS",
+        "en": "VESSELS STITCHED"
+      },
+      "fontes": [
+        "S2",
+        "S1",
+        "S6"
+      ]
+    },
+    {
+      "id": "devolve",
+      "estrutura": "clímax (resposta ao gancho)",
+      "quem": "lupa",
+      "scene": "devolve-anel",
+      "cena": "O coração novo dá a primeira batida (único pulso de luz); o anel menta sai da máquina e volta a correr pelo coração novo; a máquina apaga.",
+      "pt": "[warm] Quando o coração novo começa a bater, a máquina devolve o trabalho para ele.",
+      "en": "[warm] Once the new heart starts beating, the machine hands the job back to it.",
+      "callout": {
+        "pt": "O TRABALHO VOLTA AO CORAÇÃO",
+        "en": "THE JOB GOES BACK TO THE HEART"
+      },
+      "fontes": [
+        "S1",
+        "S6",
+        "S2"
+      ]
+    },
+    {
+      "id": "internacao",
+      "estrutura": "desenvolvimento",
+      "quem": "lupa",
+      "scene": "noites-leito",
+      "cena": "Nico sentado na cama de blocos, o anel menta firme no peito; pela janela, luas acendem uma a uma até sete e seguem (sem calendário, que foi a imagem do Ep. 15).",
+      "pt": "Depois, a pessoa costuma ficar internada uma semana ou mais.",
+      "en": "Afterwards, the hospital stay usually lasts a week or more.",
+      "callout": {
+        "pt": "UMA SEMANA OU MAIS",
+        "en": "A WEEK OR MORE"
+      },
+      "fontes": [
+        "S1",
+        "S2",
+        "S6"
+      ]
+    },
+    {
+      "id": "mas",
+      "estrutura": "mas",
+      "quem": "lupa",
+      "scene": "lupa-explica",
+      "cena": "A Lupa ao lado do peito de Nico, o coração novo com o anel menta; ela baixa a lupa.",
+      "pt": "Mas cada caso tem o seu plano, e é a equipe que explica.",
+      "en": "But every case has its own plan, and the team walks you through it.",
+      "callout": {
+        "pt": "CADA CASO, UM PLANO",
+        "en": "EVERY CASE, ITS OWN PLAN"
+      }
+    },
+    {
+      "id": "cta",
+      "estrutura": "fecho (CTA)",
+      "quem": "zeca",
+      "scene": "cta-bomba",
+      "cena": "Zeca aponta para a caixa de comentário 2D, com a máquina apagada ao fundo.",
+      "pt": "[excited] Comenta BOMBA e manda pra quem tem um coração curioso!",
+      "en": "[excited] Comment PUMP and send this to someone with a curious heart!",
+      "callout": {
+        "pt": "COMENTE: BOMBA",
+        "en": "COMMENT: PUMP"
+      }
+    },
+    {
+      "id": "fecho",
+      "estrutura": "fecho",
+      "quem": "lupa",
+      "scene": "lupa-explica",
+      "cena": "A Lupa acena com a lupa. Aviso escrito no alto (y 150 a 260).",
+      "pt": "[warm] Este vídeo não substitui consulta médica. Sutura em Pixel.",
+      "en": "[warm] This video does not replace a medical consultation. Suture in Pixels."
+    }
+  ]
+}

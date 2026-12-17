@@ -1,0 +1,51 @@
+{
+ "text": "The full result can take a year or more.",
+ "duration": 2.72,
+ "words": [
+  {
+   "t": 0.0,
+   "d": 0.24,
+   "text": "The"
+  },
+  {
+   "t": 0.24,
+   "d": 0.24,
+   "text": "full"
+  },
+  {
+   "t": 0.48,
+   "d": 0.48,
+   "text": "result"
+  },
+  {
+   "t": 0.96,
+   "d": 0.28,
+   "text": "can"
+  },
+  {
+   "t": 1.24,
+   "d": 0.16,
+   "text": "take"
+  },
+  {
+   "t": 1.4,
+   "d": 0.2,
+   "text": "a"
+  },
+  {
+   "t": 1.6,
+   "d": 0.4,
+   "text": "year"
+  },
+  {
+   "t": 2.0,
+   "d": 0.16,
+   "text": "or"
+  },
+  {
+   "t": 2.16,
+   "d": 0.56,
+   "text": "more."
+  }
+ ]
+}

@@ -1,0 +1,221 @@
+{
+  "_nota": "Roteiro do episódio 17 (transplante de cabelo), PT-BR e EN. Revisado pela Direção 1 (Opus) em 2026-12-16: gancho novo (a calvície leva o cabelo; por que não leva o transplantado?), 'nuca' trocada por 'parte de trás da cabeça' (é a área doadora nas fontes), 'aberturas pequenas' saiu (uma fonte só), calendário e régua trocados por imagens de jardim (Eps. 13 e 15 já usaram linha do tempo e calendário), duração de 74 s para ~60 s. Ver 03-direcao-roteiro.md. Plataforma: youtube-shorts (1080x1920). Paciente: Nico (adulto, sem fala). Falas só da Lupa e do Zeca. Fontes: sources/transplante-cabelo.md (consulta 2026-12-16). Sem voz gerada. Sem sangue, sem promessa de resultado, sem lei, preço, sistema de saúde ou órgão de país.",
+  "voices": {
+    "model": "eleven_v4",
+    "lupa": {
+      "nome": "Raquel",
+      "id": "GDzHdQOi6jjf8zaXhCYD"
+    },
+    "zeca": {
+      "nome": "Andre Luiz",
+      "id": "71UaF1rBHO8vXlliAqQg"
+    }
+  },
+  "baseRate": "+0%",
+  "cenasNovas": [
+    "frente-rala: capa; Nico de frente, entradas ralas no alto da testa; um fio de trás, em menta, brilha na parte de trás da cabeça visto num popup.",
+    "faixa-de-tras: Nico de costas, a faixa da parte de trás da cabeça (occipital, acima da nuca) em destaque menta, como um canteiro; a lupa da Lupa aproxima.",
+    "dht-nevoa: uma névoa cinza (o DHT) desce sobre os fios da frente, que vão afinando; os fios de trás têm um escudo menta e a névoa escorre por fora.",
+    "muda-vaso: um grupo de fios sai do canteiro de trás dentro de um vaso de blocos, viaja pela cabeça e é plantado na frente, com o escudo menta junto.",
+    "escudo-frente: a névoa cinza desce de novo sobre a frente; os fios plantados mantêm o escudo e ficam inteiros (resposta visual ao gancho).",
+    "outono-broto: os fios plantados caem como folhas de outono, sem alarme; o canteiro fica liso e, depois, brotos menta nascem no mesmo ponto.",
+    "jardim-cresce: os brotos crescem em estágios (broto, muda, fio inteiro) enquanto a luz passa de inverno a verão; sem calendário nem régua.",
+    "cta-raiz: Zeca aponta para a caixa de comentário 2D, com o canteiro de fios ao fundo.",
+    "lupa-jardim: Lupa de jaleco, lupa na mão, fundo azul-petróleo com vasinhos menta."
+  ],
+  "beats": [
+    {
+      "id": "gancho",
+      "estrutura": "gancho",
+      "quem": "lupa",
+      "scene": "frente-rala",
+      "cena": "Capa: Nico de frente, entradas ralas no alto da testa; a lupa da Lupa passa pela frente. A pergunta inteira aparece nos 3 primeiros segundos.",
+      "pt": "[curious] A calvície leva seu cabelo. Por que não leva o transplantado?",
+      "en": "[curious] Baldness takes your hair. So why not the transplanted hair?",
+      "callout": {
+        "pt": "POR QUE O TRANSPLANTADO FICA?",
+        "en": "WHY DOES IT STAY?"
+      },
+      "fontes": [
+        "S4",
+        "S6"
+      ]
+    },
+    {
+      "id": "nome",
+      "estrutura": "desenvolvimento",
+      "quem": "lupa",
+      "scene": "faixa-de-tras",
+      "cena": "Nico de costas; a faixa de trás da cabeça acende em menta como um canteiro; a Lupa aproxima a lupa.",
+      "pt": "[warm] No transplante de cabelo, os fios vêm da parte de trás da cabeça.",
+      "en": "[warm] In a hair transplant, the hair comes from the back of the head.",
+      "callout": {
+        "pt": "TRANSPLANTE DE CABELO",
+        "en": "HAIR TRANSPLANT"
+      },
+      "fontes": [
+        "S1",
+        "S3",
+        "S4"
+      ]
+    },
+    {
+      "id": "dht",
+      "estrutura": "problema",
+      "quem": "lupa",
+      "scene": "dht-nevoa",
+      "cena": "A névoa cinza desce sobre os fios da frente, que afinam aos poucos.",
+      "pt": "[calm] Na calvície comum, um hormônio, o DHT, vai encolhendo os fios sensíveis.",
+      "en": "[calm] In common baldness, a hormone called DHT slowly shrinks sensitive hairs.",
+      "callout": {
+        "pt": "DHT: HORMÔNIO QUE ENCOLHE",
+        "en": "DHT: THE SHRINKING HORMONE"
+      },
+      "fontes": [
+        "S4",
+        "S6"
+      ]
+    },
+    {
+      "id": "resiste",
+      "estrutura": "surpresa 1",
+      "quem": "lupa",
+      "scene": "dht-nevoa",
+      "cena": "A câmera passa para trás da cabeça: os fios de trás ganham o escudo menta e a névoa escorre por fora.",
+      "pt": "[curious] Só que os fios de trás costumam resistir a ele.",
+      "en": "[curious] But the hairs at the back usually resist it.",
+      "callout": {
+        "pt": "RESISTENTES AO DHT",
+        "en": "DHT-RESISTANT"
+      },
+      "fontes": [
+        "S4",
+        "S6"
+      ]
+    },
+    {
+      "id": "planta",
+      "estrutura": "desenvolvimento",
+      "quem": "lupa",
+      "scene": "muda-vaso",
+      "cena": "Alguns fios saem do canteiro de trás num vaso de blocos, viajam pela cabeça e são plantados na frente; o escudo menta vai junto.",
+      "pt": "A equipe tira alguns desses fios e planta onde o cabelo é mais ralo.",
+      "en": "The team takes some of these hairs and plants them where the hair is thinner.",
+      "callout": {
+        "pt": "DE TRÁS PARA A FRENTE",
+        "en": "FROM BACK TO FRONT"
+      },
+      "fontes": [
+        "S3",
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "id": "leva",
+      "estrutura": "revelação (resposta ao gancho)",
+      "quem": "lupa",
+      "scene": "escudo-frente",
+      "cena": "A névoa cinza desce de novo sobre a frente; os fios plantados mantêm o escudo e ficam inteiros. Único pulso de luz do vídeo.",
+      "pt": "[warm] E, no lugar novo, eles costumam continuar resistentes.",
+      "en": "[warm] And in their new spot, they usually stay resistant.",
+      "callout": {
+        "pt": "O FIO LEVA A RESISTÊNCIA",
+        "en": "THE HAIR KEEPS ITS SHIELD"
+      },
+      "fontes": [
+        "S4",
+        "S5"
+      ]
+    },
+    {
+      "id": "queda",
+      "estrutura": "mas",
+      "quem": "lupa",
+      "scene": "outono-broto",
+      "cena": "Os fios plantados caem como folhas de outono, devagar, sem alarme; a Lupa observa tranquila.",
+      "pt": "[warm] Mas, nas primeiras semanas, muitos desses fios caem. É normal.",
+      "en": "[warm] But in the first few weeks, many of them fall out. That's normal.",
+      "callout": {
+        "pt": "QUEDA NORMAL",
+        "en": "NORMAL SHEDDING"
+      },
+      "fontes": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "id": "volta",
+      "estrutura": "desenvolvimento",
+      "quem": "lupa",
+      "scene": "outono-broto",
+      "cena": "O canteiro fica liso; brotos menta nascem no mesmo ponto.",
+      "pt": "[curious] Meses depois, eles voltam a crescer.",
+      "en": "[curious] Months later, they grow back.",
+      "callout": {
+        "pt": "VOLTAM A CRESCER",
+        "en": "THEY GROW BACK"
+      },
+      "fontes": [
+        "S3",
+        "S1"
+      ]
+    },
+    {
+      "id": "final",
+      "estrutura": "desenvolvimento",
+      "quem": "lupa",
+      "scene": "jardim-cresce",
+      "cena": "Os brotos crescem em estágios enquanto a luz passa de inverno a verão; Nico de frente, com a frente mais cheia (sem prometer resultado: densidade moderada, não cabeleira).",
+      "pt": "O resultado completo pode levar um ano ou mais.",
+      "en": "The full result can take a year or more.",
+      "callout": {
+        "pt": "UM ANO OU MAIS",
+        "en": "A YEAR OR MORE"
+      },
+      "fontes": [
+        "S3",
+        "S2",
+        "S1"
+      ]
+    },
+    {
+      "id": "caso",
+      "estrutura": "mas",
+      "quem": "lupa",
+      "scene": "lupa-jardim",
+      "cena": "A Lupa segura a lupa de frente para a câmera, com o fundo de vasinhos menta.",
+      "pt": "[warm] Cada cabeça é diferente: a equipe avalia a área doadora e explica o plano.",
+      "en": "[warm] Every head is different: the team checks the donor area and explains the plan.",
+      "callout": null,
+      "fontes": [
+        "S5"
+      ]
+    },
+    {
+      "id": "cta",
+      "estrutura": "cta",
+      "quem": "zeca",
+      "scene": "cta-raiz",
+      "cena": "Zeca aponta para a caixa de comentário 2D, com o canteiro de fios ao fundo.",
+      "pt": "[excited] Comenta RAIZ e manda pra quem confere o cabelo em todo espelho!",
+      "en": "[excited] Comment ROOTS and send this to someone who checks their hair in every mirror!",
+      "callout": {
+        "pt": "COMENTE: RAIZ",
+        "en": "COMMENT: ROOTS"
+      }
+    },
+    {
+      "id": "fecho",
+      "estrutura": "fecho",
+      "quem": "lupa",
+      "scene": "lupa-jardim",
+      "cena": "A Lupa fecha com a lupa na mão; aviso escrito no alto (y 150 a 260).",
+      "pt": "[warm] Este vídeo não substitui consulta médica. Sutura em Pixel.",
+      "en": "[warm] This video does not replace a medical consultation. Suture in Pixels.",
+      "callout": null
+    }
+  ]
+}

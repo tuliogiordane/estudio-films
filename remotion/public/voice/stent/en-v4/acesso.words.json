@@ -1,0 +1,81 @@
+{
+ "text": "To reopen it, the doctor goes in through an artery in the wrist, the radial.",
+ "duration": 4.56,
+ "words": [
+  {
+   "t": 0.0,
+   "d": 0.24,
+   "text": "To"
+  },
+  {
+   "t": 0.24,
+   "d": 0.52,
+   "text": "reopen"
+  },
+  {
+   "t": 0.76,
+   "d": 0.36,
+   "text": "it,"
+  },
+  {
+   "t": 1.12,
+   "d": 0.24,
+   "text": "the"
+  },
+  {
+   "t": 1.36,
+   "d": 0.2,
+   "text": "doctor"
+  },
+  {
+   "t": 1.56,
+   "d": 0.28,
+   "text": "goes"
+  },
+  {
+   "t": 1.84,
+   "d": 0.16,
+   "text": "in"
+  },
+  {
+   "t": 2.0,
+   "d": 0.24,
+   "text": "through"
+  },
+  {
+   "t": 2.24,
+   "d": 0.16,
+   "text": "an"
+  },
+  {
+   "t": 2.4,
+   "d": 0.44,
+   "text": "artery"
+  },
+  {
+   "t": 2.84,
+   "d": 0.12,
+   "text": "in"
+  },
+  {
+   "t": 2.96,
+   "d": 0.08,
+   "text": "the"
+  },
+  {
+   "t": 3.04,
+   "d": 0.68,
+   "text": "wrist,"
+  },
+  {
+   "t": 3.72,
+   "d": 0.12,
+   "text": "the"
+  },
+  {
+   "t": 3.84,
+   "d": 0.72,
+   "text": "radial."
+  }
+ ]
+}

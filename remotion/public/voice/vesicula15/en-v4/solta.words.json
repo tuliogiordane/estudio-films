@@ -1,0 +1,66 @@
+{
+ "text": "When you eat, it squeezes and sends the bile into the intestine.",
+ "duration": 4.48,
+ "words": [
+  {
+   "t": 0.08,
+   "d": 0.24,
+   "text": "When"
+  },
+  {
+   "t": 0.32,
+   "d": 0.24,
+   "text": "you"
+  },
+  {
+   "t": 0.56,
+   "d": 0.56,
+   "text": "eat,"
+  },
+  {
+   "t": 1.12,
+   "d": 0.24,
+   "text": "it"
+  },
+  {
+   "t": 1.36,
+   "d": 0.76,
+   "text": "squeezes"
+  },
+  {
+   "t": 2.12,
+   "d": 0.2,
+   "text": "and"
+  },
+  {
+   "t": 2.32,
+   "d": 0.32,
+   "text": "sends"
+  },
+  {
+   "t": 2.64,
+   "d": 0.12,
+   "text": "the"
+  },
+  {
+   "t": 2.76,
+   "d": 0.36,
+   "text": "bile"
+  },
+  {
+   "t": 3.12,
+   "d": 0.24,
+   "text": "into"
+  },
+  {
+   "t": 3.36,
+   "d": 0.2,
+   "text": "the"
+  },
+  {
+   "t": 3.56,
+   "d": 0.92,
+   "text": "intestine."
+  }
+ ]
+}

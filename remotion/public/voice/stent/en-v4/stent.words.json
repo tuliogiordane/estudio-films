@@ -1,0 +1,66 @@
+{
+ "text": "Then the stent stays: a metal mesh that keeps the artery open.",
+ "duration": 4.24,
+ "words": [
+  {
+   "t": 0.0,
+   "d": 0.32,
+   "text": "Then"
+  },
+  {
+   "t": 0.32,
+   "d": 0.16,
+   "text": "the"
+  },
+  {
+   "t": 0.48,
+   "d": 0.4,
+   "text": "stent"
+  },
+  {
+   "t": 0.88,
+   "d": 0.92,
+   "text": "stays:"
+  },
+  {
+   "t": 1.8,
+   "d": 0.12,
+   "text": "a"
+  },
+  {
+   "t": 1.92,
+   "d": 0.32,
+   "text": "metal"
+  },
+  {
+   "t": 2.24,
+   "d": 0.4,
+   "text": "mesh"
+  },
+  {
+   "t": 2.64,
+   "d": 0.16,
+   "text": "that"
+  },
+  {
+   "t": 2.8,
+   "d": 0.28,
+   "text": "keeps"
+  },
+  {
+   "t": 3.08,
+   "d": 0.12,
+   "text": "the"
+  },
+  {
+   "t": 3.2,
+   "d": 0.48,
+   "text": "artery"
+  },
+  {
+   "t": 3.68,
+   "d": 0.56,
+   "text": "open."
+  }
+ ]
+}

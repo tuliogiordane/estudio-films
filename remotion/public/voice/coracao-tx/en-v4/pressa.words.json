@@ -1,0 +1,66 @@
+{
+ "text": "The donor heart can't wait: it's usually used within a few hours.",
+ "duration": 4.32,
+ "words": [
+  {
+   "t": 0.08,
+   "d": 0.28,
+   "text": "The"
+  },
+  {
+   "t": 0.36,
+   "d": 0.28,
+   "text": "donor"
+  },
+  {
+   "t": 0.64,
+   "d": 0.4,
+   "text": "heart"
+  },
+  {
+   "t": 1.04,
+   "d": 0.32,
+   "text": "can't"
+  },
+  {
+   "t": 1.36,
+   "d": 0.8,
+   "text": "wait:"
+  },
+  {
+   "t": 2.16,
+   "d": 0.24,
+   "text": "it's"
+  },
+  {
+   "t": 2.4,
+   "d": 0.4,
+   "text": "usually"
+  },
+  {
+   "t": 2.8,
+   "d": 0.32,
+   "text": "used"
+  },
+  {
+   "t": 3.12,
+   "d": 0.32,
+   "text": "within"
+  },
+  {
+   "t": 3.44,
+   "d": 0.16,
+   "text": "a"
+  },
+  {
+   "t": 3.6,
+   "d": 0.16,
+   "text": "few"
+  },
+  {
+   "t": 3.76,
+   "d": 0.56,
+   "text": "hours."
+  }
+ ]
+}

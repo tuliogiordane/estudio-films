@@ -1,0 +1,182 @@
+{
+  "_nota": "Roteiro do episódio 16 (transplante de coração), PT-BR e EN, versão 3 com historinha (pedido do Tulio, 2026-12-16): o ZECA é o paciente; a Lupa, mãe e médica, explica ao lado da cama; a cirurgia é feita só pelas Mãos (a Lupa não opera o filho). Mesma espinha do roteiro auditado (máquina assume, coração sai, doador tem pressa, entra e é costurado, a máquina devolve o trabalho), com duas piadas do Zeca (lição de casa; remédio no fim de semana). 'O coração do doador' não se repete em falas seguidas (pressa e entra foram fundidos). CTA: BATIDA / BEAT. Fatos ajustados à idade do Zeca (adolescente): internação 'semanas' (crianças 2 a 4 semanas: Boston Children's, KidsHealth, SickKids; Cincinnati 10 a 14 dias) e remédio todo dia pra vida toda (MedlinePlus; Boston Children's cita a adesão dos adolescentes). Versão anterior em antigo/02-roteiro.json. Conferência médica: 03-direcao-roteiro.md e sources/transplante-coracao.md (2026-12-16). Plataforma: youtube-shorts (1080x1920). Sem voz gerada. Sem sangue, sem piada sobre morte ou doador, sem promessa de resultado, sem país/lei/preço/fila.",
+  "voices": {
+    "model": "eleven_v4",
+    "lupa": { "nome": "Raquel", "id": "GDzHdQOi6jjf8zaXhCYD" },
+    "zeca": { "nome": "Andre Luiz", "id": "71UaF1rBHO8vXlliAqQg" }
+  },
+  "baseRate": "+0%",
+  "cenasNovas": [
+    "quarto-zeca: capa; Zeca sentado na cama de hospital de blocos, boné virado, avental de paciente por cima da camiseta, sorrindo; a Lupa (jaleco) ao lado. Popup do peito com o anel menta correndo pelo coração.",
+    "maquina-bomba: máquina de blocos ao lado da mesa, com bomba que gira e oxigenador (bolhas menta); o anel de luz desvia do peito, passa por ela e volta ao corpo. Sem líquido vermelho.",
+    "licao-popup: popup 2D só do Zeca: adesivo de um caderno de lição pipoca ao lado da máquina, com um braço mecânico de desenho segurando um lápis.",
+    "coracao-sai: plano fechado do peito em plongée (paciente coberto por campo azul, rosto fora do quadro); com o anel correndo só pela máquina, o coração antigo perde o brilho e sai.",
+    "doador-encaixe: o coração do doador (cor neutra) chega com um contorno menta que se esvazia devagar, como carga de luz, e desce no contorno tracejado do encaixe; fios menta desenham os pontos nos vasos, um de cada vez.",
+    "devolve-anel: o coração novo dá a primeira batida (único pulso de luz do vídeo); o anel menta sai da máquina, volta a correr pelo coração novo, e a máquina apaga.",
+    "janela-semanas: Zeca na cama, já sentado e rindo; pela janela, o dia e a noite passam várias vezes (sem calendário, sem luas contadas).",
+    "caixinha-remedio: adesivo 2D de uma caixinha de remédio com os sete dias da semana; o sábado e o domingo acendem quando o Zeca pergunta.",
+    "cta-batida: Zeca aponta para a caixa de comentário 2D; um pequeno sinal de batida menta pulsa no peito dele (sem ser o pulso de luz).",
+    "lupa-explica: Lupa de jaleco, lupa na mão, ao lado da cama do Zeca."
+  ],
+  "beats": [
+    {
+      "id": "gancho",
+      "estrutura": "gancho",
+      "quem": "zeca",
+      "scene": "quarto-zeca",
+      "cena": "Capa: Zeca na cama de hospital, boné virado, sorrindo, aponta o próprio peito; a Lupa ao lado. A pergunta inteira na tela nos 3 primeiros segundos.",
+      "pt": "[curious] Mãe, enquanto trocam meu coração, quem faz o trabalho dele?",
+      "en": "[curious] Mom, while they swap my heart, who does its job?",
+      "callout": { "pt": "QUEM FAZ O TRABALHO DELE?", "en": "WHO DOES ITS JOB?" },
+      "fontes": ["S1", "S6", "P3"]
+    },
+    {
+      "id": "nome",
+      "estrutura": "revelação",
+      "quem": "lupa",
+      "scene": "maquina-bomba",
+      "cena": "A Lupa vira a lupa para a máquina de blocos ao lado da mesa; o anel menta desvia do peito e passa a correr por ela.",
+      "pt": "[warm] Uma máquina, filho. No transplante de coração, ela assume.",
+      "en": "[warm] A machine, kiddo. In a heart transplant, it takes over.",
+      "callout": { "pt": "TRANSPLANTE DE CORAÇÃO", "en": "HEART TRANSPLANT" },
+      "fontes": ["S1", "S6", "P3"]
+    },
+    {
+      "id": "maquina",
+      "estrutura": "revelação",
+      "quem": "lupa",
+      "scene": "maquina-bomba",
+      "cena": "Plano detalhe: a bomba gira e o oxigenador solta bolhas menta; o anel volta ao corpo.",
+      "pt": "[calm] Ela faz o papel do coração e do pulmão.",
+      "en": "[calm] It does the work of the heart and lungs.",
+      "callout": { "pt": "MÁQUINA CORAÇÃO-PULMÃO", "en": "HEART-LUNG MACHINE" },
+      "fontes": ["S6", "S2", "P3"]
+    },
+    {
+      "id": "piada",
+      "estrutura": "piada 1",
+      "quem": "zeca",
+      "scene": "licao-popup",
+      "cena": "Popup só do Zeca, olhos brilhando; o adesivo do caderno de lição pipoca na palavra 'lição'.",
+      "pt": "[amused] Uma máquina que trabalha por mim? Ela faz minha lição também?",
+      "en": "[amused] A machine that works for me? Can it do my homework too?",
+      "callout": null
+    },
+    {
+      "id": "resposta",
+      "estrutura": "piada 1 (resposta)",
+      "quem": "lupa",
+      "scene": "lupa-explica",
+      "cena": "A Lupa sorri de lado e fecha o caderno 2D com a ponta da lupa.",
+      "pt": "[amused] Boa tentativa. Essa continua sendo sua.",
+      "en": "[amused] Nice try. That job's still yours.",
+      "callout": null
+    },
+    {
+      "id": "sai",
+      "estrutura": "desenvolvimento",
+      "quem": "lupa",
+      "scene": "coracao-sai",
+      "cena": "Plano fechado do peito em plongée, coberto pelo campo azul; com o anel correndo só pela máquina, o coração antigo perde o brilho e sai do quadro. Só as Mãos trabalham.",
+      "pt": "[calm] Com o sangue na máquina, o coração doente sai.",
+      "en": "[calm] With the blood in the machine, the sick heart comes out.",
+      "callout": { "pt": "CORAÇÃO DOENTE SAI", "en": "THE OLD HEART COMES OUT" },
+      "fontes": ["S2", "S1", "S6", "P1", "P3"]
+    },
+    {
+      "id": "pressa",
+      "estrutura": "surpresa",
+      "quem": "lupa",
+      "scene": "doador-encaixe",
+      "cena": "O coração do doador chega ao quadro com o contorno menta que se esvazia devagar, como carga de luz (sem relógio, gelo ou caixa).",
+      "pt": "[serious] O coração do doador não pode esperar: costuma ser usado em poucas horas.",
+      "en": "[serious] The donor heart can't wait: it's usually used within a few hours.",
+      "callout": { "pt": "POUCAS HORAS", "en": "A FEW HOURS" },
+      "fontes": ["P1", "S2", "S4"]
+    },
+    {
+      "id": "entra",
+      "estrutura": "solução",
+      "quem": "lupa",
+      "scene": "doador-encaixe",
+      "cena": "Ele desce no contorno tracejado do encaixe; fios menta desenham os pontos nos vasos, um de cada vez.",
+      "pt": "[calm] Ele entra no mesmo lugar, e os vasos são costurados aos seus.",
+      "en": "[calm] It goes into the same spot, and its vessels are stitched to yours.",
+      "callout": { "pt": "NO MESMO LUGAR", "en": "IN THE SAME SPOT" },
+      "fontes": ["S6", "S1", "S2", "P3"]
+    },
+    {
+      "id": "devolve",
+      "estrutura": "clímax (resposta ao gancho)",
+      "quem": "lupa",
+      "scene": "devolve-anel",
+      "cena": "O coração novo dá a primeira batida (único pulso de luz); o anel menta sai da máquina e volta a correr por ele; a máquina apaga.",
+      "pt": "[warm] Quando o coração novo bate, a máquina devolve o trabalho a ele.",
+      "en": "[warm] Once the new heart beats, the machine hands the job back.",
+      "callout": { "pt": "O TRABALHO VOLTA AO CORAÇÃO", "en": "THE JOB GOES BACK TO THE HEART" },
+      "fontes": ["S1", "S6", "S2"]
+    },
+    {
+      "id": "internacao",
+      "estrutura": "desenvolvimento",
+      "quem": "lupa",
+      "scene": "janela-semanas",
+      "cena": "Zeca sentado na cama, rindo de algo no tablet; pela janela, dia e noite passam várias vezes.",
+      "pt": "Depois, a internação costuma levar semanas.",
+      "en": "Afterwards, the hospital stay usually lasts weeks.",
+      "callout": { "pt": "SEMANAS NO HOSPITAL", "en": "WEEKS IN THE HOSPITAL" },
+      "fontes": ["P1", "P2", "P4", "P3", "S6"]
+    },
+    {
+      "id": "remedio",
+      "estrutura": "mas",
+      "quem": "lupa",
+      "scene": "caixinha-remedio",
+      "cena": "A caixinha 2D de remédio com os sete dias aparece ao lado da cama; os dias acendem um a um.",
+      "pt": "[calm] E remédio contra rejeição todo dia, pra vida toda.",
+      "en": "[calm] And anti-rejection medicine every day, for life.",
+      "callout": { "pt": "REMÉDIO TODO DIA", "en": "MEDICINE EVERY DAY" },
+      "fontes": ["S6", "P1"]
+    },
+    {
+      "id": "piada2",
+      "estrutura": "piada 2",
+      "quem": "zeca",
+      "scene": "caixinha-remedio",
+      "cena": "Popup só do Zeca, sobrancelha levantada; sábado e domingo da caixinha piscam.",
+      "pt": "[amused] Até no fim de semana?",
+      "en": "[amused] Even on weekends?",
+      "callout": null
+    },
+    {
+      "id": "resposta2",
+      "estrutura": "piada 2 (resposta) + ressalva",
+      "quem": "lupa",
+      "scene": "lupa-explica",
+      "cena": "A Lupa ergue a lupa como quem dá a palavra final, sorrindo; baixa a lupa no fim.",
+      "pt": "[warm] Todo dia é todo dia, filho. E a equipe explica o seu plano.",
+      "en": "[warm] Every day means every day, kiddo. The team explains your plan.",
+      "callout": { "pt": "CADA CASO, UM PLANO", "en": "EVERY CASE, ITS OWN PLAN" },
+      "fontes": ["P1"]
+    },
+    {
+      "id": "cta",
+      "estrutura": "fecho (CTA)",
+      "quem": "zeca",
+      "scene": "cta-batida",
+      "cena": "Zeca, boné virado, aponta para a caixa de comentário 2D.",
+      "pt": "[excited] Comenta BATIDA e manda pra quem tem um coração curioso!",
+      "en": "[excited] Comment BEAT and send this to someone with a curious heart!",
+      "callout": { "pt": "COMENTE: BATIDA", "en": "COMMENT: BEAT" }
+    },
+    {
+      "id": "fecho",
+      "estrutura": "fecho",
+      "quem": "lupa",
+      "scene": "lupa-explica",
+      "cena": "A Lupa acena com a lupa; Zeca acena ao fundo. Aviso escrito no alto (y 150 a 260).",
+      "pt": "[warm] Este vídeo não substitui consulta médica. Sutura em Pixel.",
+      "en": "[warm] This video does not replace a medical consultation. Suture in Pixels."
+    }
+  ]
+}

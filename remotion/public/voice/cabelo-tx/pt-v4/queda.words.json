@@ -1,0 +1,46 @@
+{
+ "text": "Mas, nas primeiras semanas, muitos desses fios caem.",
+ "duration": 4.24,
+ "words": [
+  {
+   "t": 0.16,
+   "d": 0.72,
+   "text": "Mas,"
+  },
+  {
+   "t": 0.88,
+   "d": 0.28,
+   "text": "nas"
+  },
+  {
+   "t": 1.16,
+   "d": 0.36,
+   "text": "primeiras"
+  },
+  {
+   "t": 1.52,
+   "d": 0.88,
+   "text": "semanas,"
+  },
+  {
+   "t": 2.4,
+   "d": 0.4,
+   "text": "muitos"
+  },
+  {
+   "t": 2.8,
+   "d": 0.32,
+   "text": "desses"
+  },
+  {
+   "t": 3.12,
+   "d": 0.32,
+   "text": "fios"
+  },
+  {
+   "t": 3.44,
+   "d": 0.8,
+   "text": "caem."
+  }
+ ]
+}

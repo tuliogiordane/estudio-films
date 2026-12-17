@@ -1,0 +1,51 @@
+{
+ "text": "Usually no stitches are needed: the incision seals itself.",
+ "duration": 4.235,
+ "words": [
+  {
+   "t": 0.4,
+   "d": 0.64,
+   "text": "Usually"
+  },
+  {
+   "t": 1.04,
+   "d": 0.24,
+   "text": "no"
+  },
+  {
+   "t": 1.28,
+   "d": 0.4,
+   "text": "stitches"
+  },
+  {
+   "t": 1.68,
+   "d": 0.28,
+   "text": "are"
+  },
+  {
+   "t": 1.96,
+   "d": 0.56,
+   "text": "needed:"
+  },
+  {
+   "t": 2.52,
+   "d": 0.16,
+   "text": "the"
+  },
+  {
+   "t": 2.68,
+   "d": 0.52,
+   "text": "incision"
+  },
+  {
+   "t": 3.2,
+   "d": 0.32,
+   "text": "seals"
+  },
+  {
+   "t": 3.52,
+   "d": 0.715,
+   "text": "itself."
+  }
+ ]
+}

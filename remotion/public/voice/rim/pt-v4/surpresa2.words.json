@@ -1,0 +1,56 @@
+{
+ "text": "Nem sempre. Quando é pequena, costuma sair sozinha, pela urina.",
+ "duration": 4.56,
+ "words": [
+  {
+   "t": 0.14,
+   "d": 0.26,
+   "text": "Nem"
+  },
+  {
+   "t": 0.4,
+   "d": 0.88,
+   "text": "sempre."
+  },
+  {
+   "t": 1.28,
+   "d": 0.2,
+   "text": "Quando"
+  },
+  {
+   "t": 1.48,
+   "d": 0.12,
+   "text": "é"
+  },
+  {
+   "t": 1.6,
+   "d": 0.68,
+   "text": "pequena,"
+  },
+  {
+   "t": 2.28,
+   "d": 0.32,
+   "text": "costuma"
+  },
+  {
+   "t": 2.6,
+   "d": 0.28,
+   "text": "sair"
+  },
+  {
+   "t": 2.88,
+   "d": 0.76,
+   "text": "sozinha,"
+  },
+  {
+   "t": 3.64,
+   "d": 0.2,
+   "text": "pela"
+  },
+  {
+   "t": 3.84,
+   "d": 0.72,
+   "text": "urina."
+  }
+ ]
+}

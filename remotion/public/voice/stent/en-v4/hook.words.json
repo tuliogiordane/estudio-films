@@ -1,0 +1,61 @@
+{
+ "text": "Imagine clearing a blocked artery in your heart... through the wrist?",
+ "duration": 4.32,
+ "words": [
+  {
+   "t": 0.08,
+   "d": 0.56,
+   "text": "Imagine"
+  },
+  {
+   "t": 0.64,
+   "d": 0.4,
+   "text": "clearing"
+  },
+  {
+   "t": 1.04,
+   "d": 0.16,
+   "text": "a"
+  },
+  {
+   "t": 1.2,
+   "d": 0.48,
+   "text": "blocked"
+  },
+  {
+   "t": 1.68,
+   "d": 0.4,
+   "text": "artery"
+  },
+  {
+   "t": 2.08,
+   "d": 0.2,
+   "text": "in"
+  },
+  {
+   "t": 2.28,
+   "d": 0.32,
+   "text": "your"
+  },
+  {
+   "t": 2.6,
+   "d": 0.72,
+   "text": "heart..."
+  },
+  {
+   "t": 3.32,
+   "d": 0.16,
+   "text": "through"
+  },
+  {
+   "t": 3.48,
+   "d": 0.2,
+   "text": "the"
+  },
+  {
+   "t": 3.68,
+   "d": 0.64,
+   "text": "wrist?"
+  }
+ ]
+}

@@ -1,0 +1,91 @@
+{
+ "text": "Think of the eye as a cinema: the cornea is the window, the retina is the screen.",
+ "duration": 5.76,
+ "words": [
+  {
+   "t": 0.16,
+   "d": 0.2,
+   "text": "Think"
+  },
+  {
+   "t": 0.36,
+   "d": 0.12,
+   "text": "of"
+  },
+  {
+   "t": 0.48,
+   "d": 0.24,
+   "text": "the"
+  },
+  {
+   "t": 0.72,
+   "d": 0.32,
+   "text": "eye"
+  },
+  {
+   "t": 1.04,
+   "d": 0.16,
+   "text": "as"
+  },
+  {
+   "t": 1.2,
+   "d": 0.16,
+   "text": "a"
+  },
+  {
+   "t": 1.36,
+   "d": 0.96,
+   "text": "cinema:"
+  },
+  {
+   "t": 2.32,
+   "d": 0.16,
+   "text": "the"
+  },
+  {
+   "t": 2.48,
+   "d": 0.44,
+   "text": "cornea"
+  },
+  {
+   "t": 2.92,
+   "d": 0.12,
+   "text": "is"
+  },
+  {
+   "t": 3.04,
+   "d": 0.32,
+   "text": "the"
+  },
+  {
+   "t": 3.36,
+   "d": 0.6,
+   "text": "window,"
+  },
+  {
+   "t": 3.96,
+   "d": 0.12,
+   "text": "the"
+  },
+  {
+   "t": 4.08,
+   "d": 0.64,
+   "text": "retina"
+  },
+  {
+   "t": 4.72,
+   "d": 0.16,
+   "text": "is"
+  },
+  {
+   "t": 4.88,
+   "d": 0.08,
+   "text": "the"
+  },
+  {
+   "t": 4.96,
+   "d": 0.8,
+   "text": "screen."
+  }
+ ]
+}

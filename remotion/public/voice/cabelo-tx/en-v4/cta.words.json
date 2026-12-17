@@ -1,0 +1,76 @@
+{
+ "text": "Comment ROOTS and send this to someone who checks their hair in every mirror!",
+ "duration": 4.4,
+ "words": [
+  {
+   "t": 0.08,
+   "d": 0.4,
+   "text": "Comment"
+  },
+  {
+   "t": 0.48,
+   "d": 0.48,
+   "text": "ROOTS"
+  },
+  {
+   "t": 0.96,
+   "d": 0.24,
+   "text": "and"
+  },
+  {
+   "t": 1.2,
+   "d": 0.24,
+   "text": "send"
+  },
+  {
+   "t": 1.44,
+   "d": 0.16,
+   "text": "this"
+  },
+  {
+   "t": 1.6,
+   "d": 0.24,
+   "text": "to"
+  },
+  {
+   "t": 1.84,
+   "d": 0.24,
+   "text": "someone"
+  },
+  {
+   "t": 2.08,
+   "d": 0.2,
+   "text": "who"
+  },
+  {
+   "t": 2.28,
+   "d": 0.24,
+   "text": "checks"
+  },
+  {
+   "t": 2.52,
+   "d": 0.24,
+   "text": "their"
+  },
+  {
+   "t": 2.76,
+   "d": 0.28,
+   "text": "hair"
+  },
+  {
+   "t": 3.04,
+   "d": 0.24,
+   "text": "in"
+  },
+  {
+   "t": 3.28,
+   "d": 0.6,
+   "text": "every"
+  },
+  {
+   "t": 3.88,
+   "d": 0.52,
+   "text": "mirror!"
+  }
+ ]
+}

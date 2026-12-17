@@ -1,0 +1,81 @@
+{
+ "text": "At the blocked spot, a balloon is inflated and pushes the plaque against the wall.",
+ "duration": 4.72,
+ "words": [
+  {
+   "t": 0.0,
+   "d": 0.2,
+   "text": "At"
+  },
+  {
+   "t": 0.2,
+   "d": 0.12,
+   "text": "the"
+  },
+  {
+   "t": 0.32,
+   "d": 0.4,
+   "text": "blocked"
+  },
+  {
+   "t": 0.72,
+   "d": 0.64,
+   "text": "spot,"
+  },
+  {
+   "t": 1.36,
+   "d": 0.08,
+   "text": "a"
+  },
+  {
+   "t": 1.44,
+   "d": 0.44,
+   "text": "balloon"
+  },
+  {
+   "t": 1.88,
+   "d": 0.12,
+   "text": "is"
+  },
+  {
+   "t": 2.0,
+   "d": 0.64,
+   "text": "inflated"
+  },
+  {
+   "t": 2.64,
+   "d": 0.24,
+   "text": "and"
+  },
+  {
+   "t": 2.88,
+   "d": 0.4,
+   "text": "pushes"
+  },
+  {
+   "t": 3.28,
+   "d": 0.12,
+   "text": "the"
+  },
+  {
+   "t": 3.4,
+   "d": 0.44,
+   "text": "plaque"
+  },
+  {
+   "t": 3.84,
+   "d": 0.2,
+   "text": "against"
+  },
+  {
+   "t": 4.04,
+   "d": 0.12,
+   "text": "the"
+  },
+  {
+   "t": 4.16,
+   "d": 0.56,
+   "text": "wall."
+  }
+ ]
+}

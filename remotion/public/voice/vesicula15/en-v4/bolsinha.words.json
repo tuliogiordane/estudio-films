@@ -1,0 +1,56 @@
+{
+ "text": "It's the gallbladder, a small pouch right under the liver.",
+ "duration": 3.52,
+ "words": [
+  {
+   "t": 0.08,
+   "d": 0.2,
+   "text": "It's"
+  },
+  {
+   "t": 0.28,
+   "d": 0.12,
+   "text": "the"
+  },
+  {
+   "t": 0.4,
+   "d": 1.04,
+   "text": "gallbladder,"
+  },
+  {
+   "t": 1.44,
+   "d": 0.24,
+   "text": "a"
+  },
+  {
+   "t": 1.68,
+   "d": 0.2,
+   "text": "small"
+  },
+  {
+   "t": 1.88,
+   "d": 0.52,
+   "text": "pouch"
+  },
+  {
+   "t": 2.4,
+   "d": 0.24,
+   "text": "right"
+  },
+  {
+   "t": 2.64,
+   "d": 0.28,
+   "text": "under"
+  },
+  {
+   "t": 2.92,
+   "d": 0.12,
+   "text": "the"
+  },
+  {
+   "t": 3.04,
+   "d": 0.48,
+   "text": "liver."
+  }
+ ]
+}

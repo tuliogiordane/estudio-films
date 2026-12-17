@@ -1,0 +1,76 @@
+{
+ "text": "But the details vary from case to case, and the team explains the plan.",
+ "duration": 4.24,
+ "words": [
+  {
+   "t": 0.0,
+   "d": 0.2,
+   "text": "But"
+  },
+  {
+   "t": 0.2,
+   "d": 0.12,
+   "text": "the"
+  },
+  {
+   "t": 0.32,
+   "d": 0.56,
+   "text": "details"
+  },
+  {
+   "t": 0.88,
+   "d": 0.4,
+   "text": "vary"
+  },
+  {
+   "t": 1.28,
+   "d": 0.16,
+   "text": "from"
+  },
+  {
+   "t": 1.44,
+   "d": 0.32,
+   "text": "case"
+  },
+  {
+   "t": 1.76,
+   "d": 0.32,
+   "text": "to"
+  },
+  {
+   "t": 2.08,
+   "d": 0.44,
+   "text": "case,"
+  },
+  {
+   "t": 2.52,
+   "d": 0.12,
+   "text": "and"
+  },
+  {
+   "t": 2.64,
+   "d": 0.2,
+   "text": "the"
+  },
+  {
+   "t": 2.84,
+   "d": 0.2,
+   "text": "team"
+  },
+  {
+   "t": 3.04,
+   "d": 0.48,
+   "text": "explains"
+  },
+  {
+   "t": 3.52,
+   "d": 0.28,
+   "text": "the"
+  },
+  {
+   "t": 3.8,
+   "d": 0.44,
+   "text": "plan."
+  }
+ ]
+}

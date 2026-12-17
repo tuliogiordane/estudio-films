@@ -1,0 +1,51 @@
+{
+ "text": "Só que os de trás costumam resistir a ele.",
+ "duration": 3.04,
+ "words": [
+  {
+   "t": 0.16,
+   "d": 0.24,
+   "text": "Só"
+  },
+  {
+   "t": 0.4,
+   "d": 0.12,
+   "text": "que"
+  },
+  {
+   "t": 0.52,
+   "d": 0.12,
+   "text": "os"
+  },
+  {
+   "t": 0.64,
+   "d": 0.24,
+   "text": "de"
+  },
+  {
+   "t": 0.88,
+   "d": 0.52,
+   "text": "trás"
+  },
+  {
+   "t": 1.4,
+   "d": 0.48,
+   "text": "costumam"
+  },
+  {
+   "t": 1.88,
+   "d": 0.6,
+   "text": "resistir"
+  },
+  {
+   "t": 2.48,
+   "d": 0.24,
+   "text": "a"
+  },
+  {
+   "t": 2.72,
+   "d": 0.32,
+   "text": "ele."
+  }
+ ]
+}

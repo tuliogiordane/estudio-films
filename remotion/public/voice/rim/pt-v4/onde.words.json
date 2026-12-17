@@ -1,0 +1,76 @@
+{
+ "text": "Pode ser pedra no rim. E o rim fica aqui atrás, perto da coluna.",
+ "duration": 4.56,
+ "words": [
+  {
+   "t": 0.069,
+   "d": 0.251,
+   "text": "Pode"
+  },
+  {
+   "t": 0.32,
+   "d": 0.24,
+   "text": "ser"
+  },
+  {
+   "t": 0.56,
+   "d": 0.32,
+   "text": "pedra"
+  },
+  {
+   "t": 0.88,
+   "d": 0.16,
+   "text": "no"
+  },
+  {
+   "t": 1.04,
+   "d": 0.72,
+   "text": "rim."
+  },
+  {
+   "t": 1.76,
+   "d": 0.12,
+   "text": "E"
+  },
+  {
+   "t": 1.88,
+   "d": 0.12,
+   "text": "o"
+  },
+  {
+   "t": 2.0,
+   "d": 0.4,
+   "text": "rim"
+  },
+  {
+   "t": 2.4,
+   "d": 0.2,
+   "text": "fica"
+  },
+  {
+   "t": 2.6,
+   "d": 0.28,
+   "text": "aqui"
+  },
+  {
+   "t": 2.88,
+   "d": 0.64,
+   "text": "atrás,"
+  },
+  {
+   "t": 3.52,
+   "d": 0.28,
+   "text": "perto"
+  },
+  {
+   "t": 3.8,
+   "d": 0.12,
+   "text": "da"
+  },
+  {
+   "t": 3.92,
+   "d": 0.64,
+   "text": "coluna."
+  }
+ ]
+}

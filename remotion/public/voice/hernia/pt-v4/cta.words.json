@@ -1,0 +1,61 @@
+{
+ "text": "Comenta CAROÇO e manda pra quem tem um Pipo em casa!",
+ "duration": 3.2,
+ "words": [
+  {
+   "t": 0.08,
+   "d": 0.4,
+   "text": "Comenta"
+  },
+  {
+   "t": 0.48,
+   "d": 0.64,
+   "text": "CAROÇO"
+  },
+  {
+   "t": 1.12,
+   "d": 0.2,
+   "text": "e"
+  },
+  {
+   "t": 1.32,
+   "d": 0.2,
+   "text": "manda"
+  },
+  {
+   "t": 1.52,
+   "d": 0.133,
+   "text": "pra"
+  },
+  {
+   "t": 1.653,
+   "d": 0.147,
+   "text": "quem"
+  },
+  {
+   "t": 1.8,
+   "d": 0.12,
+   "text": "tem"
+  },
+  {
+   "t": 1.92,
+   "d": 0.2,
+   "text": "um"
+  },
+  {
+   "t": 2.12,
+   "d": 0.24,
+   "text": "Pipo"
+  },
+  {
+   "t": 2.36,
+   "d": 0.12,
+   "text": "em"
+  },
+  {
+   "t": 2.48,
+   "d": 0.72,
+   "text": "casa!"
+  }
+ ]
+}

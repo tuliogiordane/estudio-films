@@ -1,6 +1,6 @@
 # Ep. 07 · Cesárea da Tia Bel: roteiro e câmera (para revisar no celular)
 
-TikTok vertical · ~88 s · só PT · 19 falas · Vozes: Lupa = Raquel, Pipo = Nandinha, **Bel = a escolher (depois da personagem pronta)**.
+TikTok vertical · ~88 s · só PT · 19 falas · Vozes: Lupa = Raquel, Pipo = Nandinha, **Bel = Sofia**.
 Nada foi gerado ainda. Fatos conferidos e corrigidos (ver `03-direcao-roteiro.md`). Falta revisão de obstetra antes de publicar.
 
 **Ideia do vídeo:** o Pipo, de 6 anos, pergunta à Tia Bel (grávida, irmã da Lupa) por onde o bebê sai. A Lupa encosta a lupa **de lado** na barriga e, só dentro da lente, aparece a barriga **cortada de perfil**, em camadas. A lupa desce como um scanner e mostra onde ficam os cortes. O momento forte é ver o bebê **pelos olhos da mãe**.

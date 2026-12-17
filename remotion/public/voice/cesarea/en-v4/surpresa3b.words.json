@@ -1,0 +1,66 @@
+{
+ "text": "But in a low-risk pregnancy, doctors usually wait for 39 full weeks.",
+ "duration": 5.04,
+ "words": [
+  {
+   "t": 0.0,
+   "d": 0.24,
+   "text": "But"
+  },
+  {
+   "t": 0.24,
+   "d": 0.16,
+   "text": "in"
+  },
+  {
+   "t": 0.4,
+   "d": 0.16,
+   "text": "a"
+  },
+  {
+   "t": 0.56,
+   "d": 0.6,
+   "text": "low-risk"
+  },
+  {
+   "t": 1.16,
+   "d": 0.84,
+   "text": "pregnancy,"
+  },
+  {
+   "t": 2.0,
+   "d": 0.48,
+   "text": "doctors"
+  },
+  {
+   "t": 2.48,
+   "d": 0.4,
+   "text": "usually"
+  },
+  {
+   "t": 2.88,
+   "d": 0.36,
+   "text": "wait"
+  },
+  {
+   "t": 3.24,
+   "d": 0.2,
+   "text": "for"
+  },
+  {
+   "t": 3.44,
+   "d": 0.72,
+   "text": "39"
+  },
+  {
+   "t": 4.16,
+   "d": 0.24,
+   "text": "full"
+  },
+  {
+   "t": 4.4,
+   "d": 0.64,
+   "text": "weeks."
+  }
+ ]
+}

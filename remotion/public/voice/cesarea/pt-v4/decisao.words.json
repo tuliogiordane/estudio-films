@@ -1,0 +1,61 @@
+{
+ "text": "Parto normal ou cesárea: a decisão é conversada com o obstetra.",
+ "duration": 4.56,
+ "words": [
+  {
+   "t": 0.08,
+   "d": 0.32,
+   "text": "Parto"
+  },
+  {
+   "t": 0.4,
+   "d": 0.56,
+   "text": "normal"
+  },
+  {
+   "t": 0.96,
+   "d": 0.16,
+   "text": "ou"
+  },
+  {
+   "t": 1.12,
+   "d": 0.92,
+   "text": "cesárea:"
+  },
+  {
+   "t": 2.04,
+   "d": 0.12,
+   "text": "a"
+  },
+  {
+   "t": 2.16,
+   "d": 0.48,
+   "text": "decisão"
+  },
+  {
+   "t": 2.64,
+   "d": 0.16,
+   "text": "é"
+  },
+  {
+   "t": 2.8,
+   "d": 0.64,
+   "text": "conversada"
+  },
+  {
+   "t": 3.44,
+   "d": 0.12,
+   "text": "com"
+  },
+  {
+   "t": 3.56,
+   "d": 0.12,
+   "text": "o"
+  },
+  {
+   "t": 3.68,
+   "d": 0.88,
+   "text": "obstetra."
+  }
+ ]
+}

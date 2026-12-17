@@ -1,0 +1,26 @@
+{
+ "text": "Nico, tá colecionando pedra?",
+ "duration": 2.8,
+ "words": [
+  {
+   "t": 0.16,
+   "d": 0.96,
+   "text": "Nico,"
+  },
+  {
+   "t": 1.12,
+   "d": 0.28,
+   "text": "tá"
+  },
+  {
+   "t": 1.4,
+   "d": 0.68,
+   "text": "colecionando"
+  },
+  {
+   "t": 2.08,
+   "d": 0.72,
+   "text": "pedra?"
+  }
+ ]
+}

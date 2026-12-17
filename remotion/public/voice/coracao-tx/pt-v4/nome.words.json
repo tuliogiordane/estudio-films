@@ -1,0 +1,51 @@
+{
+ "text": "Uma máquina, filho. No transplante de coração, ela assume.",
+ "duration": 4.24,
+ "words": [
+  {
+   "t": 0.08,
+   "d": 0.32,
+   "text": "Uma"
+  },
+  {
+   "t": 0.4,
+   "d": 0.68,
+   "text": "máquina,"
+  },
+  {
+   "t": 1.08,
+   "d": 0.6,
+   "text": "filho."
+  },
+  {
+   "t": 1.68,
+   "d": 0.2,
+   "text": "No"
+  },
+  {
+   "t": 1.88,
+   "d": 0.48,
+   "text": "transplante"
+  },
+  {
+   "t": 2.36,
+   "d": 0.12,
+   "text": "de"
+  },
+  {
+   "t": 2.48,
+   "d": 0.8,
+   "text": "coração,"
+  },
+  {
+   "t": 3.28,
+   "d": 0.4,
+   "text": "ela"
+  },
+  {
+   "t": 3.68,
+   "d": 0.56,
+   "text": "assume."
+  }
+ ]
+}

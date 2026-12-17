@@ -1,0 +1,66 @@
+{
+ "text": "Com força ou choro, um pedacinho escapa. Deitado e calmo, ele volta.",
+ "duration": 5.84,
+ "words": [
+  {
+   "t": 0.2,
+   "d": 0.2,
+   "text": "Com"
+  },
+  {
+   "t": 0.4,
+   "d": 0.56,
+   "text": "força"
+  },
+  {
+   "t": 0.96,
+   "d": 0.32,
+   "text": "ou"
+  },
+  {
+   "t": 1.28,
+   "d": 0.68,
+   "text": "choro,"
+  },
+  {
+   "t": 1.96,
+   "d": 0.12,
+   "text": "um"
+  },
+  {
+   "t": 2.08,
+   "d": 0.6,
+   "text": "pedacinho"
+  },
+  {
+   "t": 2.68,
+   "d": 1.0,
+   "text": "escapa."
+  },
+  {
+   "t": 3.68,
+   "d": 0.533,
+   "text": "Deitado"
+  },
+  {
+   "t": 4.213,
+   "d": 0.107,
+   "text": "e"
+  },
+  {
+   "t": 4.32,
+   "d": 0.76,
+   "text": "calmo,"
+  },
+  {
+   "t": 5.08,
+   "d": 0.2,
+   "text": "ele"
+  },
+  {
+   "t": 5.28,
+   "d": 0.56,
+   "text": "volta."
+  }
+ ]
+}

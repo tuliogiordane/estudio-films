@@ -1,0 +1,61 @@
+{
+ "text": "Uma máquina que trabalha por mim? Ela faz minha lição também?",
+ "duration": 3.92,
+ "words": [
+  {
+   "t": 0.16,
+   "d": 0.4,
+   "text": "Uma"
+  },
+  {
+   "t": 0.56,
+   "d": 0.4,
+   "text": "máquina"
+  },
+  {
+   "t": 0.96,
+   "d": 0.12,
+   "text": "que"
+  },
+  {
+   "t": 1.08,
+   "d": 0.44,
+   "text": "trabalha"
+  },
+  {
+   "t": 1.52,
+   "d": 0.16,
+   "text": "por"
+  },
+  {
+   "t": 1.68,
+   "d": 0.64,
+   "text": "mim?"
+  },
+  {
+   "t": 2.32,
+   "d": 0.32,
+   "text": "Ela"
+  },
+  {
+   "t": 2.64,
+   "d": 0.2,
+   "text": "faz"
+  },
+  {
+   "t": 2.84,
+   "d": 0.2,
+   "text": "minha"
+  },
+  {
+   "t": 3.04,
+   "d": 0.4,
+   "text": "lição"
+  },
+  {
+   "t": 3.44,
+   "d": 0.48,
+   "text": "também?"
+  }
+ ]
+}

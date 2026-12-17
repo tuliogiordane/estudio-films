@@ -1,0 +1,46 @@
+{
+ "text": "Does it show up when you push hard?",
+ "duration": 2.32,
+ "words": [
+  {
+   "t": 0.16,
+   "d": 0.24,
+   "text": "Does"
+  },
+  {
+   "t": 0.4,
+   "d": 0.16,
+   "text": "it"
+  },
+  {
+   "t": 0.56,
+   "d": 0.24,
+   "text": "show"
+  },
+  {
+   "t": 0.8,
+   "d": 0.24,
+   "text": "up"
+  },
+  {
+   "t": 1.04,
+   "d": 0.16,
+   "text": "when"
+  },
+  {
+   "t": 1.2,
+   "d": 0.2,
+   "text": "you"
+  },
+  {
+   "t": 1.4,
+   "d": 0.36,
+   "text": "push"
+  },
+  {
+   "t": 1.76,
+   "d": 0.56,
+   "text": "hard?"
+  }
+ ]
+}

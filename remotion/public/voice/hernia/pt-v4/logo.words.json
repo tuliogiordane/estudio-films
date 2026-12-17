@@ -1,0 +1,81 @@
+{
+ "text": "E costuma ser logo: com anestesia, o cirurgião fecha a portinha por um corte pequeno.",
+ "duration": 5.6,
+ "words": [
+  {
+   "t": 0.069,
+   "d": 0.131,
+   "text": "E"
+  },
+  {
+   "t": 0.2,
+   "d": 0.36,
+   "text": "costuma"
+  },
+  {
+   "t": 0.56,
+   "d": 0.24,
+   "text": "ser"
+  },
+  {
+   "t": 0.8,
+   "d": 0.8,
+   "text": "logo:"
+  },
+  {
+   "t": 1.6,
+   "d": 0.16,
+   "text": "com"
+  },
+  {
+   "t": 1.76,
+   "d": 0.88,
+   "text": "anestesia,"
+  },
+  {
+   "t": 2.64,
+   "d": 0.08,
+   "text": "o"
+  },
+  {
+   "t": 2.72,
+   "d": 0.64,
+   "text": "cirurgião"
+  },
+  {
+   "t": 3.36,
+   "d": 0.28,
+   "text": "fecha"
+  },
+  {
+   "t": 3.64,
+   "d": 0.2,
+   "text": "a"
+  },
+  {
+   "t": 3.84,
+   "d": 0.48,
+   "text": "portinha"
+  },
+  {
+   "t": 4.32,
+   "d": 0.12,
+   "text": "por"
+  },
+  {
+   "t": 4.44,
+   "d": 0.12,
+   "text": "um"
+  },
+  {
+   "t": 4.56,
+   "d": 0.32,
+   "text": "corte"
+  },
+  {
+   "t": 4.88,
+   "d": 0.72,
+   "text": "pequeno."
+  }
+ ]
+}

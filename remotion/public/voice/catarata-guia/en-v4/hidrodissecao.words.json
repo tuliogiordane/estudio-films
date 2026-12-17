@@ -1,0 +1,46 @@
+{
+ "text": "A fluid loosens the lens from the capsule.",
+ "duration": 2.878,
+ "words": [
+  {
+   "t": 0.0,
+   "d": 0.24,
+   "text": "A"
+  },
+  {
+   "t": 0.24,
+   "d": 0.56,
+   "text": "fluid"
+  },
+  {
+   "t": 0.8,
+   "d": 0.48,
+   "text": "loosens"
+  },
+  {
+   "t": 1.28,
+   "d": 0.16,
+   "text": "the"
+  },
+  {
+   "t": 1.44,
+   "d": 0.4,
+   "text": "lens"
+  },
+  {
+   "t": 1.84,
+   "d": 0.16,
+   "text": "from"
+  },
+  {
+   "t": 2.0,
+   "d": 0.08,
+   "text": "the"
+  },
+  {
+   "t": 2.08,
+   "d": 0.798,
+   "text": "capsule."
+  }
+ ]
+}

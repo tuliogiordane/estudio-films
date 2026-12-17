@@ -1,0 +1,66 @@
+{
+ "text": "Many children go back to school within a week. Sports, only later.",
+ "duration": 4.88,
+ "words": [
+  {
+   "t": 0.24,
+   "d": 0.32,
+   "text": "Many"
+  },
+  {
+   "t": 0.56,
+   "d": 0.4,
+   "text": "children"
+  },
+  {
+   "t": 0.96,
+   "d": 0.24,
+   "text": "go"
+  },
+  {
+   "t": 1.2,
+   "d": 0.16,
+   "text": "back"
+  },
+  {
+   "t": 1.36,
+   "d": 0.24,
+   "text": "to"
+  },
+  {
+   "t": 1.6,
+   "d": 0.28,
+   "text": "school"
+  },
+  {
+   "t": 1.88,
+   "d": 0.16,
+   "text": "within"
+  },
+  {
+   "t": 2.04,
+   "d": 0.12,
+   "text": "a"
+  },
+  {
+   "t": 2.16,
+   "d": 1.0,
+   "text": "week."
+  },
+  {
+   "t": 3.16,
+   "d": 0.76,
+   "text": "Sports,"
+  },
+  {
+   "t": 3.92,
+   "d": 0.36,
+   "text": "only"
+  },
+  {
+   "t": 4.28,
+   "d": 0.6,
+   "text": "later."
+  }
+ ]
+}

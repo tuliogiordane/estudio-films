@@ -1,0 +1,21 @@
+{
+ "text": "Even on weekends?",
+ "duration": 1.68,
+ "words": [
+  {
+   "t": 0.16,
+   "d": 0.32,
+   "text": "Even"
+  },
+  {
+   "t": 0.48,
+   "d": 0.24,
+   "text": "on"
+  },
+  {
+   "t": 0.72,
+   "d": 0.96,
+   "text": "weekends?"
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "text": "If the plaque ruptures, a clot can form and block the artery.",
+ "duration": 3.92,
+ "words": [
+  {
+   "t": 0.0,
+   "d": 0.2,
+   "text": "If"
+  },
+  {
+   "t": 0.2,
+   "d": 0.12,
+   "text": "the"
+  },
+  {
+   "t": 0.32,
+   "d": 0.4,
+   "text": "plaque"
+  },
+  {
+   "t": 0.72,
+   "d": 0.84,
+   "text": "ruptures,"
+  },
+  {
+   "t": 1.56,
+   "d": 0.12,
+   "text": "a"
+  },
+  {
+   "t": 1.68,
+   "d": 0.32,
+   "text": "clot"
+  },
+  {
+   "t": 2.0,
+   "d": 0.24,
+   "text": "can"
+  },
+  {
+   "t": 2.24,
+   "d": 0.4,
+   "text": "form"
+  },
+  {
+   "t": 2.64,
+   "d": 0.16,
+   "text": "and"
+  },
+  {
+   "t": 2.8,
+   "d": 0.32,
+   "text": "block"
+  },
+  {
+   "t": 3.12,
+   "d": 0.16,
+   "text": "the"
+  },
+  {
+   "t": 3.28,
+   "d": 0.64,
+   "text": "artery."
+  }
+ ]
+}

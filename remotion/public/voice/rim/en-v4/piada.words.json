@@ -1,0 +1,31 @@
+{
+ "text": "Nico, are you collecting stones?",
+ "duration": 2.72,
+ "words": [
+  {
+   "t": 0.16,
+   "d": 0.8,
+   "text": "Nico,"
+  },
+  {
+   "t": 0.96,
+   "d": 0.24,
+   "text": "are"
+  },
+  {
+   "t": 1.2,
+   "d": 0.24,
+   "text": "you"
+  },
+  {
+   "t": 1.44,
+   "d": 0.4,
+   "text": "collecting"
+  },
+  {
+   "t": 1.84,
+   "d": 0.88,
+   "text": "stones?"
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "_nota": "Ep. 17: pontos no espaço do nico_v4.glb (metros; x = esquerda, y = cima, z = frente).",
+ "occipitalCentro": [
+  0.00013,
+  1.58725,
+  -0.04711
+ ],
+ "occipitalTras": [
+  -0.01019,
+  1.61723,
+  -0.122
+ ],
+ "frontalFrente": [
+  -0.00431,
+  1.61654,
+  0.124
+ ],
+ "topo": [
+  0.00342,
+  1.752,
+  -0.00373
+ ]
+}

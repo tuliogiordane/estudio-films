@@ -1,0 +1,86 @@
+{
+ "modelo": "eleven_v4",
+ "language_code": "en",
+ "nota": "EN. Falas do campo en de 02-roteiro.json (conferidas com brand/ressalvas-versoes-em-ingles.md). Teto: 3.000 caracteres nos três episódios (16, 17 e 12), com as marcas.",
+ "vozes": {
+  "lupa": "GDzHdQOi6jjf8zaXhCYD",
+  "zeca": "71UaF1rBHO8vXlliAqQg"
+ },
+ "falas": [
+  {
+   "id": "gancho",
+   "quem": "zeca",
+   "texto_v4": "[curious] Mom, while they swap my heart, who does its job?"
+  },
+  {
+   "id": "nome",
+   "quem": "lupa",
+   "texto_v4": "[warm] A machine, kiddo. In a heart transplant, it takes over."
+  },
+  {
+   "id": "maquina",
+   "quem": "lupa",
+   "texto_v4": "[calm] It does the work of the heart and lungs."
+  },
+  {
+   "id": "piada",
+   "quem": "zeca",
+   "texto_v4": "[amused] A machine that works for me? Can it do my homework too?"
+  },
+  {
+   "id": "resposta",
+   "quem": "lupa",
+   "texto_v4": "[amused] Nice try. That job's still yours."
+  },
+  {
+   "id": "sai",
+   "quem": "lupa",
+   "texto_v4": "[calm] With the blood in the machine, the sick heart comes out."
+  },
+  {
+   "id": "pressa",
+   "quem": "lupa",
+   "texto_v4": "[serious] The donor heart can't wait: it's usually used within a few hours."
+  },
+  {
+   "id": "entra",
+   "quem": "lupa",
+   "texto_v4": "[calm] It goes into the same spot, and its vessels are stitched to yours."
+  },
+  {
+   "id": "devolve",
+   "quem": "lupa",
+   "texto_v4": "[warm] Once the new heart beats, the machine hands the job back."
+  },
+  {
+   "id": "internacao",
+   "quem": "lupa",
+   "texto_v4": "Afterwards, the hospital stay usually lasts weeks."
+  },
+  {
+   "id": "remedio",
+   "quem": "lupa",
+   "texto_v4": "[calm] And anti-rejection medicine every day, for life."
+  },
+  {
+   "id": "piada2",
+   "quem": "zeca",
+   "texto_v4": "[amused] Even on weekends?"
+  },
+  {
+   "id": "resposta2",
+   "quem": "lupa",
+   "texto_v4": "[warm] Every day means every day, kiddo. The team explains your plan."
+  },
+  {
+   "id": "cta",
+   "quem": "zeca",
+   "texto_v4": "[excited] Comment BEAT and send this to someone with a curious heart!"
+  },
+  {
+   "id": "fecho",
+   "quem": "lupa",
+   "texto_v4": "[warm] This video does not replace a medical consultation. Suture in Pixels."
+  }
+ ]
+}

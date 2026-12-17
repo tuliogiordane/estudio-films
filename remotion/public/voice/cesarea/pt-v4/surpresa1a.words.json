@@ -1,0 +1,76 @@
+{
+ "text": "O corte da pele costuma ser deitado, lá embaixo, quase na linha do biquíni.",
+ "duration": 5.04,
+ "words": [
+  {
+   "t": 0.069,
+   "d": 0.091,
+   "text": "O"
+  },
+  {
+   "t": 0.16,
+   "d": 0.32,
+   "text": "corte"
+  },
+  {
+   "t": 0.48,
+   "d": 0.16,
+   "text": "da"
+  },
+  {
+   "t": 0.64,
+   "d": 0.44,
+   "text": "pele"
+  },
+  {
+   "t": 1.08,
+   "d": 0.36,
+   "text": "costuma"
+  },
+  {
+   "t": 1.44,
+   "d": 0.2,
+   "text": "ser"
+  },
+  {
+   "t": 1.64,
+   "d": 0.84,
+   "text": "deitado,"
+  },
+  {
+   "t": 2.48,
+   "d": 0.16,
+   "text": "lá"
+  },
+  {
+   "t": 2.64,
+   "d": 0.76,
+   "text": "embaixo,"
+  },
+  {
+   "t": 3.4,
+   "d": 0.36,
+   "text": "quase"
+  },
+  {
+   "t": 3.76,
+   "d": 0.16,
+   "text": "na"
+  },
+  {
+   "t": 3.92,
+   "d": 0.2,
+   "text": "linha"
+  },
+  {
+   "t": 4.12,
+   "d": 0.08,
+   "text": "do"
+  },
+  {
+   "t": 4.2,
+   "d": 0.84,
+   "text": "biquíni."
+  }
+ ]
+}

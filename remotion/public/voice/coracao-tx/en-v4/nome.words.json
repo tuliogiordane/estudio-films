@@ -1,0 +1,56 @@
+{
+ "text": "A machine, kiddo. In a heart transplant, it takes over.",
+ "duration": 3.76,
+ "words": [
+  {
+   "t": 0.08,
+   "d": 0.08,
+   "text": "A"
+  },
+  {
+   "t": 0.16,
+   "d": 0.56,
+   "text": "machine,"
+  },
+  {
+   "t": 0.72,
+   "d": 0.8,
+   "text": "kiddo."
+  },
+  {
+   "t": 1.52,
+   "d": 0.107,
+   "text": "In"
+  },
+  {
+   "t": 1.627,
+   "d": 0.053,
+   "text": "a"
+  },
+  {
+   "t": 1.68,
+   "d": 0.4,
+   "text": "heart"
+  },
+  {
+   "t": 2.08,
+   "d": 0.72,
+   "text": "transplant,"
+  },
+  {
+   "t": 2.8,
+   "d": 0.16,
+   "text": "it"
+  },
+  {
+   "t": 2.96,
+   "d": 0.44,
+   "text": "takes"
+  },
+  {
+   "t": 3.4,
+   "d": 0.36,
+   "text": "over."
+  }
+ ]
+}

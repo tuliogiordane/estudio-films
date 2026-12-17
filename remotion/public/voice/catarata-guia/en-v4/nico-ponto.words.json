@@ -1,0 +1,46 @@
+{
+ "text": "No stitches? Grandma would want to STITCH that!",
+ "duration": 3.885,
+ "words": [
+  {
+   "t": 0.152,
+   "d": 0.38,
+   "text": "No"
+  },
+  {
+   "t": 0.533,
+   "d": 1.293,
+   "text": "stitches?"
+  },
+  {
+   "t": 1.826,
+   "d": 0.456,
+   "text": "Grandma"
+  },
+  {
+   "t": 2.282,
+   "d": 0.228,
+   "text": "would"
+  },
+  {
+   "t": 2.511,
+   "d": 0.19,
+   "text": "want"
+  },
+  {
+   "t": 2.701,
+   "d": 0.19,
+   "text": "to"
+  },
+  {
+   "t": 2.891,
+   "d": 0.38,
+   "text": "STITCH"
+  },
+  {
+   "t": 3.271,
+   "d": 0.613,
+   "text": "that!"
+  }
+ ]
+}

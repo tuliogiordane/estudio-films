@@ -1,0 +1,36 @@
+{
+ "text": "Nice try. That job's still yours.",
+ "duration": 3.04,
+ "words": [
+  {
+   "t": 0.32,
+   "d": 0.64,
+   "text": "Nice"
+  },
+  {
+   "t": 0.96,
+   "d": 0.76,
+   "text": "try."
+  },
+  {
+   "t": 1.72,
+   "d": 0.24,
+   "text": "That"
+  },
+  {
+   "t": 1.96,
+   "d": 0.32,
+   "text": "job's"
+  },
+  {
+   "t": 2.28,
+   "d": 0.16,
+   "text": "still"
+  },
+  {
+   "t": 2.44,
+   "d": 0.6,
+   "text": "yours."
+  }
+ ]
+}
