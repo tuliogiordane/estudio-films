@@ -1,0 +1,156 @@
+{
+  "_nota": "Roteiro do episódio 19 (amígdalas: quando a retirada é indicada, em criança), escrito em 2026-12-17 pela pesquisa/roteiro (Haiku). Formato vertical 1080x1920 para YouTube Shorts, PT e EN, ~65 s. Protagonista: Pipo (6 anos). Fatos com 2 fontes em sources/amigdalas.md. Pendente: auditoria do Opus (Portão 1); revisão de um pediatra antes de publicar.",
+  "voices": {
+    "model": "eleven_v4",
+    "lupa": { "nome": "Raquel", "id": "GDzHdQOi6jjf8zaXhCYD" },
+    "zeca": { "nome": "Andre Luiz", "id": "71UaF1rBHO8vXlliAqQg" },
+    "pipo": { "nome": "Nandinha", "id": "2X9Z76WMMBAwEqPIZQjd" }
+  },
+  "baseRate": "+0%",
+  "mecanismoDeRevelacao": "Um termômetro-contador de bloco: cada dor de garganta com febre é um tracinho na parede da garganta do Pipo, desenhada em corte. Quando os tracinhos chegam à conta da regra, o corte da garganta se abre e as amígdalas aparecem em destaque. O fio é a contagem, não um relógio.",
+  "cenasNovas": [
+    "garganta-pipo: Pipo deitado de lado na cama, lençol, bolinhas de termômetro menta na parede; a garganta em corte translúcido na cabeça.",
+    "contador-episodios: parede de tracinhos (1 a 7) que se acendem um a um, com a lupa da Lupa ao lado.",
+    "amigdalas-destaque: corte da garganta com as duas amígdalas em destaque, o resto mais discreto.",
+    "popup-pipo: popup redondo com Pipo e sorvete 2D na mão, na piada."
+  ],
+  "beats": [
+    {
+      "id": "gancho",
+      "estrutura": "gancho",
+      "quem": "pipo",
+      "scene": "garganta-pipo",
+      "cena": "Capa: Pipo de pijama, mão no pescoço, cara de dúvida; pergunta inteira no alto.",
+      "pt": "[curious] Dor de garganta de novo! Será que tiram as minhas amígdalas?",
+      "en": "[curious] Sore throat again! Will they take out my tonsils?",
+      "callout": { "pt": "TIRAM AS AMÍGDALAS?", "en": "TAKE OUT MY TONSILS?" },
+      "fontes": []
+    },
+    {
+      "id": "onde",
+      "estrutura": "problema",
+      "quem": "lupa",
+      "scene": "amigdalas-destaque",
+      "cena": "Lupa chega ao lado da cama; a lupa mostra o fundo da garganta do Pipo, com as duas amígdalas em destaque.",
+      "pt": "[calm] Amígdalas ficam no fundo da garganta.",
+      "en": "[calm] Tonsils sit at the back of the throat.",
+      "callout": { "pt": "FUNDO DA GARGANTA", "en": "BACK OF THE THROAT" },
+      "fontes": ["A3"]
+    },
+    {
+      "id": "regra",
+      "estrutura": "desenvolvimento",
+      "quem": "lupa",
+      "scene": "contador-episodios",
+      "cena": "Parede de tracinhos se acende um a um, até o sétimo.",
+      "pt": "Pela regra, a conta é de episódios: sete num ano, ou repetições por anos seguidos.",
+      "en": "The rule counts episodes: seven in a year, or repeats over several years.",
+      "callout": { "pt": "CONTA DE EPISÓDIOS", "en": "COUNT THE EPISODES" },
+      "fontes": ["A1"]
+    },
+    {
+      "id": "conta",
+      "estrutura": "desenvolvimento",
+      "quem": "lupa",
+      "scene": "contador-episodios",
+      "cena": "Cada tracinho ganha um selo 2D: termômetro, pescoço com bolinha, placa branca.",
+      "pt": "Cada episódio conta com dor de garganta e febre, ínguas no pescoço ou placas.",
+      "en": "Each episode counts with sore throat and fever, neck lumps, or white spots.",
+      "callout": { "pt": "FEBRE, ÍNGUA OU PLACA", "en": "FEVER, NECK LUMP OR WHITE SPOTS" },
+      "fontes": ["A1"]
+    },
+    {
+      "id": "pipo-sorvete",
+      "estrutura": "piada",
+      "quem": "pipo",
+      "scene": "popup-pipo",
+      "cena": "Popup redondo: Pipo com um sorvete 2D na mão, olhando os tracinhos.",
+      "pt": "[amused] Então ganho sorvete se tiver dor sete vezes?",
+      "en": "[amused] So I get ice cream if I have sore throats seven times?",
+      "fontes": []
+    },
+    {
+      "id": "resposta-pipo",
+      "estrutura": "piada",
+      "quem": "lupa",
+      "scene": "contador-episodios",
+      "cena": "Lupa, sorrindo, com a lupa no ombro; o sorvete 2D pisca e some.",
+      "pt": "[amused] Não é prêmio, Pipo. O pediatra é quem avalia.",
+      "en": "[amused] No prize, Pipo. The pediatrician evaluates the case.",
+      "fontes": []
+    },
+    {
+      "id": "sono",
+      "estrutura": "surpresa 1",
+      "quem": "lupa",
+      "scene": "garganta-pipo",
+      "cena": "Pipo dorme; na garganta em corte, um fio menta mostra a passagem de ar apertada, sem sangue.",
+      "pt": "Ronco com pausas na respiração à noite pede exame do sono, e a conduta muda.",
+      "en": "Snoring with breathing pauses at night needs a sleep test. The plan may change.",
+      "callout": { "pt": "RONCO COM PAUSA: EXAME", "en": "SNORING WITH PAUSES: SLEEP TEST" },
+      "fontes": ["A1"]
+    },
+    {
+      "id": "recuperacao",
+      "estrutura": "surpresa 2",
+      "quem": "lupa",
+      "scene": "amigdalas-destaque",
+      "cena": "Relógio de blocos com dias marcados; Pipo volta à escola com mochila menta.",
+      "pt": "Depois da cirurgia, a garganta dói vários dias, às vezes até dez. A escola volta em cerca de uma semana.",
+      "en": "After surgery, the throat hurts for days, sometimes up to ten. School usually resumes in a week.",
+      "callout": { "pt": "DOR: DIAS. ESCOLA: 1 SEMANA", "en": "PAIN: DAYS. SCHOOL: 1 WEEK" },
+      "fontes": ["A2"]
+    },
+    {
+      "id": "sangue",
+      "estrutura": "surpresa 3",
+      "quem": "lupa",
+      "scene": "amigdalas-destaque",
+      "cena": "Gota de sangue 2D aparece e a lupa se afasta; adesivo de telefone de emergência.",
+      "pt": "[serious] Sangramento é raro, mas pode ocorrer até duas semanas depois. Cuspiu sangue? Procure atendimento na hora.",
+      "en": "[serious] Bleeding is rare but can happen up to two weeks later. Spat out blood? Get care right away.",
+      "callout": { "pt": "SANGUE? PROCURE AJUDA", "en": "BLOOD? GET HELP NOW" },
+      "fontes": ["A2", "A3"]
+    },
+    {
+      "id": "piada",
+      "estrutura": "piada",
+      "quem": "zeca",
+      "scene": "popup-pipo",
+      "cena": "Zeca entra no popup ao lado do Pipo, sorriso de canto; sorvete 2D pipoca na mão do Pipo.",
+      "pt": "[mischievously] Pipo, depois da cirurgia, rola sorvete de presente?",
+      "en": "[mischievously] Pipo, after surgery, do you get ice cream as a gift?",
+      "fontes": []
+    },
+    {
+      "id": "resposta-piada",
+      "estrutura": "piada",
+      "quem": "pipo",
+      "scene": "popup-pipo",
+      "cena": "Pipo levanta o sorvete e ri; adesivo 2D de festa com confete.",
+      "pt": "[amused] Sim! Sorvete não é remédio, é festa.",
+      "en": "[amused] Yes! Ice cream is not medicine, it's a party.",
+      "fontes": []
+    },
+    {
+      "id": "cta",
+      "estrutura": "fecho (CTA)",
+      "quem": "zeca",
+      "scene": "popup-pipo",
+      "cena": "Zeca aponta para uma caixa de comentário 2D no alto.",
+      "pt": "[excited] Comente GARGANTA e mande pra quem tem criança com dor de garganta!",
+      "en": "[excited] Comment THROAT and send it to someone whose child keeps getting sore throats!",
+      "callout": { "pt": "COMENTE: GARGANTA", "en": "COMMENT: THROAT" }
+    },
+    {
+      "id": "fecho",
+      "estrutura": "fecho",
+      "quem": "lupa",
+      "scene": "contador-episodios",
+      "cena": "Lupa acena com a lupa; aviso escrito no ALTO da tela (y 150 a 260).",
+      "pt": "Este vídeo não substitui consulta. Leve a dúvida ao pediatra.",
+      "en": "This video does not replace a medical visit. Take your questions to the pediatrician.",
+      "fontes": []
+    }
+  ]
+}

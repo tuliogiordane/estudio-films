@@ -1,0 +1,91 @@
+{
+ "text": "Surgery comes up at seven in a year, or several a year, for years in a row.",
+ "duration": 5.36,
+ "words": [
+  {
+   "t": 0.0,
+   "d": 0.56,
+   "text": "Surgery"
+  },
+  {
+   "t": 0.56,
+   "d": 0.24,
+   "text": "comes"
+  },
+  {
+   "t": 0.8,
+   "d": 0.16,
+   "text": "up"
+  },
+  {
+   "t": 0.96,
+   "d": 0.24,
+   "text": "at"
+  },
+  {
+   "t": 1.2,
+   "d": 0.32,
+   "text": "seven"
+  },
+  {
+   "t": 1.52,
+   "d": 0.12,
+   "text": "in"
+  },
+  {
+   "t": 1.64,
+   "d": 0.12,
+   "text": "a"
+  },
+  {
+   "t": 1.76,
+   "d": 0.56,
+   "text": "year,"
+  },
+  {
+   "t": 2.32,
+   "d": 0.48,
+   "text": "or"
+  },
+  {
+   "t": 2.8,
+   "d": 0.44,
+   "text": "several"
+  },
+  {
+   "t": 3.24,
+   "d": 0.12,
+   "text": "a"
+  },
+  {
+   "t": 3.36,
+   "d": 0.56,
+   "text": "year,"
+  },
+  {
+   "t": 3.92,
+   "d": 0.32,
+   "text": "for"
+  },
+  {
+   "t": 4.24,
+   "d": 0.36,
+   "text": "years"
+  },
+  {
+   "t": 4.6,
+   "d": 0.12,
+   "text": "in"
+  },
+  {
+   "t": 4.72,
+   "d": 0.08,
+   "text": "a"
+  },
+  {
+   "t": 4.8,
+   "d": 0.56,
+   "text": "row."
+  }
+ ]
+}

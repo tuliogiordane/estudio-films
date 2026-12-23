@@ -1,0 +1,87 @@
+{
+ "modelo": "eleven_v4",
+ "language_code": "en",
+ "nota": "Ep. 11 EN. Falas do campo en de 02-roteiro.json (conferidas com brand/ressalvas-versoes-em-ingles.md). Teto do Tulio: 5.400 caracteres nos seis (18, 19, 11, 20, 21, 22), com as marcas.",
+ "vozes": {
+  "nena": "FrCDCQwye0euHmliGxP9",
+  "zeca": "71UaF1rBHO8vXlliAqQg",
+  "lupa": "GDzHdQOi6jjf8zaXhCYD"
+ },
+ "falas": [
+  {
+   "id": "gancho",
+   "quem": "nena",
+   "texto_v4": "[worried] I'm having knee surgery. Can I still go dancing?"
+  },
+  {
+   "id": "lista",
+   "quem": "lupa",
+   "texto_v4": "[warm] Ballroom is on the list, Nena. With time and patience."
+  },
+  {
+   "id": "antes",
+   "quem": "nena",
+   "texto_v4": "[sighs] Pills, physical therapy... and the pain won't go away."
+  },
+  {
+   "id": "cartilagem",
+   "quem": "lupa",
+   "texto_v4": "[calm] Osteoarthritis: the smooth cartilage on the bone ends wore away."
+  },
+  {
+   "id": "surpresa",
+   "quem": "lupa",
+   "texto_v4": "[curious] Surprise: the knee isn't replaced whole. Only the worn surface goes."
+  },
+  {
+   "id": "pecas",
+   "quem": "lupa",
+   "texto_v4": "Metal caps cover the ends, with smooth plastic in between so it glides."
+  },
+  {
+   "id": "bionica",
+   "quem": "nena",
+   "texto_v4": "[amused] Metal? I'm going to be a bionic grandma!"
+  },
+  {
+   "id": "andador",
+   "quem": "lupa",
+   "texto_v4": "[warm] Many people walk soon after, with a walker."
+  },
+  {
+   "id": "tempo",
+   "quem": "lupa",
+   "texto_v4": "[calm] In 3 to 6 weeks, daily life usually returns. Full recovery takes months."
+  },
+  {
+   "id": "mas",
+   "quem": "lupa",
+   "texto_v4": "[serious] But jumping and running are usually off the list."
+  },
+  {
+   "id": "decisao",
+   "quem": "nena",
+   "texto_v4": "[warm] Settled, then: I'm doing it. Dance floor, wait for me!"
+  },
+  {
+   "id": "piada",
+   "quem": "zeca",
+   "texto_v4": "[mischievously] And who's your dance partner, Grandma?"
+  },
+  {
+   "id": "resposta-piada",
+   "quem": "nena",
+   "texto_v4": "[amused] The walker, sweetheart. Until it retires!"
+  },
+  {
+   "id": "cta",
+   "quem": "zeca",
+   "texto_v4": "[excited] Comment KNEE and send this to someone who loves to dance!"
+  },
+  {
+   "id": "fecho",
+   "quem": "lupa",
+   "texto_v4": "[warm] This video does not replace a medical consultation. Suture in Pixels."
+  }
+ ]
+}

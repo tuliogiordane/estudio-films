@@ -1,0 +1,46 @@
+{
+ "text": "The arteries feeding Grandma's heart are almost blocked.",
+ "duration": 3.28,
+ "words": [
+  {
+   "t": 0.08,
+   "d": 0.24,
+   "text": "The"
+  },
+  {
+   "t": 0.32,
+   "d": 0.48,
+   "text": "arteries"
+  },
+  {
+   "t": 0.8,
+   "d": 0.32,
+   "text": "feeding"
+  },
+  {
+   "t": 1.12,
+   "d": 0.48,
+   "text": "Grandma's"
+  },
+  {
+   "t": 1.6,
+   "d": 0.4,
+   "text": "heart"
+  },
+  {
+   "t": 2.0,
+   "d": 0.24,
+   "text": "are"
+  },
+  {
+   "t": 2.24,
+   "d": 0.4,
+   "text": "almost"
+  },
+  {
+   "t": 2.64,
+   "d": 0.64,
+   "text": "blocked."
+  }
+ ]
+}

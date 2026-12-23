@@ -1,0 +1,61 @@
+{
+ "text": "Surprise: the knee isn't replaced whole. Only the worn surface goes.",
+ "duration": 4.96,
+ "words": [
+  {
+   "t": 0.16,
+   "d": 1.12,
+   "text": "Surprise:"
+  },
+  {
+   "t": 1.28,
+   "d": 0.16,
+   "text": "the"
+  },
+  {
+   "t": 1.44,
+   "d": 0.24,
+   "text": "knee"
+  },
+  {
+   "t": 1.68,
+   "d": 0.24,
+   "text": "isn't"
+  },
+  {
+   "t": 1.92,
+   "d": 0.48,
+   "text": "replaced"
+  },
+  {
+   "t": 2.4,
+   "d": 0.84,
+   "text": "whole."
+  },
+  {
+   "t": 3.24,
+   "d": 0.16,
+   "text": "Only"
+  },
+  {
+   "t": 3.4,
+   "d": 0.2,
+   "text": "the"
+  },
+  {
+   "t": 3.6,
+   "d": 0.32,
+   "text": "worn"
+  },
+  {
+   "t": 3.92,
+   "d": 0.52,
+   "text": "surface"
+  },
+  {
+   "t": 4.44,
+   "d": 0.52,
+   "text": "goes."
+  }
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "modelo": "eleven_v4",
+ "nota": "Ep. 11 PT-BR. Falas tiradas de 02-roteiro.json (roteiro aprovado). Teto do Tulio: 2.800 caracteres no lote 18+19+11.",
+ "vozes": {
+  "nena": "FrCDCQwye0euHmliGxP9",
+  "lupa": "GDzHdQOi6jjf8zaXhCYD",
+  "zeca": "71UaF1rBHO8vXlliAqQg"
+ },
+ "falas": [
+  {
+   "id": "gancho",
+   "quem": "nena",
+   "texto_v4": "[worried] Vou operar o joelho. Será que ainda vou pro baile?"
+  },
+  {
+   "id": "lista",
+   "quem": "lupa",
+   "texto_v4": "[warm] Dança de salão está na lista, Nena. Com tempo e paciência."
+  },
+  {
+   "id": "antes",
+   "quem": "nena",
+   "texto_v4": "[sighs] Já tentei remédio e fisioterapia, e a dor não passa."
+  },
+  {
+   "id": "cartilagem",
+   "quem": "lupa",
+   "texto_v4": "[calm] É a artrose: a cartilagem lisa na ponta dos ossos gastou."
+  },
+  {
+   "id": "surpresa",
+   "quem": "lupa",
+   "texto_v4": "[curious] Surpresa: o joelho não é trocado inteiro. Só a superfície gasta sai."
+  },
+  {
+   "id": "pecas",
+   "quem": "lupa",
+   "texto_v4": "Capas de metáu cobrem as pontas, com um plástico liso no meio, pra deslizar.",
+   "grafia": {
+    "metáu": "metal"
+   }
+  },
+  {
+   "id": "bionica",
+   "quem": "nena",
+   "texto_v4": "[amused] Metáu? Vou virar a vó biônica!",
+   "grafia": {
+    "Metáu": "Metal"
+   }
+  },
+  {
+   "id": "andador",
+   "quem": "lupa",
+   "texto_v4": "[warm] Muita gente já anda logo depois, com andador."
+  },
+  {
+   "id": "tempo",
+   "quem": "lupa",
+   "texto_v4": "[calm] Em 3 a 6 semanas, o dia a dia costuma voltar. Recuperação completa, só em meses."
+  },
+  {
+   "id": "mas",
+   "quem": "lupa",
+   "texto_v4": "[serious] Mas pular e correr, em geral, ficam de fora."
+  },
+  {
+   "id": "decisao",
+   "quem": "nena",
+   "texto_v4": "[warm] Tá decidido: eu opero. Pista, me aguarde!"
+  },
+  {
+   "id": "piada",
+   "quem": "zeca",
+   "texto_v4": "[mischievously] E quem vai ser o seu par, vó?"
+  },
+  {
+   "id": "resposta-piada",
+   "quem": "nena",
+   "texto_v4": "[amused] O andador, meu filho. Até ele se aposentar!"
+  },
+  {
+   "id": "cta",
+   "quem": "zeca",
+   "texto_v4": "[excited] Comente JOELHO e mande pra quem ama dançar!"
+  },
+  {
+   "id": "fecho",
+   "quem": "lupa",
+   "texto_v4": "[warm] Este vídeo não substitui consulta médica. Sutura em Pixel."
+  }
+ ]
+}

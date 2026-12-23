@@ -1,0 +1,26 @@
+{
+ "text": "E quantas eu tive?",
+ "duration": 1.68,
+ "words": [
+  {
+   "t": 0.133,
+   "d": 0.187,
+   "text": "E"
+  },
+  {
+   "t": 0.32,
+   "d": 0.48,
+   "text": "quantas"
+  },
+  {
+   "t": 0.8,
+   "d": 0.12,
+   "text": "eu"
+  },
+  {
+   "t": 0.92,
+   "d": 0.76,
+   "text": "tive?"
+  }
+ ]
+}

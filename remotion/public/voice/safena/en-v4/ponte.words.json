@@ -1,0 +1,66 @@
+{
+ "text": "That's the bypass: a new vessel carries blood around the blocked part.",
+ "duration": 4.48,
+ "words": [
+  {
+   "t": 0.08,
+   "d": 0.32,
+   "text": "That's"
+  },
+  {
+   "t": 0.4,
+   "d": 0.16,
+   "text": "the"
+  },
+  {
+   "t": 0.56,
+   "d": 1.08,
+   "text": "bypass:"
+  },
+  {
+   "t": 1.64,
+   "d": 0.12,
+   "text": "a"
+  },
+  {
+   "t": 1.76,
+   "d": 0.24,
+   "text": "new"
+  },
+  {
+   "t": 2.0,
+   "d": 0.4,
+   "text": "vessel"
+  },
+  {
+   "t": 2.4,
+   "d": 0.4,
+   "text": "carries"
+  },
+  {
+   "t": 2.8,
+   "d": 0.4,
+   "text": "blood"
+  },
+  {
+   "t": 3.2,
+   "d": 0.2,
+   "text": "around"
+  },
+  {
+   "t": 3.4,
+   "d": 0.12,
+   "text": "the"
+  },
+  {
+   "t": 3.52,
+   "d": 0.4,
+   "text": "blocked"
+  },
+  {
+   "t": 3.92,
+   "d": 0.56,
+   "text": "part."
+  }
+ ]
+}

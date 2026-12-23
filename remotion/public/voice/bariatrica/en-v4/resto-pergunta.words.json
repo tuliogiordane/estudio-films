@@ -1,0 +1,46 @@
+{
+ "text": "Wait. What about the rest of my stomach?",
+ "duration": 2.72,
+ "words": [
+  {
+   "t": 0.16,
+   "d": 0.72,
+   "text": "Wait."
+  },
+  {
+   "t": 0.88,
+   "d": 0.28,
+   "text": "What"
+  },
+  {
+   "t": 1.16,
+   "d": 0.16,
+   "text": "about"
+  },
+  {
+   "t": 1.32,
+   "d": 0.2,
+   "text": "the"
+  },
+  {
+   "t": 1.52,
+   "d": 0.28,
+   "text": "rest"
+  },
+  {
+   "t": 1.8,
+   "d": 0.12,
+   "text": "of"
+  },
+  {
+   "t": 1.92,
+   "d": 0.24,
+   "text": "my"
+  },
+  {
+   "t": 2.16,
+   "d": 0.56,
+   "text": "stomach?"
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "text": "Depois daquela bolada no vôlei, ele entortou e aperta um lado.",
+ "duration": 4.4,
+ "words": [
+  {
+   "t": 0.0,
+   "d": 0.4,
+   "text": "Depois"
+  },
+  {
+   "t": 0.4,
+   "d": 0.4,
+   "text": "daquela"
+  },
+  {
+   "t": 0.8,
+   "d": 0.72,
+   "text": "bolada"
+  },
+  {
+   "t": 1.52,
+   "d": 0.16,
+   "text": "no"
+  },
+  {
+   "t": 1.68,
+   "d": 0.64,
+   "text": "vôlei,"
+  },
+  {
+   "t": 2.32,
+   "d": 0.2,
+   "text": "ele"
+  },
+  {
+   "t": 2.52,
+   "d": 0.64,
+   "text": "entortou"
+  },
+  {
+   "t": 3.16,
+   "d": 0.12,
+   "text": "e"
+  },
+  {
+   "t": 3.28,
+   "d": 0.44,
+   "text": "aperta"
+  },
+  {
+   "t": 3.72,
+   "d": 0.08,
+   "text": "um"
+  },
+  {
+   "t": 3.8,
+   "d": 0.6,
+   "text": "lado."
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "text": "É a artrose: a cartilagem lisa na ponta dos ossos gastou.",
+ "duration": 4.48,
+ "words": [
+  {
+   "t": 0.08,
+   "d": 0.107,
+   "text": "É"
+  },
+  {
+   "t": 0.187,
+   "d": 0.053,
+   "text": "a"
+  },
+  {
+   "t": 0.24,
+   "d": 1.08,
+   "text": "artrose:"
+  },
+  {
+   "t": 1.32,
+   "d": 0.12,
+   "text": "a"
+  },
+  {
+   "t": 1.44,
+   "d": 0.68,
+   "text": "cartilagem"
+  },
+  {
+   "t": 2.12,
+   "d": 0.36,
+   "text": "lisa"
+  },
+  {
+   "t": 2.48,
+   "d": 0.24,
+   "text": "na"
+  },
+  {
+   "t": 2.72,
+   "d": 0.24,
+   "text": "ponta"
+  },
+  {
+   "t": 2.96,
+   "d": 0.24,
+   "text": "dos"
+  },
+  {
+   "t": 3.2,
+   "d": 0.44,
+   "text": "ossos"
+  },
+  {
+   "t": 3.64,
+   "d": 0.84,
+   "text": "gastou."
+  }
+ ]
+}

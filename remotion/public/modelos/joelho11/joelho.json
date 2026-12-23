@@ -1,0 +1,30 @@
+{
+ "_nota": "Ep. 11: pontos no espaço do nena_v4.glb (metros; x = esquerda, y = cima, z = frente). Joelho direito.",
+ "joelho": [
+  -0.108,
+  0.36,
+  -0.0
+ ],
+ "femurPonta": [
+  -0.108,
+  0.35774,
+  -0.0
+ ],
+ "tibiaTopo": [
+  -0.108,
+  0.36226,
+  -0.0
+ ],
+ "corteTibia": [
+  -0.108,
+  0.35461,
+  -0.0
+ ],
+ "plasticoTopo": [
+  -0.108,
+  0.35971,
+  -0.0
+ ],
+ "folgaFemur": 0.00436,
+ "escala": 0.00085
+}

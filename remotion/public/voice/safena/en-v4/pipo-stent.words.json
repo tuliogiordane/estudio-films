@@ -1,0 +1,41 @@
+{
+ "text": "Just use that little tube, the stent!",
+ "duration": 2.8,
+ "words": [
+  {
+   "t": 0.08,
+   "d": 0.32,
+   "text": "Just"
+  },
+  {
+   "t": 0.4,
+   "d": 0.24,
+   "text": "use"
+  },
+  {
+   "t": 0.64,
+   "d": 0.16,
+   "text": "that"
+  },
+  {
+   "t": 0.8,
+   "d": 0.24,
+   "text": "little"
+  },
+  {
+   "t": 1.04,
+   "d": 0.72,
+   "text": "tube,"
+  },
+  {
+   "t": 1.76,
+   "d": 0.16,
+   "text": "the"
+  },
+  {
+   "t": 1.92,
+   "d": 0.88,
+   "text": "stent!"
+  }
+ ]
+}

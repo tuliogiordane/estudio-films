@@ -1,0 +1,76 @@
+{
+ "text": "It can come from the chest, the arm... or the leg: the saphenous vein.",
+ "duration": 4.8,
+ "words": [
+  {
+   "t": 0.0,
+   "d": 0.24,
+   "text": "It"
+  },
+  {
+   "t": 0.24,
+   "d": 0.16,
+   "text": "can"
+  },
+  {
+   "t": 0.4,
+   "d": 0.16,
+   "text": "come"
+  },
+  {
+   "t": 0.56,
+   "d": 0.2,
+   "text": "from"
+  },
+  {
+   "t": 0.76,
+   "d": 0.2,
+   "text": "the"
+  },
+  {
+   "t": 0.96,
+   "d": 0.8,
+   "text": "chest,"
+  },
+  {
+   "t": 1.76,
+   "d": 0.24,
+   "text": "the"
+  },
+  {
+   "t": 2.0,
+   "d": 0.68,
+   "text": "arm..."
+  },
+  {
+   "t": 2.68,
+   "d": 0.12,
+   "text": "or"
+  },
+  {
+   "t": 2.8,
+   "d": 0.08,
+   "text": "the"
+  },
+  {
+   "t": 2.88,
+   "d": 0.76,
+   "text": "leg:"
+  },
+  {
+   "t": 3.64,
+   "d": 0.12,
+   "text": "the"
+  },
+  {
+   "t": 3.76,
+   "d": 0.56,
+   "text": "saphenous"
+  },
+  {
+   "t": 4.32,
+   "d": 0.48,
+   "text": "vein."
+  }
+ ]
+}

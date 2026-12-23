@@ -1,0 +1,82 @@
+{
+ "modelo": "eleven_v4",
+ "language_code": "en",
+ "nota": "Ep. 20 EN. Falas do campo en de 02-roteiro.json (conferidas com brand/ressalvas-versoes-em-ingles.md). Teto do Tulio: 5.400 caracteres nos seis (18, 19, 11, 20, 21, 22), com as marcas.",
+ "vozes": {
+  "zeca": "71UaF1rBHO8vXlliAqQg",
+  "pipo": "2X9Z76WMMBAwEqPIZQjd",
+  "lupa": "GDzHdQOi6jjf8zaXhCYD"
+ },
+ "falas": [
+  {
+   "id": "gancho",
+   "quem": "pipo",
+   "texto_v4": "[worried] Mom, it hit seven! Now are they taking out my tonsils?"
+  },
+  {
+   "id": "considerar",
+   "quem": "lupa",
+   "texto_v4": "[calm] That's when surgery gets considered. First, a specialist checks."
+  },
+  {
+   "id": "consulta",
+   "quem": "lupa",
+   "texto_v4": "She checks the logged episodes, examines you, and together we decide: surgery."
+  },
+  {
+   "id": "medo",
+   "quem": "pipo",
+   "texto_v4": "[nervous] Will it hurt while they do it?"
+  },
+  {
+   "id": "anestesia",
+   "quem": "lupa",
+   "texto_v4": "[warm] Relax: with anesthesia, you sleep deeply and feel nothing."
+  },
+  {
+   "id": "como",
+   "quem": "lupa",
+   "texto_v4": "They come out through the mouth, no scratch outside. Most kids go home that day."
+  },
+  {
+   "id": "recuperacao",
+   "quem": "lupa",
+   "texto_v4": "[calm] Afterward, swallowing hurts for a while. Drinking lots helps healing."
+  },
+  {
+   "id": "premio",
+   "quem": "pipo",
+   "texto_v4": "[hopeful] And my prize, Mom?"
+  },
+  {
+   "id": "gelado",
+   "quem": "lupa",
+   "texto_v4": "[amused] Now you're talking! Cold soothes: ice cream, popsicles, jelly. Crunchy waits."
+  },
+  {
+   "id": "piada-zeca",
+   "quem": "zeca",
+   "texto_v4": "[mischievously] Dessert for breakfast? Can I borrow a tonsil?"
+  },
+  {
+   "id": "alerta",
+   "quem": "lupa",
+   "texto_v4": "[serious] One warning: for up to two weeks, bright red blood in the mouth means hospital, fast."
+  },
+  {
+   "id": "fim",
+   "quem": "pipo",
+   "texto_v4": "[happy] Bye-bye, tonsils! Thanks for the seven scares."
+  },
+  {
+   "id": "cta",
+   "quem": "zeca",
+   "texto_v4": "[excited] Comment ICE CREAM and send this to a family going through it!"
+  },
+  {
+   "id": "fecho",
+   "quem": "lupa",
+   "texto_v4": "[warm] This video does not replace a medical consultation. Suture in Pixels."
+  }
+ ]
+}

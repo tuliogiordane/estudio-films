@@ -1,0 +1,77 @@
+{
+ "modelo": "eleven_v4",
+ "language_code": "en",
+ "nota": "Ep. 19 EN. Falas do campo en de 02-roteiro.json (conferidas com brand/ressalvas-versoes-em-ingles.md). Teto do Tulio: 5.400 caracteres nos seis (18, 19, 11, 20, 21, 22), com as marcas.",
+ "vozes": {
+  "zeca": "71UaF1rBHO8vXlliAqQg",
+  "pipo": "2X9Z76WMMBAwEqPIZQjd",
+  "lupa": "GDzHdQOi6jjf8zaXhCYD"
+ },
+ "falas": [
+  {
+   "id": "gancho",
+   "quem": "pipo",
+   "texto_v4": "[worried] Mom, sore throat again! Are they taking out my tonsils?"
+  },
+  {
+   "id": "onde",
+   "quem": "lupa",
+   "texto_v4": "[warm] Easy, sweetie. Open wide... These two, one on each side, way in the back."
+  },
+  {
+   "id": "caderno",
+   "quem": "lupa",
+   "texto_v4": "[calm] Surgery isn't for every sore throat. I log each one here."
+  },
+  {
+   "id": "conta",
+   "quem": "lupa",
+   "texto_v4": "It counts with fever, a neck lump, white spots, or a positive test."
+  },
+  {
+   "id": "regra",
+   "quem": "lupa",
+   "texto_v4": "Surgery comes up at seven in a year, or several a year, for years in a row."
+  },
+  {
+   "id": "quantas",
+   "quem": "pipo",
+   "texto_v4": "[curious] How many did I have?"
+  },
+  {
+   "id": "espera",
+   "quem": "lupa",
+   "texto_v4": "[warm] Three this year. For now, we wait and keep writing them down."
+  },
+  {
+   "id": "ronco-zeca",
+   "quem": "zeca",
+   "texto_v4": "[mischievously] And his snoring, Mom? Total tractor!"
+  },
+  {
+   "id": "sono",
+   "quem": "lupa",
+   "texto_v4": "[calm] Loud snoring with breathing pauses is another reason. Then a sleep study may come in."
+  },
+  {
+   "id": "piada-pipo",
+   "quem": "pipo",
+   "texto_v4": "[amused] I don't snore, I make engine noises! So when's my surgery ice cream?"
+  },
+  {
+   "id": "fim",
+   "quem": "lupa",
+   "texto_v4": "[amused] We can have ice cream without any surgery, sweetie."
+  },
+  {
+   "id": "cta",
+   "quem": "zeca",
+   "texto_v4": "[excited] Comment THROAT and share this with a family that needs it!"
+  },
+  {
+   "id": "fecho",
+   "quem": "lupa",
+   "texto_v4": "[warm] This video does not replace a medical consultation. Suture in Pixels."
+  }
+ ]
+}

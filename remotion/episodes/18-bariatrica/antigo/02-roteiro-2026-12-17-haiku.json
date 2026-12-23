@@ -1,0 +1,163 @@
+{
+  "_nota": "Roteiro do episódio 18 (cirurgia bariátrica: manga gástrica x bypass), escrito em 2026-12-17 pela pesquisa/roteiro (Haiku). Formato vertical 1080x1920 para YouTube Shorts, PT e EN, ~65 s. Fatos com 2 fontes em sources/bariatrica.md. Pendente: auditoria do Opus (Portão 1) antes de qualquer voz.",
+  "voices": {
+    "model": "eleven_v4",
+    "lupa": { "nome": "Raquel", "id": "GDzHdQOi6jjf8zaXhCYD" },
+    "zeca": { "nome": "Andre Luiz", "id": "71UaF1rBHO8vXlliAqQg" },
+    "pipo": { "nome": "Nandinha", "id": "2X9Z76WMMBAwEqPIZQjd" }
+  },
+  "baseRate": "+0%",
+  "mecanismoDeRevelacao": "Um balão de festa é o estômago. Na manga gástrica, a parte maior do balão é retirada com a câmera mostrando o corte; no bypass, o balão fica preso, com uma bolinha pequena no topo, e o resto segue no corpo sem receber comida. O fio é o balão, que nunca estoura.",
+  "cenasNovas": [
+    "consultorio-balao: Lupa e Zeca no consultório, com um balão de bloco menta sobre a mesa; a Lupa mostra com a lupa.",
+    "balao-manga: balão ganha um corte em forma de tubo estreito; a parte grande some com um pulso de luz (único pulso do vídeo).",
+    "balao-bypass: balão com bolsinha pequena no topo, ligada a um tubo que desce; o resto do balão fica preso e vazio.",
+    "popup-zeca: popup redondo com Zeca, sorriso grande, na piada do bolo."
+  ],
+  "beats": [
+    {
+      "id": "gancho",
+      "estrutura": "gancho",
+      "quem": "lupa",
+      "scene": "consultorio-balao",
+      "cena": "Capa: Lupa com a lupa apontando para um balão de bloco menta; pergunta inteira no alto.",
+      "pt": "Você sabe para onde vai o resto do estômago?",
+      "en": "Do you know where the rest of the stomach goes?",
+      "callout": { "pt": "PARA ONDE VAI?", "en": "WHERE DOES IT GO?" },
+      "fontes": []
+    },
+    {
+      "id": "balao",
+      "estrutura": "problema",
+      "quem": "lupa",
+      "scene": "consultorio-balao",
+      "cena": "Lupa aponta para o balão, que murcha e enche de novo ao ritmo da fala.",
+      "pt": "Pensa no estômago como um balão que guarda a comida.",
+      "en": "Think of the stomach as a balloon that holds the food.",
+      "fontes": ["B1", "B2"]
+    },
+    {
+      "id": "pergunta",
+      "estrutura": "desenvolvimento",
+      "quem": "zeca",
+      "scene": "popup-zeca",
+      "cena": "Zeca no popup redondo, olhos arregalados, mão apontando para o balão.",
+      "pt": "Então a cirurgia é deixar o balão menor?",
+      "en": "So the surgery makes the balloon smaller?",
+      "fontes": []
+    },
+    {
+      "id": "resposta-balao",
+      "estrutura": "desenvolvimento",
+      "quem": "lupa",
+      "scene": "consultorio-balao",
+      "cena": "Lupa ergue a lupa e mostra a parte do balão que será reduzida.",
+      "pt": "Quase. Ele é reduzido com cuidado, nunca estourado.",
+      "en": "Almost. It is reduced carefully, never popped.",
+      "fontes": []
+    },
+    {
+      "id": "manga",
+      "estrutura": "surpresa 1",
+      "quem": "lupa",
+      "scene": "balao-manga",
+      "cena": "Corte em tubo estreito; a parte grande do balão some com um pulso de luz menta.",
+      "pt": "Na manga gástrica, a maior parte do estômago é retirada. Sobra um tubo estreito.",
+      "en": "In sleeve surgery, most of the stomach is removed. A narrow tube is left.",
+      "callout": { "pt": "MANGA: A MAIOR PARTE SAI", "en": "SLEEVE: MOST IS REMOVED" },
+      "fontes": ["B1", "B2", "B3"]
+    },
+    {
+      "id": "manga2",
+      "estrutura": "surpresa 1",
+      "quem": "lupa",
+      "scene": "balao-manga",
+      "cena": "Tubo estreito com o intestino ao lado, sem mudança; uma seta mostra a comida descendo o caminho de sempre.",
+      "pt": "O intestino não é desviado: a comida passa pelo caminho de sempre.",
+      "en": "The intestine is not rerouted, so food travels its usual route.",
+      "fontes": ["B1", "B2"]
+    },
+    {
+      "id": "bypass",
+      "estrutura": "surpresa 2",
+      "quem": "lupa",
+      "scene": "balao-bypass",
+      "cena": "O balão ganha uma bolinha pequena no topo, com um tubo que desce até o intestino.",
+      "pt": "No bypass, o cirurgião cria uma bolsinha pequena no topo do estômago.",
+      "en": "In bypass, the surgeon makes a small pouch at the top of the stomach.",
+      "callout": { "pt": "BYPASS: BOLSINHA NOVA", "en": "BYPASS: NEW SMALL POUCH" },
+      "fontes": ["B1", "B2", "B3"]
+    },
+    {
+      "id": "bypass2",
+      "estrutura": "surpresa 2",
+      "quem": "lupa",
+      "scene": "balao-bypass",
+      "cena": "O tubo liga a bolsinha a um trecho mais baixo do intestino; a comida desce por ali.",
+      "pt": "Essa bolsinha liga direto a um trecho mais baixo do intestino.",
+      "en": "That pouch connects directly to a lower part of the intestine.",
+      "fontes": ["B1", "B3"]
+    },
+    {
+      "id": "resto",
+      "estrutura": "surpresa 2",
+      "quem": "lupa",
+      "scene": "balao-bypass",
+      "cena": "O resto do balão fica preso ao lado, vazio e sem seta de comida; a lupa aponta para ele.",
+      "pt": "E o resto do estômago? No bypass, ele continua no corpo, sem receber comida.",
+      "en": "And the rest of the stomach? In bypass, it stays in the body and gets no food.",
+      "callout": { "pt": "O RESTO FICA NO CORPO", "en": "THE REST STAYS IN THE BODY" },
+      "fontes": ["B1", "B2"]
+    },
+    {
+      "id": "mas",
+      "estrutura": "mas",
+      "quem": "lupa",
+      "scene": "consultorio-balao",
+      "cena": "Lupa, séria e gentil, ao lado do balão.",
+      "pt": "A equipe explica qual técnica combina com você.",
+      "en": "The team explains which technique fits you.",
+      "fontes": []
+    },
+    {
+      "id": "piada",
+      "estrutura": "piada",
+      "quem": "zeca",
+      "scene": "popup-zeca",
+      "cena": "Zeca no popup, sorriso enorme; adesivo 2D de fatia de bolo guardada na geladeira.",
+      "pt": "Então o estômago ficou guardado, tipo sobra de bolo na geladeira?",
+      "en": "So the stomach got stored away, like leftover cake in the fridge?",
+      "fontes": []
+    },
+    {
+      "id": "resposta-piada",
+      "estrutura": "piada",
+      "quem": "lupa",
+      "scene": "consultorio-balao",
+      "cena": "Lupa ri; o adesivo do bolo ganha um X e some.",
+      "pt": "Ficou lá dentro, sim. Mas sem bolo novo!",
+      "en": "It stayed inside, yes. But no new cake!",
+      "fontes": []
+    },
+    {
+      "id": "cta",
+      "estrutura": "fecho (CTA)",
+      "quem": "zeca",
+      "scene": "popup-zeca",
+      "cena": "Zeca aponta para uma caixa de comentário 2D no alto.",
+      "pt": "[excited] Comente ESTÔMAGO e mande pra quem está pensando na cirurgia!",
+      "en": "[excited] Comment STOMACH and send it to someone thinking about surgery!",
+      "callout": { "pt": "COMENTE: ESTÔMAGO", "en": "COMMENT: STOMACH" }
+    },
+    {
+      "id": "fecho",
+      "estrutura": "fecho",
+      "quem": "lupa",
+      "scene": "consultorio-balao",
+      "cena": "Lupa acena com a lupa; aviso escrito no ALTO da tela (y 150 a 260).",
+      "pt": "Este vídeo não substitui consulta. Converse com a sua equipe.",
+      "en": "This video does not replace a medical visit. Talk to your care team.",
+      "fontes": []
+    }
+  ]
+}

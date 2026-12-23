@@ -1,0 +1,61 @@
+{
+ "text": "As artérias que alimentam o coração da vó estão quase fechadas.",
+ "duration": 4.16,
+ "words": [
+  {
+   "t": 0.08,
+   "d": 0.28,
+   "text": "As"
+  },
+  {
+   "t": 0.36,
+   "d": 0.44,
+   "text": "artérias"
+  },
+  {
+   "t": 0.8,
+   "d": 0.08,
+   "text": "que"
+  },
+  {
+   "t": 0.88,
+   "d": 0.507,
+   "text": "alimentam"
+  },
+  {
+   "t": 1.387,
+   "d": 0.133,
+   "text": "o"
+  },
+  {
+   "t": 1.52,
+   "d": 0.36,
+   "text": "coração"
+  },
+  {
+   "t": 1.88,
+   "d": 0.2,
+   "text": "da"
+  },
+  {
+   "t": 2.08,
+   "d": 0.36,
+   "text": "vó"
+  },
+  {
+   "t": 2.44,
+   "d": 0.4,
+   "text": "estão"
+  },
+  {
+   "t": 2.84,
+   "d": 0.36,
+   "text": "quase"
+  },
+  {
+   "t": 3.2,
+   "d": 0.96,
+   "text": "fechadas."
+  }
+ ]
+}

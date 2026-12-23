@@ -1,0 +1,41 @@
+{
+ "text": "Bye-bye, tonsils! Thanks for the seven scares.",
+ "duration": 3.28,
+ "words": [
+  {
+   "t": 0.16,
+   "d": 0.48,
+   "text": "Bye-bye,"
+  },
+  {
+   "t": 0.64,
+   "d": 0.96,
+   "text": "tonsils!"
+  },
+  {
+   "t": 1.6,
+   "d": 0.32,
+   "text": "Thanks"
+  },
+  {
+   "t": 1.92,
+   "d": 0.16,
+   "text": "for"
+  },
+  {
+   "t": 2.08,
+   "d": 0.24,
+   "text": "the"
+  },
+  {
+   "t": 2.32,
+   "d": 0.24,
+   "text": "seven"
+  },
+  {
+   "t": 2.56,
+   "d": 0.72,
+   "text": "scares."
+  }
+ ]
+}

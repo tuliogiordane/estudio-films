@@ -1,0 +1,71 @@
+{
+ "text": "It counts with fever, a neck lump, white spots, or a positive test.",
+ "duration": 4.8,
+ "words": [
+  {
+   "t": 0.0,
+   "d": 0.32,
+   "text": "It"
+  },
+  {
+   "t": 0.32,
+   "d": 0.24,
+   "text": "counts"
+  },
+  {
+   "t": 0.56,
+   "d": 0.16,
+   "text": "with"
+  },
+  {
+   "t": 0.72,
+   "d": 0.68,
+   "text": "fever,"
+  },
+  {
+   "t": 1.4,
+   "d": 0.12,
+   "text": "a"
+  },
+  {
+   "t": 1.52,
+   "d": 0.28,
+   "text": "neck"
+  },
+  {
+   "t": 1.8,
+   "d": 0.64,
+   "text": "lump,"
+  },
+  {
+   "t": 2.44,
+   "d": 0.2,
+   "text": "white"
+  },
+  {
+   "t": 2.64,
+   "d": 0.76,
+   "text": "spots,"
+  },
+  {
+   "t": 3.4,
+   "d": 0.2,
+   "text": "or"
+  },
+  {
+   "t": 3.6,
+   "d": 0.08,
+   "text": "a"
+  },
+  {
+   "t": 3.68,
+   "d": 0.48,
+   "text": "positive"
+  },
+  {
+   "t": 4.16,
+   "d": 0.64,
+   "text": "test."
+  }
+ ]
+}

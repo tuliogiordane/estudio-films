@@ -1,0 +1,186 @@
+{
+  "_nota": "Roteiro NOVO do episódio 11 (prótese total de joelho), escrito em 2026-12-17 pelo Haiku: tema da Vó Nena querendo voltar a dançar. Substitui o roteiro de 2026-12-10 (guardado em antigo/02-roteiro.json). Formato vertical 1080x1920, PT e EN, ~65 s. Fatos com 2 fontes em sources/protese-joelho.md (seção 2026-12-17). Pendente: auditoria do Opus (Portão 1) e revisão de um ortopedista antes de publicar.",
+  "voices": {
+    "model": "eleven_v4",
+    "lupa": { "nome": "Raquel", "id": "GDzHdQOi6jjf8zaXhCYD" },
+    "zeca": { "nome": "Andre Luiz", "id": "71UaF1rBHO8vXlliAqQg" },
+    "nena": { "nome": "Edna - Warm, Motherly and Calm", "id": "FrCDCQwye0euHmliGxP9", "nota": "Idade vem do roteiro, não do tom." }
+  },
+  "baseRate": "+0%",
+  "mecanismoDeRevelacao": "Joelho desmontado na vertical (vista explodida, de perfil), como no plano de 2026-12-10: o fêmur sobe, a tíbia desce, a superfície gasta sai e as capas de metal e o plástico entram. A diferença é o fio: a pergunta da dança. A lupa vai da pista de dança (blocos) até o joelho, e a cena final liga as duas.",
+  "cenasNovas": [
+    "nena-maca: Vó Nena sentada na beirada da maca, pernas penduradas, mão no joelho direito; cartão de pergunta no alto.",
+    "salao-blocos: salão de dança de blocos, com piso xadrez menta, Nena de pé, sem pular.",
+    "joelho-perfil: joelho de perfil, pele translúcida só na faixa do joelho, ossos claros e a cartilagem como faixa menta lisa.",
+    "joelho-explodido: vista explodida do joelho (fêmur sobe, tíbia desce, capas e espaçador entram).",
+    "corredor-andador: corredor do hospital de blocos, Nena com andador, Lupa ao lado.",
+    "pista-regua: régua de blocos no chão, de dias a meses, que liga o salão à Nena.",
+    "popup-zeca: Zeca no popup redondo, na piada do forró/festa."
+  ],
+  "beats": [
+    {
+      "id": "gancho",
+      "estrutura": "gancho",
+      "quem": "nena",
+      "scene": "nena-maca",
+      "cena": "Capa: Vó Nena na beirada da maca, mão no joelho, olhar preocupado para a câmera; pergunta inteira no alto.",
+      "pt": "[worried] Vou operar o joelho. Ainda vou conseguir dançar?",
+      "en": "[worried] I'm having knee surgery. Will I still get to dance?",
+      "callout": { "pt": "AINDA VOU DANÇAR?", "en": "WILL I STILL DANCE?" },
+      "fontes": []
+    },
+    {
+      "id": "acolhe",
+      "estrutura": "desenvolvimento",
+      "quem": "lupa",
+      "scene": "salao-blocos",
+      "cena": "Lupa entra no salão de blocos ao lado da Nena, sorriso calmo.",
+      "pt": "[warm] Pode, sim. Dança de salão está entre as atividades possíveis.",
+      "en": "[warm] Yes, you can. Ballroom dancing is on the list of possible activities.",
+      "fontes": ["K4", "K7"]
+    },
+    {
+      "id": "cartilagem",
+      "estrutura": "problema",
+      "quem": "lupa",
+      "scene": "joelho-perfil",
+      "cena": "A lupa da Lupa para ao lado do joelho; dentro da lente, a faixa menta lisa da cartilagem.",
+      "pt": "[calm] Na artrose, a cartilagem lisa das pontas dos ossos se desgasta.",
+      "en": "[calm] In osteoarthritis, the smooth cartilage on the bone ends wears down.",
+      "callout": { "pt": "ARTROSE: CARTILAGEM GASTA", "en": "OSTEOARTHRITIS: WORN CARTILAGE" },
+      "fontes": ["K4", "K2"]
+    },
+    {
+      "id": "antes",
+      "estrutura": "problema",
+      "quem": "lupa",
+      "scene": "consultorio-lupa",
+      "cena": "Lupa conta nos dedos; adesivos 2D de comprimido e de faixa elástica pipocam.",
+      "pt": "Antes, o médico tenta remédio e fisioterapia. Se a dor atrapalha andar, a cirurgia vira opção.",
+      "en": "First, doctors try medicine and physical therapy. If pain limits walking, surgery becomes an option.",
+      "fontes": ["K4", "K1"]
+    },
+    {
+      "id": "surpresa1a",
+      "estrutura": "surpresa 1",
+      "quem": "lupa",
+      "scene": "joelho-explodido",
+      "cena": "O joelho de perfil se desmonta na vertical: fêmur sobe, tíbia desce.",
+      "pt": "[curious] A surpresa: o joelho não é trocado inteiro.",
+      "en": "[curious] Surprise: the whole knee is not replaced.",
+      "callout": { "pt": "NÃO TROCA O JOELHO INTEIRO", "en": "THE WHOLE KNEE IS NOT REPLACED" },
+      "fontes": ["K4", "K1"]
+    },
+    {
+      "id": "surpresa1b",
+      "estrutura": "surpresa 1",
+      "quem": "lupa",
+      "scene": "joelho-explodido",
+      "cena": "A camada gasta sai das pontas como um adesivo; capas de metal descem sobre os ossos.",
+      "pt": "Só a superfície gasta sai. Metal recobre as pontas dos ossos.",
+      "en": "Only the worn surface comes off. Metal covers the ends of the bones.",
+      "callout": { "pt": "SÓ A SUPERFÍCIE SAI", "en": "ONLY THE SURFACE COMES OFF" },
+      "fontes": ["K4", "K1", "K5"]
+    },
+    {
+      "id": "surpresa1c",
+      "estrutura": "surpresa 1",
+      "quem": "lupa",
+      "scene": "joelho-explodido",
+      "cena": "Um espaçador de plástico branco entra de lado, como gaveta; os ossos se fecham com um clique (único pulso de luz).",
+      "pt": "Um plástico liso fica no meio, para o joelho deslizar.",
+      "en": "A smooth plastic piece sits in between, so the knee glides.",
+      "callout": { "pt": "PLÁSTICO NO MEIO", "en": "PLASTIC IN THE MIDDLE" },
+      "fontes": ["K4", "K1", "K5"]
+    },
+    {
+      "id": "surpresa2a",
+      "estrutura": "surpresa 2",
+      "quem": "lupa",
+      "scene": "corredor-andador",
+      "cena": "Corredor do hospital: Nena dá os primeiros passos com andador, Lupa ao lado.",
+      "pt": "[warm] Muita gente anda cedo, com andador, e costuma ir para casa em poucos dias.",
+      "en": "[warm] Many people walk early, with a walker, and usually go home within days.",
+      "callout": { "pt": "ANDANDO CEDO", "en": "WALKING EARLY" },
+      "fontes": ["K4", "K6"]
+    },
+    {
+      "id": "pergunta",
+      "estrutura": "desenvolvimento",
+      "quem": "nena",
+      "scene": "pista-regua",
+      "cena": "Nena, com o andador, no começo de uma régua de blocos no chão que leva ao salão.",
+      "pt": "[curious] Ai, doutora... e a dança, quando eu volto?",
+      "en": "[curious] So when can I get back to dancing?"
+    },
+    {
+      "id": "surpresa3a",
+      "estrutura": "surpresa 3",
+      "quem": "lupa",
+      "scene": "pista-regua",
+      "cena": "Nena anda pela régua; na marca de 3 a 6 semanas o andador fica para trás.",
+      "pt": "[calm] Em 3 a 6 semanas, o dia a dia costuma voltar.",
+      "en": "[calm] In 3 to 6 weeks, daily life usually comes back.",
+      "callout": { "pt": "DIA A DIA: 3 A 6 SEMANAS", "en": "DAILY LIFE: 3 TO 6 WEEKS" },
+      "fontes": ["K4"]
+    },
+    {
+      "id": "surpresa3b",
+      "estrutura": "surpresa 3",
+      "quem": "lupa",
+      "scene": "pista-regua",
+      "cena": "A régua se estende até MESES; Nena caminha firme.",
+      "pt": "A recuperação completa leva meses, não semanas.",
+      "en": "Full recovery takes months, not weeks.",
+      "callout": { "pt": "RECUPERAÇÃO: MESES", "en": "FULL RECOVERY: MONTHS" },
+      "fontes": ["K6", "K7"]
+    },
+    {
+      "id": "mas",
+      "estrutura": "mas",
+      "quem": "lupa",
+      "scene": "salao-blocos",
+      "cena": "Lupa, séria e gentil, ao lado da Nena, no salão.",
+      "pt": "[serious] Mas pular e correr costumam ficar de fora.",
+      "en": "[serious] But jumping and running usually stay off the list.",
+      "fontes": ["K7", "K4"]
+    },
+    {
+      "id": "piada",
+      "estrutura": "piada",
+      "quem": "zeca",
+      "scene": "popup-zeca",
+      "cena": "Zeca no popup redondo, olhos arregalados; adesivo 2D de bola de festa pipoca ao lado.",
+      "pt": "[mischievously] Vó, vai dançar na festa com o joelho novo?",
+      "en": "[mischievously] Grandma, will you dance at the party with your new knee?"
+    },
+    {
+      "id": "resposta-piada",
+      "estrutura": "piada",
+      "quem": "nena",
+      "scene": "salao-blocos",
+      "cena": "Nena ri, pé no chão; a bola de festa ganha um X e vira confete.",
+      "pt": "[amused] Vou, meu filho. Sem pulo: o pulo fica pra você.",
+      "en": "[amused] I will, sweetheart. No jumping. That part is yours."
+    },
+    {
+      "id": "cta",
+      "estrutura": "fecho (CTA)",
+      "quem": "zeca",
+      "scene": "popup-zeca",
+      "cena": "Zeca aponta para uma caixa de comentário 2D no alto.",
+      "pt": "[excited] Comente JOELHO e mande pra quem vai operar!",
+      "en": "[excited] Comment KNEE and send it to someone having surgery!",
+      "callout": { "pt": "COMENTE: JOELHO", "en": "COMMENT: KNEE" }
+    },
+    {
+      "id": "fecho",
+      "estrutura": "fecho",
+      "quem": "lupa",
+      "scene": "salao-blocos",
+      "cena": "Lupa acena com a lupa; aviso escrito no ALTO da tela (y 150 a 260), não no rodapé.",
+      "pt": "Este vídeo não substitui consulta. Quem decide é o seu ortopedista.",
+      "en": "This video does not replace a medical visit. Your orthopedic surgeon decides."
+    }
+  ]
+}

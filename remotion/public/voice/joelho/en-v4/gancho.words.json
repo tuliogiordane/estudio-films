@@ -1,0 +1,51 @@
+{
+ "text": "I'm having knee surgery. Can I still go dancing?",
+ "duration": 3.68,
+ "words": [
+  {
+   "t": 0.08,
+   "d": 0.32,
+   "text": "I'm"
+  },
+  {
+   "t": 0.4,
+   "d": 0.4,
+   "text": "having"
+  },
+  {
+   "t": 0.8,
+   "d": 0.32,
+   "text": "knee"
+  },
+  {
+   "t": 1.12,
+   "d": 1.04,
+   "text": "surgery."
+  },
+  {
+   "t": 2.16,
+   "d": 0.16,
+   "text": "Can"
+  },
+  {
+   "t": 2.32,
+   "d": 0.16,
+   "text": "I"
+  },
+  {
+   "t": 2.48,
+   "d": 0.32,
+   "text": "still"
+  },
+  {
+   "t": 2.8,
+   "d": 0.16,
+   "text": "go"
+  },
+  {
+   "t": 2.96,
+   "d": 0.72,
+   "text": "dancing?"
+  }
+ ]
+}

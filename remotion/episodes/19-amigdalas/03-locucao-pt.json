@@ -1,0 +1,79 @@
+{
+ "modelo": "eleven_v4",
+ "nota": "Ep. 19 PT-BR. Falas tiradas de 02-roteiro.json (roteiro aprovado). Teto do Tulio: 2.800 caracteres no lote 18+19+11.",
+ "vozes": {
+  "pipo": "2X9Z76WMMBAwEqPIZQjd",
+  "lupa": "GDzHdQOi6jjf8zaXhCYD",
+  "zeca": "71UaF1rBHO8vXlliAqQg"
+ },
+ "falas": [
+  {
+   "id": "gancho",
+   "quem": "pipo",
+   "texto_v4": "[worried] Mãe, dor de garganta de novo! Vão tirar minhas amígdalas?"
+  },
+  {
+   "id": "onde",
+   "quem": "lupa",
+   "texto_v4": "[warm] Calma, filho. Abre a boca... São essas duas, uma de cada lado, lá no fundo."
+  },
+  {
+   "id": "caderno",
+   "quem": "lupa",
+   "texto_v4": "[calm] Tirar não é pra qualquer dor. Eu anoto cada crise aqui."
+  },
+  {
+   "id": "conta",
+   "quem": "lupa",
+   "texto_v4": "Conta a que vem com febre, íngua no pescoço, placa ou exame positivo."
+  },
+  {
+   "id": "regra",
+   "quem": "lupa",
+   "texto_v4": "A cirurgia entra na conversa com sete num ano, ou várias por ano, anos seguidos."
+  },
+  {
+   "id": "quantas",
+   "quem": "pipo",
+   "texto_v4": "[curious] E quantas eu tive?"
+  },
+  {
+   "id": "espera",
+   "quem": "lupa",
+   "texto_v4": "[warm] Três este ano. Por enquanto, a gente espera e continua anotando."
+  },
+  {
+   "id": "ronco-zeca",
+   "quem": "zeca",
+   "texto_v4": "[mischievously] E o ronco dele, mãe? Parece um trator!"
+  },
+  {
+   "id": "sono",
+   "quem": "lupa",
+   "texto_v4": "[calm] Ronco forte com pausas na respirassão é outro motivo. Aí pode entrar o exame do sono.",
+   "grafia": {
+    "respirassão": "respiração"
+   }
+  },
+  {
+   "id": "piada-pipo",
+   "quem": "pipo",
+   "texto_v4": "[amused] Eu não ronco, faço barulho de motor! E o sorvete da cirurgia, quando sai?"
+  },
+  {
+   "id": "fim",
+   "quem": "lupa",
+   "texto_v4": "[amused] Sorvete a gente toma sem precisar de cirurgia, filho."
+  },
+  {
+   "id": "cta",
+   "quem": "zeca",
+   "texto_v4": "[excited] Comente GARGANTA e mande pra família que vive nessa dúvida!"
+  },
+  {
+   "id": "fecho",
+   "quem": "lupa",
+   "texto_v4": "[warm] Este vídeo não substitui consulta médica. Sutura em Pixel."
+  }
+ ]
+}

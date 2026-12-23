@@ -1,0 +1,46 @@
+{
+ "text": "Ai, meu querido... foi a minha primeira pergunta.",
+ "duration": 3.84,
+ "words": [
+  {
+   "t": 0.16,
+   "d": 0.48,
+   "text": "Ai,"
+  },
+  {
+   "t": 0.64,
+   "d": 0.24,
+   "text": "meu"
+  },
+  {
+   "t": 0.88,
+   "d": 1.04,
+   "text": "querido..."
+  },
+  {
+   "t": 1.92,
+   "d": 0.2,
+   "text": "foi"
+  },
+  {
+   "t": 2.12,
+   "d": 0.12,
+   "text": "a"
+  },
+  {
+   "t": 2.24,
+   "d": 0.4,
+   "text": "minha"
+  },
+  {
+   "t": 2.64,
+   "d": 0.52,
+   "text": "primeira"
+  },
+  {
+   "t": 3.16,
+   "d": 0.68,
+   "text": "pergunta."
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "text": "In the sleeve, most of the stomach is removed, leaving a thin tube.",
+ "duration": 4.8,
+ "words": [
+  {
+   "t": 0.08,
+   "d": 0.16,
+   "text": "In"
+  },
+  {
+   "t": 0.24,
+   "d": 0.16,
+   "text": "the"
+  },
+  {
+   "t": 0.4,
+   "d": 0.88,
+   "text": "sleeve,"
+  },
+  {
+   "t": 1.28,
+   "d": 0.28,
+   "text": "most"
+  },
+  {
+   "t": 1.56,
+   "d": 0.12,
+   "text": "of"
+  },
+  {
+   "t": 1.68,
+   "d": 0.08,
+   "text": "the"
+  },
+  {
+   "t": 1.76,
+   "d": 0.48,
+   "text": "stomach"
+  },
+  {
+   "t": 2.24,
+   "d": 0.36,
+   "text": "is"
+  },
+  {
+   "t": 2.6,
+   "d": 0.56,
+   "text": "removed,"
+  },
+  {
+   "t": 3.16,
+   "d": 0.36,
+   "text": "leaving"
+  },
+  {
+   "t": 3.52,
+   "d": 0.16,
+   "text": "a"
+  },
+  {
+   "t": 3.68,
+   "d": 0.32,
+   "text": "thin"
+  },
+  {
+   "t": 4.0,
+   "d": 0.8,
+   "text": "tube."
+  }
+ ]
+}

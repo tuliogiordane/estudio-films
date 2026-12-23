@@ -1,0 +1,76 @@
+{
+ "text": "Grandma, your heart gets a detour? Can I drive my toy car on it?",
+ "duration": 4.96,
+ "words": [
+  {
+   "t": 0.24,
+   "d": 0.88,
+   "text": "Grandma,"
+  },
+  {
+   "t": 1.12,
+   "d": 0.36,
+   "text": "your"
+  },
+  {
+   "t": 1.48,
+   "d": 0.2,
+   "text": "heart"
+  },
+  {
+   "t": 1.68,
+   "d": 0.24,
+   "text": "gets"
+  },
+  {
+   "t": 1.92,
+   "d": 0.32,
+   "text": "a"
+  },
+  {
+   "t": 2.24,
+   "d": 0.88,
+   "text": "detour?"
+  },
+  {
+   "t": 3.12,
+   "d": 0.24,
+   "text": "Can"
+  },
+  {
+   "t": 3.36,
+   "d": 0.16,
+   "text": "I"
+  },
+  {
+   "t": 3.52,
+   "d": 0.16,
+   "text": "drive"
+  },
+  {
+   "t": 3.68,
+   "d": 0.28,
+   "text": "my"
+  },
+  {
+   "t": 3.96,
+   "d": 0.2,
+   "text": "toy"
+  },
+  {
+   "t": 4.16,
+   "d": 0.24,
+   "text": "car"
+  },
+  {
+   "t": 4.4,
+   "d": 0.16,
+   "text": "on"
+  },
+  {
+   "t": 4.56,
+   "d": 0.4,
+   "text": "it?"
+  }
+ ]
+}

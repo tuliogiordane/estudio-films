@@ -2,6 +2,33 @@
 
 Primeira consulta: 2026-12-10 (pesquisa). Auditoria da Direção (Opus): 2026-12-10, páginas reabertas e fontes K4 a K6 acrescentadas.
 
+## Revisão de 2026-12-17 (roteiro "Vó Nena quer dançar")
+Páginas reabertas nesta data: K4 (AAOS OrthoInfo) e K6 (NHS), e nova fonte K7.
+
+| # | Fonte | Link | Data na página | Tipo |
+|---|---|---|---|---|
+| K4 | AAOS OrthoInfo, "Total Knee Replacement" (reaberta) | https://www.orthoinfo.org/en/treatment/total-knee-replacement/ | copyright 1995-2026; sem data de revisão | Sociedade médica (ortopedia, EUA) |
+| K6 | NHS, "Knee replacement: recovery" (reaberta) | https://www.nhs.uk/tests-and-treatments/knee-replacement/recovery/ | revisada em 09/09/2026 | Sistema público (só como fonte, sem citar o sistema no roteiro) |
+| K7 | Harvard Health Publishing, "How to return to fitness after total knee replacement" | https://www.harvardhealth.org/staying-healthy/how-to-return-to-fitness-after-total-knee-replacement | publicado em 29/10/2025 | Publicação de escola de medicina (Harvard) |
+
+Trechos usados:
+- K4: "ballroom dancing" na lista de atividades realistas (com "unlimited walking, swimming, golf, driving..."); "walk with a cane, crutches, or a walker soon after surgery"; "resume most normal activities of daily living within 3 to 6 weeks"; "Recovery is gradual".
+- K6: "crutches or a walking frame at first"; "1 to 4 days after the operation"; "several months or longer to fully recover".
+- K7: "lower-impact activities such as walking, hiking, biking, swimming, golfing"; "Most surgeons advise against high-impact activities, such as running and jumping"; "this isn't absolute"; "back to your normal daily activities within the first three months"; "Complete recovery can take six to 12 months". K7 não cita dança.
+
+Não lidas nesta data: Alberta (myhealth.alberta.ca, erro de conexão); Mayo Clinic Connect (fórum, anedótico, não usado).
+
+## Auditoria da Direção (Opus), 2026-12-17: promessa de dança
+
+| # | Fonte | Link | Data na página | Tipo |
+|---|---|---|---|---|
+| K8 | London Health Sciences Centre (hospital universitário, Ontário), "Activities after Surgery" (prótese de quadril e joelho) | https://www.lhsc.on.ca/joint-replacement-surgery/activities-after-surgery | sem data | Hospital universitário |
+
+- K4 reaberta hoje: "ballroom dancing, and other low-impact sports" na lista de atividades realistas; "most surgeons advise against high-impact activities such as running, jogging, jumping"; dia a dia em 3 a 6 semanas.
+- K8: "Slow dancing" depois de 12 semanas; "Ballroom, jazz and square dancing" como atividade de longo prazo; evitar corrida leve e esportes de alto impacto com giro.
+- **Conclusão:** "dança de salão está na lista, com tempo e paciência" tem 2 fontes (K4, K8). Nenhum prazo de dança no roteiro (as fontes não dão o mesmo prazo). Healthline (dança em 3 e 6 meses) apareceu na busca e NÃO foi usada.
+- Corte do roteiro: alta "em poucos dias" saiu; fica só "anda logo depois, com andador" (K4, K6).
+
 ## Lidas (página aberta e extraída)
 
 | # | Fonte | Link | Data na página | Tipo |

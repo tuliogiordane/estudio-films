@@ -1,0 +1,56 @@
+{
+ "text": "Afterward, swallowing hurts for a while. Drinking lots helps healing.",
+ "duration": 5.12,
+ "words": [
+  {
+   "t": 0.16,
+   "d": 1.04,
+   "text": "Afterward,"
+  },
+  {
+   "t": 1.2,
+   "d": 0.64,
+   "text": "swallowing"
+  },
+  {
+   "t": 1.84,
+   "d": 0.4,
+   "text": "hurts"
+  },
+  {
+   "t": 2.24,
+   "d": 0.16,
+   "text": "for"
+  },
+  {
+   "t": 2.4,
+   "d": 0.08,
+   "text": "a"
+  },
+  {
+   "t": 2.48,
+   "d": 0.8,
+   "text": "while."
+  },
+  {
+   "t": 3.28,
+   "d": 0.48,
+   "text": "Drinking"
+  },
+  {
+   "t": 3.76,
+   "d": 0.52,
+   "text": "lots"
+  },
+  {
+   "t": 4.28,
+   "d": 0.2,
+   "text": "helps"
+  },
+  {
+   "t": 4.48,
+   "d": 0.64,
+   "text": "healing."
+  }
+ ]
+}

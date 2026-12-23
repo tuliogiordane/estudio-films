@@ -1,0 +1,81 @@
+{
+ "modelo": "eleven_v4",
+ "language_code": "en",
+ "nota": "Ep. 18 EN. Falas do campo en de 02-roteiro.json (conferidas com brand/ressalvas-versoes-em-ingles.md). Teto do Tulio: 5.400 caracteres nos seis (18, 19, 11, 20, 21, 22), com as marcas.",
+ "vozes": {
+  "nico": "plASsyS7JE6GCAvx9uIc",
+  "lupa": "GDzHdQOi6jjf8zaXhCYD"
+ },
+ "falas": [
+  {
+   "id": "gancho",
+   "quem": "nico",
+   "texto_v4": "[worried] Lupa, in bariatric surgery, does my stomach get thrown away?"
+  },
+  {
+   "id": "depende",
+   "quem": "lupa",
+   "texto_v4": "[warm] It depends on the technique. Look at these two."
+  },
+  {
+   "id": "manga",
+   "quem": "lupa",
+   "texto_v4": "[calm] In the sleeve, most of the stomach is removed, leaving a thin tube."
+  },
+  {
+   "id": "manga-caminho",
+   "quem": "lupa",
+   "texto_v4": "The intestine stays as it is, so food takes its usual route."
+  },
+  {
+   "id": "e-a-outra",
+   "quem": "nico",
+   "texto_v4": "[curious] And the other one?"
+  },
+  {
+   "id": "bypass",
+   "quem": "lupa",
+   "texto_v4": "[calm] In bypass, the surgeon separates a small pouch at the top of the stomach."
+  },
+  {
+   "id": "bypass-liga",
+   "quem": "lupa",
+   "texto_v4": "Then it's connected straight to a section further down the intestine."
+  },
+  {
+   "id": "resto-pergunta",
+   "quem": "nico",
+   "texto_v4": "[surprised] Wait. What about the rest of my stomach?"
+  },
+  {
+   "id": "resto",
+   "quem": "lupa",
+   "texto_v4": "[warm] It stays inside, off to the side. Food just doesn't pass through it anymore."
+  },
+  {
+   "id": "piada",
+   "quem": "nico",
+   "texto_v4": "[amused] So it's a guest room... with no guests!"
+  },
+  {
+   "id": "mas",
+   "quem": "lupa",
+   "texto_v4": "[amused] Pretty much! And the right technique for you, your team chooses with you."
+  },
+  {
+   "id": "decisao",
+   "quem": "nico",
+   "texto_v4": "[excited] Then I'm bringing my list of questions!"
+  },
+  {
+   "id": "cta",
+   "quem": "nico",
+   "texto_v4": "[excited] Comment STOMACH and send this to someone with the same question!"
+  },
+  {
+   "id": "fecho",
+   "quem": "lupa",
+   "texto_v4": "[warm] This video does not replace a medical consultation. Suture in Pixels."
+  }
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "modelo": "eleven_v4",
+ "nota": "Ep. 22 PT-BR. Falas tiradas de 02-roteiro.json (roteiro aprovado). Teto do Tulio: 2.800 caracteres no lote 20+21+22.",
+ "vozes": {
+  "zeca": "71UaF1rBHO8vXlliAqQg",
+  "bel": "n2a9VtkZLl8j1FSXHsL7",
+  "lupa": "GDzHdQOi6jjf8zaXhCYD"
+ },
+ "falas": [
+  {
+   "id": "gancho",
+   "quem": "zeca",
+   "texto_v4": "[surprised] Tia Bel, você vai operar o nariz? Mas ele é tão bonito!"
+  },
+  {
+   "id": "mao-unica",
+   "quem": "bel",
+   "texto_v4": "[amused] Obrigada! É pra respirar: aqui dentro virou mão única."
+  },
+  {
+   "id": "septo",
+   "quem": "lupa",
+   "texto_v4": "[calm] Olha por dentro: essa parede divide o nariz em dois. É o septo."
+  },
+  {
+   "id": "bolada",
+   "quem": "lupa",
+   "texto_v4": "Depois daquela bolada no vôlei, ele entortou e aperta um lado."
+  },
+  {
+   "id": "spray",
+   "quem": "bel",
+   "texto_v4": "[sighs] E o spray já não dá conta."
+  },
+  {
+   "id": "nao-so-formato",
+   "quem": "lupa",
+   "texto_v4": "[warm] Rinoplastia não é só formato: ela também pode abrir caminho pro ar."
+  },
+  {
+   "id": "por-dentro",
+   "quem": "lupa",
+   "texto_v4": "Junto, a equipe endireita o septo. Os cortes costumam ficar por dentro das narinas."
+  },
+  {
+   "id": "zeca-formato",
+   "quem": "zeca",
+   "texto_v4": "[mischievously] E o formato, tia? Vai mudar?"
+  },
+  {
+   "id": "bel-gosta",
+   "quem": "bel",
+   "texto_v4": "[warm] Esse é meu e eu adoro. Quero é ar dos dois lados!"
+  },
+  {
+   "id": "tala",
+   "quem": "lupa",
+   "texto_v4": "[calm] Depois, uma tala protege o nariz por uma ou duas semanas."
+  },
+  {
+   "id": "mas",
+   "quem": "lupa",
+   "texto_v4": "Pode inchar e arroxear em volta dos olhos. O resultado final leva até um ano."
+  },
+  {
+   "id": "autorretrato",
+   "quem": "bel",
+   "texto_v4": "[amused] Tala no nariz? O bebê vai achar que é brinquedo!"
+  },
+  {
+   "id": "cta",
+   "quem": "zeca",
+   "texto_v4": "[excited] Comente NARIZ e mande pra quem respira por um lado só!"
+  },
+  {
+   "id": "fecho",
+   "quem": "lupa",
+   "texto_v4": "[warm] Este vídeo não substitui consulta médica. Sutura em Pixel."
+  }
+ ]
+}

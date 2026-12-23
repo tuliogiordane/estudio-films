@@ -1,0 +1,87 @@
+{
+ "modelo": "eleven_v4",
+ "language_code": "en",
+ "nota": "Ep. 21 EN. Falas do campo en de 02-roteiro.json (conferidas com brand/ressalvas-versoes-em-ingles.md). Teto do Tulio: 5.400 caracteres nos seis (18, 19, 11, 20, 21, 22), com as marcas.",
+ "vozes": {
+  "nena": "FrCDCQwye0euHmliGxP9",
+  "pipo": "2X9Z76WMMBAwEqPIZQjd",
+  "lupa": "GDzHdQOi6jjf8zaXhCYD"
+ },
+ "falas": [
+  {
+   "id": "gancho",
+   "quem": "pipo",
+   "texto_v4": "[surprised] Grandma, why take a vein from your leg to fix your heart?"
+  },
+  {
+   "id": "nena-tambem",
+   "quem": "nena",
+   "texto_v4": "[amused] Oh, sweetheart... that was my first question too."
+  },
+  {
+   "id": "problema",
+   "quem": "lupa",
+   "texto_v4": "[calm] The arteries feeding Grandma's heart are almost blocked."
+  },
+  {
+   "id": "pipo-stent",
+   "quem": "pipo",
+   "texto_v4": "[excited] Just use that little tube, the stent!"
+  },
+  {
+   "id": "diferenca",
+   "quem": "lupa",
+   "texto_v4": "[warm] That one opens the pipe from inside. For Grandma, the team chose a detour."
+  },
+  {
+   "id": "ponte",
+   "quem": "lupa",
+   "texto_v4": "[curious] That's the bypass: a new vessel carries blood around the blocked part."
+  },
+  {
+   "id": "de-onde",
+   "quem": "lupa",
+   "texto_v4": "It can come from the chest, the arm... or the leg: the saphenous vein."
+  },
+  {
+   "id": "pipo-medo",
+   "quem": "pipo",
+   "texto_v4": "[worried] So the leg ends up missing a piece?"
+  },
+  {
+   "id": "reserva",
+   "quem": "lupa",
+   "texto_v4": "[warm] Don't worry: it's a spare. Other vessels there take over its job."
+  },
+  {
+   "id": "vizinho",
+   "quem": "nena",
+   "texto_v4": "[amused] Look at that: my leg doing the upstairs neighbor a favor!"
+  },
+  {
+   "id": "mas",
+   "quem": "lupa",
+   "texto_v4": "[serious] But surgery doesn't cure the cause: medicine and good habits still count."
+  },
+  {
+   "id": "pipo-carrinho",
+   "quem": "pipo",
+   "texto_v4": "[mischievously] Grandma, your heart gets a detour? Can I drive my toy car on it?"
+  },
+  {
+   "id": "pedagio",
+   "quem": "nena",
+   "texto_v4": "[amused] Sure. But the toll is one hug!"
+  },
+  {
+   "id": "cta",
+   "quem": "pipo",
+   "texto_v4": "[excited] Comment BYPASS and send this to someone curious!"
+  },
+  {
+   "id": "fecho",
+   "quem": "lupa",
+   "texto_v4": "[warm] This video does not replace a medical consultation. Suture in Pixels."
+  }
+ ]
+}

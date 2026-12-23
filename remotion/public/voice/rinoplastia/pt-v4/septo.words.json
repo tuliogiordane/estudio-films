@@ -1,0 +1,71 @@
+{
+ "text": "Olha por dentro: essa parede divide o nariz em dois. É o septo.",
+ "duration": 4.88,
+ "words": [
+  {
+   "t": 0.137,
+   "d": 0.183,
+   "text": "Olha"
+  },
+  {
+   "t": 0.32,
+   "d": 0.16,
+   "text": "por"
+  },
+  {
+   "t": 0.48,
+   "d": 1.0,
+   "text": "dentro:"
+  },
+  {
+   "t": 1.48,
+   "d": 0.2,
+   "text": "essa"
+  },
+  {
+   "t": 1.68,
+   "d": 0.68,
+   "text": "parede"
+  },
+  {
+   "t": 2.36,
+   "d": 0.227,
+   "text": "divide"
+  },
+  {
+   "t": 2.587,
+   "d": 0.053,
+   "text": "o"
+  },
+  {
+   "t": 2.64,
+   "d": 0.4,
+   "text": "nariz"
+  },
+  {
+   "t": 3.04,
+   "d": 0.16,
+   "text": "em"
+  },
+  {
+   "t": 3.2,
+   "d": 0.76,
+   "text": "dois."
+  },
+  {
+   "t": 3.96,
+   "d": 0.08,
+   "text": "É"
+  },
+  {
+   "t": 4.04,
+   "d": 0.12,
+   "text": "o"
+  },
+  {
+   "t": 4.16,
+   "d": 0.72,
+   "text": "septo."
+  }
+ ]
+}

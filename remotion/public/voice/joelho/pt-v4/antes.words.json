@@ -1,0 +1,56 @@
+{
+ "text": "Já tentei remédio e fisioterapia, e a dor não passa.",
+ "duration": 5.36,
+ "words": [
+  {
+   "t": 0.8,
+   "d": 0.24,
+   "text": "Já"
+  },
+  {
+   "t": 1.04,
+   "d": 0.52,
+   "text": "tentei"
+  },
+  {
+   "t": 1.56,
+   "d": 0.64,
+   "text": "remédio"
+  },
+  {
+   "t": 2.2,
+   "d": 0.12,
+   "text": "e"
+  },
+  {
+   "t": 2.32,
+   "d": 1.4,
+   "text": "fisioterapia,"
+  },
+  {
+   "t": 3.72,
+   "d": 0.08,
+   "text": "e"
+  },
+  {
+   "t": 3.8,
+   "d": 0.12,
+   "text": "a"
+  },
+  {
+   "t": 3.92,
+   "d": 0.4,
+   "text": "dor"
+  },
+  {
+   "t": 4.32,
+   "d": 0.52,
+   "text": "não"
+  },
+  {
+   "t": 4.84,
+   "d": 0.52,
+   "text": "passa."
+  }
+ ]
+}

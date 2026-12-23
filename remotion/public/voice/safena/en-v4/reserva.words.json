@@ -1,0 +1,66 @@
+{
+ "text": "Don't worry: it's a spare. Other vessels there take over its job.",
+ "duration": 4.16,
+ "words": [
+  {
+   "t": 0.16,
+   "d": 0.24,
+   "text": "Don't"
+  },
+  {
+   "t": 0.4,
+   "d": 0.64,
+   "text": "worry:"
+  },
+  {
+   "t": 1.04,
+   "d": 0.133,
+   "text": "it's"
+  },
+  {
+   "t": 1.173,
+   "d": 0.107,
+   "text": "a"
+  },
+  {
+   "t": 1.28,
+   "d": 0.92,
+   "text": "spare."
+  },
+  {
+   "t": 2.2,
+   "d": 0.16,
+   "text": "Other"
+  },
+  {
+   "t": 2.36,
+   "d": 0.48,
+   "text": "vessels"
+  },
+  {
+   "t": 2.84,
+   "d": 0.24,
+   "text": "there"
+  },
+  {
+   "t": 3.08,
+   "d": 0.24,
+   "text": "take"
+  },
+  {
+   "t": 3.32,
+   "d": 0.2,
+   "text": "over"
+  },
+  {
+   "t": 3.52,
+   "d": 0.16,
+   "text": "its"
+  },
+  {
+   "t": 3.68,
+   "d": 0.48,
+   "text": "job."
+  }
+ ]
+}

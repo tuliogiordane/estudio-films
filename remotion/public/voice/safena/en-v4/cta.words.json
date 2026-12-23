@@ -1,0 +1,46 @@
+{
+ "text": "Comment BYPASS and send this to someone curious!",
+ "duration": 3.2,
+ "words": [
+  {
+   "t": 0.08,
+   "d": 0.4,
+   "text": "Comment"
+  },
+  {
+   "t": 0.48,
+   "d": 0.64,
+   "text": "BYPASS"
+  },
+  {
+   "t": 1.12,
+   "d": 0.28,
+   "text": "and"
+  },
+  {
+   "t": 1.4,
+   "d": 0.2,
+   "text": "send"
+  },
+  {
+   "t": 1.6,
+   "d": 0.16,
+   "text": "this"
+  },
+  {
+   "t": 1.76,
+   "d": 0.24,
+   "text": "to"
+  },
+  {
+   "t": 2.0,
+   "d": 0.24,
+   "text": "someone"
+  },
+  {
+   "t": 2.24,
+   "d": 0.96,
+   "text": "curious!"
+  }
+ ]
+}

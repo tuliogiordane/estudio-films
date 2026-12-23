@@ -1,0 +1,86 @@
+{
+ "modelo": "eleven_v4",
+ "nota": "Ep. 21 PT-BR. Falas tiradas de 02-roteiro.json (roteiro aprovado). Teto do Tulio: 2.800 caracteres no lote 20+21+22.",
+ "vozes": {
+  "pipo": "2X9Z76WMMBAwEqPIZQjd",
+  "nena": "FrCDCQwye0euHmliGxP9",
+  "lupa": "GDzHdQOi6jjf8zaXhCYD"
+ },
+ "falas": [
+  {
+   "id": "gancho",
+   "quem": "pipo",
+   "texto_v4": "[surprised] Vó, por que tirar uma veia da sua perna pra consertar o coração?"
+  },
+  {
+   "id": "nena-tambem",
+   "quem": "nena",
+   "texto_v4": "[amused] Ai, meu querido... foi a minha primeira pergunta."
+  },
+  {
+   "id": "problema",
+   "quem": "lupa",
+   "texto_v4": "[calm] As artérias que alimentam o coração da vó estão quase fechadas."
+  },
+  {
+   "id": "pipo-stent",
+   "quem": "pipo",
+   "texto_v4": "[excited] Põe aquele tubinho, o stent!"
+  },
+  {
+   "id": "diferenca",
+   "quem": "lupa",
+   "texto_v4": "[warm] Esse abre o cano por dentro. Pra vó, a equipe escolheu um desvio."
+  },
+  {
+   "id": "ponte",
+   "quem": "lupa",
+   "texto_v4": "[curious] É a ponte: um vaso novo leva o sangue por fora do trecho entupido."
+  },
+  {
+   "id": "de-onde",
+   "quem": "lupa",
+   "texto_v4": "Ele pode vir do peito, do braço... ou da perna: a veia safena."
+  },
+  {
+   "id": "pipo-medo",
+   "quem": "pipo",
+   "texto_v4": "[worried] E a perna fica faltando um pedaço?"
+  },
+  {
+   "id": "reserva",
+   "quem": "lupa",
+   "texto_v4": "[warm] Fica tranquilo: ela é de reserva. Outros vasos ali assumem o trabalho."
+  },
+  {
+   "id": "vizinho",
+   "quem": "nena",
+   "texto_v4": "[amused] Olha só: a perna fazendo favor pro vizinho de cima!"
+  },
+  {
+   "id": "mas",
+   "quem": "lupa",
+   "texto_v4": "[serious] Mas a cirurgia não cura a causa: remédio e bons hábitos continuam."
+  },
+  {
+   "id": "pipo-carrinho",
+   "quem": "pipo",
+   "texto_v4": "[mischievously] Vó, seu coração vai ganhar uma ponte? Posso passar de carrinho?"
+  },
+  {
+   "id": "pedagio",
+   "quem": "nena",
+   "texto_v4": "[amused] Pode. Mas o pedágio é um abraço!"
+  },
+  {
+   "id": "cta",
+   "quem": "pipo",
+   "texto_v4": "[excited] Comente PONTE e mande pra quem ficou curioso!"
+  },
+  {
+   "id": "fecho",
+   "quem": "lupa",
+   "texto_v4": "[warm] Este vídeo não substitui consulta médica. Sutura em Pixel."
+  }
+ ]
+}

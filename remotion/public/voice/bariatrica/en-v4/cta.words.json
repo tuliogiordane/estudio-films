@@ -1,0 +1,61 @@
+{
+ "text": "Comment STOMACH and send this to someone with the same question!",
+ "duration": 3.52,
+ "words": [
+  {
+   "t": 0.08,
+   "d": 0.4,
+   "text": "Comment"
+  },
+  {
+   "t": 0.48,
+   "d": 0.56,
+   "text": "STOMACH"
+  },
+  {
+   "t": 1.04,
+   "d": 0.24,
+   "text": "and"
+  },
+  {
+   "t": 1.28,
+   "d": 0.24,
+   "text": "send"
+  },
+  {
+   "t": 1.52,
+   "d": 0.16,
+   "text": "this"
+  },
+  {
+   "t": 1.68,
+   "d": 0.24,
+   "text": "to"
+  },
+  {
+   "t": 1.92,
+   "d": 0.2,
+   "text": "someone"
+  },
+  {
+   "t": 2.12,
+   "d": 0.12,
+   "text": "with"
+  },
+  {
+   "t": 2.24,
+   "d": 0.28,
+   "text": "the"
+  },
+  {
+   "t": 2.52,
+   "d": 0.2,
+   "text": "same"
+  },
+  {
+   "t": 2.72,
+   "d": 0.8,
+   "text": "question!"
+  }
+ ]
+}

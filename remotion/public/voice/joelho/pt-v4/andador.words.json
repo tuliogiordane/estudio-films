@@ -1,0 +1,46 @@
+{
+ "text": "Muita gente já anda logo depois, com andador.",
+ "duration": 3.2,
+ "words": [
+  {
+   "t": 0.08,
+   "d": 0.4,
+   "text": "Muita"
+  },
+  {
+   "t": 0.48,
+   "d": 0.4,
+   "text": "gente"
+  },
+  {
+   "t": 0.88,
+   "d": 0.16,
+   "text": "já"
+  },
+  {
+   "t": 1.04,
+   "d": 0.36,
+   "text": "anda"
+  },
+  {
+   "t": 1.4,
+   "d": 0.2,
+   "text": "logo"
+  },
+  {
+   "t": 1.6,
+   "d": 0.56,
+   "text": "depois,"
+  },
+  {
+   "t": 2.16,
+   "d": 0.24,
+   "text": "com"
+  },
+  {
+   "t": 2.4,
+   "d": 0.8,
+   "text": "andador."
+  }
+ ]
+}

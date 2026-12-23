@@ -1,0 +1,51 @@
+{
+ "text": "Obrigada! É pra respirar: aqui dentro virou mão única.",
+ "duration": 4.88,
+ "words": [
+  {
+   "t": 0.16,
+   "d": 1.36,
+   "text": "Obrigada!"
+  },
+  {
+   "t": 1.52,
+   "d": 0.16,
+   "text": "É"
+  },
+  {
+   "t": 1.68,
+   "d": 0.16,
+   "text": "pra"
+  },
+  {
+   "t": 1.84,
+   "d": 1.04,
+   "text": "respirar:"
+  },
+  {
+   "t": 2.88,
+   "d": 0.24,
+   "text": "aqui"
+  },
+  {
+   "t": 3.12,
+   "d": 0.48,
+   "text": "dentro"
+  },
+  {
+   "t": 3.6,
+   "d": 0.24,
+   "text": "virou"
+  },
+  {
+   "t": 3.84,
+   "d": 0.32,
+   "text": "mão"
+  },
+  {
+   "t": 4.16,
+   "d": 0.72,
+   "text": "única."
+  }
+ ]
+}

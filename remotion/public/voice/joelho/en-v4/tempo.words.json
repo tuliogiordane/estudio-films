@@ -1,0 +1,71 @@
+{
+ "text": "In 3 to 6 weeks, daily life usually returns. Full recovery takes months.",
+ "duration": 5.76,
+ "words": [
+  {
+   "t": 0.08,
+   "d": 0.24,
+   "text": "In"
+  },
+  {
+   "t": 0.32,
+   "d": 0.24,
+   "text": "3"
+  },
+  {
+   "t": 0.56,
+   "d": 0.2,
+   "text": "to"
+  },
+  {
+   "t": 0.76,
+   "d": 0.2,
+   "text": "6"
+  },
+  {
+   "t": 0.96,
+   "d": 0.8,
+   "text": "weeks,"
+  },
+  {
+   "t": 1.76,
+   "d": 0.24,
+   "text": "daily"
+  },
+  {
+   "t": 2.0,
+   "d": 0.32,
+   "text": "life"
+  },
+  {
+   "t": 2.32,
+   "d": 0.64,
+   "text": "usually"
+  },
+  {
+   "t": 2.96,
+   "d": 0.8,
+   "text": "returns."
+  },
+  {
+   "t": 3.76,
+   "d": 0.24,
+   "text": "Full"
+  },
+  {
+   "t": 4.0,
+   "d": 0.72,
+   "text": "recovery"
+  },
+  {
+   "t": 4.72,
+   "d": 0.4,
+   "text": "takes"
+  },
+  {
+   "t": 5.12,
+   "d": 0.64,
+   "text": "months."
+  }
+ ]
+}

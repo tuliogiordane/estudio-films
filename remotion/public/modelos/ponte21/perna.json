@@ -1,0 +1,38 @@
+{
+ "_nota": "Ep. 21: pontos no espaço do nena_v4.glb (metros; x = esquerda, y = cima, z = frente). Perna DIREITA.",
+ "quadril": [
+  -0.108,
+  0.66,
+  -0.0
+ ],
+ "joelho": [
+  -0.108,
+  0.36,
+  -0.0
+ ],
+ "tornozelo": [
+  -0.108,
+  0.07,
+  -0.0
+ ],
+ "bocaSafena": [
+  -0.07573,
+  0.36031,
+  -0.02417
+ ],
+ "bocaProfundas": [
+  -0.11753,
+  0.36034,
+  -0.01875
+ ],
+ "trechoCentro": [
+  -0.063,
+  0.48504,
+  0.00485
+ ],
+ "virilha": [
+  -0.07487,
+  0.65085,
+  0.05691
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "text": "Rhinoplasty isn't only about shape: it can also clear the way for air.",
+ "duration": 4.8,
+ "words": [
+  {
+   "t": 0.08,
+   "d": 0.88,
+   "text": "Rhinoplasty"
+  },
+  {
+   "t": 0.96,
+   "d": 0.32,
+   "text": "isn't"
+  },
+  {
+   "t": 1.28,
+   "d": 0.24,
+   "text": "only"
+  },
+  {
+   "t": 1.52,
+   "d": 0.32,
+   "text": "about"
+  },
+  {
+   "t": 1.84,
+   "d": 0.8,
+   "text": "shape:"
+  },
+  {
+   "t": 2.64,
+   "d": 0.16,
+   "text": "it"
+  },
+  {
+   "t": 2.8,
+   "d": 0.24,
+   "text": "can"
+  },
+  {
+   "t": 3.04,
+   "d": 0.24,
+   "text": "also"
+  },
+  {
+   "t": 3.28,
+   "d": 0.28,
+   "text": "clear"
+  },
+  {
+   "t": 3.56,
+   "d": 0.12,
+   "text": "the"
+  },
+  {
+   "t": 3.68,
+   "d": 0.24,
+   "text": "way"
+  },
+  {
+   "t": 3.92,
+   "d": 0.32,
+   "text": "for"
+  },
+  {
+   "t": 4.24,
+   "d": 0.56,
+   "text": "air."
+  }
+ ]
+}

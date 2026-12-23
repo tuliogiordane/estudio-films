@@ -1,0 +1,49 @@
+{
+ "_nota": "Ep. 19: pontos do diorama da boca (1 unidade = 100 mm; x = esquerda, y = cima, z = frente; úvula na origem).",
+ "uvula": [
+  0.0,
+  0.0,
+  -0.0
+ ],
+ "uvulaPonta": [
+  0.00145,
+  -0.04575,
+  0.00077
+ ],
+ "amigdalaE": [
+  0.16031,
+  -0.10575,
+  -0.02
+ ],
+ "amigdalaD": [
+  -0.16031,
+  -0.10575,
+  -0.02
+ ],
+ "linguaFundo": [
+  0.05195,
+  -0.21087,
+  0.12766
+ ],
+ "linguaPonta": [
+  0.02248,
+  -0.17726,
+  0.69504
+ ],
+ "linguaTopo": [
+  -0.02749,
+  -0.06047,
+  0.39372
+ ],
+ "palatoFrente": [
+  -0.14594,
+  0.10367,
+  0.19948
+ ],
+ "palatoTras": [
+  -0.02846,
+  -0.00015,
+  0.00558
+ ],
+ "larguraPalato": 0.3375
+}

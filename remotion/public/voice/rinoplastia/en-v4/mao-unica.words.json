@@ -1,0 +1,56 @@
+{
+ "text": "Thanks! It's for breathing: in here it's a one-way street.",
+ "duration": 4.72,
+ "words": [
+  {
+   "t": 0.16,
+   "d": 1.04,
+   "text": "Thanks!"
+  },
+  {
+   "t": 1.2,
+   "d": 0.24,
+   "text": "It's"
+  },
+  {
+   "t": 1.44,
+   "d": 0.16,
+   "text": "for"
+  },
+  {
+   "t": 1.6,
+   "d": 0.88,
+   "text": "breathing:"
+  },
+  {
+   "t": 2.48,
+   "d": 0.32,
+   "text": "in"
+  },
+  {
+   "t": 2.8,
+   "d": 0.32,
+   "text": "here"
+  },
+  {
+   "t": 3.12,
+   "d": 0.24,
+   "text": "it's"
+  },
+  {
+   "t": 3.36,
+   "d": 0.16,
+   "text": "a"
+  },
+  {
+   "t": 3.52,
+   "d": 0.48,
+   "text": "one-way"
+  },
+  {
+   "t": 4.0,
+   "d": 0.72,
+   "text": "street."
+  }
+ ]
+}

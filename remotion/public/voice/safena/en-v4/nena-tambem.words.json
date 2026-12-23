@@ -1,0 +1,46 @@
+{
+ "text": "Oh, sweetheart... that was my first question too.",
+ "duration": 4.0,
+ "words": [
+  {
+   "t": 0.16,
+   "d": 0.48,
+   "text": "Oh,"
+  },
+  {
+   "t": 0.64,
+   "d": 1.28,
+   "text": "sweetheart..."
+  },
+  {
+   "t": 1.92,
+   "d": 0.24,
+   "text": "that"
+  },
+  {
+   "t": 2.16,
+   "d": 0.16,
+   "text": "was"
+  },
+  {
+   "t": 2.32,
+   "d": 0.28,
+   "text": "my"
+  },
+  {
+   "t": 2.6,
+   "d": 0.2,
+   "text": "first"
+  },
+  {
+   "t": 2.8,
+   "d": 0.56,
+   "text": "question"
+  },
+  {
+   "t": 3.36,
+   "d": 0.64,
+   "text": "too."
+  }
+ ]
+}

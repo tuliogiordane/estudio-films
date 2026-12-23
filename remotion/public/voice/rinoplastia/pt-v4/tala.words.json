@@ -1,0 +1,61 @@
+{
+ "text": "Depois, uma tala protege o nariz por uma ou duas semanas.",
+ "duration": 4.56,
+ "words": [
+  {
+   "t": 0.16,
+   "d": 0.88,
+   "text": "Depois,"
+  },
+  {
+   "t": 1.04,
+   "d": 0.24,
+   "text": "uma"
+  },
+  {
+   "t": 1.28,
+   "d": 0.32,
+   "text": "tala"
+  },
+  {
+   "t": 1.6,
+   "d": 0.427,
+   "text": "protege"
+  },
+  {
+   "t": 2.027,
+   "d": 0.053,
+   "text": "o"
+  },
+  {
+   "t": 2.08,
+   "d": 0.48,
+   "text": "nariz"
+  },
+  {
+   "t": 2.56,
+   "d": 0.24,
+   "text": "por"
+  },
+  {
+   "t": 2.8,
+   "d": 0.4,
+   "text": "uma"
+  },
+  {
+   "t": 3.2,
+   "d": 0.32,
+   "text": "ou"
+  },
+  {
+   "t": 3.52,
+   "d": 0.24,
+   "text": "duas"
+  },
+  {
+   "t": 3.76,
+   "d": 0.8,
+   "text": "semanas."
+  }
+ ]
+}

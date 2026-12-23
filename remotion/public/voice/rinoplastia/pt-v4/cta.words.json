@@ -1,0 +1,61 @@
+{
+ "text": "Comente NARIZ e mande pra quem respira por um lado só!",
+ "duration": 3.2,
+ "words": [
+  {
+   "t": 0.206,
+   "d": 0.274,
+   "text": "Comente"
+  },
+  {
+   "t": 0.48,
+   "d": 0.44,
+   "text": "NARIZ"
+  },
+  {
+   "t": 0.92,
+   "d": 0.12,
+   "text": "e"
+  },
+  {
+   "t": 1.04,
+   "d": 0.28,
+   "text": "mande"
+  },
+  {
+   "t": 1.32,
+   "d": 0.12,
+   "text": "pra"
+  },
+  {
+   "t": 1.44,
+   "d": 0.16,
+   "text": "quem"
+  },
+  {
+   "t": 1.6,
+   "d": 0.4,
+   "text": "respira"
+  },
+  {
+   "t": 2.0,
+   "d": 0.16,
+   "text": "por"
+  },
+  {
+   "t": 2.16,
+   "d": 0.187,
+   "text": "um"
+  },
+  {
+   "t": 2.347,
+   "d": 0.293,
+   "text": "lado"
+  },
+  {
+   "t": 2.64,
+   "d": 0.56,
+   "text": "só!"
+  }
+ ]
+}

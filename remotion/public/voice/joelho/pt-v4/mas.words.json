@@ -1,0 +1,51 @@
+{
+ "text": "Mas pular e correr, em geral, ficam de fora.",
+ "duration": 3.68,
+ "words": [
+  {
+   "t": 0.08,
+   "d": 0.32,
+   "text": "Mas"
+  },
+  {
+   "t": 0.4,
+   "d": 0.44,
+   "text": "pular"
+  },
+  {
+   "t": 0.84,
+   "d": 0.12,
+   "text": "e"
+  },
+  {
+   "t": 0.96,
+   "d": 0.72,
+   "text": "correr,"
+  },
+  {
+   "t": 1.68,
+   "d": 0.28,
+   "text": "em"
+  },
+  {
+   "t": 1.96,
+   "d": 0.6,
+   "text": "geral,"
+  },
+  {
+   "t": 2.56,
+   "d": 0.32,
+   "text": "ficam"
+  },
+  {
+   "t": 2.88,
+   "d": 0.16,
+   "text": "de"
+  },
+  {
+   "t": 3.04,
+   "d": 0.64,
+   "text": "fora."
+  }
+ ]
+}

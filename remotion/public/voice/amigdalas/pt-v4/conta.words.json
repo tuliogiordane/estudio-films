@@ -1,0 +1,71 @@
+{
+ "text": "Conta a que vem com febre, íngua no pescoço, placa ou exame positivo.",
+ "duration": 5.04,
+ "words": [
+  {
+   "t": 0.0,
+   "d": 0.347,
+   "text": "Conta"
+  },
+  {
+   "t": 0.347,
+   "d": 0.053,
+   "text": "a"
+  },
+  {
+   "t": 0.4,
+   "d": 0.16,
+   "text": "que"
+  },
+  {
+   "t": 0.56,
+   "d": 0.16,
+   "text": "vem"
+  },
+  {
+   "t": 0.72,
+   "d": 0.24,
+   "text": "com"
+  },
+  {
+   "t": 0.96,
+   "d": 0.68,
+   "text": "febre,"
+  },
+  {
+   "t": 1.64,
+   "d": 0.32,
+   "text": "íngua"
+  },
+  {
+   "t": 1.96,
+   "d": 0.12,
+   "text": "no"
+  },
+  {
+   "t": 2.08,
+   "d": 0.96,
+   "text": "pescoço,"
+  },
+  {
+   "t": 3.04,
+   "d": 0.56,
+   "text": "placa"
+  },
+  {
+   "t": 3.6,
+   "d": 0.16,
+   "text": "ou"
+  },
+  {
+   "t": 3.76,
+   "d": 0.4,
+   "text": "exame"
+  },
+  {
+   "t": 4.16,
+   "d": 0.88,
+   "text": "positivo."
+  }
+ ]
+}

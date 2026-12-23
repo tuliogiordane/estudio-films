@@ -1,0 +1,51 @@
+{
+ "text": "Sorvete a gente toma sem precisar de cirurgia, filho.",
+ "duration": 3.52,
+ "words": [
+  {
+   "t": 0.24,
+   "d": 0.6,
+   "text": "Sorvete"
+  },
+  {
+   "t": 0.84,
+   "d": 0.12,
+   "text": "a"
+  },
+  {
+   "t": 0.96,
+   "d": 0.24,
+   "text": "gente"
+  },
+  {
+   "t": 1.2,
+   "d": 0.32,
+   "text": "toma"
+  },
+  {
+   "t": 1.52,
+   "d": 0.2,
+   "text": "sem"
+  },
+  {
+   "t": 1.72,
+   "d": 0.36,
+   "text": "precisar"
+  },
+  {
+   "t": 2.08,
+   "d": 0.16,
+   "text": "de"
+  },
+  {
+   "t": 2.24,
+   "d": 0.84,
+   "text": "cirurgia,"
+  },
+  {
+   "t": 3.08,
+   "d": 0.44,
+   "text": "filho."
+  }
+ ]
+}

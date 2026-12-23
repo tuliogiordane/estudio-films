@@ -1,0 +1,46 @@
+{
+ "text": "Então vou levar a minha lista de perguntas!",
+ "duration": 2.64,
+ "words": [
+  {
+   "t": 0.274,
+   "d": 0.206,
+   "text": "Então"
+  },
+  {
+   "t": 0.48,
+   "d": 0.16,
+   "text": "vou"
+  },
+  {
+   "t": 0.64,
+   "d": 0.32,
+   "text": "levar"
+  },
+  {
+   "t": 0.96,
+   "d": 0.12,
+   "text": "a"
+  },
+  {
+   "t": 1.08,
+   "d": 0.28,
+   "text": "minha"
+  },
+  {
+   "t": 1.36,
+   "d": 0.32,
+   "text": "lista"
+  },
+  {
+   "t": 1.68,
+   "d": 0.16,
+   "text": "de"
+  },
+  {
+   "t": 1.84,
+   "d": 0.8,
+   "text": "perguntas!"
+  }
+ ]
+}

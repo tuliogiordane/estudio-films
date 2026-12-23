@@ -1,0 +1,71 @@
+{
+ "text": "Esse abre o cano por dentro. Pra vó, a equipe escolheu um desvio.",
+ "duration": 4.64,
+ "words": [
+  {
+   "t": 0.08,
+   "d": 0.32,
+   "text": "Esse"
+  },
+  {
+   "t": 0.4,
+   "d": 0.24,
+   "text": "abre"
+  },
+  {
+   "t": 0.64,
+   "d": 0.24,
+   "text": "o"
+  },
+  {
+   "t": 0.88,
+   "d": 0.28,
+   "text": "cano"
+  },
+  {
+   "t": 1.16,
+   "d": 0.32,
+   "text": "por"
+  },
+  {
+   "t": 1.48,
+   "d": 0.733,
+   "text": "dentro."
+  },
+  {
+   "t": 2.213,
+   "d": 0.227,
+   "text": "Pra"
+  },
+  {
+   "t": 2.44,
+   "d": 0.493,
+   "text": "vó,"
+  },
+  {
+   "t": 2.933,
+   "d": 0.107,
+   "text": "a"
+  },
+  {
+   "t": 3.04,
+   "d": 0.36,
+   "text": "equipe"
+  },
+  {
+   "t": 3.4,
+   "d": 0.387,
+   "text": "escolheu"
+  },
+  {
+   "t": 3.787,
+   "d": 0.173,
+   "text": "um"
+  },
+  {
+   "t": 3.96,
+   "d": 0.68,
+   "text": "desvio."
+  }
+ ]
+}

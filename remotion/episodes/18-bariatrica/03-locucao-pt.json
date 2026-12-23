@@ -1,0 +1,83 @@
+{
+ "modelo": "eleven_v4",
+ "nota": "Ep. 18 PT-BR. Falas tiradas de 02-roteiro.json (roteiro aprovado). Teto do Tulio: 2.800 caracteres no lote 18+19+11.",
+ "vozes": {
+  "nico": "plASsyS7JE6GCAvx9uIc",
+  "lupa": "GDzHdQOi6jjf8zaXhCYD"
+ },
+ "falas": [
+  {
+   "id": "gancho",
+   "quem": "nico",
+   "texto_v4": "[worried] Lupa, na bariátrica, jogam fora o meu estômago?"
+  },
+  {
+   "id": "depende",
+   "quem": "lupa",
+   "texto_v4": "[warm] Depende da técnica. Olha estas duas."
+  },
+  {
+   "id": "manga",
+   "quem": "lupa",
+   "texto_v4": "[calm] Na manga, a maior parte do estômago é retirada, e sobra um tubo fininho."
+  },
+  {
+   "id": "manga-caminho",
+   "quem": "lupa",
+   "texto_v4": "O intestino fica como está: a comida faz o caminho de sempre."
+  },
+  {
+   "id": "e-a-outra",
+   "quem": "nico",
+   "texto_v4": "[curious] E na outra?"
+  },
+  {
+   "id": "bypass",
+   "quem": "lupa",
+   "texto_v4": "[calm] No bái-pass, o cirurgião separa uma bolsinha no alto do estômago.",
+   "grafia": {
+    "bái-pass": "bypass"
+   }
+  },
+  {
+   "id": "bypass-liga",
+   "quem": "lupa",
+   "texto_v4": "E ela é ligada direto a um trecho mais adiante do intestino."
+  },
+  {
+   "id": "resto-pergunta",
+   "quem": "nico",
+   "texto_v4": "[surprised] Peraí. E o resto do estômago?"
+  },
+  {
+   "id": "resto",
+   "quem": "lupa",
+   "texto_v4": "[warm] Continua aí dentro, de lado. A comida só não passa mais por ele."
+  },
+  {
+   "id": "piada",
+   "quem": "nico",
+   "texto_v4": "[amused] Virou quarto de hóspedes... sem hóspede!"
+  },
+  {
+   "id": "mas",
+   "quem": "lupa",
+   "texto_v4": "[amused] Quase isso! E a técnica certa pra você, a sua equipe escolhe junto com você."
+  },
+  {
+   "id": "decisao",
+   "quem": "nico",
+   "texto_v4": "[excited] Então vou levar a minha lista de perguntas!"
+  },
+  {
+   "id": "cta",
+   "quem": "nico",
+   "texto_v4": "[excited] Comente ESTÔMAGO e mande pra quem tem essa dúvida!"
+  },
+  {
+   "id": "fecho",
+   "quem": "lupa",
+   "texto_v4": "[warm] Este vídeo não substitui consulta médica. Sutura em Pixel."
+  }
+ ]
+}

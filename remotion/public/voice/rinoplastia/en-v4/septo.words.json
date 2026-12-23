@@ -1,0 +1,66 @@
+{
+ "text": "Look inside: this wall splits the nose in two. It's the septum.",
+ "duration": 4.96,
+ "words": [
+  {
+   "t": 0.16,
+   "d": 0.44,
+   "text": "Look"
+  },
+  {
+   "t": 0.6,
+   "d": 0.84,
+   "text": "inside:"
+  },
+  {
+   "t": 1.44,
+   "d": 0.24,
+   "text": "this"
+  },
+  {
+   "t": 1.68,
+   "d": 0.4,
+   "text": "wall"
+  },
+  {
+   "t": 2.08,
+   "d": 0.36,
+   "text": "splits"
+  },
+  {
+   "t": 2.44,
+   "d": 0.12,
+   "text": "the"
+  },
+  {
+   "t": 2.56,
+   "d": 0.32,
+   "text": "nose"
+  },
+  {
+   "t": 2.88,
+   "d": 0.16,
+   "text": "in"
+  },
+  {
+   "t": 3.04,
+   "d": 0.8,
+   "text": "two."
+  },
+  {
+   "t": 3.84,
+   "d": 0.24,
+   "text": "It's"
+  },
+  {
+   "t": 4.08,
+   "d": 0.12,
+   "text": "the"
+  },
+  {
+   "t": 4.2,
+   "d": 0.76,
+   "text": "septum."
+  }
+ ]
+}

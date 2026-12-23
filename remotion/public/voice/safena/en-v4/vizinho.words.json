@@ -1,0 +1,61 @@
+{
+ "text": "Look at that: my leg doing the upstairs neighbor a favor!",
+ "duration": 4.16,
+ "words": [
+  {
+   "t": 0.24,
+   "d": 0.36,
+   "text": "Look"
+  },
+  {
+   "t": 0.6,
+   "d": 0.32,
+   "text": "at"
+  },
+  {
+   "t": 0.92,
+   "d": 0.6,
+   "text": "that:"
+  },
+  {
+   "t": 1.52,
+   "d": 0.24,
+   "text": "my"
+  },
+  {
+   "t": 1.76,
+   "d": 0.36,
+   "text": "leg"
+  },
+  {
+   "t": 2.12,
+   "d": 0.16,
+   "text": "doing"
+  },
+  {
+   "t": 2.28,
+   "d": 0.12,
+   "text": "the"
+  },
+  {
+   "t": 2.4,
+   "d": 0.48,
+   "text": "upstairs"
+  },
+  {
+   "t": 2.88,
+   "d": 0.32,
+   "text": "neighbor"
+  },
+  {
+   "t": 3.2,
+   "d": 0.36,
+   "text": "a"
+  },
+  {
+   "t": 3.56,
+   "d": 0.6,
+   "text": "favor!"
+  }
+ ]
+}

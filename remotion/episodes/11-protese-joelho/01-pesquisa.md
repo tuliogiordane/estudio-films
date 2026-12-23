@@ -1,72 +1,69 @@
-# Episódio 11: prótese total de joelho. Pesquisa
+# Pesquisa: prótese total de joelho, versão "Vó Nena quer dançar" (episódio 11)
 
-Data da consulta: 2026-12-10. Plataforma: Shorts/Reels/TikTok (vertical, só PT-BR). Duração-alvo 70 a 88 s (~1.000 a 1.150 caracteres de fala). Episódio novo, escrito para este tema.
-Fontes e links: `sources/protese-joelho.md`.
+Plataforma: YouTube Shorts (1080x1920). Idiomas: PT e EN. Data da consulta: 2026-12-17. Substitui a pesquisa de 2026-12-10 (guardada em `antigo/01-pesquisa.md`). Fontes: `sources/protese-joelho.md`, seção de 2026-12-17 (K1 a K7).
 
 ## Fato central
-A prótese total de joelho troca a parte gasta do joelho por uma prótese. É indicada quando a dor persiste sem resposta a remédio e fisioterapia, e quando a dor limita andar e subir escadas (K1, K2).
+Na prótese total de joelho, o cirurgião troca só as superfícies gastas do joelho por peças de metal e um espaçador de plástico. Ela é indicada quando a dor persiste apesar de remédio e fisioterapia e limita andar e subir escada (K1, K4).
 
 ## Pergunta do espectador
-"Dá para andar logo depois da cirurgia de joelho?" Resposta visual: passos com duas muletas em até 2 dias, alta em 1 a 3 dias, andar sem muleta em 1 a 2 meses, recuperação completa em alguns meses.
-
-## Escolha do paciente
-Vó Nena. A prótese de joelho é comum em adultos mais velhos, e a Vó Nena é a personagem do elenco com essa idade. Lupa explica.
+"Ainda vou conseguir dançar?" Resposta visual: a dança de salão está na lista de atividades possíveis; a pista e a régua mostram o tempo (dia a dia em 3 a 6 semanas; recuperação completa em meses), e pular e correr ficam de fora.
 
 ## Problema → solução → mas
-- Problema: a dor e a falta de movimento no joelho desgastado (K1, K2).
-- Solução: a prótese substitui a parte gasta (K1, K2). Os primeiros passos vêm cedo, com apoio (K1, K3).
-- Mas: a prótese sozinha não basta. A fisioterapia começa cedo, nas primeiras horas (K2, K3). Andar sem apoio costuma levar de 1 a 2 meses (K1, K3).
+- Problema: artrose desgasta a cartilagem lisa das pontas dos ossos; o joelho dói e endurece (K4, K2).
+- Solução: a cirurgia tira a superfície gasta e põe capas de metal e um plástico no meio; o movimento volta aos poucos (K4, K1).
+- Mas: pular e correr costumam ficar de fora, e a recuperação completa leva meses (K4, K7, K6).
 
-## Três surpresas para o espectador
-1. Anda cedo, com apoio: em até 2 dias (K1, K2, K3).
-2. Alta em 1 a 3 dias (K2, K3).
-3. A recuperação completa leva meses, não semanas (K2, K3).
+## Escolha do paciente
+Vó Nena (idade adulta mais velha; a prótese é comum nessa faixa, K4). Lupa explica; Zeca faz a piada.
+
+## Surpresas
+1. Não se troca o joelho inteiro: sai só a superfície gasta (K4, K1).
+2. Anda-se cedo, com andador ou muletas, e a alta costuma ser em poucos dias (K4, K6).
+3. Dia a dia volta em 3 a 6 semanas, mas a recuperação completa leva meses (K4, K6, K7).
 
 ## Termos técnicos (para callouts)
-- Prótese total de joelho (artroplastia total do joelho).
-- Artrose (osteoartrose): desgaste da cartilagem do joelho.
-- Fisioterapia precoce.
-- Muletas (apoio para andar).
+- Artrose (osteoartrose): desgaste da cartilagem.
+- Cartilagem: camada lisa nas pontas dos ossos.
+- Prótese total de joelho (artroplastia total).
+- Espaçador de plástico (polietileno).
 
 ## Erros comuns que NÃO devem ser ditos
-- Tempo de internação exato em dias para todos os pacientes: depende do caso e da equipe (K2).
-- "Volta ao normal em uma semana": errado. A recuperação completa leva meses (K2, K3).
-- Materiais exatos da prótese (metal, plástico, cerâmica): não lidos. O roteiro só fala de "peça" em cena 2D.
-- Sinais de infecção e o que fazer: só uma fonte lida (K2). Não entrou no roteiro.
-- Obesidade "não é contraindicação": só uma fonte (K1). Não usado.
+- "Dança de forró" ou "volta a dançar em X semanas": nenhuma fonte lida diz tempo para dança; só AAOS lista dança de salão ("ballroom") como possível. Forró não aparece em fonte lida: o roteiro diz "festa", não "forró".
+- Tempo exato de internação: K6 diz 1 a 4 dias, K4 diz mesmo dia ou uma noite: o roteiro diz "poucos dias".
+- Materiais exatos (metal, cerâmica): só "metal" e "plástico", com K4 e K1.
+- "Volta ao normal em uma semana": errado.
+- Piada do detector de metal de aeroporto: fora (não foi lida nenhuma fonte sobre isso).
+- Sinais de infecção: fora do roteiro.
+- Lei, plano de saúde, preço, sistema de saúde de país (NHS, SUS etc.): proibido no roteiro; K6 é só fonte.
 
-## Piadas: 8 opções (uma só no episódio)
-1. Zeca: "Vó, o joelho novo vem com manual de instruções?" Vó: "Vem, meu filho. A bula é a fisioterapia." (usada)
-2. Zeca: "Vó, agora o seu joelho tem modo turbo?" Vó: "Tem sim, mas o botão é a paciência."
-3. Zeca: "Vó, a prótese tem garantia?" Vó: "Tem, meu filho. A garantia é ir pra fisioterapia."
-4. Pipo (fora do elenco deste ep.): "Vó, seu joelho é de ferro?" Vó: "Ferro não, é de peça boa."
-5. Zeca: "Vó, então agora você faz o jogo de cintura com o joelho de metal?" Vó: "Só se for de dança de forró, meu filho."
-6. Zeca: "Vó, vai ter bateria pra carregar no fim do dia?" Vó: "Bateria não, meu filho. Só carinho e muleta."
-7. Zeca: "Vó, o joelho é de Lego?" Vó: "Lego é o seu quarto, meu filho. Arruma!"
-8. Zeca: "Vó, quando eu tiver dor no joelho, posso fazer o mesmo?" Vó: "Pode, meu filho. Mas espera a consulta."
+## Historinha (personagens)
+Vó Nena na beirada da maca, com medo de perder a dança. Lupa mostra o joelho por dentro com a lupa e o salão de blocos. Zeca pergunta se ela vai dançar na festa com o joelho novo; Nena responde "sem pulo: o pulo fica pra você".
 
-Melhor opção: nº 1. É a que tem o "manual" ligado ao assunto da fisioterapia e a resposta "a bula é a fisioterapia" entrega a mensagem do episódio sem explicar. As opções 2 a 8 ficam de reserva. Opção 4 usa o Pipo, que não aparece neste episódio.
+## Dúvidas factuais para a Direção (Opus)
+1. Tempo para voltar a dançar de salão: nenhuma fonte lida dá prazo. O roteiro não dá prazo; diz só "meses" para a recuperação completa. Pode ser preciso perguntar a um ortopedista.
+2. Fonte brasileira de sociedade (SBOT) ou hospital universitário: ainda não lida com texto (K5 é do INTO, de 2008). Pendência da pesquisa antiga, continua.
+3. Alberta (myhealth.alberta.ca) não abriu (erro de conexão): não usada.
+4. Revisão de um ortopedista do roteiro final antes de publicar.
 
 ## Autoverificação (cada fato do roteiro → fonte 1 → fonte 2)
 
 | Fato no roteiro | Fonte 1 | Fonte 2 | Status |
 |---|---|---|---|
-| Tenta remédio e fisioterapia antes da cirurgia | K1 | K2 | ok |
-| Cirurgia indicada quando a dor limita andar e escadas | K1 | K2 | ok |
-| Prótese troca a parte gasta do joelho | K1 | K2 | ok |
-| Passos com duas muletas em até 2 dias | K1 (48 h, duas muletas) | K2 (fisioterapia em 24 h) | ok |
-| Alta em 1 a 3 dias | K2 | K3 (cerca de 3 dias) | ok |
-| Andar sem muleta em 1 a 2 meses | K1 | K3 | ok |
-| Recuperação completa leva alguns meses | K2 | K3 (cerca de 2 meses) | ok |
-| Fisioterapia começa nas primeiras horas | K2 | K3 | ok |
+| Dança de salão está entre as atividades possíveis | K4 (AAOS: "ballroom dancing") | K7 (Harvard: atividades de baixo impacto) | ok (K7 não cita dança: ressalva) |
+| Cartilagem é a camada lisa nas pontas dos ossos | K4 | K2 | ok |
+| Na artrose, a cartilagem se desgasta | K4 | K2 | ok |
+| Antes, tenta-se remédio e fisioterapia; a cirurgia vira opção quando a dor atrapalha andar | K4 | K1 | ok |
+| Não se troca o joelho inteiro; sai só a superfície gasta | K4 | K1 | ok |
+| Metal recobre as pontas dos ossos; plástico no meio | K4 | K1 (K5 antigo) | ok |
+| Anda-se cedo, com andador ou muletas | K4 | K6 | ok |
+| Alta em poucos dias | K6 (1 a 4 dias) | K4 (mesmo dia ou uma noite) | ok |
+| Dia a dia volta em 3 a 6 semanas | K4 (3 a 6 semanas) | K7 (até 3 meses) | ok |
+| Recuperação completa leva meses, não semanas | K6 ("several months or longer") | K7 (6 a 12 meses) | ok |
+| Pular e correr costumam ficar de fora | K7 (evitar alto impacto, "não é absoluto") | K4 (recomenda sem alto impacto) | ok com ressalva |
 | Aviso "não substitui consulta" | regra do canal | | ok |
 
-Frases sem fonte, retiradas: nenhuma. Pendências: sem fonte universitária brasileira lida (ver `sources/protese-joelho.md`).
-
 ## Validação
-`node scripts/publish/validate.mjs --platform tiktok --narration episodes/11-protese-joelho/02-roteiro.json`: 0 erros, 17 beats, 80 s.
+`node scripts/publish/validate.mjs --platform youtube-shorts --narration episodes/11-protese-joelho/02-roteiro.json`: 0 erros; avisos: duração 76 s (faixa 30 a 60), beat "antes" de 7 s, título não informado. Caracteres: 873 PT, 931 EN (um pouco acima de 850; cortar mais se o Tulio quiser a faixa exata).
 
-## Pendências
-- Sem fonte universitária brasileira lida. FMRP-USP (PDF) não foi decodificado. Ler ou colar o texto antes de publicar.
-- Voz da Vó Nena (ElevenLabs v4) ainda não aprovada.
-- Materiais da prótese: confirmar antes de falar em metal e plástico.
+## Auditoria da Direção (Opus), 2026-12-17
+O roteiro foi reescrito com historinha (versão anterior em `antigo/`). As dúvidas factuais acima foram resolvidas ou cortadas: ver `03-direcao-roteiro.md` (tabela fato → fontes) e a seção "Auditoria da Direção" no arquivo de fontes. Fatos que saíram do roteiro novo ficam aqui só como pesquisa.

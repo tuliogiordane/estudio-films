@@ -1,0 +1,761 @@
+{
+ "_nota": "Decupagem do Ep. 18 (bariátrica, historinha do Nico). Nada de voz, imagem, render ou código foi gerado. Tempos ESTIMADOS (os reais vêm do words.json).",
+ "formato": {
+  "plataformas": [
+   "youtube-shorts",
+   "instagram-reels",
+   "tiktok"
+  ],
+  "largura": 1080,
+  "altura": 1920,
+  "fps": 30,
+  "idiomas": [
+   "pt",
+   "en"
+  ],
+  "duracao_s_est": 68.9
+ },
+ "regras": {
+  "safeZone": "nada essencial abaixo de y 1380",
+  "legenda": "palavra a palavra, y 1240-1350",
+  "chamadas": "alto, y 170-300 (no quadro 0, o título da capa fica em y 330-560)",
+  "hud": "alto à esquerda, y 90-150",
+  "popup": "alto à direita, x 750-1040, y 340-620; só quem o roteiro indica",
+  "capa": "quadro 0 = capa, sem fade: título e assunto centralizados entre y 300 e y 1600 (essencial acima de y 1380)",
+  "sangue": "nenhum",
+  "movimento": "só humano: nenhuma junta além do real; cotovelo dobra num sentido só; se o gesto não couber, muda a câmera",
+  "bracos": "os dois braços de quem está em cena ficam inteiros e visíveis (ou fora do quadro pela borda), nunca sumindo dentro de corpo, roupa, cama ou mesa",
+  "maosEObjetos": "personagem não segura objeto 3D: papel e adereço são adesivos 2D ou ficam apoiados sob a mão aberta",
+  "roupa": "todos vestidos o tempo todo; anatomia só dentro de janela, lente ou modelo à parte",
+  "trilha": "sfx/identidade/trilha-a.wav + efeitos de identidade, sem ambiente, -14 LUFS",
+  "planos": "beat acima de 6 s = 2 planos",
+  "corpoEPeso": "nada ridiculariza corpo ou peso: o corpo do Nico não muda, sem balança, fita métrica, antes e depois, prato cheio, lixeira ou comentário sobre comer",
+  "pulsoDeLuz": "um só, na manga (parte larga sai)"
+ },
+ "animacaoPtEn": {
+  "regra": "mesmo código, cenas e câmeras; só mudam textos (por chave) e áudio. Cada ação começa numa palavra-marca lida do words.json de cada idioma.",
+  "arquivoDeTextos": "na fase de código: src/episodes/bariatrica18/text.ts, a partir do bloco 'textos'. Nenhum texto fixo nas cenas."
+ },
+ "fotografia": {
+  "assinatura": "a mesa de explicação: a conversa é vista na altura da mesa; a anatomia é vista de cima (zenital), como peças arrumadas sobre uma folha; a segunda técnica começa voltando o modelo inteiro (rewind)",
+  "naoUsar": "espelho e órbita (ep. 17), prancha em pedestal e mapa (ep. 15), janela de lente sobre o corpo (ep. 11 e 19), mergulho de lupa"
+ },
+ "elenco": {
+  "nico": "nico_v4, Marcio, roupa casual, mesmo corpo de sempre",
+  "lupa": "lupa_v3, Raquel, jaleco"
+ },
+ "cortes": [
+  {
+   "id": "C1",
+   "nome": "A pergunta",
+   "beats": [
+    "gancho",
+    "depende"
+   ],
+   "inicio_s_est": 0.0,
+   "fim_s_est": 7.6
+  },
+  {
+   "id": "C2",
+   "nome": "A manga",
+   "beats": [
+    "manga",
+    "manga-caminho",
+    "e-a-outra"
+   ],
+   "inicio_s_est": 7.6,
+   "fim_s_est": 22.2
+  },
+  {
+   "id": "C3",
+   "nome": "O bypass",
+   "beats": [
+    "bypass",
+    "bypass-liga",
+    "resto-pergunta",
+    "resto",
+    "piada"
+   ],
+   "inicio_s_est": 22.2,
+   "fim_s_est": 45.4
+  },
+  {
+   "id": "C4",
+   "nome": "A decisão e o fecho",
+   "beats": [
+    "mas",
+    "decisao",
+    "cta",
+    "fecho",
+    "cartao-final"
+   ],
+   "inicio_s_est": 45.4,
+   "fim_s_est": 68.9
+  }
+ ],
+ "beats": [
+  {
+   "id": "gancho",
+   "corte": "C1",
+   "fala_ref": "02-roteiro.json#gancho",
+   "quemFala": "nico",
+   "callout": {
+    "chave": "gancho",
+    "posicao": "capa, y 330-560"
+   },
+   "popup": null,
+   "hud": null,
+   "medidor": null,
+   "adesivos": [
+    "pedido2D"
+   ],
+   "planos": [
+    {
+     "id": "1",
+     "plano": "PM two-shot sobre a mesa",
+     "angulo": "nível do olhar",
+     "movimento": "quadro 0 parado 1 s; depois dolly in de 5% no Nico",
+     "emCena": [
+      "nico",
+      "lupa"
+     ],
+     "acao": "CAPA. Nico sentado, olhos arregalados para a Lupa, pedido de cirurgia (folha 2D) junto da mão direita, antebraço apoiado na mesa. Na mesa, o estômago inteiro. Pergunta inteira no alto.",
+     "porque": "Rosto, pergunta e órgão no mesmo quadro, todos no centro.",
+     "transicaoSaida": "corte seco",
+     "sfx": [
+      "identidade/trilha-a",
+      "identidade/zoom-sai"
+     ],
+     "entra_na_palavra": null,
+     "inicio_s_est": 0.0,
+     "fim_s_est": 4.3,
+     "duracao_s_est": 4.3
+    }
+   ]
+  },
+  {
+   "id": "depende",
+   "corte": "C1",
+   "fala_ref": "02-roteiro.json#depende",
+   "quemFala": "lupa",
+   "callout": null,
+   "popup": null,
+   "hud": "etapa1",
+   "medidor": null,
+   "adesivos": [
+    "cartoesTecnicas"
+   ],
+   "planos": [
+    {
+     "id": "2",
+     "plano": "PM da Lupa por cima do ombro do Nico (OTS)",
+     "angulo": "nível do olhar",
+     "movimento": "estático",
+     "emCena": [
+      "nico",
+      "lupa"
+     ],
+     "acao": "A Lupa sorri e aproxima a lupa do modelo na mesa, cotovelo apoiado; surgem os cartões MANGA e BYPASS lado a lado.",
+     "porque": "O espectador ouve a resposta do lugar do Nico.",
+     "transicaoSaida": "tilt para baixo até a mesa",
+     "sfx": [
+      "pop",
+      "identidade/rotulo"
+     ],
+     "entra_na_palavra": null,
+     "inicio_s_est": 4.3,
+     "fim_s_est": 7.6,
+     "duracao_s_est": 3.3
+    }
+   ]
+  },
+  {
+   "id": "manga",
+   "corte": "C2",
+   "fala_ref": "02-roteiro.json#manga",
+   "quemFala": "lupa",
+   "callout": {
+    "chave": "manga",
+    "posicao": "alto, y 170-300"
+   },
+   "popup": null,
+   "hud": "etapa2",
+   "medidor": null,
+   "adesivos": [],
+   "planos": [
+    {
+     "id": "3",
+     "plano": "PD do estômago",
+     "angulo": "zenital (90° sobre a mesa)",
+     "movimento": "estático",
+     "emCena": [],
+     "acao": "Estômago inteiro sobre a folha, com esôfago em cima e começo do intestino embaixo. Uma linha menta limpa desce de alto a baixo, separando a parte larga.",
+     "porque": "De cima, a forma e o corte se leem como um desenho.",
+     "transicaoSaida": "continuidade",
+     "sfx": [
+      "tick"
+     ],
+     "entra_na_palavra": null,
+     "inicio_s_est": 7.6,
+     "fim_s_est": 10.9,
+     "duracao_s_est": 3.3
+    },
+    {
+     "id": "4",
+     "plano": "PD do estômago",
+     "angulo": "zenital",
+     "movimento": "estático; push-in de 3% depois do pulso",
+     "emCena": [],
+     "acao": "A parte larga desliza devagar para fora do quadro; fica o tubo fino, fechado na lateral. Único pulso de luz do vídeo.",
+     "porque": "Câmera parada para comparar antes e depois no mesmo lugar.",
+     "transicaoSaida": "corte seco",
+     "sfx": [
+      "whoosh-low",
+      "identidade/pulso"
+     ],
+     "entra_na_palavra": {
+      "pt": "retirada",
+      "en": "removed"
+     },
+     "inicio_s_est": 10.9,
+     "fim_s_est": 14.2,
+     "duracao_s_est": 3.3
+    }
+   ]
+  },
+  {
+   "id": "manga-caminho",
+   "corte": "C2",
+   "fala_ref": "02-roteiro.json#manga-caminho",
+   "quemFala": "lupa",
+   "callout": {
+    "chave": "manga-caminho",
+    "posicao": "alto, y 170-300"
+   },
+   "popup": null,
+   "hud": null,
+   "medidor": null,
+   "adesivos": [],
+   "planos": [
+    {
+     "id": "5",
+     "plano": "PD do tubo e do intestino",
+     "angulo": "plongée 45°",
+     "movimento": "travelling vertical acompanhando a primeira bolinha",
+     "emCena": [],
+     "acao": "Bolinhas menta neutras entram pelo esôfago, descem o tubo e seguem pelo intestino, sem desvio.",
+     "porque": "Acompanhar a bolinha mostra que o caminho não mudou.",
+     "transicaoSaida": "rewind",
+     "sfx": [
+      "tick"
+     ],
+     "entra_na_palavra": null,
+     "inicio_s_est": 14.2,
+     "fim_s_est": 19.8,
+     "duracao_s_est": 5.6
+    }
+   ]
+  },
+  {
+   "id": "e-a-outra",
+   "corte": "C2",
+   "fala_ref": "02-roteiro.json#e-a-outra",
+   "quemFala": "nico",
+   "callout": null,
+   "popup": null,
+   "hud": null,
+   "medidor": null,
+   "adesivos": [],
+   "planos": [
+    {
+     "id": "6",
+     "plano": "PM do Nico, inclinado sobre a mesa",
+     "angulo": "nível do olhar",
+     "movimento": "estático; no fim o modelo se recompõe em rewind",
+     "emCena": [
+      "nico",
+      "lupa"
+     ],
+     "acao": "Nico inclina o tronco (coluna, sem esticar o pescoço), antebraços na mesa. Em primeiro plano o modelo volta a ficar inteiro.",
+     "porque": "A reação dá respiro e o rewind zera a peça.",
+     "transicaoSaida": "tilt para baixo até a mesa",
+     "sfx": [
+      "rewind"
+     ],
+     "entra_na_palavra": null,
+     "inicio_s_est": 19.8,
+     "fim_s_est": 22.2,
+     "duracao_s_est": 2.4
+    }
+   ]
+  },
+  {
+   "id": "bypass",
+   "corte": "C3",
+   "fala_ref": "02-roteiro.json#bypass",
+   "quemFala": "lupa",
+   "callout": {
+    "chave": "bypass",
+    "posicao": "alto, y 170-300"
+   },
+   "popup": null,
+   "hud": "etapa3",
+   "medidor": null,
+   "adesivos": [],
+   "planos": [
+    {
+     "id": "7",
+     "plano": "PD do alto do estômago",
+     "angulo": "zenital",
+     "movimento": "dolly in de 6% até a parte de cima",
+     "emCena": [],
+     "acao": "Estômago inteiro de novo. Uma linha menta curta separa uma bolsinha no alto, ligada ao esôfago; aparece um vão entre ela e o resto.",
+     "porque": "Aproximar mostra o tamanho da bolsinha sem precisar de número.",
+     "transicaoSaida": "continuidade",
+     "sfx": [
+      "identidade/zoom-entra",
+      "identidade/rotulo"
+     ],
+     "entra_na_palavra": null,
+     "inicio_s_est": 22.2,
+     "fim_s_est": 27.9,
+     "duracao_s_est": 5.7
+    }
+   ]
+  },
+  {
+   "id": "bypass-liga",
+   "corte": "C3",
+   "fala_ref": "02-roteiro.json#bypass-liga",
+   "quemFala": "lupa",
+   "callout": null,
+   "popup": null,
+   "hud": null,
+   "medidor": null,
+   "adesivos": [],
+   "planos": [
+    {
+     "id": "8",
+     "plano": "PD da bolsinha e do intestino",
+     "angulo": "zenital",
+     "movimento": "dolly out até caber o caminho inteiro e para",
+     "emCena": [],
+     "acao": "Uma alça do intestino sobe até a bolsinha e acende em menta; as bolinhas descem por ali. O resto do estômago e o duodeno ficam apagados e continuam ligados ao intestino mais abaixo (desenho em Y).",
+     "porque": "Abrir o quadro mostra o desvio inteiro, sem cortar o caminho.",
+     "transicaoSaida": "corte seco",
+     "sfx": [
+      "identidade/marca",
+      "tick"
+     ],
+     "entra_na_palavra": null,
+     "inicio_s_est": 27.9,
+     "fim_s_est": 33.4,
+     "duracao_s_est": 5.5
+    }
+   ]
+  },
+  {
+   "id": "resto-pergunta",
+   "corte": "C3",
+   "fala_ref": "02-roteiro.json#resto-pergunta",
+   "quemFala": "nico",
+   "callout": null,
+   "popup": null,
+   "hud": null,
+   "medidor": null,
+   "adesivos": [],
+   "planos": [
+    {
+     "id": "9",
+     "plano": "PM do Nico com o modelo em primeiro plano",
+     "angulo": "nível do olhar",
+     "movimento": "estático",
+     "emCena": [
+      "nico"
+     ],
+     "acao": "Nico levanta a sobrancelha e aponta com o indicador para a parte apagada, braço apoiado, cotovelo dobrado.",
+     "porque": "O dedo dele leva o olho à parte que será explicada.",
+     "transicaoSaida": "continuidade",
+     "sfx": [
+      "pop"
+     ],
+     "entra_na_palavra": null,
+     "inicio_s_est": 33.4,
+     "fim_s_est": 36.0,
+     "duracao_s_est": 2.6
+    }
+   ]
+  },
+  {
+   "id": "resto",
+   "corte": "C3",
+   "fala_ref": "02-roteiro.json#resto",
+   "quemFala": "lupa",
+   "callout": {
+    "chave": "resto",
+    "posicao": "alto, y 170-300"
+   },
+   "popup": null,
+   "hud": null,
+   "medidor": null,
+   "adesivos": [],
+   "planos": [
+    {
+     "id": "10",
+     "plano": "PD do estômago apagado, com a lupa",
+     "angulo": "plongée 45°",
+     "movimento": "travelling lateral curto seguindo a lupa e para",
+     "emCena": [
+      "lupa"
+     ],
+     "acao": "A lupa (mão e cabo entram pela borda) passa sobre a parte grande e para. Ela continua no lugar; as bolinhas passam ao lado, pela bolsinha, e nenhuma entra nela.",
+     "porque": "A lente aponta exatamente para o resto do estômago.",
+     "transicaoSaida": "corte seco",
+     "sfx": [
+      "identidade/rotulo"
+     ],
+     "entra_na_palavra": null,
+     "inicio_s_est": 36.0,
+     "fim_s_est": 41.8,
+     "duracao_s_est": 5.8
+    }
+   ]
+  },
+  {
+   "id": "piada",
+   "corte": "C3",
+   "fala_ref": "02-roteiro.json#piada",
+   "quemFala": "nico",
+   "callout": null,
+   "popup": null,
+   "hud": null,
+   "medidor": null,
+   "adesivos": [
+    "portaQuarto"
+   ],
+   "planos": [
+    {
+     "id": "11",
+     "plano": "PM do Nico rindo",
+     "angulo": "nível do olhar",
+     "movimento": "estático",
+     "emCena": [
+      "nico"
+     ],
+     "acao": "Nico ri e se recosta. Ao lado, o adesivo 2D de porta com plaquinha e cama vazia pipoca em \"hóspedes\".",
+     "porque": "A piada é sobre o lugar vazio, não sobre o corpo.",
+     "transicaoSaida": "corte seco",
+     "sfx": [
+      "pop"
+     ],
+     "entra_na_palavra": null,
+     "inicio_s_est": 41.8,
+     "fim_s_est": 45.4,
+     "duracao_s_est": 3.6
+    }
+   ]
+  },
+  {
+   "id": "mas",
+   "corte": "C4",
+   "fala_ref": "02-roteiro.json#mas",
+   "quemFala": "lupa",
+   "callout": {
+    "chave": "mas",
+    "posicao": "alto, y 170-300"
+   },
+   "popup": null,
+   "hud": null,
+   "medidor": null,
+   "adesivos": [],
+   "planos": [
+    {
+     "id": "12",
+     "plano": "PM two-shot",
+     "angulo": "nível do olhar",
+     "movimento": "pan curto do Nico para a Lupa",
+     "emCena": [
+      "nico",
+      "lupa"
+     ],
+     "acao": "A Lupa ri e aponta com a mão aberta para o pedido sobre a mesa.",
+     "porque": "Volta à relação médica e paciente: a escolha é dos dois.",
+     "transicaoSaida": "corte seco",
+     "sfx": [
+      "whoosh-low"
+     ],
+     "entra_na_palavra": null,
+     "inicio_s_est": 45.4,
+     "fim_s_est": 48.9,
+     "duracao_s_est": 3.5
+    },
+    {
+     "id": "13",
+     "plano": "PD do pedido sobre a mesa, com as duas mãos ao redor",
+     "angulo": "zenital",
+     "movimento": "estático",
+     "emCena": [
+      "nico",
+      "lupa"
+     ],
+     "acao": "A mão aberta da Lupa e a do Nico repousam dos dois lados do pedido; os cartões MANGA e BYPASS voltam, sem destaque para nenhum.",
+     "porque": "Duas mãos na mesma folha mostram a escolha em conjunto.",
+     "transicaoSaida": "corte seco",
+     "sfx": [
+      "pop"
+     ],
+     "entra_na_palavra": {
+      "pt": "sua equipe",
+      "en": "your team"
+     },
+     "inicio_s_est": 48.9,
+     "fim_s_est": 52.3,
+     "duracao_s_est": 3.4
+    }
+   ]
+  },
+  {
+   "id": "decisao",
+   "corte": "C4",
+   "fala_ref": "02-roteiro.json#decisao",
+   "quemFala": "nico",
+   "callout": null,
+   "popup": null,
+   "hud": null,
+   "medidor": null,
+   "adesivos": [
+    "listaPerguntas"
+   ],
+   "planos": [
+    {
+     "id": "14",
+     "plano": "PD do papel e da mão",
+     "angulo": "zenital",
+     "movimento": "estático",
+     "emCena": [
+      "nico"
+     ],
+     "acao": "O pedido vira no verso (animação 2D) e nasce a lista com interrogações; a mão do Nico repousa ao lado.",
+     "porque": "A decisão aparece como ação concreta, sem mão segurando lápis.",
+     "transicaoSaida": "corte seco",
+     "sfx": [
+      "type"
+     ],
+     "entra_na_palavra": null,
+     "inicio_s_est": 52.3,
+     "fim_s_est": 56.2,
+     "duracao_s_est": 3.9
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "corte": "C4",
+   "fala_ref": "02-roteiro.json#cta",
+   "quemFala": "nico",
+   "callout": {
+    "chave": "cta",
+    "posicao": "alto, y 170-300"
+   },
+   "popup": null,
+   "hud": null,
+   "medidor": null,
+   "adesivos": [
+    "caixaComentario"
+   ],
+   "planos": [
+    {
+     "id": "15",
+     "plano": "PM do Nico",
+     "angulo": "contra-plongée leve (5°)",
+     "movimento": "estático",
+     "emCena": [
+      "nico"
+     ],
+     "acao": "Nico aponta para cima, para a caixa de comentário 2D com ESTÔMAGO; ombro e cotovelo em ângulo natural.",
+     "porque": "O gesto leva o olho à caixa no alto.",
+     "transicaoSaida": "corte seco",
+     "sfx": [
+      "pop",
+      "ding"
+     ],
+     "entra_na_palavra": null,
+     "inicio_s_est": 56.2,
+     "fim_s_est": 60.8,
+     "duracao_s_est": 4.6
+    }
+   ]
+  },
+  {
+   "id": "fecho",
+   "corte": "C4",
+   "fala_ref": "02-roteiro.json#fecho",
+   "quemFala": "lupa",
+   "callout": {
+    "chave": "aviso",
+    "posicao": "alto, y 150-260"
+   },
+   "popup": null,
+   "hud": null,
+   "medidor": null,
+   "adesivos": [],
+   "planos": [
+    {
+     "id": "16",
+     "plano": "PC (Lupa na frente, Nico atrás à mesa)",
+     "angulo": "nível do olhar",
+     "movimento": "dolly out de 8%",
+     "emCena": [
+      "nico",
+      "lupa"
+     ],
+     "acao": "A Lupa acena com a lupa; o modelo volta inteiro sobre a mesa. Aviso no alto.",
+     "porque": "Afasta para encerrar a conversa na sala.",
+     "transicaoSaida": "corte seco",
+     "sfx": [
+      "identidade/zoom-sai"
+     ],
+     "entra_na_palavra": null,
+     "inicio_s_est": 60.8,
+     "fim_s_est": 66.1,
+     "duracao_s_est": 5.3
+    }
+   ]
+  },
+  {
+   "id": "cartao-final",
+   "corte": "C4",
+   "fala_ref": null,
+   "quemFala": null,
+   "callout": null,
+   "popup": null,
+   "hud": null,
+   "medidor": null,
+   "adesivos": [
+    "cartaoFinal"
+   ],
+   "planos": [
+    {
+     "id": "17",
+     "plano": "cartão 2D em tela cheia",
+     "angulo": "2D frontal",
+     "movimento": "estático; palavra digitada letra a letra",
+     "emCena": [],
+     "acao": "Palavra BARIÁTRICA, sublinhado menta, @ do canal e aviso de IA; fade suave para preto.",
+     "porque": "Fecha a identidade e traz o aviso de IA.",
+     "transicaoSaida": "fade para preto",
+     "sfx": [
+      "type",
+      "identidade/marca"
+     ],
+     "entra_na_palavra": null,
+     "inicio_s_est": 66.1,
+     "fim_s_est": 68.9,
+     "duracao_s_est": 2.8
+    }
+   ]
+  }
+ ],
+ "textos": {
+  "pt": {
+   "etapa1": "1/3 · As duas",
+   "etapa2": "2/3 · Manga",
+   "etapa3": "3/3 · Bypass",
+   "rotManga": "MANGA",
+   "rotBypass": "BYPASS",
+   "plaquinha": "QUARTO DE HÓSPEDES",
+   "lista": "MINHAS PERGUNTAS",
+   "digitado": "ESTÔMAGO",
+   "cartaoPalavra": "BARIÁTRICA",
+   "gancho": "JOGAM FORA O ESTÔMAGO?",
+   "manga": "MANGA: A MAIOR PARTE SAI",
+   "manga-caminho": "CAMINHO DE SEMPRE",
+   "bypass": "BYPASS: BOLSINHA NO ALTO",
+   "resto": "O RESTO FICA NO CORPO",
+   "mas": "ESCOLHA COM A EQUIPE",
+   "cta": "COMENTE: ESTÔMAGO",
+   "aviso": "Este vídeo não substitui consulta médica.",
+   "avisoIA": "Vídeo produzido com ferramentas de IA, com roteiro, direção e revisão humanos.",
+   "arroba": "@suturaempixel"
+  },
+  "en": {
+   "etapa1": "1/3 · Both",
+   "etapa2": "2/3 · Sleeve",
+   "etapa3": "3/3 · Bypass",
+   "rotManga": "SLEEVE",
+   "rotBypass": "BYPASS",
+   "plaquinha": "GUEST ROOM",
+   "lista": "MY QUESTIONS",
+   "digitado": "STOMACH",
+   "cartaoPalavra": "BARIATRIC",
+   "gancho": "IS MY STOMACH THROWN AWAY?",
+   "manga": "SLEEVE: MOST OF IT COMES OUT",
+   "manga-caminho": "THE USUAL ROUTE",
+   "bypass": "BYPASS: SMALL TOP POUCH",
+   "resto": "THE REST STAYS INSIDE",
+   "mas": "CHOSEN WITH YOUR TEAM",
+   "cta": "COMMENT: STOMACH",
+   "aviso": "This video does not replace a medical consultation.",
+   "avisoIA": "Made with AI tools, with human script, direction and review.",
+   "arroba": "@sutureinpixels"
+  }
+ },
+ "modelosNovos": [
+  {
+   "nome": "estomago-bp3d-em-estados",
+   "beats": [
+    "gancho",
+    "depende",
+    "manga",
+    "manga-caminho",
+    "bypass",
+    "bypass-liga",
+    "resto"
+   ],
+   "referenciaVisual": "Estômago do BodyParts3D com esôfago, duodeno e intestino delgado; estados inteiro, manga (tubo + parte que sai), bolsinha + resto. Cortes fechados e lisos, sem sangue nem grampos realistas. Acabamento simples e menta nas linhas.",
+   "tipo": "novo"
+  },
+  {
+   "nome": "alca-do-bypass-em-y",
+   "beats": [
+    "bypass-liga",
+    "resto"
+   ],
+   "referenciaVisual": "Alça de intestino ligada à bolsinha e ramo do resto do estômago + duodeno que se junta mais abaixo. Conferir o desenho nas fontes B1, B4 e B5 antes de modelar.",
+   "tipo": "novo"
+  },
+  {
+   "nome": "mesa-da-lupa-e-folha",
+   "beats": [
+    "gancho",
+    "fecho"
+   ],
+   "referenciaVisual": "Mesa de consultório de blocos, duas cadeiras, folha clara; reaproveitar o cenário de sala onde der.",
+   "tipo": "novo/ajuste"
+  },
+  {
+   "nome": "poses-mesa",
+   "beats": [
+    "gancho",
+    "depende",
+    "e-a-outra",
+    "resto-pergunta",
+    "cta"
+   ],
+   "referenciaVisual": "Nico e Lupa sentados com antebraços apoiados, apontar, recostar; mãos acima do tampo, sem atravessar a mesa.",
+   "tipo": "ajuste"
+  },
+  {
+   "nome": "adesivos-2D-18",
+   "beats": [
+    "gancho",
+    "depende",
+    "piada",
+    "decisao",
+    "cta"
+   ],
+   "referenciaVisual": "Pedido de cirurgia, cartões MANGA/BYPASS, porta com plaquinha e cama vazia, lista de perguntas, caixa de comentário; textos por chave.",
+   "tipo": "novo"
+  }
+ ]
+}

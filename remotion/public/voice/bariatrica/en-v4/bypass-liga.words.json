@@ -1,0 +1,61 @@
+{
+ "text": "Then it's connected straight to a section further down the intestine.",
+ "duration": 3.76,
+ "words": [
+  {
+   "t": 0.0,
+   "d": 0.32,
+   "text": "Then"
+  },
+  {
+   "t": 0.32,
+   "d": 0.24,
+   "text": "it's"
+  },
+  {
+   "t": 0.56,
+   "d": 0.48,
+   "text": "connected"
+  },
+  {
+   "t": 1.04,
+   "d": 0.44,
+   "text": "straight"
+  },
+  {
+   "t": 1.48,
+   "d": 0.12,
+   "text": "to"
+  },
+  {
+   "t": 1.6,
+   "d": 0.32,
+   "text": "a"
+  },
+  {
+   "t": 1.92,
+   "d": 0.32,
+   "text": "section"
+  },
+  {
+   "t": 2.24,
+   "d": 0.4,
+   "text": "further"
+  },
+  {
+   "t": 2.64,
+   "d": 0.2,
+   "text": "down"
+  },
+  {
+   "t": 2.84,
+   "d": 0.12,
+   "text": "the"
+  },
+  {
+   "t": 2.96,
+   "d": 0.8,
+   "text": "intestine."
+  }
+ ]
+}

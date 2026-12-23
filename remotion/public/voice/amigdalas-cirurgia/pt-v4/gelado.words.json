@@ -1,0 +1,61 @@
+{
+ "text": "Agora sim! Gelado alivia: sorvete, picolé, gelatina. Crocante fica pra depois.",
+ "duration": 7.68,
+ "words": [
+  {
+   "t": 0.16,
+   "d": 0.72,
+   "text": "Agora"
+  },
+  {
+   "t": 0.88,
+   "d": 0.8,
+   "text": "sim!"
+  },
+  {
+   "t": 1.68,
+   "d": 0.48,
+   "text": "Gelado"
+  },
+  {
+   "t": 2.16,
+   "d": 0.84,
+   "text": "alivia:"
+  },
+  {
+   "t": 3.0,
+   "d": 0.96,
+   "text": "sorvete,"
+  },
+  {
+   "t": 3.96,
+   "d": 0.68,
+   "text": "picolé,"
+  },
+  {
+   "t": 4.64,
+   "d": 1.12,
+   "text": "gelatina."
+  },
+  {
+   "t": 5.76,
+   "d": 0.72,
+   "text": "Crocante"
+  },
+  {
+   "t": 6.48,
+   "d": 0.32,
+   "text": "fica"
+  },
+  {
+   "t": 6.8,
+   "d": 0.2,
+   "text": "pra"
+  },
+  {
+   "t": 7.0,
+   "d": 0.68,
+   "text": "depois."
+  }
+ ]
+}

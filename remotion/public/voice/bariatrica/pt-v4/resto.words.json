@@ -1,0 +1,71 @@
+{
+ "text": "Continua aí dentro, de lado. A comida só não passa mais por ele.",
+ "duration": 4.64,
+ "words": [
+  {
+   "t": 0.08,
+   "d": 0.48,
+   "text": "Continua"
+  },
+  {
+   "t": 0.56,
+   "d": 0.32,
+   "text": "aí"
+  },
+  {
+   "t": 0.88,
+   "d": 0.56,
+   "text": "dentro,"
+  },
+  {
+   "t": 1.44,
+   "d": 0.12,
+   "text": "de"
+  },
+  {
+   "t": 1.56,
+   "d": 0.76,
+   "text": "lado."
+  },
+  {
+   "t": 2.32,
+   "d": 0.16,
+   "text": "A"
+  },
+  {
+   "t": 2.48,
+   "d": 0.4,
+   "text": "comida"
+  },
+  {
+   "t": 2.88,
+   "d": 0.16,
+   "text": "só"
+  },
+  {
+   "t": 3.04,
+   "d": 0.24,
+   "text": "não"
+  },
+  {
+   "t": 3.28,
+   "d": 0.32,
+   "text": "passa"
+  },
+  {
+   "t": 3.6,
+   "d": 0.24,
+   "text": "mais"
+  },
+  {
+   "t": 3.84,
+   "d": 0.28,
+   "text": "por"
+  },
+  {
+   "t": 4.12,
+   "d": 0.52,
+   "text": "ele."
+  }
+ ]
+}

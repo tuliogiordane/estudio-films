@@ -16,7 +16,9 @@ export type CastId =
   /** Bel v13 (2026-12-10): rosto no estilo da Lupa, irmãs (blender/tia_bel_v13.py). */
   | "bel_v13"
   /** Bel v14 (2026-12-10): rubor pintado na pele (blender/tia_bel_v14.py). */
-  | "bel_v14";
+  | "bel_v14"
+  /** Bel v15 (2026-12-17): depois do parto, sem barriga, vestido ajustado (blender/tia_bel_v15.py; Ep. 22). */
+  | "bel_v15";
 
 type V3 = [number, number, number];
 /** Por osso: [rx,ry,rz] em graus (eixos locais do osso) ou { r: rotação, t: deslocamento em metros nos eixos do modelo

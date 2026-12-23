@@ -1,0 +1,975 @@
+{
+ "_nota": "Decupagem do Ep. 20 (cirurgia das amígdalas, historinha do Pipo; continuação do 19). Nada de voz, imagem, render ou código foi gerado. Tempos ESTIMADOS pelo tamanho da fala (os reais vêm do words.json).",
+ "formato": {
+  "plataformas": [
+   "youtube-shorts",
+   "instagram-reels",
+   "tiktok"
+  ],
+  "largura": 1080,
+  "altura": 1920,
+  "fps": 30,
+  "idiomas": [
+   "pt",
+   "en"
+  ],
+  "duracao_s_est": 78.7
+ },
+ "regras": {
+  "safeZone": "nada essencial abaixo de y 1380",
+  "legenda": "palavra a palavra, y 1240-1350",
+  "chamadas": "alto, y 170-300 (no quadro 0, o título da capa fica em y 330-560)",
+  "hud": "alto à esquerda, y 90-150",
+  "popup": "alto à direita, x 750-1040, y 340-620; só quem o roteiro indica",
+  "capa": "quadro 0 = capa, sem fade: título e assunto centralizados entre y 300 e y 1600 (essencial acima de y 1380)",
+  "sangue": "nenhum; sem bisturi",
+  "movimento": "só humano: nenhuma junta além do real; cotovelo dobra num sentido só; se o gesto não couber, muda a câmera",
+  "bracos": "os dois braços de quem está em cena ficam inteiros e visíveis (ou fora do quadro pela borda), nunca sumindo nem atravessando corpo, roupa, móvel, cama ou mesa",
+  "maosEObjetos": "personagem não segura objeto 3D: adereço é adesivo 2D ou fica apoiado sob a mão aberta (instrumento só nas mãos de luva)",
+  "roupa": "todos vestidos o tempo todo; anatomia só dentro de janela, lente, visor ou maquete à parte",
+  "anatomia": "forma real do BodyParts3D (CC BY 4.0), com o mesmo nível de realismo de órgãos dos vídeos anteriores; o que for feito por nós fica declarado em docs/licencas-modelos.md",
+  "trilha": "sfx/identidade/trilha-a.wav + efeitos de identidade, sem ambiente, -14 LUFS",
+  "planos": "beat acima de 6 s = 2 planos",
+  "crianca": "Pipo sempre de pijama; nada de corpo exposto, injeção, máscara assustadora, bisturi ou corte",
+  "deitado": "Pipo deitado: os DOIS braços por cima do lençol, ao lado do corpo, inteiros em todos os quadros; lençol até o peito; nada atravessa colchão, travesseiro ou lençol; corpo imóvel (só peito e pálpebras)",
+  "pulsoDeLuz": "um só, quando as amígdalas saem da lente e o espaço fica liso (como)"
+ },
+ "animacaoPtEn": {
+  "regra": "mesmo código, cenas e câmeras; só mudam textos (por chave) e áudio. Cada ação começa numa palavra-marca lida do words.json de cada idioma.",
+  "arquivoDeTextos": "na fase de código: src/episodes/amigdalas20/text.ts, a partir do bloco 'textos'. Nenhum texto fixo nas cenas."
+ },
+ "fotografia": {
+  "assinatura": "eixo vertical: tilt e grua (desce até o Pipo deitado, sobe no alívio); caderno sempre zenital; casa em quadros largos e frontais no sofá",
+  "naoUsar": "quarto na altura da cama (ep. 19), mesa de explicação (ep. 18), espelho e órbita (ep. 17)"
+ },
+ "elenco": {
+  "pipo": "pipo_v3, Nandinha, pijama o tempo todo",
+  "lupa": "lupa_v3, Raquel, mãe e médica",
+  "zeca": "zeca_v3, Andre Luiz",
+  "especialista": "só mãos de luva lilás (maos.glb) e lanterninha; nenhum rosto"
+ },
+ "cortes": [
+  {
+   "id": "C1",
+   "nome": "Chegou a sete",
+   "beats": [
+    "gancho",
+    "considerar",
+    "consulta"
+   ],
+   "inicio_s_est": 0.0,
+   "fim_s_est": 18.1
+  },
+  {
+   "id": "C2",
+   "nome": "Dorme e não sente",
+   "beats": [
+    "medo",
+    "anestesia",
+    "como"
+   ],
+   "inicio_s_est": 18.1,
+   "fim_s_est": 34.3
+  },
+  {
+   "id": "C3",
+   "nome": "Em casa",
+   "beats": [
+    "recuperacao",
+    "premio",
+    "gelado",
+    "piada-zeca"
+   ],
+   "inicio_s_est": 34.3,
+   "fim_s_est": 54.5
+  },
+  {
+   "id": "C4",
+   "nome": "O aviso e o tchau",
+   "beats": [
+    "alerta",
+    "fim",
+    "cta",
+    "fecho",
+    "cartao-final"
+   ],
+   "inicio_s_est": 54.5,
+   "fim_s_est": 78.7
+  }
+ ],
+ "beats": [
+  {
+   "id": "gancho",
+   "corte": "C1",
+   "fala_ref": "02-roteiro.json#gancho",
+   "quemFala": "pipo",
+   "callout": {
+    "chave": "gancho",
+    "posicao": "capa, y 330-560"
+   },
+   "popup": null,
+   "hud": null,
+   "medidor": null,
+   "adesivos": [
+    "paginaCaderno7"
+   ],
+   "planos": [
+    {
+     "id": "1",
+     "plano": "PP do Pipo com o caderno aberto apoiado nas pernas",
+     "angulo": "plongée 30°",
+     "movimento": "quadro 0 parado 1 s; depois tilt curto do caderno ao rosto",
+     "emCena": [
+      "pipo"
+     ],
+     "acao": "CAPA. Pipo de pijama, sentado, mãos abertas apoiadas nas bordas do caderno; o sétimo tracinho já marcado e a marca '7 num ano' acesa; olhar preocupado para a câmera. Pergunta inteira no alto.",
+     "porque": "Número, medo e pergunta no mesmo quadro.",
+     "transicaoSaida": "corte seco",
+     "sfx": [
+      "identidade/trilha-a",
+      "identidade/marca"
+     ],
+     "entra_na_palavra": null,
+     "popup": null,
+     "inicio_s_est": 0.0,
+     "fim_s_est": 4.8,
+     "duracao_s_est": 4.8
+    }
+   ]
+  },
+  {
+   "id": "considerar",
+   "corte": "C1",
+   "fala_ref": "02-roteiro.json#considerar",
+   "quemFala": "lupa",
+   "callout": {
+    "chave": "considerar",
+    "posicao": "alto, y 170-300"
+   },
+   "popup": null,
+   "hud": "etapa1",
+   "medidor": null,
+   "adesivos": [],
+   "planos": [
+    {
+     "id": "2",
+     "plano": "PD da página e da mão da Lupa",
+     "angulo": "zenital",
+     "movimento": "estático",
+     "emCena": [
+      "lupa"
+     ],
+     "acao": "A mão aberta da Lupa entra e pousa sobre o caderno, que fecha (animação da capa) sobre a mesinha.",
+     "porque": "Fechar o caderno marca o fim da contagem.",
+     "transicaoSaida": "tilt para cima",
+     "sfx": [
+      "tap"
+     ],
+     "entra_na_palavra": null,
+     "popup": null,
+     "inicio_s_est": 4.8,
+     "fim_s_est": 7.8,
+     "duracao_s_est": 3.0
+    },
+    {
+     "id": "3",
+     "plano": "PA da Lupa e do Pipo diante da porta do consultório",
+     "angulo": "nível do olhar",
+     "movimento": "tilt para cima até a porta e para",
+     "emCena": [
+      "lupa",
+      "pipo"
+     ],
+     "acao": "Lupa de mão aberta, calma, ao lado do Pipo; atrás, a porta do consultório com um estetoscópio desenhado.",
+     "porque": "A porta mostra que antes da cirurgia vem a avaliação.",
+     "transicaoSaida": "corte seco",
+     "sfx": [
+      "whoosh-low"
+     ],
+     "entra_na_palavra": {
+      "pt": "avalia",
+      "en": "checks"
+     },
+     "popup": null,
+     "inicio_s_est": 7.8,
+     "fim_s_est": 10.9,
+     "duracao_s_est": 3.1
+    }
+   ]
+  },
+  {
+   "id": "consulta",
+   "corte": "C1",
+   "fala_ref": "02-roteiro.json#consulta",
+   "quemFala": "lupa",
+   "callout": {
+    "chave": "consulta",
+    "posicao": "alto, y 170-300"
+   },
+   "popup": null,
+   "hud": null,
+   "medidor": null,
+   "adesivos": [],
+   "planos": [
+    {
+     "id": "4",
+     "plano": "PD do caderno nas mãos de luva",
+     "angulo": "zenital",
+     "movimento": "estático; a página vira e os tracinhos acendem um a um",
+     "emCena": [],
+     "acao": "Duas mãos de luva lilás folheiam o caderno sobre o balcão; cada tracinho acende.",
+     "porque": "Conferir as crises é a ação.",
+     "transicaoSaida": "corte seco",
+     "sfx": [
+      "tick"
+     ],
+     "entra_na_palavra": null,
+     "popup": null,
+     "inicio_s_est": 10.9,
+     "fim_s_est": 14.5,
+     "duracao_s_est": 3.6
+    },
+    {
+     "id": "5",
+     "plano": "OTS por trás da mão da especialista, PP do Pipo sentado na maca",
+     "angulo": "nível do olhar do Pipo",
+     "movimento": "dolly in de 4% e para",
+     "emCena": [
+      "pipo",
+      "lupa"
+     ],
+     "acao": "A lanterninha ilumina a boca aberta (luz suave, sem tocar, sem palito); depois Lupa e Pipo trocam um aceno de cabeça.",
+     "porque": "Exame e decisão no mesmo eixo.",
+     "transicaoSaida": "corte seco",
+     "sfx": [
+      "identidade/rotulo"
+     ],
+     "entra_na_palavra": {
+      "pt": "examina",
+      "en": "examines"
+     },
+     "popup": null,
+     "inicio_s_est": 14.5,
+     "fim_s_est": 18.1,
+     "duracao_s_est": 3.6
+    }
+   ]
+  },
+  {
+   "id": "medo",
+   "corte": "C2",
+   "fala_ref": "02-roteiro.json#medo",
+   "quemFala": "pipo",
+   "callout": null,
+   "popup": null,
+   "hud": null,
+   "medidor": null,
+   "adesivos": [],
+   "planos": [
+    {
+     "id": "6",
+     "plano": "PM do Pipo sentado na maca com travesseiro no colo",
+     "angulo": "plongée 25°",
+     "movimento": "estático",
+     "emCena": [
+      "pipo"
+     ],
+     "acao": "Mãos abertas apoiadas sobre o travesseiro; ombros um pouco encolhidos; sobrancelhas de preocupação.",
+     "porque": "De cima, ele parece pequeno; o medo é acolhido na fala seguinte.",
+     "transicaoSaida": "grua descendo",
+     "sfx": [
+      "pop"
+     ],
+     "entra_na_palavra": null,
+     "popup": null,
+     "inicio_s_est": 18.1,
+     "fim_s_est": 20.7,
+     "duracao_s_est": 2.6
+    }
+   ]
+  },
+  {
+   "id": "anestesia",
+   "corte": "C2",
+   "fala_ref": "02-roteiro.json#anestesia",
+   "quemFala": "lupa",
+   "callout": {
+    "chave": "anestesia",
+    "posicao": "alto, y 170-300"
+   },
+   "popup": null,
+   "hud": "etapa2",
+   "medidor": null,
+   "adesivos": [
+    "estrelasSono"
+   ],
+   "planos": [
+    {
+     "id": "7",
+     "plano": "PI do Pipo deitado na mesa, mãos de luva ao fundo desfocadas",
+     "angulo": "plongée 60°",
+     "movimento": "grua: desce devagar até o rosto e para",
+     "emCena": [
+      "pipo"
+     ],
+     "acao": "Pipo deitado, lençol até o peito, os dois braços por cima; sorriso calmo. As mãos de luva ficam paradas, sem instrumento.",
+     "porque": "A descida acompanha o adormecer.",
+     "transicaoSaida": "continuidade",
+     "sfx": [
+      "whoosh-low"
+     ],
+     "entra_na_palavra": null,
+     "popup": null,
+     "inicio_s_est": 20.7,
+     "fim_s_est": 23.7,
+     "duracao_s_est": 3.0
+    },
+    {
+     "id": "8",
+     "plano": "PP do rosto do Pipo no travesseiro",
+     "angulo": "zenital",
+     "movimento": "estático; luz baixa um pouco",
+     "emCena": [
+      "pipo"
+     ],
+     "acao": "Pálpebras fecham devagar, sorriso fica; estrelinhas 2D de sono sobem pela lateral.",
+     "porque": "Rosto tranquilo diz 'não sente nada'.",
+     "transicaoSaida": "zoom para dentro da lente",
+     "sfx": [
+      "chime",
+      "identidade/zoom-entra"
+     ],
+     "entra_na_palavra": {
+      "pt": "dorme",
+      "en": "sleep"
+     },
+     "popup": null,
+     "inicio_s_est": 23.7,
+     "fim_s_est": 26.7,
+     "duracao_s_est": 3.0
+    }
+   ]
+  },
+  {
+   "id": "como",
+   "corte": "C2",
+   "fala_ref": "02-roteiro.json#como",
+   "quemFala": "lupa",
+   "callout": {
+    "chave": "como",
+    "posicao": "alto, y 170-300"
+   },
+   "popup": null,
+   "hud": null,
+   "medidor": null,
+   "adesivos": [
+    "casinha"
+   ],
+   "planos": [
+    {
+     "id": "9",
+     "plano": "PD dentro da lente: fundo da boca",
+     "angulo": "frontal (POV da Lupa)",
+     "movimento": "push-in de 4%",
+     "emCena": [],
+     "acao": "Palato, úvula, língua e as duas amígdalas realistas com contorno menta.",
+     "porque": "Mostra o que sai, no lugar certo.",
+     "transicaoSaida": "continuidade",
+     "sfx": [
+      "identidade/rotulo"
+     ],
+     "entra_na_palavra": null,
+     "popup": null,
+     "inicio_s_est": 26.7,
+     "fim_s_est": 29.2,
+     "duracao_s_est": 2.5
+    },
+    {
+     "id": "10",
+     "plano": "PD dentro da lente",
+     "angulo": "frontal",
+     "movimento": "estático",
+     "emCena": [],
+     "acao": "As amígdalas apagam e deslizam para a frente, pela abertura da boca, até sair da lente; a mucosa fica lisa e rosada. Único pulso de luz. Sem instrumento, sem ferida.",
+     "porque": "Câmera parada para comparar antes e depois.",
+     "transicaoSaida": "zoom para fora",
+     "sfx": [
+      "identidade/pulso"
+     ],
+     "entra_na_palavra": {
+      "pt": "saem",
+      "en": "come out"
+     },
+     "popup": null,
+     "inicio_s_est": 29.2,
+     "fim_s_est": 31.7,
+     "duracao_s_est": 2.5
+    },
+    {
+     "id": "11",
+     "plano": "PP do Pipo dormindo, de lado",
+     "angulo": "nível da mesa",
+     "movimento": "grua sobe devagar",
+     "emCena": [
+      "pipo"
+     ],
+     "acao": "Pescoço limpo, sem marca; uma casinha 2D aparece no alto.",
+     "porque": "Por fora nada muda; a subida leva para casa.",
+     "transicaoSaida": "corte seco",
+     "sfx": [
+      "identidade/zoom-sai",
+      "pop"
+     ],
+     "entra_na_palavra": {
+      "pt": "arranhão",
+      "en": "scratch"
+     },
+     "popup": null,
+     "inicio_s_est": 31.7,
+     "fim_s_est": 34.3,
+     "duracao_s_est": 2.6
+    }
+   ]
+  },
+  {
+   "id": "recuperacao",
+   "corte": "C3",
+   "fala_ref": "02-roteiro.json#recuperacao",
+   "quemFala": "lupa",
+   "callout": {
+    "chave": "recuperacao",
+    "posicao": "alto, y 170-300"
+   },
+   "popup": null,
+   "hud": "etapa3",
+   "medidor": null,
+   "adesivos": [
+    "copoAgua"
+   ],
+   "planos": [
+    {
+     "id": "12",
+     "plano": "PC do sofá, Pipo sentado com cobertor e Lupa ao lado",
+     "angulo": "nível do olhar, frontal",
+     "movimento": "tilt de cima para o sofá e para",
+     "emCena": [
+      "pipo",
+      "lupa"
+     ],
+     "acao": "Pipo recostado, braços por cima do cobertor, uma mão na lateral do pescoço com o cotovelo junto do corpo; careta leve.",
+     "porque": "Casa e desconforto pequeno, sem drama.",
+     "transicaoSaida": "continuidade",
+     "sfx": [
+      "tap"
+     ],
+     "entra_na_palavra": null,
+     "popup": null,
+     "inicio_s_est": 34.3,
+     "fim_s_est": 37.3,
+     "duracao_s_est": 3.0
+    },
+    {
+     "id": "13",
+     "plano": "PM do Pipo no sofá",
+     "angulo": "nível dos olhos do Pipo",
+     "movimento": "estático",
+     "emCena": [
+      "pipo"
+     ],
+     "acao": "Copo de água 2D se enche ao lado; Pipo sorri um pouco.",
+     "porque": "A bebida é a ação que ajuda.",
+     "transicaoSaida": "corte seco",
+     "sfx": [
+      "drip"
+     ],
+     "entra_na_palavra": {
+      "pt": "Beber",
+      "en": "Drinking"
+     },
+     "popup": null,
+     "inicio_s_est": 37.3,
+     "fim_s_est": 40.4,
+     "duracao_s_est": 3.1
+    }
+   ]
+  },
+  {
+   "id": "premio",
+   "corte": "C3",
+   "fala_ref": "02-roteiro.json#premio",
+   "quemFala": "pipo",
+   "callout": null,
+   "popup": null,
+   "hud": null,
+   "medidor": null,
+   "adesivos": [],
+   "planos": [
+    {
+     "id": "14",
+     "plano": "PP do Pipo",
+     "angulo": "contra-plongée leve (5°)",
+     "movimento": "push-in de 3%",
+     "emCena": [
+      "pipo"
+     ],
+     "acao": "Olhos brilhando, mãos juntas sobre o cobertor, perto do peito.",
+     "porque": "A esperança cresce no quadro.",
+     "transicaoSaida": "corte seco",
+     "sfx": [
+      "pop"
+     ],
+     "entra_na_palavra": null,
+     "popup": null,
+     "inicio_s_est": 40.4,
+     "fim_s_est": 43.0,
+     "duracao_s_est": 2.6
+    }
+   ]
+  },
+  {
+   "id": "gelado",
+   "corte": "C3",
+   "fala_ref": "02-roteiro.json#gelado",
+   "quemFala": "lupa",
+   "callout": {
+    "chave": "gelado",
+    "posicao": "alto, y 170-300"
+   },
+   "popup": null,
+   "hud": null,
+   "medidor": null,
+   "adesivos": [
+    "picole",
+    "sorvete",
+    "gelatina",
+    "salgadinho"
+   ],
+   "planos": [
+    {
+     "id": "15",
+     "plano": "PC do sofá com espaço livre no alto",
+     "angulo": "nível do olhar",
+     "movimento": "dolly out de 6% abrindo espaço",
+     "emCena": [
+      "pipo",
+      "lupa"
+     ],
+     "acao": "Picolé, sorvete e gelatina 2D entram um a um acima do sofá; Lupa aponta com a mão aberta.",
+     "porque": "Três opções lidas em fila.",
+     "transicaoSaida": "continuidade",
+     "sfx": [
+      "pop",
+      "identidade/rotulo"
+     ],
+     "entra_na_palavra": null,
+     "popup": null,
+     "inicio_s_est": 43.0,
+     "fim_s_est": 46.5,
+     "duracao_s_est": 3.5
+    },
+    {
+     "id": "16",
+     "plano": "PD dos adesivos sobre a mesinha",
+     "angulo": "zenital",
+     "movimento": "estático",
+     "emCena": [],
+     "acao": "O salgadinho crocante 2D ganha a plaquinha 'DEPOIS'.",
+     "porque": "A exceção fica sozinha no quadro.",
+     "transicaoSaida": "corte seco",
+     "sfx": [
+      "tick"
+     ],
+     "entra_na_palavra": {
+      "pt": "Crocante",
+      "en": "Crunchy"
+     },
+     "popup": null,
+     "inicio_s_est": 46.5,
+     "fim_s_est": 49.9,
+     "duracao_s_est": 3.4
+    }
+   ]
+  },
+  {
+   "id": "piada-zeca",
+   "corte": "C3",
+   "fala_ref": "02-roteiro.json#piada-zeca",
+   "quemFala": "zeca",
+   "callout": null,
+   "popup": null,
+   "hud": null,
+   "medidor": null,
+   "adesivos": [
+    "interrogacao"
+   ],
+   "planos": [
+    {
+     "id": "17",
+     "plano": "PI do Zeca no batente da sala",
+     "angulo": "contra-plongée leve (visto do sofá)",
+     "movimento": "whip pan do sofá até a porta e para",
+     "emCena": [
+      "zeca"
+     ],
+     "acao": "Zeca olha para os gelados com olhão e um adesivo de interrogação; mão aberta estendida com o cotovelo dobrado.",
+     "porque": "A entrada rápida dá o tempo da piada.",
+     "transicaoSaida": "whip pan de volta",
+     "sfx": [
+      "whoosh",
+      "pop"
+     ],
+     "entra_na_palavra": null,
+     "popup": null,
+     "inicio_s_est": 49.9,
+     "fim_s_est": 54.5,
+     "duracao_s_est": 4.6
+    }
+   ]
+  },
+  {
+   "id": "alerta",
+   "corte": "C4",
+   "fala_ref": "02-roteiro.json#alerta",
+   "quemFala": "lupa",
+   "callout": {
+    "chave": "alerta",
+    "posicao": "alto, y 170-300"
+   },
+   "popup": null,
+   "hud": "etapa4",
+   "medidor": null,
+   "adesivos": [
+    "cartaoAlerta"
+   ],
+   "planos": [
+    {
+     "id": "18",
+     "plano": "PM da Lupa",
+     "angulo": "nível do olhar",
+     "movimento": "estático",
+     "emCena": [
+      "lupa"
+     ],
+     "acao": "Lupa séria e tranquila, mão aberta à frente.",
+     "porque": "Olho no olho para o único aviso.",
+     "transicaoSaida": "continuidade",
+     "sfx": [
+      "beep"
+     ],
+     "entra_na_palavra": null,
+     "popup": null,
+     "inicio_s_est": 54.5,
+     "fim_s_est": 58.0,
+     "duracao_s_est": 3.5
+    },
+    {
+     "id": "19",
+     "plano": "cartão 2D em tela cheia",
+     "angulo": "2D frontal",
+     "movimento": "estático; a setinha se desenha",
+     "emCena": [],
+     "acao": "Gotinha vermelha lisa (ícone, não sangue), '2 SEMANAS' e seta para um hospital desenhado.",
+     "porque": "Informação limpa, sem susto.",
+     "transicaoSaida": "corte seco",
+     "sfx": [
+      "identidade/rotulo"
+     ],
+     "entra_na_palavra": {
+      "pt": "sangue",
+      "en": "blood"
+     },
+     "popup": null,
+     "inicio_s_est": 58.0,
+     "fim_s_est": 61.6,
+     "duracao_s_est": 3.6
+    }
+   ]
+  },
+  {
+   "id": "fim",
+   "corte": "C4",
+   "fala_ref": "02-roteiro.json#fim",
+   "quemFala": "pipo",
+   "callout": null,
+   "popup": null,
+   "hud": null,
+   "medidor": null,
+   "adesivos": [
+    "picole"
+   ],
+   "planos": [
+    {
+     "id": "20",
+     "plano": "PD da última página do caderno",
+     "angulo": "zenital",
+     "movimento": "estático; depois tilt curto para o rosto",
+     "emCena": [
+      "pipo"
+     ],
+     "acao": "Adesivo de picolé pipoca na página sob a mão aberta do Pipo; ele levanta a outra mão e acena.",
+     "porque": "O caderno fecha o fio da história.",
+     "transicaoSaida": "tilt para cima",
+     "sfx": [
+      "pop",
+      "chime"
+     ],
+     "entra_na_palavra": null,
+     "popup": null,
+     "inicio_s_est": 61.6,
+     "fim_s_est": 65.7,
+     "duracao_s_est": 4.1
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "corte": "C4",
+   "fala_ref": "02-roteiro.json#cta",
+   "quemFala": "zeca",
+   "callout": {
+    "chave": "cta",
+    "posicao": "alto, y 170-300"
+   },
+   "popup": null,
+   "hud": null,
+   "medidor": null,
+   "adesivos": [
+    "caixaComentario",
+    "picole"
+   ],
+   "planos": [
+    {
+     "id": "21",
+     "plano": "PM do Zeca ao lado do sofá",
+     "angulo": "nível do olhar",
+     "movimento": "estático",
+     "emCena": [
+      "zeca"
+     ],
+     "acao": "Zeca aponta para cima, para a caixa de comentário 2D com SORVETE; o picolé é adesivo 2D junto da outra mão aberta.",
+     "porque": "O gesto leva o olho à caixa.",
+     "transicaoSaida": "corte seco",
+     "sfx": [
+      "pop",
+      "ding"
+     ],
+     "entra_na_palavra": null,
+     "popup": null,
+     "inicio_s_est": 65.7,
+     "fim_s_est": 70.7,
+     "duracao_s_est": 5.0
+    }
+   ]
+  },
+  {
+   "id": "fecho",
+   "corte": "C4",
+   "fala_ref": "02-roteiro.json#fecho",
+   "quemFala": "lupa",
+   "callout": {
+    "chave": "aviso",
+    "posicao": "alto, y 150-260"
+   },
+   "popup": null,
+   "hud": null,
+   "medidor": null,
+   "adesivos": [],
+   "planos": [
+    {
+     "id": "22",
+     "plano": "PC da sala: Lupa na frente, Pipo no sofá atrás, Zeca ao lado",
+     "angulo": "nível do olhar",
+     "movimento": "grua sobe e afasta devagar",
+     "emCena": [
+      "lupa",
+      "pipo",
+      "zeca"
+     ],
+     "acao": "Lupa acena com a lupa; Pipo descansa com os braços sobre o cobertor. Aviso no alto.",
+     "porque": "A subida encerra o eixo vertical.",
+     "transicaoSaida": "corte seco",
+     "sfx": [
+      "identidade/zoom-sai"
+     ],
+     "entra_na_palavra": null,
+     "popup": null,
+     "inicio_s_est": 70.7,
+     "fim_s_est": 75.9,
+     "duracao_s_est": 5.2
+    }
+   ]
+  },
+  {
+   "id": "cartao-final",
+   "corte": "C4",
+   "fala_ref": null,
+   "quemFala": null,
+   "callout": null,
+   "popup": null,
+   "hud": null,
+   "medidor": null,
+   "adesivos": [
+    "cartaoFinal"
+   ],
+   "planos": [
+    {
+     "id": "23",
+     "plano": "cartão 2D em tela cheia",
+     "angulo": "2D frontal",
+     "movimento": "estático; palavra digitada letra a letra",
+     "emCena": [],
+     "acao": "Palavra AMÍGDALAS / TONSILS, sublinhado menta ondulado, linha branca, @ do canal e aviso de IA; fade suave para preto.",
+     "porque": "Fecha a identidade e traz o aviso de IA.",
+     "transicaoSaida": "fade para preto",
+     "sfx": [
+      "type",
+      "identidade/marca"
+     ],
+     "entra_na_palavra": null,
+     "popup": null,
+     "inicio_s_est": 75.9,
+     "fim_s_est": 78.7,
+     "duracao_s_est": 2.8
+    }
+   ]
+  }
+ ],
+ "textos": {
+  "pt": {
+   "etapa1": "1/4 · Consulta",
+   "etapa2": "2/4 · Cirurgia",
+   "etapa3": "3/4 · Em casa",
+   "etapa4": "4/4 · Aviso",
+   "regua7": "7 NUM ANO",
+   "depois": "DEPOIS",
+   "hospital": "HOSPITAL",
+   "digitado": "SORVETE",
+   "gancho": "SETE CRISES. E AGORA?",
+   "considerar": "PENSAR, NÃO OBRIGAR",
+   "consulta": "DECISÃO EM FAMÍLIA",
+   "anestesia": "ANESTESIA: DORME E NÃO SENTE",
+   "como": "SAEM PELA BOCA",
+   "recuperacao": "BEBER BASTANTE",
+   "gelado": "GELADO ALIVIA",
+   "alerta": "SANGUE VERMELHO: HOSPITAL JÁ",
+   "cta": "COMENTE: SORVETE",
+   "cartaoPalavra": "AMÍGDALAS",
+   "aviso": "Este vídeo não substitui consulta médica.",
+   "avisoIA": "Vídeo produzido com ferramentas de IA, com roteiro, direção e revisão humanos.",
+   "arroba": "@suturaempixel"
+  },
+  "en": {
+   "etapa1": "1/4 · Check-up",
+   "etapa2": "2/4 · Surgery",
+   "etapa3": "3/4 · At home",
+   "etapa4": "4/4 · Warning",
+   "regua7": "7 IN A YEAR",
+   "depois": "LATER",
+   "hospital": "HOSPITAL",
+   "digitado": "ICE CREAM",
+   "gancho": "SEVEN. NOW WHAT?",
+   "considerar": "CONSIDER, NOT AUTOMATIC",
+   "consulta": "A FAMILY DECISION",
+   "anestesia": "ANESTHESIA: ASLEEP, NO PAIN",
+   "como": "OUT THROUGH THE MOUTH",
+   "recuperacao": "DRINK PLENTY",
+   "gelado": "COLD SOOTHES",
+   "alerta": "BRIGHT RED BLOOD: GO NOW",
+   "cta": "COMMENT: ICE CREAM",
+   "cartaoPalavra": "TONSILS",
+   "aviso": "This video does not replace a medical consultation.",
+   "avisoIA": "Made with AI tools, with human script, direction and review.",
+   "arroba": "@sutureinpixels"
+  }
+ },
+ "modelosNovos": [
+  {
+   "nome": "garganta-amigdalas-saida",
+   "beats": [
+    "como"
+   ],
+   "referenciaVisual": "Reaproveitar public/modelos/amigdalas19/garganta.glb (palato, úvula, língua, mandíbula; BodyParts3D) e as amígdalas feitas no Ep. 19. Ajustar: estado com amígdalas, saída pela boca sem atravessar língua ou palato, e loja amigdaliana lisa e fechada depois.",
+   "tipo": "ajuste"
+  },
+  {
+   "nome": "caderno-sete",
+   "beats": [
+    "gancho",
+    "considerar",
+    "consulta",
+    "fim"
+   ],
+   "referenciaVisual": "Caderno do Ep. 19 com sete tracinhos e selos, régua '7 num ano', capa que fecha, última página com o adesivo.",
+   "tipo": "ajuste"
+  },
+  {
+   "nome": "consultorio-20",
+   "beats": [
+    "considerar",
+    "consulta",
+    "medo"
+   ],
+   "referenciaVisual": "Porta, maca e balcão de blocos; reaproveitar cenario_sala_v1 onde der. Travesseiro no colo do Pipo.",
+   "tipo": "novo/ajuste"
+  },
+  {
+   "nome": "lanterninha",
+   "beats": [
+    "consulta"
+   ],
+   "referenciaVisual": "Lanterna pequena de exame, segura só pela mão de luva (maos.glb).",
+   "tipo": "novo"
+  },
+  {
+   "nome": "mesa-cirurgica-crianca",
+   "beats": [
+    "anestesia",
+    "como"
+   ],
+   "referenciaVisual": "Mesa, travesseiro e lençol na medida do pipo_v3, luz redonda suave; base em kit_maca e kit_centro_cirurgico.",
+   "tipo": "ajuste"
+  },
+  {
+   "nome": "pipo-deitado-e-pijama",
+   "beats": [
+    "gancho",
+    "anestesia",
+    "como",
+    "recuperacao",
+    "fim"
+   ],
+   "referenciaVisual": "Pose deitada com braços sobre o lençol, olhos fechando, sorriso; roupa de pijama por tint.",
+   "tipo": "ajuste"
+  },
+  {
+   "nome": "sofa-casa",
+   "beats": [
+    "recuperacao",
+    "premio",
+    "gelado",
+    "piada-zeca",
+    "fim",
+    "cta",
+    "fecho"
+   ],
+   "referenciaVisual": "Sofá com cobertor, mesinha e batente de porta, estilo de bloco; cobertor moldado para não ser atravessado pelos braços e pernas.",
+   "tipo": "novo"
+  },
+  {
+   "nome": "adesivos-2D-20",
+   "beats": [
+    "gancho",
+    "anestesia",
+    "como",
+    "recuperacao",
+    "gelado",
+    "piada-zeca",
+    "alerta",
+    "fim",
+    "cta"
+   ],
+   "referenciaVisual": "Estrelas de sono, casinha, copo que enche, picolé, sorvete, gelatina, salgadinho com plaquinha, interrogação, cartão de alerta, caixa de comentário; textos por chave.",
+   "tipo": "novo"
+  }
+ ]
+}

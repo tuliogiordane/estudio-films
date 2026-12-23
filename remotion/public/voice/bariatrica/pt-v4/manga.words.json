@@ -1,0 +1,76 @@
+{
+ "text": "Na manga, a maior parte do estômago é retirada, e sobra um tubo fininho.",
+ "duration": 5.2,
+ "words": [
+  {
+   "t": 0.16,
+   "d": 0.16,
+   "text": "Na"
+  },
+  {
+   "t": 0.32,
+   "d": 0.68,
+   "text": "manga,"
+  },
+  {
+   "t": 1.0,
+   "d": 0.12,
+   "text": "a"
+  },
+  {
+   "t": 1.12,
+   "d": 0.4,
+   "text": "maior"
+  },
+  {
+   "t": 1.52,
+   "d": 0.32,
+   "text": "parte"
+  },
+  {
+   "t": 1.84,
+   "d": 0.2,
+   "text": "do"
+  },
+  {
+   "t": 2.04,
+   "d": 0.4,
+   "text": "estômago"
+  },
+  {
+   "t": 2.44,
+   "d": 0.12,
+   "text": "é"
+  },
+  {
+   "t": 2.56,
+   "d": 0.88,
+   "text": "retirada,"
+  },
+  {
+   "t": 3.44,
+   "d": 0.12,
+   "text": "e"
+  },
+  {
+   "t": 3.56,
+   "d": 0.36,
+   "text": "sobra"
+  },
+  {
+   "t": 3.92,
+   "d": 0.16,
+   "text": "um"
+  },
+  {
+   "t": 4.08,
+   "d": 0.24,
+   "text": "tubo"
+  },
+  {
+   "t": 4.32,
+   "d": 0.88,
+   "text": "fininho."
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "text": "Virou quarto de hóspedes... sem hóspede!",
+ "duration": 3.28,
+ "words": [
+  {
+   "t": 0.24,
+   "d": 0.44,
+   "text": "Virou"
+  },
+  {
+   "t": 0.68,
+   "d": 0.36,
+   "text": "quarto"
+  },
+  {
+   "t": 1.04,
+   "d": 0.16,
+   "text": "de"
+  },
+  {
+   "t": 1.2,
+   "d": 0.96,
+   "text": "hóspedes..."
+  },
+  {
+   "t": 2.16,
+   "d": 0.32,
+   "text": "sem"
+  },
+  {
+   "t": 2.48,
+   "d": 0.8,
+   "text": "hóspede!"
+  }
+ ]
+}

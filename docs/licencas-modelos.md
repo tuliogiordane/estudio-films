@@ -48,3 +48,31 @@
 - **Ep. 12** → `remotion/public/modelos/hernia12/bacia.glb` (+ `bacia.json`), no corpo do Pipo (`pipo_v3`): ossos do quadril (FJ3152 D, FJ3288 E), sacro (FJ3393), vértebras L4 e L5 (FJ3165, FJ3168), oblíquo externo (FJ1452 e o espelho FJ1452M; no GLB, mas escondido no vídeo), jejuno e íleo (FJ2606 a FJ2628, FJ2574 a FJ2605 menos FJ2599), ceco e cólon (FJ2599, FJ2566, FJ2572, FJ2567, FJ2571).
   - Feitos por nós: parede de blocos (parede da barriga), canal inguinal, portinha, alça bege, ponto menta. Sem genitais: o recorte termina acima deles.
 - Crédito na descrição dos três vídeos (PT e EN): "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+
+## BodyParts3D nos Eps. 18 (Bariátrica), 19 (Amígdalas) e 11 (Prótese de joelho)
+- Mesma fonte e licença acima (CC BY 4.0, © The Database Center for Life Science). Peças extraídas em 2026-12-17 do `partof_BP3D_4.0_obj_99.zip` já baixado (originais fora do repositório, em `_baixados/bp3d/obj/lote18_19_11/`).
+- Gerado por `remotion/scripts/blender/lote_18_19_11_bp3d.py` (modos `bariatrica18`, `amigdalas19`, `joelho11`): malhas decimadas; cortes e peças derivadas feitos por nós no Blender.
+- **Ep. 18** → `remotion/public/modelos/bariatrica18/estomago.glb` (+ `estomago.json`), modelo solto (fora do corpo): estômago (FJ2564), esôfago (FJ2563; cortado 75 mm acima da cárdia), duodeno (FJ2573).
+  - Derivados do estômago por nós: a manga (corte ao longo da pequena curvatura), a parte que sai, a bolsinha do bypass e o resto do estômago.
+  - Feitos por nós (não são BodyParts3D): jejuno, alça em Y (alça da bolsinha, ramo do duodeno e canal comum), bolinhas de comida, linha menta de corte.
+- **Ep. 19** → `remotion/public/modelos/amigdalas19/garganta.glb` (+ `garganta.json`), diorama da boca: língua (FJ2761), palato mole (FJ2748, FJ2760; FJ2741 e FJ2753 extraídos mas fora do GLB final), úvula (FJ2762), mandíbula (FJ3289; no GLB, não usada no vídeo).
+  - Feitos por nós: as amígdalas palatinas (o BodyParts3D 4.0 não tem), parede do fundo da garganta, céu da boca duro, lábios e dentes, perfil da passagem de ar e o fio menta do ar.
+- **Ep. 11** → `remotion/public/modelos/joelho11/joelho.glb` (+ `joelho.json`), no joelho direito da Vó Nena (`nena_v4`): fêmur direito (FJ3365; cortado 150 mm acima da articulação), tíbia direita (FJ3387), fíbula direita (FJ3366), patela direita (FJ3381).
+  - Derivados por nós: tíbia cortada e a fatia de cima que sai.
+  - Feitos por nós: cartilagem (lisa e gasta), capa de metal do fêmur, bandeja de metal da tíbia, plástico do meio.
+- Crédito na descrição dos três vídeos (PT e EN): "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+
+## BodyParts3D nos Eps. 20 (Amígdalas, a cirurgia), 21 (Ponte de safena) e 22 (Rinoplastia)
+- Mesma fonte e licença acima (CC BY 4.0, © The Database Center for Life Science). Peças extraídas em 2026-12-17 do `partof_BP3D_4.0_obj_99.zip` e do `isa_BP3D_4.0_obj_99.zip` já baixados (originais fora do repositório, em `_baixados/bp3d/obj/lote20_21_22/`; o coração reaproveita `_baixados/bp3d/obj/lote/`).
+- Gerado por `remotion/scripts/blender/lote_20_21_22_bp3d.py` (modos `coracao21`, `perna21`, `nariz22`): malhas decimadas; cortes e deformações feitos por nós no Blender.
+- **Ep. 20** → reaproveita `remotion/public/modelos/amigdalas19/garganta.glb` do Ep. 19 (língua FJ2761, palato mole FJ2748/FJ2760, úvula FJ2762). Nenhuma peça nova.
+  - Feitos por nós: amígdalas em forma de amêndoa com criptas, o caminho de saída pela boca, o leito liso e fechado depois.
+- **Ep. 21** → `remotion/public/modelos/ponte21/coracao.glb` (+ `coracao.json`), maquete do coração: peças do conceito "heart" (envelope de 5 mm feito por nós), artérias coronárias (FMA50040, FMA50039, descendente anterior FMA3862, tronco FJ2737), veias cardíacas (FJ2655, FJ2656, FJ2724, FJ2727, FJ2728, FJ2729, FJ2731), aorta (FJ3413, FJ3411), tronco pulmonar (FJ2966), veia cava superior (FJ3645).
+  - Derivados por nós: a descendente anterior estreitada (estado "artéria estreita") e os vasos empurrados para fora do envelope do músculo.
+  - Feitos por nós: a ponte (enxerto) da aorta até a descendente anterior, a placa, as bolinhas do sangue, o carrinho e a cancela.
+- **Ep. 21** → `remotion/public/modelos/ponte21/perna.glb` (+ `perna.json`), na perna direita da Vó Nena (`nena_v4`): fêmur direito (FJ3365), patela direita (FJ3381), tíbia direita (FJ3387), fíbula direita (FJ3366), veia safena magna direita (FJ2145), veia femoral direita (FJ2144), veia poplítea direita (FJ2171).
+  - Derivados por nós: veias engrossadas para ler na lente, cortadas no tornozelo, na virilha e no joelho; o trecho da coxa que "sai".
+- **Ep. 22** → `remotion/public/modelos/rinoplastia22/nariz.glb` (+ `nariz.json`), diorama do nariz: cartilagem do septo (FJ2557), vômer (FJ3395), lâmina perpendicular do etmoide (fatia do meio de FJ3199), ossos nasais (FJ3378, FJ3272), cartilagens laterais (FJ2558, FJ2556), cartilagens alares (FJ2554, FJ2555), cornetos inferiores (FJ3369, FJ3263), maxilas (FJ3375, FJ3269; cortadas em volta da cavidade).
+  - Derivados por nós: o septo torto (desvio em C para a esquerda do paciente, sem encostar no corneto) e os corredores do ar.
+  - Feitos por nós: bolinhas de ar, placas MÃO ÚNICA/DUPLA, marcas dos cortes por dentro. Os adereços da Bel (`rinoplastia22/bel_aderecos.glb`: tala, arroxeado, alça da câmera) são nossos, moldados na malha do `bel_v15`.
+- Crédito na descrição dos três vídeos (PT e EN): "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"

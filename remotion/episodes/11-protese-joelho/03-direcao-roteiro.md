@@ -1,64 +1,36 @@
-# Ep. 11 (prótese total de joelho): Direção 1 (auditoria de fatos e roteiro)
+# Ep. 11 (prótese total de joelho, "Vó Nena quer dançar"): Direção 1, auditoria do roteiro
 
-Data: 2026-12-10 · Diretor: Opus 5.5 · Arquivo auditado: `02-roteiro.json` do Haiku (17 falas, ~80 s).
-Formato: Shorts, Reels e TikTok, vertical, só PT. Fontes: `sources/protese-joelho.md` (K1 a K6).
+Data: 2026-12-17 · Diretor: Opus 5.5 · Versões anteriores em `antigo/` (roteiro de 2026-12-10, roteiro do Haiku de 2026-12-17 e esta auditoria de 2026-12-10).
 
-## Veredito: APROVADO COM AJUSTES (ajustes já aplicados no `02-roteiro.json`)
+## Veredito: CORTADO e APROVADO PELA DIREÇÃO (falta o ok do Tulio; revisão de ortopedista antes de publicar)
 
-O roteiro do Haiku tinha a pergunta certa e um bom gancho, mas um **erro de conceito** e três números mais fortes do que as fontes. Corrigi direto. Roteiro novo: 20 falas, 1.068 caracteres sem as marcas, ~86 s no validador (0 erros, 0 avisos).
+### O que estava errado no roteiro do Haiku
+- **Longo:** 76 s; PT 873, EN 931.
+- **Aula no meio:** a Lupa falava 9 vezes seguidas; a Nena sumia entre o gancho e a piada.
+- **Repetição:** "atividades possíveis" e "ficar de fora" ecoavam; a resposta da Nena ("sem pulo: o pulo fica pra você") repetia a ressalva da fala anterior (regra do canal: piada não ecoa a ressalva).
+- **Dança:** a promessa tinha uma fonte só (K4; K7 não cita dança).
 
-## 1. Auditoria de fatos (páginas abertas hoje)
+### O que muda
+- **A Nena vive o caso:** ela conta que remédio e fisioterapia não resolveram (é a indicação, dita por ela), reage ao metal ("vó biônica"), decide operar ("Pista, me aguarde!") e fecha com a piada nova do par de dança: "O andador. Até ele se aposentar!"
+- **Cortes:** alta "em poucos dias" (as fontes divergem e não muda a história); "não troca o joelho inteiro" e "só a superfície sai" viraram uma fala; o tempo de recuperação virou uma fala.
+- **Gancho** sem eco: "ainda vou pro baile?" (a Lupa responde "dança de salão", sem repetir a palavra).
+- Durações e caracteres: ~70 s; PT 774, EN 822. Validador: 0 erros.
 
-| # | Fato (roteiro antigo) | Situação | O que mudou |
-|---|---|---|---|
-| 1 | "O joelho gasto é trocado por uma prótese" | **Corrigir (erro de conceito)** | A prótese total troca só as **superfícies** gastas do fêmur, da tíbia e muitas vezes da patela, com capas de metal e um espaçador de plástico (K1, K4, K5). Virou a surpresa 1: "o joelho não é trocado inteiro" |
-| 2 | Tenta remédio e fisioterapia antes | OK | Mantido, mais curto |
-| 3 | Indicada quando a dor limita andar e escadas | OK (K4, K1) | Mantido |
-| 4 | Passos "com duas muletas" em até 2 dias | **Ajustar** | K1 fala em duas canadianas em ~48 h; K4 e K6 citam andador também. Ficou "com andador ou muletas, em até dois dias" |
-| 5 | Alta "entre um e três dias" | **Ajustar** | K6 diz 1 a 4 dias, K4 diz mesmo dia ou uma noite. Ficou "vai para casa pouco depois" na fala e "ALTA EM POUCOS DIAS" na tela |
-| 6 | Sem muleta em 1 a 2 meses | OK (K1, K3; K6 ~6 semanas) | "em geral" mantido |
-| 7 | Recuperação completa "alguns meses, não algumas semanas" | OK no fato (K6, K2) | Encurtado para "leva meses" |
-| 8 | Fisioterapia "nas primeiras horas" | **Ajustar** | K4 diz horas, K5 (INTO/MS) diz 1º dia. Ficou "já no primeiro dia" |
-| 9 | "Peça de metal e plástico" (só na cena) | **Agora confirmado** (K1, K4, K5) | Entrou na fala, pois é o coração da revelação |
-| 10 | **Novo:** cartilagem lisa na ponta dos ossos; na artrose ela se gasta, o joelho dói e endurece | OK (K4, K2, K1) | Faltava explicar o problema antes da solução |
+## Fatos (cada um com 2 fontes lidas)
 
-Fatos que continuam **sem confirmação** e ficaram fora: tempo de dirigir, tempo para voltar ao trabalho, dobrar 90° em 10 dias, durabilidade, detector de metal, sinais de infecção.
-
-**Fonte brasileira:** só a K5 (INTO/Ministério da Saúde, de 2008). SBOT e FMRP-USP não foram lidas (sem página sobre prótese; PDF ilegível). Pendência para o dono, ver o fim.
-
-## 2. Outras correções
-
-| Item | Antes | Agora |
+| Fato | Fontes | Situação |
 |---|---|---|
-| Fala sem conteúdo | "Vou mostrar, passo a passo, bem devagar..." | Cortada. No lugar, a explicação da cartilagem |
-| Elenco | Lupa chamava a Nena de "vó"; voz da Nena "a definir" | Lupa diz "dona Nena" (o parentesco da Nena com a Lupa não está definido em `cast.json`; ver dúvida 1). Zeca continua dizendo "Vó". Voz da Nena = **Edna** (aprovada em 2026-12-08) |
-| Redundância | "sozinha / sozinho" seguidos; "dias" em duas falas seguidas | Trocados |
-| Aviso | "no rodapé" | No alto (y 150 a 260), regra do Ep. 03 |
-| Falas longas (> 6 s) | nenhuma passava de 6 s, mas três ficavam perto | Todas entre 2,5 e 5,2 s |
-| Anti-template | O roteiro antigo seguia o molde "pergunta, prazos, CTA" sem revelar nada escondido | Agora tem uma revelação própria: o joelho desmontado mostra que só a **superfície** é trocada |
+| Dança de salão está na lista, com tempo | K4 ("ballroom dancing" entre as atividades realistas), K8 (LHSC: dança de salão no longo prazo; dança lenta depois de 12 semanas) | **Pendência resolvida**. Sem prazo na fala |
+| Remédio e fisioterapia antes; a dor continua | K4, K1 | OK |
+| Artrose: a cartilagem lisa na ponta dos ossos se gasta | K4, K2 | OK |
+| Não troca o joelho inteiro; só a superfície gasta sai | K4, K1, K5 | OK |
+| Capas de metal nas pontas e plástico liso no meio | K4, K1, K5 | OK |
+| Muita gente anda logo depois, com andador | K4, K6 | OK |
+| Dia a dia em 3 a 6 semanas | K4 (3 a 6 sem.), K7 (até 3 meses) | OK ("costuma") |
+| Recuperação completa leva meses | K6, K7 | OK |
+| Pular e correr, em geral, ficam de fora | K4, K7, K8 | OK ("em geral": K7 diz que não é absoluto) |
 
-## 3. Piada (uma só)
-A antiga ("manual de instruções / a bula é a fisioterapia") era fraca: mistura manual com bula e repete o "mas" da fisioterapia. Escolhida:
-- **Zeca:** "Vó, então agora a senhora é ciborgue?" **Nena:** "Ai, meu filho... é só uma capinha nova no joelho."
-Funciona porque reforça a surpresa 1 (é capa, não joelho robô) e mostra a Nena com humor de avó.
-
-Três alternativas para o dono escolher:
-1. **Zeca:** "Vó, joelho novo! Agora dá pra apostar corrida comigo?" **Nena:** "Dá, meu filho. Daqui a uns meses. E eu ganho." (liga com a régua de meses)
-2. **Zeca:** "Vó, a prótese vem com garantia?" **Nena:** "Vem, meu filho: a garantia é o exercício." (liga com o "mas")
-3. **Zeca:** "Vó, vai ter que trocar o óleo?" **Nena:** "Ai, meu filho... o óleo aqui é a fisioterapia." (tom mais pastelão)
-
-## 4. Checagens
-- Gancho em 1 a 3 s, com pergunta na tela: OK. CTA só nos 2 últimos beats: OK. Aviso de saúde: OK.
-- Sem pessoa real, sem sangue (a cirurgia é mostrada só como peças de um esquema, sem pele aberta): OK.
-- Nicho cirurgia: não orienta remédio nem prazos fixos ("em geral", "muita gente", "leva meses").
-
-## 5. Revisão médica necessária antes de publicar
-Um **ortopedista (cirurgião de joelho)** deve conferir:
-1. "O joelho não é trocado inteiro" + "capas de metal" + "plástico no meio" como simplificação correta da artroplastia total.
-2. Passos em até 2 dias e alta "pouco depois" na realidade brasileira (SUS e particular).
-3. "Andar sem apoio em 1 a 2 meses" (fontes variam de 6 semanas a 2 meses).
-4. Se vale citar a patela (a capa dela é opcional, K4). O roteiro não cita.
-
-## 6. Dúvidas para o dono
-1. A Vó Nena é mãe da Lupa (avó do Zeca e do Pipo)? Se sim, a Lupa diria "mãe" em vez de "dona Nena".
-2. Piada: manter a do ciborgue ou trocar por uma das 3 alternativas?
+## Checagens
+- Sem lei, plano, preço, país ou tempo de internação.
+- Ressalva ("em geral") numa fala só; sem palavra repetida em falas seguidas; CTA só nas duas últimas falas.
+- **Atenção:** `04-decupagem.json`, `04c-plano-direcao.md` e `06-roteiro-e-decupagem.md` ainda são do roteiro de 2026-12-10 e precisam ser refeitos para este texto antes de animar.

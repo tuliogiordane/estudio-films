@@ -1,0 +1,76 @@
+{
+ "text": "That one opens the pipe from inside. For Grandma, the team chose a detour.",
+ "duration": 5.12,
+ "words": [
+  {
+   "t": 0.16,
+   "d": 0.24,
+   "text": "That"
+  },
+  {
+   "t": 0.4,
+   "d": 0.32,
+   "text": "one"
+  },
+  {
+   "t": 0.72,
+   "d": 0.24,
+   "text": "opens"
+  },
+  {
+   "t": 0.96,
+   "d": 0.2,
+   "text": "the"
+  },
+  {
+   "t": 1.16,
+   "d": 0.2,
+   "text": "pipe"
+  },
+  {
+   "t": 1.36,
+   "d": 0.48,
+   "text": "from"
+  },
+  {
+   "t": 1.84,
+   "d": 0.8,
+   "text": "inside."
+  },
+  {
+   "t": 2.64,
+   "d": 0.24,
+   "text": "For"
+  },
+  {
+   "t": 2.88,
+   "d": 0.64,
+   "text": "Grandma,"
+  },
+  {
+   "t": 3.52,
+   "d": 0.2,
+   "text": "the"
+  },
+  {
+   "t": 3.72,
+   "d": 0.2,
+   "text": "team"
+  },
+  {
+   "t": 3.92,
+   "d": 0.24,
+   "text": "chose"
+  },
+  {
+   "t": 4.16,
+   "d": 0.2,
+   "text": "a"
+  },
+  {
+   "t": 4.36,
+   "d": 0.76,
+   "text": "detour."
+  }
+ ]
+}

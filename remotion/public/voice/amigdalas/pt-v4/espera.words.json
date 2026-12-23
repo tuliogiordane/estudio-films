@@ -1,0 +1,61 @@
+{
+ "text": "Três este ano. Por enquanto, a gente espera e continua anotando.",
+ "duration": 4.88,
+ "words": [
+  {
+   "t": 0.08,
+   "d": 0.4,
+   "text": "Três"
+  },
+  {
+   "t": 0.48,
+   "d": 0.32,
+   "text": "este"
+  },
+  {
+   "t": 0.8,
+   "d": 0.72,
+   "text": "ano."
+  },
+  {
+   "t": 1.52,
+   "d": 0.16,
+   "text": "Por"
+  },
+  {
+   "t": 1.68,
+   "d": 0.72,
+   "text": "enquanto,"
+  },
+  {
+   "t": 2.4,
+   "d": 0.16,
+   "text": "a"
+  },
+  {
+   "t": 2.56,
+   "d": 0.4,
+   "text": "gente"
+  },
+  {
+   "t": 2.96,
+   "d": 0.48,
+   "text": "espera"
+  },
+  {
+   "t": 3.44,
+   "d": 0.28,
+   "text": "e"
+  },
+  {
+   "t": 3.72,
+   "d": 0.4,
+   "text": "continua"
+  },
+  {
+   "t": 4.12,
+   "d": 0.76,
+   "text": "anotando."
+  }
+ ]
+}

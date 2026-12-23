@@ -1,0 +1,210 @@
+{
+  "_nota": "Roteiro do episódio 20 (amígdalas, parte 2: a cirurgia), continuação do ep. 19, escrito pela Direção (Opus) em 2026-12-17 a pedido do Tulio ('o Pipo precisando operar após perceberem que foram sete vezes'). Historinha: o caderno da Lupa chega à sétima crise no ano; a especialista confere as crises anotadas e examina o Pipo; a família decide junto operar; anestesia (dorme e não sente nada), as amígdalas saem pela boca, volta para casa no mesmo dia em geral; recuperação com dor para engolir e muito líquido; o prêmio gelado; o único sinal de alerta (sangue vermelho vivo: hospital na hora); o Pipo se despede das amígdalas. Sete crises num ano é critério para CONSIDERAR, com crises anotadas e avaliação, não obrigação. Sem remédio, dose, número de risco, lei, preço ou país. Fatos e fontes: 03-direcao-roteiro.md e sources/amigdalas-cirurgia.md (B1 a B7). Plataforma: youtube-shorts (1080x1920). Sem voz gerada. Revisão de um pediatra ou otorrino antes de publicar.",
+  "voices": {
+    "model": "eleven_v4",
+    "lupa": {
+      "nome": "Raquel",
+      "id": "GDzHdQOi6jjf8zaXhCYD"
+    },
+    "zeca": {
+      "nome": "Andre Luiz",
+      "id": "71UaF1rBHO8vXlliAqQg"
+    },
+    "pipo": {
+      "nome": "Nandinha",
+      "id": "2X9Z76WMMBAwEqPIZQjd"
+    }
+  },
+  "baseRate": "+0%",
+  "comentario": {
+    "pt": "SORVETE",
+    "en": "ICE CREAM"
+  },
+  "mecanismoDeRevelacao": "O mesmo caderno do ep. 19: o sétimo tracinho entra e encosta na marca '7 num ano' da régua. Depois a lupa mostra o fundo da boca com as duas amígdalas em menta; na cirurgia elas apagam e saem da lente, sem sangue, e o espaço fica liso (único pulso de luz). O fio é o caderno: abre a história (sete), vai à consulta (a especialista confere) e fecha com um adesivo de picolé na última página.",
+  "cenasNovas": [
+    "caderno-sete: o caderno do ep. 19, agora com sete tracinhos e selos; a régua com a marca '7 num ano' acende quando o sétimo encosta.",
+    "consultorio: Pipo sentado na maca, Lupa ao lado com o caderno; a especialista aparece só como mãos de luva lilás e uma lanterninha; nenhum rosto.",
+    "sala-cirurgia: Pipo deitado, coberto até o peito, olhos fechados e sorriso calmo; luz suave da lâmpada; mãos de luva ao fundo. Braços do Pipo visíveis o tempo todo (ver 03-direcao).",
+    "boca-lupa: dentro da lente, o fundo da boca com as duas amígdalas em menta; elas apagam e saem da lente, sem sangue e sem instrumento cortando em cena.",
+    "sofa-casa: Pipo no sofá com cobertor e copo de água; popups 2D de picolé, sorvete e gelatina; um salgadinho crocante 2D com a plaquinha 'depois'.",
+    "card-alerta: cartão 2D calmo com uma gotinha vermelha e uma setinha para um hospital desenhado; sem sangue realista.",
+    "popup-zeca e popup-pipo: popups redondos como no ep. 19."
+  ],
+  "beats": [
+    {
+      "id": "gancho",
+      "estrutura": "gancho",
+      "quem": "pipo",
+      "scene": "caderno-sete",
+      "cena": "Capa: Pipo de pijama com o caderno aberto no sétimo tracinho; a marca '7 num ano' acende; pergunta inteira no alto.",
+      "pt": "[worried] Mãe, chegou a sete! Agora vão tirar minhas amígdalas?",
+      "en": "[worried] Mom, it hit seven! Now are they taking out my tonsils?",
+      "callout": {
+        "pt": "SETE CRISES. E AGORA?",
+        "en": "SEVEN. NOW WHAT?"
+      },
+      "fontes": ["B1", "B2", "B3"]
+    },
+    {
+      "id": "considerar",
+      "estrutura": "problema",
+      "quem": "lupa",
+      "scene": "caderno-sete",
+      "cena": "Lupa fecha o caderno com carinho e põe embaixo do braço; corte para a porta do consultório.",
+      "pt": "[calm] Esse número faz pensar em cirurgia. Mas antes, a especialista avalia.",
+      "en": "[calm] That's when surgery gets considered. First, a specialist checks.",
+      "callout": {
+        "pt": "PENSAR, NÃO OBRIGAR",
+        "en": "CONSIDER, NOT AUTOMATIC"
+      },
+      "fontes": ["B1", "B2", "B3"]
+    },
+    {
+      "id": "consulta",
+      "estrutura": "desenvolvimento",
+      "quem": "lupa",
+      "scene": "consultorio",
+      "cena": "Mãos de luva folheiam o caderno, tracinho por tracinho; a lanterninha ilumina a boca aberta do Pipo; Lupa e Pipo trocam um aceno de cabeça.",
+      "pt": "Ela confere as crises anotadas, examina você, e a gente decide junto: vai operar.",
+      "en": "She checks the logged episodes, examines you, and together we decide: surgery.",
+      "callout": {
+        "pt": "DECISÃO EM FAMÍLIA",
+        "en": "A FAMILY DECISION"
+      },
+      "fontes": ["B1", "B2"]
+    },
+    {
+      "id": "medo",
+      "estrutura": "desenvolvimento",
+      "quem": "pipo",
+      "scene": "popup-pipo",
+      "cena": "Popup do Pipo apertando um travesseiro.",
+      "pt": "[nervous] E vai doer na hora?",
+      "en": "[nervous] Will it hurt while they do it?",
+      "fontes": []
+    },
+    {
+      "id": "anestesia",
+      "estrutura": "surpresa 1",
+      "quem": "lupa",
+      "scene": "sala-cirurgia",
+      "cena": "Pipo deitado, olhos fecham devagar com um sorriso; estrelinhas 2D de sono sobem.",
+      "pt": "[warm] Fica tranquilo: com a anestesia, você dorme fundo e não sente nada.",
+      "en": "[warm] Relax: with anesthesia, you sleep deeply and feel nothing.",
+      "callout": {
+        "pt": "ANESTESIA: DORME E NÃO SENTE",
+        "en": "ANESTHESIA: ASLEEP, NO PAIN"
+      },
+      "fontes": ["B4", "B5"]
+    },
+    {
+      "id": "como",
+      "estrutura": "resposta do gancho",
+      "quem": "lupa",
+      "scene": "boca-lupa",
+      "cena": "Dentro da lente, as duas amígdalas apagam e saem da lente; o espaço fica liso (único pulso de luz). Volta ao Pipo dormindo: pescoço limpo, sem marca.",
+      "pt": "Elas saem pela boca: por fora, nem um arranhão. Em geral, volta pra casa no mesmo dia.",
+      "en": "They come out through the mouth, no scratch outside. Most kids go home that day.",
+      "callout": {
+        "pt": "SAEM PELA BOCA",
+        "en": "OUT THROUGH THE MOUTH"
+      },
+      "fontes": ["B4", "B5"]
+    },
+    {
+      "id": "recuperacao",
+      "estrutura": "desenvolvimento",
+      "quem": "lupa",
+      "scene": "sofa-casa",
+      "cena": "Pipo no sofá com cobertor; um copo de água 2D se enche sozinho em popup.",
+      "pt": "[calm] Depois, engolir fica dolorido um tempo. Beber bastante ajuda a sarar.",
+      "en": "[calm] Afterward, swallowing hurts for a while. Drinking lots helps healing.",
+      "callout": {
+        "pt": "BEBER BASTANTE",
+        "en": "DRINK PLENTY"
+      },
+      "fontes": ["B5", "B6", "B7"]
+    },
+    {
+      "id": "premio",
+      "estrutura": "desenvolvimento",
+      "quem": "pipo",
+      "scene": "popup-pipo",
+      "cena": "Popup do Pipo, olhos brilhando, mãos juntas.",
+      "pt": "[hopeful] E o meu prêmio, mãe?",
+      "en": "[hopeful] And my prize, Mom?",
+      "fontes": []
+    },
+    {
+      "id": "gelado",
+      "estrutura": "surpresa 2",
+      "quem": "lupa",
+      "scene": "sofa-casa",
+      "cena": "Popups 2D entram um a um: picolé, sorvete, gelatina. Um salgadinho crocante 2D ganha uma plaquinha 'depois'.",
+      "pt": "[amused] Agora sim! Gelado alivia: sorvete, picolé, gelatina. Crocante fica pra depois.",
+      "en": "[amused] Now you're talking! Cold soothes: ice cream, popsicles, jelly. Crunchy waits.",
+      "callout": {
+        "pt": "GELADO ALIVIA",
+        "en": "COLD SOOTHES"
+      },
+      "fontes": ["B5", "B6", "B7"]
+    },
+    {
+      "id": "piada-zeca",
+      "estrutura": "piada",
+      "quem": "zeca",
+      "scene": "popup-zeca",
+      "cena": "Zeca na porta da sala, olho grande nos popups gelados; adesivo 2D de interrogação.",
+      "pt": "[mischievously] Doce no café da manhã? Me empresta uma amígdala aí!",
+      "en": "[mischievously] Dessert for breakfast? Can I borrow a tonsil?",
+      "fontes": []
+    },
+    {
+      "id": "alerta",
+      "estrutura": "mas",
+      "quem": "lupa",
+      "scene": "card-alerta",
+      "cena": "Lupa séria, mas tranquila; card 2D com a gotinha vermelha e a setinha para o hospital.",
+      "pt": "[serious] Um aviso: por até duas semanas, sangue vermelho vivo na boca é hospital na hora.",
+      "en": "[serious] One warning: for up to two weeks, bright red blood in the mouth means hospital, fast.",
+      "callout": {
+        "pt": "SANGUE VERMELHO: HOSPITAL JÁ",
+        "en": "BRIGHT RED BLOOD: GO NOW"
+      },
+      "fontes": ["B4", "B5", "B6", "B7"]
+    },
+    {
+      "id": "fim",
+      "estrutura": "fim da história",
+      "quem": "pipo",
+      "scene": "caderno-sete",
+      "cena": "Pipo cola um adesivo de picolé na última página do caderno e acena para ele.",
+      "pt": "[happy] Tchau, amígdalas! Obrigado pelos sete sustos.",
+      "en": "[happy] Bye-bye, tonsils! Thanks for the seven scares.",
+      "fontes": []
+    },
+    {
+      "id": "cta",
+      "estrutura": "fecho (CTA)",
+      "quem": "zeca",
+      "scene": "popup-zeca",
+      "cena": "Zeca aponta para uma caixa de comentário 2D no alto, com um picolé na outra mão.",
+      "pt": "[excited] Comente SORVETE e mande pra família que está nessa fase!",
+      "en": "[excited] Comment ICE CREAM and send this to a family going through it!",
+      "callout": {
+        "pt": "COMENTE: SORVETE",
+        "en": "COMMENT: ICE CREAM"
+      }
+    },
+    {
+      "id": "fecho",
+      "estrutura": "fecho",
+      "quem": "lupa",
+      "scene": "sofa-casa",
+      "cena": "Lupa acena com a lupa; aviso escrito no ALTO da tela (y 150 a 260).",
+      "pt": "[warm] Este vídeo não substitui consulta médica. Sutura em Pixel.",
+      "en": "[warm] This video does not replace a medical consultation. Suture in Pixels.",
+      "fontes": []
+    }
+  ]
+}

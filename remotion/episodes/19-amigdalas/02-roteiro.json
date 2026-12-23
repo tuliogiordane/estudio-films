@@ -1,0 +1,213 @@
+{
+  "_nota": "Roteiro do episódio 19 (amígdalas: quando a retirada entra na conversa, em criança), versão 2 reescrita pela Direção (Opus) em 2026-12-17 com historinha: o PIPO está com dor de garganta de novo e tem medo de que tirem as amígdalas; a Lupa (mãe e médica) mostra o caderno onde anota cada crise, explica a conta, decide esperar e continuar anotando; o Zeca entrega o ronco do irmão, e o Pipo termina perguntando do sorvete. Recuperação e sangramento saíram (o Pipo não opera nesta história; ficam para um episódio de pós-operatório). Sem remédio, número de risco, lei ou país. Versão anterior (Haiku) em antigo/. Fatos e fontes: 03-direcao-roteiro.md e sources/amigdalas.md (A1 a A6). Plataforma: youtube-shorts (1080x1920). Sem voz gerada. Revisão de um pediatra antes de publicar.",
+  "voices": {
+    "model": "eleven_v4",
+    "lupa": {
+      "nome": "Raquel",
+      "id": "GDzHdQOi6jjf8zaXhCYD"
+    },
+    "zeca": {
+      "nome": "Andre Luiz",
+      "id": "71UaF1rBHO8vXlliAqQg"
+    },
+    "pipo": {
+      "nome": "Nandinha",
+      "id": "2X9Z76WMMBAwEqPIZQjd"
+    }
+  },
+  "baseRate": "+0%",
+  "comentario": {
+    "pt": "GARGANTA",
+    "en": "THROAT"
+  },
+  "mecanismoDeRevelacao": "O caderno da Lupa: cada crise de dor de garganta vira um tracinho com um selo (termômetro, íngua, placa, exame). A régua do caderno mostra a marca de 7 num ano; os tracinhos do Pipo param em 3, longe da marca. A lupa mostra as duas amígdalas, uma de cada lado do fundo da garganta. O fio é a contagem: a resposta do gancho é 'ainda não, a gente anota e espera'.",
+  "cenasNovas": [
+    "quarto-pipo: Pipo de pijama sentado na cama, mão no pescoço; Lupa ao lado com a lupa e um caderno.",
+    "garganta-lupa: dentro da lente, o fundo da garganta do Pipo com as duas amígdalas acesas em menta, uma de cada lado.",
+    "caderno-tracinhos: página do caderno com tracinhos e selos 2D; uma régua com a marca '7 num ano'; os tracinhos do Pipo param no 3.",
+    "popup-zeca: popup redondo do Zeca na porta do quarto; adesivo 2D de trator.",
+    "popup-pipo: popup redondo do Pipo; adesivo 2D de motorzinho e, depois, de sorvete."
+  ],
+  "beats": [
+    {
+      "id": "gancho",
+      "estrutura": "gancho",
+      "quem": "pipo",
+      "scene": "quarto-pipo",
+      "cena": "Capa: Pipo de pijama, mão no pescoço, olhos grandes para a Lupa; pergunta inteira no alto.",
+      "pt": "[worried] Mãe, dor de garganta de novo! Vão tirar minhas amígdalas?",
+      "en": "[worried] Mom, sore throat again! Are they taking out my tonsils?",
+      "callout": {
+        "pt": "VÃO TIRAR AS AMÍGDALAS?",
+        "en": "TAKING OUT MY TONSILS?"
+      },
+      "fontes": []
+    },
+    {
+      "id": "onde",
+      "estrutura": "problema",
+      "quem": "lupa",
+      "scene": "garganta-lupa",
+      "cena": "Lupa aproxima a lupa; dentro da lente, as duas amígdalas acendem, uma de cada lado do fundo da garganta.",
+      "pt": "[warm] Calma, filho. Abre a boca... São essas duas, uma de cada lado, lá no fundo.",
+      "en": "[warm] Easy, sweetie. Open wide... These two, one on each side, way in the back.",
+      "callout": {
+        "pt": "AMÍGDALAS",
+        "en": "TONSILS"
+      },
+      "fontes": [
+        "A3",
+        "A6"
+      ]
+    },
+    {
+      "id": "caderno",
+      "estrutura": "desenvolvimento",
+      "quem": "lupa",
+      "scene": "caderno-tracinhos",
+      "cena": "Lupa abre o caderno; tracinhos aparecem um a um.",
+      "pt": "[calm] Tirar não é pra qualquer dor. Eu anoto cada crise aqui.",
+      "en": "[calm] Surgery isn't for every sore throat. I log each one here.",
+      "callout": {
+        "pt": "CADA CRISE ANOTADA",
+        "en": "EVERY EPISODE WRITTEN DOWN"
+      },
+      "fontes": [
+        "A1",
+        "A4"
+      ]
+    },
+    {
+      "id": "conta",
+      "estrutura": "desenvolvimento",
+      "quem": "lupa",
+      "scene": "caderno-tracinhos",
+      "cena": "Cada tracinho ganha um selo 2D: termômetro, pescoço com bolinha, placa branca, exame.",
+      "pt": "Conta a que vem com febre, íngua no pescoço, placa ou exame positivo.",
+      "en": "It counts with fever, a neck lump, white spots, or a positive test.",
+      "callout": {
+        "pt": "FEBRE, ÍNGUA, PLACA OU EXAME",
+        "en": "FEVER, LUMP, SPOTS OR TEST"
+      },
+      "fontes": [
+        "A1",
+        "A4"
+      ]
+    },
+    {
+      "id": "regra",
+      "estrutura": "surpresa 1",
+      "quem": "lupa",
+      "scene": "caderno-tracinhos",
+      "cena": "A régua do caderno acende a marca '7 num ano'; ao lado, marcas menores para anos seguidos.",
+      "pt": "A cirurgia entra na conversa com sete num ano, ou várias por ano, anos seguidos.",
+      "en": "Surgery comes up at seven in a year, or several a year, for years in a row.",
+      "callout": {
+        "pt": "7 NUM ANO",
+        "en": "7 IN ONE YEAR"
+      },
+      "fontes": [
+        "A1",
+        "A4",
+        "A5"
+      ]
+    },
+    {
+      "id": "quantas",
+      "estrutura": "desenvolvimento",
+      "quem": "pipo",
+      "scene": "popup-pipo",
+      "cena": "Popup do Pipo, espichando o pescoço para ver o caderno.",
+      "pt": "[curious] E quantas eu tive?",
+      "en": "[curious] How many did I have?",
+      "fontes": []
+    },
+    {
+      "id": "espera",
+      "estrutura": "resposta do gancho",
+      "quem": "lupa",
+      "scene": "caderno-tracinhos",
+      "cena": "Os tracinhos do Pipo param no 3, longe da marca do 7 (único pulso de luz, na distância entre os dois).",
+      "pt": "[warm] Três este ano. Por enquanto, a gente espera e continua anotando.",
+      "en": "[warm] Three this year. For now, we wait and keep writing them down.",
+      "callout": {
+        "pt": "AINDA NÃO: ESPERAR E ANOTAR",
+        "en": "NOT YET: WAIT AND TRACK"
+      },
+      "fontes": [
+        "A1",
+        "A4"
+      ]
+    },
+    {
+      "id": "ronco-zeca",
+      "estrutura": "piada",
+      "quem": "zeca",
+      "scene": "popup-zeca",
+      "cena": "Zeca aparece na porta, sorriso de canto; adesivo 2D de trator.",
+      "pt": "[mischievously] E o ronco dele, mãe? Parece um trator!",
+      "en": "[mischievously] And his snoring, Mom? Total tractor!",
+      "fontes": []
+    },
+    {
+      "id": "sono",
+      "estrutura": "surpresa 2",
+      "quem": "lupa",
+      "scene": "garganta-lupa",
+      "cena": "Pipo dormindo; na garganta em corte, um fio menta mostra a passagem de ar apertada e soltando, sem sangue.",
+      "pt": "[calm] Ronco forte com pausas na respiração é outro motivo. Aí pode entrar o exame do sono.",
+      "en": "[calm] Loud snoring with breathing pauses is another reason. Then a sleep study may come in.",
+      "callout": {
+        "pt": "RONCO COM PAUSAS: EXAME DO SONO",
+        "en": "SNORING WITH PAUSES: SLEEP STUDY"
+      },
+      "fontes": [
+        "A1",
+        "A4"
+      ]
+    },
+    {
+      "id": "piada-pipo",
+      "estrutura": "piada",
+      "quem": "pipo",
+      "scene": "popup-pipo",
+      "cena": "Pipo de braços cruzados, ofendido de brincadeira; adesivo 2D de motorzinho; depois aparece um sorvete 2D.",
+      "pt": "[amused] Eu não ronco, faço barulho de motor! E o sorvete da cirurgia, quando sai?",
+      "en": "[amused] I don't snore, I make engine noises! So when's my surgery ice cream?",
+      "fontes": []
+    },
+    {
+      "id": "fim",
+      "estrutura": "fim da história",
+      "quem": "lupa",
+      "scene": "quarto-pipo",
+      "cena": "Lupa ri e fecha o caderno; o sorvete 2D vai para a mão do Pipo.",
+      "pt": "[amused] Sorvete a gente toma sem precisar de cirurgia, filho.",
+      "en": "[amused] We can have ice cream without any surgery, sweetie.",
+      "fontes": []
+    },
+    {
+      "id": "cta",
+      "estrutura": "fecho (CTA)",
+      "quem": "zeca",
+      "scene": "popup-zeca",
+      "cena": "Zeca aponta para uma caixa de comentário 2D no alto.",
+      "pt": "[excited] Comente GARGANTA e mande pra família que vive nessa dúvida!",
+      "en": "[excited] Comment THROAT and share this with a family that needs it!",
+      "callout": {
+        "pt": "COMENTE: GARGANTA",
+        "en": "COMMENT: THROAT"
+      }
+    },
+    {
+      "id": "fecho",
+      "estrutura": "fecho",
+      "quem": "lupa",
+      "scene": "quarto-pipo",
+      "cena": "Lupa acena com a lupa; aviso escrito no ALTO da tela (y 150 a 260).",
+      "pt": "[warm] Este vídeo não substitui consulta médica. Sutura em Pixel.",
+      "en": "[warm] This video does not replace a medical consultation. Suture in Pixels.",
+      "fontes": []
+    }
+  ]
+}

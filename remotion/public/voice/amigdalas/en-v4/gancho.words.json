@@ -1,0 +1,56 @@
+{
+ "text": "Mom, sore throat again! Are they taking out my tonsils?",
+ "duration": 4.64,
+ "words": [
+  {
+   "t": 0.16,
+   "d": 0.8,
+   "text": "Mom,"
+  },
+  {
+   "t": 0.96,
+   "d": 0.48,
+   "text": "sore"
+  },
+  {
+   "t": 1.44,
+   "d": 0.44,
+   "text": "throat"
+  },
+  {
+   "t": 1.88,
+   "d": 0.76,
+   "text": "again!"
+  },
+  {
+   "t": 2.64,
+   "d": 0.24,
+   "text": "Are"
+  },
+  {
+   "t": 2.88,
+   "d": 0.16,
+   "text": "they"
+  },
+  {
+   "t": 3.04,
+   "d": 0.32,
+   "text": "taking"
+  },
+  {
+   "t": 3.36,
+   "d": 0.16,
+   "text": "out"
+  },
+  {
+   "t": 3.52,
+   "d": 0.24,
+   "text": "my"
+  },
+  {
+   "t": 3.76,
+   "d": 0.88,
+   "text": "tonsils?"
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "text": "Now you're talking! Cold soothes: ice cream, popsicles, jelly. Crunchy waits.",
+ "duration": 7.44,
+ "words": [
+  {
+   "t": 0.32,
+   "d": 0.36,
+   "text": "Now"
+  },
+  {
+   "t": 0.68,
+   "d": 0.24,
+   "text": "you're"
+  },
+  {
+   "t": 0.92,
+   "d": 1.0,
+   "text": "talking!"
+  },
+  {
+   "t": 1.92,
+   "d": 0.56,
+   "text": "Cold"
+  },
+  {
+   "t": 2.48,
+   "d": 1.0,
+   "text": "soothes:"
+  },
+  {
+   "t": 3.48,
+   "d": 0.2,
+   "text": "ice"
+  },
+  {
+   "t": 3.68,
+   "d": 0.52,
+   "text": "cream,"
+  },
+  {
+   "t": 4.2,
+   "d": 0.96,
+   "text": "popsicles,"
+  },
+  {
+   "t": 5.16,
+   "d": 0.88,
+   "text": "jelly."
+  },
+  {
+   "t": 6.04,
+   "d": 0.68,
+   "text": "Crunchy"
+  },
+  {
+   "t": 6.72,
+   "d": 0.72,
+   "text": "waits."
+  }
+ ]
+}

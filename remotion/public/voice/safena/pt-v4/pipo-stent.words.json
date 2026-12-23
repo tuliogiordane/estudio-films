@@ -1,0 +1,31 @@
+{
+ "text": "Põe aquele tubinho, o stent!",
+ "duration": 2.56,
+ "words": [
+  {
+   "t": 0.069,
+   "d": 0.171,
+   "text": "Põe"
+  },
+  {
+   "t": 0.24,
+   "d": 0.32,
+   "text": "aquele"
+  },
+  {
+   "t": 0.56,
+   "d": 0.8,
+   "text": "tubinho,"
+  },
+  {
+   "t": 1.36,
+   "d": 0.16,
+   "text": "o"
+  },
+  {
+   "t": 1.52,
+   "d": 1.04,
+   "text": "stent!"
+  }
+ ]
+}

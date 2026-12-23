@@ -1,0 +1,56 @@
+{
+ "text": "Ballroom is on the list, Nena. With time and patience.",
+ "duration": 3.92,
+ "words": [
+  {
+   "t": 0.16,
+   "d": 0.48,
+   "text": "Ballroom"
+  },
+  {
+   "t": 0.64,
+   "d": 0.16,
+   "text": "is"
+  },
+  {
+   "t": 0.8,
+   "d": 0.12,
+   "text": "on"
+  },
+  {
+   "t": 0.92,
+   "d": 0.12,
+   "text": "the"
+  },
+  {
+   "t": 1.04,
+   "d": 0.32,
+   "text": "list,"
+  },
+  {
+   "t": 1.36,
+   "d": 0.72,
+   "text": "Nena."
+  },
+  {
+   "t": 2.08,
+   "d": 0.48,
+   "text": "With"
+  },
+  {
+   "t": 2.56,
+   "d": 0.32,
+   "text": "time"
+  },
+  {
+   "t": 2.88,
+   "d": 0.24,
+   "text": "and"
+  },
+  {
+   "t": 3.12,
+   "d": 0.8,
+   "text": "patience."
+  }
+ ]
+}

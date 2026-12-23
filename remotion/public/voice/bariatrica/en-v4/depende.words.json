@@ -1,0 +1,51 @@
+{
+ "text": "It depends on the technique. Look at these two.",
+ "duration": 2.88,
+ "words": [
+  {
+   "t": 0.133,
+   "d": 0.227,
+   "text": "It"
+  },
+  {
+   "t": 0.36,
+   "d": 0.24,
+   "text": "depends"
+  },
+  {
+   "t": 0.6,
+   "d": 0.12,
+   "text": "on"
+  },
+  {
+   "t": 0.72,
+   "d": 0.24,
+   "text": "the"
+  },
+  {
+   "t": 0.96,
+   "d": 0.8,
+   "text": "technique."
+  },
+  {
+   "t": 1.76,
+   "d": 0.2,
+   "text": "Look"
+  },
+  {
+   "t": 1.96,
+   "d": 0.12,
+   "text": "at"
+  },
+  {
+   "t": 2.08,
+   "d": 0.36,
+   "text": "these"
+  },
+  {
+   "t": 2.44,
+   "d": 0.44,
+   "text": "two."
+  }
+ ]
+}

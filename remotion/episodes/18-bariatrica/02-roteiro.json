@@ -1,0 +1,165 @@
+{
+  "_nota": "Roteiro do episódio 18 (cirurgia bariátrica: manga x bypass), versão 2 reescrita pela Direção (Opus) em 2026-12-17 com historinha: o NICO vai fazer a bariátrica e tem medo de que 'joguem fora' o estômago; a Lupa mostra as duas técnicas, ele descobre que no bypass o resto do estômago fica dentro dele, faz a piada do quarto de hóspedes e decide levar a lista de perguntas para a equipe. Sem piada de peso ou corpo, sem número, preço, lei ou país. Versão anterior (Haiku) em antigo/. Fatos e fontes: 03-direcao-roteiro.md e sources/bariatrica.md (B1 a B5). Plataforma: youtube-shorts (1080x1920). Sem voz gerada.",
+  "voices": {
+    "model": "eleven_v4",
+    "lupa": { "nome": "Raquel", "id": "GDzHdQOi6jjf8zaXhCYD" },
+    "nico": { "nome": "Marcio", "id": "plASsyS7JE6GCAvx9uIc" }
+  },
+  "baseRate": "+0%",
+  "comentario": { "pt": "ESTÔMAGO", "en": "STOMACH" },
+  "mecanismoDeRevelacao": "O estômago de bloco do Nico, translúcido, na mesa da Lupa. Na manga, a maior parte se separa e sai, e sobra um tubo fino; no bypass, uma bolsinha se separa no alto e um caminho de luz menta liga a bolsinha ao intestino mais adiante, enquanto o resto do estômago fica no lugar, apagado, sem a comida passar. A pergunta do gancho ('jogam fora?') é respondida duas vezes, de jeitos diferentes.",
+  "cenasNovas": [
+    "consultorio-nico: Nico sentado diante da mesa da Lupa, segurando um papel de pedido de cirurgia; a Lupa com a lupa ao lado de um estômago de bloco translúcido.",
+    "estomago-manga: o estômago de bloco perde a parte larga (desliza para fora de quadro) e sobra um tubo fino; o intestino de baixo não muda.",
+    "estomago-bypass: uma bolsinha se separa no alto; caminho de luz menta da bolsinha até o intestino mais adiante; o resto do estômago fica no lugar, mais apagado.",
+    "popup-nico: popup redondo do Nico; adesivo 2D de porta com plaquinha 'quarto de hóspedes' e cama vazia."
+  ],
+  "beats": [
+    {
+      "id": "gancho",
+      "estrutura": "gancho",
+      "quem": "nico",
+      "scene": "consultorio-nico",
+      "cena": "Capa: Nico com o pedido de cirurgia na mão, olhos arregalados para a Lupa; pergunta inteira no alto.",
+      "pt": "[worried] Lupa, na bariátrica, jogam fora o meu estômago?",
+      "en": "[worried] Lupa, in bariatric surgery, does my stomach get thrown away?",
+      "callout": { "pt": "JOGAM FORA O ESTÔMAGO?", "en": "IS MY STOMACH THROWN AWAY?" },
+      "fontes": []
+    },
+    {
+      "id": "depende",
+      "estrutura": "desenvolvimento",
+      "quem": "lupa",
+      "scene": "consultorio-nico",
+      "cena": "Lupa sorri e aproxima a lupa do estômago de bloco; dois cartões surgem: MANGA e BYPASS.",
+      "pt": "[warm] Depende da técnica. Olha estas duas.",
+      "en": "[warm] It depends on the technique. Look at these two.",
+      "fontes": ["B1", "B2", "B3"]
+    },
+    {
+      "id": "manga",
+      "estrutura": "surpresa 1",
+      "quem": "lupa",
+      "scene": "estomago-manga",
+      "cena": "A parte larga do estômago desliza para fora; sobra um tubo fino (único pulso de luz do vídeo).",
+      "pt": "[calm] Na manga, a maior parte do estômago é retirada, e sobra um tubo fininho.",
+      "en": "[calm] In the sleeve, most of the stomach is removed, leaving a thin tube.",
+      "callout": { "pt": "MANGA: A MAIOR PARTE SAI", "en": "SLEEVE: MOST OF IT COMES OUT" },
+      "fontes": ["B1", "B2", "B3", "B5"]
+    },
+    {
+      "id": "manga-caminho",
+      "estrutura": "surpresa 1",
+      "quem": "lupa",
+      "scene": "estomago-manga",
+      "cena": "Bolinhas de comida descem pelo tubo e seguem pelo intestino, sem desvio.",
+      "pt": "O intestino fica como está: a comida faz o caminho de sempre.",
+      "en": "The intestine stays as it is, so food takes its usual route.",
+      "callout": { "pt": "CAMINHO DE SEMPRE", "en": "THE USUAL ROUTE" },
+      "fontes": ["B1", "B2", "B5"]
+    },
+    {
+      "id": "e-a-outra",
+      "estrutura": "desenvolvimento",
+      "quem": "nico",
+      "scene": "popup-nico",
+      "cena": "Popup do Nico, inclinado para a frente, curioso.",
+      "pt": "[curious] E na outra?",
+      "en": "[curious] And the other one?",
+      "fontes": []
+    },
+    {
+      "id": "bypass",
+      "estrutura": "surpresa 2",
+      "quem": "lupa",
+      "scene": "estomago-bypass",
+      "cena": "Uma bolsinha pequena se separa no alto do estômago de bloco.",
+      "pt": "[calm] No bypass, o cirurgião separa uma bolsinha no alto do estômago.",
+      "en": "[calm] In bypass, the surgeon separates a small pouch at the top of the stomach.",
+      "callout": { "pt": "BYPASS: BOLSINHA NO ALTO", "en": "BYPASS: SMALL TOP POUCH" },
+      "fontes": ["B1", "B3", "B4", "B5"]
+    },
+    {
+      "id": "bypass-liga",
+      "estrutura": "surpresa 2",
+      "quem": "lupa",
+      "scene": "estomago-bypass",
+      "cena": "Um caminho de luz menta liga a bolsinha a um trecho do intestino mais adiante; a comida desce por ali.",
+      "pt": "E ela é ligada direto a um trecho mais adiante do intestino.",
+      "en": "Then it's connected straight to a section further down the intestine.",
+      "fontes": ["B1", "B3", "B4", "B5"]
+    },
+    {
+      "id": "resto-pergunta",
+      "estrutura": "desenvolvimento",
+      "quem": "nico",
+      "scene": "popup-nico",
+      "cena": "Popup do Nico, sobrancelha levantada, apontando para a parte apagada do estômago.",
+      "pt": "[surprised] Peraí. E o resto do estômago?",
+      "en": "[surprised] Wait. What about the rest of my stomach?",
+      "fontes": []
+    },
+    {
+      "id": "resto",
+      "estrutura": "surpresa 3 (resposta do gancho)",
+      "quem": "lupa",
+      "scene": "estomago-bypass",
+      "cena": "A lupa passa pela parte apagada do estômago, que continua no lugar; nenhuma bolinha de comida passa por ela.",
+      "pt": "[warm] Continua aí dentro, de lado. A comida só não passa mais por ele.",
+      "en": "[warm] It stays inside, off to the side. Food just doesn't pass through it anymore.",
+      "callout": { "pt": "O RESTO FICA NO CORPO", "en": "THE REST STAYS INSIDE" },
+      "fontes": ["B1", "B4", "B5"]
+    },
+    {
+      "id": "piada",
+      "estrutura": "piada",
+      "quem": "nico",
+      "scene": "popup-nico",
+      "cena": "Popup do Nico rindo; adesivo 2D de porta com plaquinha 'quarto de hóspedes' e cama vazia.",
+      "pt": "[amused] Virou quarto de hóspedes... sem hóspede!",
+      "en": "[amused] So it's a guest room... with no guests!",
+      "fontes": []
+    },
+    {
+      "id": "mas",
+      "estrutura": "mas",
+      "quem": "lupa",
+      "scene": "consultorio-nico",
+      "cena": "Lupa ri e aponta para o pedido de cirurgia na mão do Nico.",
+      "pt": "[amused] Quase isso! E a técnica certa pra você, a sua equipe escolhe junto com você.",
+      "en": "[amused] Pretty much! And the right technique for you, your team chooses with you.",
+      "callout": { "pt": "ESCOLHA COM A EQUIPE", "en": "CHOSEN WITH YOUR TEAM" },
+      "fontes": []
+    },
+    {
+      "id": "decisao",
+      "estrutura": "fim da história",
+      "quem": "nico",
+      "scene": "consultorio-nico",
+      "cena": "Nico vira o papel e começa a escrever uma lista; adesivo 2D de caderninho com pontos de interrogação.",
+      "pt": "[excited] Então vou levar a minha lista de perguntas!",
+      "en": "[excited] Then I'm bringing my list of questions!",
+      "fontes": []
+    },
+    {
+      "id": "cta",
+      "estrutura": "fecho (CTA)",
+      "quem": "nico",
+      "scene": "popup-nico",
+      "cena": "Nico aponta para uma caixa de comentário 2D no alto.",
+      "pt": "[excited] Comente ESTÔMAGO e mande pra quem tem essa dúvida!",
+      "en": "[excited] Comment STOMACH and send this to someone with the same question!",
+      "callout": { "pt": "COMENTE: ESTÔMAGO", "en": "COMMENT: STOMACH" }
+    },
+    {
+      "id": "fecho",
+      "estrutura": "fecho",
+      "quem": "lupa",
+      "scene": "consultorio-nico",
+      "cena": "Lupa acena com a lupa; aviso escrito no ALTO da tela (y 150 a 260).",
+      "pt": "[warm] Este vídeo não substitui consulta médica. Sutura em Pixel.",
+      "en": "[warm] This video does not replace a medical consultation. Suture in Pixels.",
+      "fontes": []
+    }
+  ]
+}

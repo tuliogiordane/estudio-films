@@ -1,0 +1,81 @@
+{
+ "text": "A cirurgia entra na conversa com sete num ano, ou várias por ano, anos seguidos.",
+ "duration": 5.84,
+ "words": [
+  {
+   "t": 0.0,
+   "d": 0.16,
+   "text": "A"
+  },
+  {
+   "t": 0.16,
+   "d": 0.72,
+   "text": "cirurgia"
+  },
+  {
+   "t": 0.88,
+   "d": 0.32,
+   "text": "entra"
+  },
+  {
+   "t": 1.2,
+   "d": 0.16,
+   "text": "na"
+  },
+  {
+   "t": 1.36,
+   "d": 0.6,
+   "text": "conversa"
+  },
+  {
+   "t": 1.96,
+   "d": 0.2,
+   "text": "com"
+  },
+  {
+   "t": 2.16,
+   "d": 0.4,
+   "text": "sete"
+  },
+  {
+   "t": 2.56,
+   "d": 0.24,
+   "text": "num"
+  },
+  {
+   "t": 2.8,
+   "d": 0.6,
+   "text": "ano,"
+  },
+  {
+   "t": 3.4,
+   "d": 0.28,
+   "text": "ou"
+  },
+  {
+   "t": 3.68,
+   "d": 0.48,
+   "text": "várias"
+  },
+  {
+   "t": 4.16,
+   "d": 0.16,
+   "text": "por"
+  },
+  {
+   "t": 4.32,
+   "d": 0.6,
+   "text": "ano,"
+  },
+  {
+   "t": 4.92,
+   "d": 0.2,
+   "text": "anos"
+  },
+  {
+   "t": 5.12,
+   "d": 0.72,
+   "text": "seguidos."
+  }
+ ]
+}

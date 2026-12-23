@@ -1,0 +1,241 @@
+{
+  "_nota": "Roteiro do episódio 21 (ponte de safena), PT-BR e EN, escrito em 2026-12-17 com historinha: a VÓ NENA vai fazer a ponte; o PIPO faz a pergunta do gancho (por que tirar uma veia da perna para consertar o coração?) e a piada final; a LUPA explica; a cirurgia é feita só pelas Mãos. Diferença do stent (Ep. 03) em uma fala: o stent abre a artéria por dentro; a ponte faz um desvio por fora. O roteiro NÃO diz por que a equipe escolheu a ponte e não o stent (depende de cada caso). A máquina coração-pulmão saiu do roteiro para caber em ~850 caracteres (fato conferido, fica na pesquisa). Sem número de horas, dias de internação ou semanas de recuperação (fontes divergem e não mudam a história). Fatos e fontes: 01-pesquisa.md, sources/ponte-de-safena.md e 03-direcao-roteiro.md. Plataforma: youtube-shorts (1080x1920). Sem voz gerada. Sem sangue, sem país, lei, preço ou sistema de saúde. Revisão de um cirurgião cardíaco antes de publicar.",
+  "voices": {
+    "model": "eleven_v4",
+    "lupa": {
+      "nome": "Raquel",
+      "id": "GDzHdQOi6jjf8zaXhCYD"
+    },
+    "nena": {
+      "nome": "Edna - Warm, Motherly and Calm",
+      "id": "FrCDCQwye0euHmliGxP9",
+      "nota": "Idade vem do roteiro, não do tom."
+    },
+    "pipo": {
+      "nome": "Nandinha",
+      "id": "2X9Z76WMMBAwEqPIZQjd"
+    }
+  },
+  "baseRate": "+0%",
+  "comentario": {
+    "pt": "PONTE",
+    "en": "BYPASS"
+  },
+  "mecanismoDeRevelacao": "O coração da Nena como uma cidadezinha de blocos: as artérias do coração são ruas em cima dele, e uma delas está estreita, quase fechada (engarrafada de bolinhas vermelhas, sem sangue realista). Um cartão dividido compara: à esquerda, o stent abre a rua por dentro (cena do Ep. 03 só em miniatura); à direita, a ponte passa POR FORA, como um viaduto que sai antes do trecho fechado e desce depois dele. A lupa desce do peito até a perna e acha a safena (fio menta do tornozelo à virilha); um pedaço dela sobe e vira o viaduto. Na perna, setas mostram outros vasos assumindo o caminho. O carrinho do Pipo fecha a história atravessando o viaduto com pedágio de abraço.",
+  "cenasNovas": [
+    "sala-nena-pipo: capa; Vó Nena sentada na poltrona de casa, xale, mão no peito; Pipo de pé no braço da poltrona, apontando para a perna dela; pergunta inteira no alto.",
+    "coracao-cidade: coração de blocos visto de frente, artérias como ruas na superfície; trecho estreito marcado com faixa de obra.",
+    "cartao-stent-ponte: cartão 2D dividido, 'POR DENTRO' (stent) x 'POR FORA' (ponte).",
+    "viaduto-ponte: vaso novo saindo antes do trecho estreito e descendo depois dele, como viaduto; o fluxo (bolinhas) passa por cima.",
+    "perna-safena: lupa desce pela perna da Nena (pele translúcida só na faixa da lente); a safena é um fio menta do tornozelo à virilha; setas de outros vasos assumindo.",
+    "carrinho-pedagio: Pipo com carrinho de brinquedo diante do viaduto no coração gigante de blocos; cancela de pedágio com placa 'ABRAÇO'.",
+    "popup-nena / popup-pipo: popups redondos para as reações e piadas."
+  ],
+  "beats": [
+    {
+      "id": "gancho",
+      "estrutura": "gancho",
+      "quem": "pipo",
+      "scene": "sala-nena-pipo",
+      "cena": "Capa: Pipo aponta da perna para o peito da Nena, olhos enormes; pergunta no alto.",
+      "pt": "[surprised] Vó, por que tirar uma veia da sua perna pra consertar o coração?",
+      "en": "[surprised] Grandma, why take a vein from your leg to fix your heart?",
+      "callout": {
+        "pt": "VEIA DA PERNA NO CORAÇÃO?",
+        "en": "A LEG VEIN FOR THE HEART?"
+      },
+      "fontes": [
+        "S1",
+        "S3",
+        "S5"
+      ]
+    },
+    {
+      "id": "nena-tambem",
+      "estrutura": "personagem",
+      "quem": "nena",
+      "scene": "popup-nena",
+      "cena": "Nena ri e ajeita os óculos, mão no peito.",
+      "pt": "[amused] Ai, meu querido... foi a minha primeira pergunta.",
+      "en": "[amused] Oh, sweetheart... that was my first question too.",
+      "fontes": []
+    },
+    {
+      "id": "problema",
+      "estrutura": "problema",
+      "quem": "lupa",
+      "scene": "coracao-cidade",
+      "cena": "A lupa passa sobre o coração de blocos: uma das ruas de cima está estreita, quase fechada.",
+      "pt": "[calm] As artérias que alimentam o coração da vó estão quase fechadas.",
+      "en": "[calm] The arteries feeding Grandma's heart are almost blocked.",
+      "callout": {
+        "pt": "ARTÉRIA ESTREITA",
+        "en": "NARROWED ARTERY"
+      },
+      "fontes": [
+        "S1",
+        "S5",
+        "S6"
+      ]
+    },
+    {
+      "id": "pipo-stent",
+      "estrutura": "pergunta ingênua",
+      "quem": "pipo",
+      "scene": "popup-pipo",
+      "cena": "Pipo levanta um tubinho de brinquedo, todo orgulhoso.",
+      "pt": "[excited] Põe aquele tubinho, o stent!",
+      "en": "[excited] Just use that little tube, the stent!",
+      "fontes": []
+    },
+    {
+      "id": "diferenca",
+      "estrutura": "solução",
+      "quem": "lupa",
+      "scene": "cartao-stent-ponte",
+      "cena": "Cartão dividido: à esquerda o stent abre a rua por dentro; à direita aparece uma seta que passa por fora.",
+      "pt": "[warm] Esse abre o cano por dentro. Pra vó, a equipe escolheu um desvio.",
+      "en": "[warm] That one opens the pipe from inside. For Grandma, the team chose a detour.",
+      "callout": {
+        "pt": "STENT: POR DENTRO · PONTE: POR FORA",
+        "en": "STENT: INSIDE · BYPASS: AROUND"
+      },
+      "fontes": [
+        "S6",
+        "S2",
+        "S1"
+      ]
+    },
+    {
+      "id": "ponte",
+      "estrutura": "surpresa 1",
+      "quem": "lupa",
+      "scene": "viaduto-ponte",
+      "cena": "O vaso novo sai antes do trecho estreito e desce depois dele, como viaduto; as bolinhas passam por cima.",
+      "pt": "[curious] É a ponte: um vaso novo leva o sangue por fora do trecho entupido.",
+      "en": "[curious] That's the bypass: a new vessel carries blood around the blocked part.",
+      "callout": {
+        "pt": "PONTE = DESVIO",
+        "en": "BYPASS = DETOUR"
+      },
+      "fontes": [
+        "S1",
+        "S2",
+        "S5"
+      ]
+    },
+    {
+      "id": "de-onde",
+      "estrutura": "surpresa 2",
+      "quem": "lupa",
+      "scene": "perna-safena",
+      "cena": "Três setas pulsam no corpo da Nena (peito, braço, perna); a lupa desce pela perna e acha o fio menta da safena.",
+      "pt": "Ele pode vir do peito, do braço... ou da perna: a veia safena.",
+      "en": "It can come from the chest, the arm... or the leg: the saphenous vein.",
+      "callout": {
+        "pt": "VEIA SAFENA",
+        "en": "SAPHENOUS VEIN"
+      },
+      "fontes": [
+        "S1",
+        "S2",
+        "S3",
+        "S5"
+      ]
+    },
+    {
+      "id": "pipo-medo",
+      "estrutura": "pergunta ingênua",
+      "quem": "pipo",
+      "scene": "popup-pipo",
+      "cena": "Pipo segura a própria perna com as duas mãos, preocupado.",
+      "pt": "[worried] E a perna fica faltando um pedaço?",
+      "en": "[worried] So the leg ends up missing a piece?",
+      "fontes": []
+    },
+    {
+      "id": "reserva",
+      "estrutura": "surpresa 2",
+      "quem": "lupa",
+      "scene": "perna-safena",
+      "cena": "Um trecho do fio menta sobe para o peito; na perna, setas de outros vasos acendem e seguem o caminho.",
+      "pt": "[warm] Fica tranquilo: ela é de reserva. Outros vasos ali assumem o trabalho.",
+      "en": "[warm] Don't worry: it's a spare. Other vessels there take over its job.",
+      "callout": {
+        "pt": "VEIA DE RESERVA",
+        "en": "A SPARE VEIN"
+      },
+      "fontes": [
+        "S5",
+        "S4"
+      ]
+    },
+    {
+      "id": "vizinho",
+      "estrutura": "piada",
+      "quem": "nena",
+      "scene": "popup-nena",
+      "cena": "Nena dá tapinha na própria coxa e aponta para o peito, rindo.",
+      "pt": "[amused] Olha só: a perna fazendo favor pro vizinho de cima!",
+      "en": "[amused] Look at that: my leg doing the upstairs neighbor a favor!",
+      "fontes": []
+    },
+    {
+      "id": "mas",
+      "estrutura": "mas",
+      "quem": "lupa",
+      "scene": "sala-nena-pipo",
+      "cena": "De volta à sala; Lupa ao lado da Nena; cartão 2D com remédio e tênis de caminhada.",
+      "pt": "[serious] Mas a cirurgia não cura a causa: remédio e bons hábitos continuam.",
+      "en": "[serious] But surgery doesn't cure the cause: medicine and good habits still count.",
+      "fontes": [
+        "S1",
+        "S2",
+        "S6"
+      ]
+    },
+    {
+      "id": "pipo-carrinho",
+      "estrutura": "piada",
+      "quem": "pipo",
+      "scene": "carrinho-pedagio",
+      "cena": "Pipo diante do coração gigante de blocos, carrinho de brinquedo na mão, olhando o viaduto.",
+      "pt": "[mischievously] Vó, seu coração vai ganhar uma ponte? Posso passar de carrinho?",
+      "en": "[mischievously] Grandma, your heart gets a detour? Can I drive my toy car on it?",
+      "fontes": []
+    },
+    {
+      "id": "pedagio",
+      "estrutura": "piada",
+      "quem": "nena",
+      "scene": "carrinho-pedagio",
+      "cena": "Cancela de pedágio com placa ABRAÇO; Nena abre os braços e Pipo corre para ela.",
+      "pt": "[amused] Pode. Mas o pedágio é um abraço!",
+      "en": "[amused] Sure. But the toll is one hug!",
+      "fontes": []
+    },
+    {
+      "id": "cta",
+      "estrutura": "fecho (CTA)",
+      "quem": "pipo",
+      "scene": "popup-pipo",
+      "cena": "Pipo, abraçado na Nena, aponta para a caixa de comentário 2D no alto.",
+      "pt": "[excited] Comente PONTE e mande pra quem ficou curioso!",
+      "en": "[excited] Comment BYPASS and send this to someone curious!",
+      "callout": {
+        "pt": "COMENTE: PONTE",
+        "en": "COMMENT: BYPASS"
+      }
+    },
+    {
+      "id": "fecho",
+      "estrutura": "fecho",
+      "quem": "lupa",
+      "scene": "sala-nena-pipo",
+      "cena": "Lupa acena com a lupa; aviso escrito no ALTO da tela (y 150 a 260), não no rodapé.",
+      "pt": "[warm] Este vídeo não substitui consulta médica. Sutura em Pixel.",
+      "en": "[warm] This video does not replace a medical consultation. Suture in Pixels.",
+      "fontes": []
+    }
+  ]
+}

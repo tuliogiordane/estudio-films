@@ -1,0 +1,66 @@
+{
+ "text": "Grandma, why take a vein from your leg to fix your heart?",
+ "duration": 4.0,
+ "words": [
+  {
+   "t": 0.16,
+   "d": 0.96,
+   "text": "Grandma,"
+  },
+  {
+   "t": 1.12,
+   "d": 0.32,
+   "text": "why"
+  },
+  {
+   "t": 1.44,
+   "d": 0.24,
+   "text": "take"
+  },
+  {
+   "t": 1.68,
+   "d": 0.16,
+   "text": "a"
+  },
+  {
+   "t": 1.84,
+   "d": 0.32,
+   "text": "vein"
+  },
+  {
+   "t": 2.16,
+   "d": 0.2,
+   "text": "from"
+  },
+  {
+   "t": 2.36,
+   "d": 0.28,
+   "text": "your"
+  },
+  {
+   "t": 2.64,
+   "d": 0.24,
+   "text": "leg"
+  },
+  {
+   "t": 2.88,
+   "d": 0.2,
+   "text": "to"
+  },
+  {
+   "t": 3.08,
+   "d": 0.2,
+   "text": "fix"
+  },
+  {
+   "t": 3.28,
+   "d": 0.16,
+   "text": "your"
+  },
+  {
+   "t": 3.44,
+   "d": 0.56,
+   "text": "heart?"
+  }
+ ]
+}

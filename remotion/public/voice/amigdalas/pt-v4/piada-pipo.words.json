@@ -1,0 +1,76 @@
+{
+ "text": "Eu não ronco, faço barulho de motor! E o sorvete da cirurgia, quando sai?",
+ "duration": 5.92,
+ "words": [
+  {
+   "t": 0.08,
+   "d": 0.32,
+   "text": "Eu"
+  },
+  {
+   "t": 0.4,
+   "d": 0.24,
+   "text": "não"
+  },
+  {
+   "t": 0.64,
+   "d": 0.8,
+   "text": "ronco,"
+  },
+  {
+   "t": 1.44,
+   "d": 0.32,
+   "text": "faço"
+  },
+  {
+   "t": 1.76,
+   "d": 0.44,
+   "text": "barulho"
+  },
+  {
+   "t": 2.2,
+   "d": 0.12,
+   "text": "de"
+  },
+  {
+   "t": 2.32,
+   "d": 1.12,
+   "text": "motor!"
+  },
+  {
+   "t": 3.44,
+   "d": 0.12,
+   "text": "E"
+  },
+  {
+   "t": 3.56,
+   "d": 0.08,
+   "text": "o"
+  },
+  {
+   "t": 3.64,
+   "d": 0.48,
+   "text": "sorvete"
+  },
+  {
+   "t": 4.12,
+   "d": 0.12,
+   "text": "da"
+  },
+  {
+   "t": 4.24,
+   "d": 0.84,
+   "text": "cirurgia,"
+  },
+  {
+   "t": 5.08,
+   "d": 0.36,
+   "text": "quando"
+  },
+  {
+   "t": 5.44,
+   "d": 0.48,
+   "text": "sai?"
+  }
+ ]
+}

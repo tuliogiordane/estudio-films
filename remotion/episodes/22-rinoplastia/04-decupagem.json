@@ -1,0 +1,973 @@
+{
+ "_nota": "Decupagem do Ep. 22 (rinoplastia, historinha da Tia Bel, já depois do parto). Nada de voz, imagem, render ou código foi gerado. Tempos ESTIMADOS pelo tamanho da fala (os reais vêm do words.json).",
+ "formato": {
+  "plataformas": [
+   "youtube-shorts",
+   "instagram-reels",
+   "tiktok"
+  ],
+  "largura": 1080,
+  "altura": 1920,
+  "fps": 30,
+  "idiomas": [
+   "pt",
+   "en"
+  ],
+  "duracao_s_est": 73.4
+ },
+ "regras": {
+  "safeZone": "nada essencial abaixo de y 1380",
+  "legenda": "palavra a palavra, y 1240-1350",
+  "chamadas": "alto, y 170-300 (no quadro 0, o título da capa fica em y 330-560)",
+  "hud": "alto à esquerda, y 90-150",
+  "popup": "alto à direita, x 750-1040, y 340-620; só quem o roteiro indica",
+  "capa": "quadro 0 = capa, sem fade: título e assunto centralizados entre y 300 e y 1600 (essencial acima de y 1380)",
+  "sangue": "nenhum; sem bisturi",
+  "movimento": "só humano: nenhuma junta além do real; cotovelo dobra num sentido só; se o gesto não couber, muda a câmera",
+  "bracos": "os dois braços de quem está em cena ficam inteiros e visíveis (ou fora do quadro pela borda), nunca sumindo nem atravessando corpo, roupa, móvel, cama ou mesa",
+  "maosEObjetos": "personagem não segura objeto 3D: adereço é adesivo 2D ou fica apoiado sob a mão aberta (instrumento só nas mãos de luva)",
+  "roupa": "todos vestidos o tempo todo; anatomia só dentro de janela, lente, visor ou maquete à parte",
+  "anatomia": "forma real do BodyParts3D (CC BY 4.0), com o mesmo nível de realismo de órgãos dos vídeos anteriores; o que for feito por nós fica declarado em docs/licencas-modelos.md",
+  "trilha": "sfx/identidade/trilha-a.wav + efeitos de identidade, sem ambiente, -14 LUFS",
+  "planos": "beat acima de 6 s = 2 planos",
+  "belDepoisDoParto": "Bel SEM barriga de grávida em todos os planos, inclusive popups e polaroide",
+  "aparencia": "nenhum antes e depois do formato do nariz, nenhuma piada ou seta sobre beleza; o nariz do modelo não muda",
+  "bebe": "bebê só em popup 2D, vestido, sem tocar de fato no rosto da Bel",
+  "pulsoDeLuz": "um só, quando o ar passa pelos dois lados (por-dentro)"
+ },
+ "animacaoPtEn": {
+  "regra": "mesmo código, cenas e câmeras; só mudam textos (por chave) e áudio. Cada ação começa numa palavra-marca lida do words.json de cada idioma.",
+  "arquivoDeTextos": "na fase de código: src/episodes/rinoplastia22/text.ts, a partir do bloco 'textos'. Nenhum texto fixo nas cenas."
+ },
+ "fotografia": {
+  "assinatura": "linguagem de fotógrafa: enquadramentos frontais e simétricos, visor com cantos de foco, desfoque que acerta o foco (rack focus) e corte no clique do obturador; câmera quase sempre parada",
+  "naoUsar": "travelling de fluxo (ep. 21), grua (ep. 20), espelho e órbita (ep. 17), lupa redonda como janela principal (ep. 11 e 19)"
+ },
+ "elenco": {
+  "bel": "Tia Bel sem barriga (ver modelosNovos), Sofia, mesma roupa e cabelo",
+  "lupa": "lupa_v3, Raquel, jaleco",
+  "zeca": "zeca_v3, Andre Luiz, boné e skate"
+ },
+ "cortes": [
+  {
+   "id": "C1",
+   "nome": "Mão única",
+   "beats": [
+    "gancho",
+    "mao-unica",
+    "septo"
+   ],
+   "inicio_s_est": 0.0,
+   "fim_s_est": 15.5
+  },
+  {
+   "id": "C2",
+   "nome": "A parede torta",
+   "beats": [
+    "bolada",
+    "spray",
+    "nao-so-formato"
+   ],
+   "inicio_s_est": 15.5,
+   "fim_s_est": 29.7
+  },
+  {
+   "id": "C3",
+   "nome": "Por dentro",
+   "beats": [
+    "por-dentro",
+    "zeca-formato",
+    "bel-gosta"
+   ],
+   "inicio_s_est": 29.7,
+   "fim_s_est": 44.2
+  },
+  {
+   "id": "C4",
+   "nome": "A tala",
+   "beats": [
+    "tala",
+    "mas",
+    "autorretrato",
+    "cta",
+    "fecho",
+    "cartao-final"
+   ],
+   "inicio_s_est": 44.2,
+   "fim_s_est": 73.4
+  }
+ ],
+ "beats": [
+  {
+   "id": "gancho",
+   "corte": "C1",
+   "fala_ref": "02-roteiro.json#gancho",
+   "quemFala": "zeca",
+   "callout": {
+    "chave": "gancho",
+    "posicao": "capa, y 330-560"
+   },
+   "popup": null,
+   "hud": null,
+   "medidor": null,
+   "adesivos": [],
+   "planos": [
+    {
+     "id": "1",
+     "plano": "PM two-shot: Bel no centro, Zeca na porta atrás",
+     "angulo": "nível do olhar, frontal",
+     "movimento": "quadro 0 parado 1 s; depois rack focus de Zeca para Bel",
+     "emCena": [
+      "bel",
+      "zeca"
+     ],
+     "acao": "CAPA. Bel no estúdio dela, câmera pendurada no pescoço, sorri, dedo perto do lado esquerdo do nariz; Zeca para o skate na porta, boca aberta. Pergunta inteira no alto.",
+     "porque": "Nariz no centro e susto ao fundo.",
+     "transicaoSaida": "clique do obturador",
+     "sfx": [
+      "identidade/trilha-a",
+      "identidade/camera"
+     ],
+     "entra_na_palavra": null,
+     "popup": null,
+     "inicio_s_est": 0.0,
+     "fim_s_est": 5.0,
+     "duracao_s_est": 5.0
+    }
+   ]
+  },
+  {
+   "id": "mao-unica",
+   "corte": "C1",
+   "fala_ref": "02-roteiro.json#mao-unica",
+   "quemFala": "bel",
+   "callout": null,
+   "popup": null,
+   "hud": null,
+   "medidor": null,
+   "adesivos": [
+    "placaMaoUnica"
+   ],
+   "planos": [
+    {
+     "id": "2",
+     "plano": "PP da Bel",
+     "angulo": "nível do olhar",
+     "movimento": "estático; push-in de 3%",
+     "emCena": [
+      "bel"
+     ],
+     "acao": "Bel encosta o indicador na lateral de uma narina e respira fundo pela outra, careta engraçada; adesivo MÃO ÚNICA pipoca no alto.",
+     "porque": "A careta mostra o sintoma sem anatomia.",
+     "transicaoSaida": "clique do obturador",
+     "sfx": [
+      "pop",
+      "identidade/rotulo"
+     ],
+     "entra_na_palavra": null,
+     "popup": null,
+     "inicio_s_est": 5.0,
+     "fim_s_est": 9.9,
+     "duracao_s_est": 4.9
+    }
+   ]
+  },
+  {
+   "id": "septo",
+   "corte": "C1",
+   "fala_ref": "02-roteiro.json#septo",
+   "quemFala": "lupa",
+   "callout": {
+    "chave": "septo",
+    "posicao": "alto, y 170-300"
+   },
+   "popup": null,
+   "hud": "etapa1",
+   "medidor": null,
+   "adesivos": [],
+   "planos": [
+    {
+     "id": "3",
+     "plano": "PM da Lupa e do visor",
+     "angulo": "nível do olhar",
+     "movimento": "dolly in até o visor ocupar a tela",
+     "emCena": [
+      "lupa",
+      "bel"
+     ],
+     "acao": "A Lupa encosta a lupa na câmera apoiada no tripé; a tela do visor acende.",
+     "porque": "Liga a lente da Lupa ao visor da Bel.",
+     "transicaoSaida": "match cut para dentro do visor",
+     "sfx": [
+      "identidade/zoom-entra"
+     ],
+     "entra_na_palavra": null,
+     "popup": null,
+     "inicio_s_est": 9.9,
+     "fim_s_est": 12.7,
+     "duracao_s_est": 2.8
+    },
+    {
+     "id": "4",
+     "plano": "PD dentro do visor: nariz por dentro",
+     "angulo": "frontal (corte de frente)",
+     "movimento": "estático; foco vai dos túneis para a parede",
+     "emCena": [],
+     "acao": "Narinas, dois corredores, cornetos e o septo realista no meio, destacado em menta; silhueta leve do rosto como referência.",
+     "porque": "De frente, 'divide em dois' se lê na hora.",
+     "transicaoSaida": "continuidade",
+     "sfx": [
+      "identidade/rotulo"
+     ],
+     "entra_na_palavra": {
+      "pt": "parede",
+      "en": "wall"
+     },
+     "popup": null,
+     "inicio_s_est": 12.7,
+     "fim_s_est": 15.5,
+     "duracao_s_est": 2.8
+    }
+   ]
+  },
+  {
+   "id": "bolada",
+   "corte": "C2",
+   "fala_ref": "02-roteiro.json#bolada",
+   "quemFala": "lupa",
+   "callout": {
+    "chave": "bolada",
+    "posicao": "alto, y 170-300"
+   },
+   "popup": null,
+   "hud": "etapa2",
+   "medidor": null,
+   "adesivos": [
+    "fotoVolei",
+    "placaMaoUnica"
+   ],
+   "planos": [
+    {
+     "id": "5",
+     "plano": "quadro 2D de lembrança (foto polaroide)",
+     "angulo": "2D frontal",
+     "movimento": "zoom curto na foto",
+     "emCena": [],
+     "acao": "Desenho de uma bola de vôlei chegando ao rosto, sem dor nem impacto gráfico.",
+     "porque": "A foto é a memória da fotógrafa.",
+     "transicaoSaida": "clique do obturador",
+     "sfx": [
+      "whoosh",
+      "pop"
+     ],
+     "entra_na_palavra": null,
+     "popup": null,
+     "inicio_s_est": 15.5,
+     "fim_s_est": 18.3,
+     "duracao_s_est": 2.8
+    },
+    {
+     "id": "6",
+     "plano": "PD dentro do visor",
+     "angulo": "frontal",
+     "movimento": "estático",
+     "emCena": [],
+     "acao": "O septo entorta devagar e aperta um corredor; bolinhas de ar só passam pelo outro; placa MÃO ÚNICA.",
+     "porque": "Mesmo enquadramento do septo reto para comparar.",
+     "transicaoSaida": "corte seco",
+     "sfx": [
+      "error",
+      "tick"
+     ],
+     "entra_na_palavra": {
+      "pt": "entortou",
+      "en": "bent"
+     },
+     "popup": null,
+     "inicio_s_est": 18.3,
+     "fim_s_est": 21.1,
+     "duracao_s_est": 2.8
+    }
+   ]
+  },
+  {
+   "id": "spray",
+   "corte": "C2",
+   "fala_ref": "02-roteiro.json#spray",
+   "quemFala": "bel",
+   "callout": null,
+   "popup": null,
+   "hud": null,
+   "medidor": null,
+   "adesivos": [
+    "sprayMurcho"
+   ],
+   "planos": [
+    {
+     "id": "7",
+     "plano": "PM da Bel com o adesivo ao lado",
+     "angulo": "plongée leve 10°",
+     "movimento": "estático",
+     "emCena": [
+      "bel"
+     ],
+     "acao": "Spray 2D murcha como balão junto da mão aberta; Bel suspira, ombros descem.",
+     "porque": "O desânimo lido no corpo.",
+     "transicaoSaida": "corte seco",
+     "sfx": [
+      "pop"
+     ],
+     "entra_na_palavra": null,
+     "popup": null,
+     "inicio_s_est": 21.1,
+     "fim_s_est": 23.7,
+     "duracao_s_est": 2.6
+    }
+   ]
+  },
+  {
+   "id": "nao-so-formato",
+   "corte": "C2",
+   "fala_ref": "02-roteiro.json#nao-so-formato",
+   "quemFala": "lupa",
+   "callout": {
+    "chave": "nao-so-formato",
+    "posicao": "alto, y 170-300"
+   },
+   "popup": null,
+   "hud": null,
+   "medidor": null,
+   "adesivos": [
+    "cartaoFormatoResp"
+   ],
+   "planos": [
+    {
+     "id": "8",
+     "plano": "cartão dentro do visor",
+     "angulo": "2D frontal",
+     "movimento": "estático",
+     "emCena": [],
+     "acao": "FORMATO ganha um visto.",
+     "porque": "Começa pelo que todos pensam.",
+     "transicaoSaida": "continuidade",
+     "sfx": [
+      "tick"
+     ],
+     "entra_na_palavra": null,
+     "popup": null,
+     "inicio_s_est": 23.7,
+     "fim_s_est": 26.7,
+     "duracao_s_est": 3.0
+    },
+    {
+     "id": "9",
+     "plano": "PD dentro do visor",
+     "angulo": "frontal",
+     "movimento": "push-in de 4% em RESPIRAÇÃO",
+     "emCena": [],
+     "acao": "RESPIRAÇÃO ganha visto; atrás, o corredor apertado aparece.",
+     "porque": "Surpresa: o ar também.",
+     "transicaoSaida": "corte seco",
+     "sfx": [
+      "ding"
+     ],
+     "entra_na_palavra": {
+      "pt": "ar",
+      "en": "air"
+     },
+     "popup": null,
+     "inicio_s_est": 26.7,
+     "fim_s_est": 29.7,
+     "duracao_s_est": 3.0
+    }
+   ]
+  },
+  {
+   "id": "por-dentro",
+   "corte": "C3",
+   "fala_ref": "02-roteiro.json#por-dentro",
+   "quemFala": "lupa",
+   "callout": {
+    "chave": "por-dentro",
+    "posicao": "alto, y 170-300"
+   },
+   "popup": null,
+   "hud": "etapa3",
+   "medidor": null,
+   "adesivos": [
+    "placaMaoDupla"
+   ],
+   "planos": [
+    {
+     "id": "10",
+     "plano": "PD dentro do visor, mãos de luva",
+     "angulo": "frontal",
+     "movimento": "estático",
+     "emCena": [],
+     "acao": "As pontas das mãos de luva chegam pela narina (fora da mucosa, sem lâmina) e o septo volta ao meio, como régua de blocos.",
+     "porque": "Instrumento, ação e efeito no mesmo quadro.",
+     "transicaoSaida": "continuidade",
+     "sfx": [
+      "tap"
+     ],
+     "entra_na_palavra": null,
+     "popup": null,
+     "inicio_s_est": 29.7,
+     "fim_s_est": 32.1,
+     "duracao_s_est": 2.4
+    },
+    {
+     "id": "11",
+     "plano": "PD dentro do visor",
+     "angulo": "frontal, mesma base",
+     "movimento": "estático",
+     "emCena": [],
+     "acao": "Bolinhas passam pelos dois corredores; a placa vira MÃO DUPLA. Único pulso de luz.",
+     "porque": "Comparação direta com o plano torto.",
+     "transicaoSaida": "continuidade",
+     "sfx": [
+      "identidade/pulso"
+     ],
+     "entra_na_palavra": {
+      "pt": "septo",
+      "en": "septum"
+     },
+     "popup": null,
+     "inicio_s_est": 32.1,
+     "fim_s_est": 34.5,
+     "duracao_s_est": 2.4
+    },
+    {
+     "id": "12",
+     "plano": "PD das narinas",
+     "angulo": "nadir leve (de baixo, só o desenho do nariz no visor)",
+     "movimento": "estático",
+     "emCena": [],
+     "acao": "Um tracinho menta por dentro de cada narina indica onde ficam os cortes, sem abrir a pele.",
+     "porque": "De baixo se vê que por fora não há marca.",
+     "transicaoSaida": "clique do obturador",
+     "sfx": [
+      "identidade/rotulo"
+     ],
+     "entra_na_palavra": {
+      "pt": "cortes",
+      "en": "Cuts"
+     },
+     "popup": null,
+     "inicio_s_est": 34.5,
+     "fim_s_est": 37.0,
+     "duracao_s_est": 2.5
+    }
+   ]
+  },
+  {
+   "id": "zeca-formato",
+   "corte": "C3",
+   "fala_ref": "02-roteiro.json#zeca-formato",
+   "quemFala": "zeca",
+   "callout": null,
+   "popup": null,
+   "hud": null,
+   "medidor": null,
+   "adesivos": [],
+   "planos": [
+    {
+     "id": "13",
+     "plano": "PM do Zeca",
+     "angulo": "contra-plongée leve (5°)",
+     "movimento": "estático",
+     "emCena": [
+      "zeca"
+     ],
+     "acao": "Zeca de sobrancelha levantada; o boné gira (animação só do boné) e para.",
+     "porque": "A pergunta curiosa vem de baixo, leve.",
+     "transicaoSaida": "corte seco",
+     "sfx": [
+      "pop"
+     ],
+     "entra_na_palavra": null,
+     "popup": null,
+     "inicio_s_est": 37.0,
+     "fim_s_est": 39.7,
+     "duracao_s_est": 2.7
+    }
+   ]
+  },
+  {
+   "id": "bel-gosta",
+   "corte": "C3",
+   "fala_ref": "02-roteiro.json#bel-gosta",
+   "quemFala": "bel",
+   "callout": null,
+   "popup": null,
+   "hud": null,
+   "medidor": null,
+   "adesivos": [
+    "setasAr"
+   ],
+   "planos": [
+    {
+     "id": "14",
+     "plano": "PP da Bel",
+     "angulo": "nível do olhar, frontal",
+     "movimento": "push-in de 3%",
+     "emCena": [
+      "bel"
+     ],
+     "acao": "Bel dá um toquinho na ponta do nariz com o indicador e sorri; duas setas de ar 2D aparecem, uma em cada lado.",
+     "porque": "Carinho com o próprio rosto: escolha dela.",
+     "transicaoSaida": "clique do obturador",
+     "sfx": [
+      "chime"
+     ],
+     "entra_na_palavra": null,
+     "popup": null,
+     "inicio_s_est": 39.7,
+     "fim_s_est": 44.2,
+     "duracao_s_est": 4.5
+    }
+   ]
+  },
+  {
+   "id": "tala",
+   "corte": "C4",
+   "fala_ref": "02-roteiro.json#tala",
+   "quemFala": "lupa",
+   "callout": {
+    "chave": "tala",
+    "posicao": "alto, y 170-300"
+   },
+   "popup": null,
+   "hud": "etapa4",
+   "medidor": null,
+   "adesivos": [
+    "regua"
+   ],
+   "planos": [
+    {
+     "id": "15",
+     "plano": "PP da Bel de tala",
+     "angulo": "nível do olhar",
+     "movimento": "estático",
+     "emCena": [
+      "bel"
+     ],
+     "acao": "Bel com a tala branca no dorso do nariz, sorriso calmo, sentada no banquinho do estúdio.",
+     "porque": "A tala clara e sem drama.",
+     "transicaoSaida": "continuidade",
+     "sfx": [
+      "identidade/camera"
+     ],
+     "entra_na_palavra": null,
+     "popup": null,
+     "inicio_s_est": 44.2,
+     "fim_s_est": 46.7,
+     "duracao_s_est": 2.5
+    },
+    {
+     "id": "16",
+     "plano": "PM com régua 2D",
+     "angulo": "nível do olhar",
+     "movimento": "pan curto para a régua",
+     "emCena": [
+      "bel"
+     ],
+     "acao": "A régua marca 1-2 SEMANAS.",
+     "porque": "O tempo fica ao lado do rosto.",
+     "transicaoSaida": "continuidade",
+     "sfx": [
+      "tick"
+     ],
+     "entra_na_palavra": {
+      "pt": "semana",
+      "en": "week"
+     },
+     "popup": null,
+     "inicio_s_est": 46.7,
+     "fim_s_est": 49.3,
+     "duracao_s_est": 2.6
+    }
+   ]
+  },
+  {
+   "id": "mas",
+   "corte": "C4",
+   "fala_ref": "02-roteiro.json#mas",
+   "quemFala": "lupa",
+   "callout": {
+    "chave": "mas",
+    "posicao": "alto, y 170-300"
+   },
+   "popup": null,
+   "hud": null,
+   "medidor": null,
+   "adesivos": [
+    "regua"
+   ],
+   "planos": [
+    {
+     "id": "17",
+     "plano": "PP da Bel",
+     "angulo": "nível do olhar",
+     "movimento": "estático",
+     "emCena": [
+      "bel",
+      "lupa"
+     ],
+     "acao": "Leve arroxeado suave ao redor dos olhos; a mão aberta da Lupa entra pela borda, apontando sem tocar.",
+     "porque": "Avisa sem assustar.",
+     "transicaoSaida": "continuidade",
+     "sfx": [
+      "pop"
+     ],
+     "entra_na_palavra": null,
+     "popup": null,
+     "inicio_s_est": 49.3,
+     "fim_s_est": 52.7,
+     "duracao_s_est": 3.4
+    },
+    {
+     "id": "18",
+     "plano": "PD da régua",
+     "angulo": "2D frontal",
+     "movimento": "travelling lateral curto na régua e para",
+     "emCena": [],
+     "acao": "A régua se estica até ATÉ 1 ANO, com folhinhas de calendário.",
+     "porque": "O tempo longo vira distância.",
+     "transicaoSaida": "corte seco",
+     "sfx": [
+      "unfold"
+     ],
+     "entra_na_palavra": {
+      "pt": "resultado",
+      "en": "result"
+     },
+     "popup": null,
+     "inicio_s_est": 52.7,
+     "fim_s_est": 56.1,
+     "duracao_s_est": 3.4
+    }
+   ]
+  },
+  {
+   "id": "autorretrato",
+   "corte": "C4",
+   "fala_ref": "02-roteiro.json#autorretrato",
+   "quemFala": "bel",
+   "callout": null,
+   "popup": "bebe",
+   "hud": null,
+   "medidor": null,
+   "adesivos": [
+    "polaroide"
+   ],
+   "planos": [
+    {
+     "id": "19",
+     "plano": "PM da Bel com o popup do bebê",
+     "angulo": "nível do olhar",
+     "movimento": "estático",
+     "emCena": [
+      "bel"
+     ],
+     "acao": "Popup 2D do bebê estica a mãozinha na direção da tala; Bel ri e inclina o tronco e a cabeça um pouco para trás (dentro do limite do pescoço).",
+     "porque": "A piada é o bebê, não o nariz.",
+     "transicaoSaida": "continuidade",
+     "sfx": [
+      "pop"
+     ],
+     "entra_na_palavra": null,
+     "popup": "bebe",
+     "inicio_s_est": 56.1,
+     "fim_s_est": 58.3,
+     "duracao_s_est": 2.2
+    },
+    {
+     "id": "20",
+     "plano": "PP em formato de foto",
+     "angulo": "frontal",
+     "movimento": "flash e quadro congela como polaroide",
+     "emCena": [
+      "bel"
+     ],
+     "acao": "Clique: a Bel de tala ri; o quadro vira polaroide.",
+     "porque": "Fecha a ideia da câmera.",
+     "transicaoSaida": "polaroide desliza para o Zeca",
+     "sfx": [
+      "identidade/camera"
+     ],
+     "entra_na_palavra": {
+      "pt": "brinquedo",
+      "en": "toy"
+     },
+     "popup": null,
+     "inicio_s_est": 58.3,
+     "fim_s_est": 60.5,
+     "duracao_s_est": 2.2
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "corte": "C4",
+   "fala_ref": "02-roteiro.json#cta",
+   "quemFala": "zeca",
+   "callout": {
+    "chave": "cta",
+    "posicao": "alto, y 170-300"
+   },
+   "popup": null,
+   "hud": null,
+   "medidor": null,
+   "adesivos": [
+    "polaroide",
+    "caixaComentario"
+   ],
+   "planos": [
+    {
+     "id": "21",
+     "plano": "PM do Zeca",
+     "angulo": "nível do olhar",
+     "movimento": "estático",
+     "emCena": [
+      "zeca"
+     ],
+     "acao": "Polaroide 2D junto de uma mão aberta; com a outra ele aponta para a caixa de comentário com NARIZ.",
+     "porque": "Gesto leva o olho à caixa.",
+     "transicaoSaida": "corte seco",
+     "sfx": [
+      "pop",
+      "ding"
+     ],
+     "entra_na_palavra": null,
+     "popup": null,
+     "inicio_s_est": 60.5,
+     "fim_s_est": 65.4,
+     "duracao_s_est": 4.9
+    }
+   ]
+  },
+  {
+   "id": "fecho",
+   "corte": "C4",
+   "fala_ref": "02-roteiro.json#fecho",
+   "quemFala": "lupa",
+   "callout": {
+    "chave": "aviso",
+    "posicao": "alto, y 150-260"
+   },
+   "popup": null,
+   "hud": null,
+   "medidor": null,
+   "adesivos": [],
+   "planos": [
+    {
+     "id": "22",
+     "plano": "PC do estúdio, retrato em grupo",
+     "angulo": "nível do olhar, frontal e simétrico",
+     "movimento": "dolly out de 8%",
+     "emCena": [
+      "lupa",
+      "bel",
+      "zeca"
+     ],
+     "acao": "Lupa acena com a lupa ao lado da Bel de tala; Zeca atrás com o skate no chão. Aviso no alto.",
+     "porque": "Termina como uma foto de família.",
+     "transicaoSaida": "clique do obturador",
+     "sfx": [
+      "identidade/zoom-sai",
+      "identidade/camera"
+     ],
+     "entra_na_palavra": null,
+     "popup": null,
+     "inicio_s_est": 65.4,
+     "fim_s_est": 70.6,
+     "duracao_s_est": 5.2
+    }
+   ]
+  },
+  {
+   "id": "cartao-final",
+   "corte": "C4",
+   "fala_ref": null,
+   "quemFala": null,
+   "callout": null,
+   "popup": null,
+   "hud": null,
+   "medidor": null,
+   "adesivos": [
+    "cartaoFinal"
+   ],
+   "planos": [
+    {
+     "id": "23",
+     "plano": "cartão 2D em tela cheia",
+     "angulo": "2D frontal",
+     "movimento": "estático; palavra digitada letra a letra",
+     "emCena": [],
+     "acao": "Palavra RINOPLASTIA / RHINOPLASTY, sublinhado menta ondulado, linha branca, @ do canal e aviso de IA; fade suave para preto.",
+     "porque": "Fecha a identidade e traz o aviso de IA.",
+     "transicaoSaida": "fade para preto",
+     "sfx": [
+      "type",
+      "identidade/marca"
+     ],
+     "entra_na_palavra": null,
+     "popup": null,
+     "inicio_s_est": 70.6,
+     "fim_s_est": 73.4,
+     "duracao_s_est": 2.8
+    }
+   ]
+  }
+ ],
+ "textos": {
+  "pt": {
+   "etapa1": "1/4 · Por dentro",
+   "etapa2": "2/4 · O problema",
+   "etapa3": "3/4 · Cirurgia",
+   "etapa4": "4/4 · Depois",
+   "maoUnica": "MÃO ÚNICA",
+   "maoDupla": "MÃO DUPLA",
+   "rotFormato": "FORMATO",
+   "rotResp": "RESPIRAÇÃO",
+   "regua": "1-2 SEMANAS",
+   "reguaAno": "ATÉ 1 ANO",
+   "digitado": "NARIZ",
+   "gancho": "OPERAR O NARIZ?",
+   "septo": "SEPTO",
+   "bolada": "SEPTO DESVIADO",
+   "nao-so-formato": "TAMBÉM PRA RESPIRAR",
+   "por-dentro": "CORTES POR DENTRO",
+   "tala": "TALA: 1 A 2 SEMANAS",
+   "mas": "RESULTADO FINAL: ATÉ 1 ANO",
+   "cta": "COMENTE: NARIZ",
+   "cartaoPalavra": "RINOPLASTIA",
+   "aviso": "Este vídeo não substitui consulta médica.",
+   "avisoIA": "Vídeo produzido com ferramentas de IA, com roteiro, direção e revisão humanos.",
+   "arroba": "@suturaempixel"
+  },
+  "en": {
+   "etapa1": "1/4 · Inside",
+   "etapa2": "2/4 · Problem",
+   "etapa3": "3/4 · Surgery",
+   "etapa4": "4/4 · After",
+   "maoUnica": "ONE WAY",
+   "maoDupla": "TWO WAY",
+   "rotFormato": "SHAPE",
+   "rotResp": "BREATHING",
+   "regua": "1-2 WEEKS",
+   "reguaAno": "UP TO 1 YEAR",
+   "digitado": "NOSE",
+   "gancho": "NOSE SURGERY?",
+   "septo": "SEPTUM",
+   "bolada": "DEVIATED SEPTUM",
+   "nao-so-formato": "ALSO FOR BREATHING",
+   "por-dentro": "CUTS ON THE INSIDE",
+   "tala": "SPLINT: 1-2 WEEKS",
+   "mas": "FINAL RESULT: UP TO 1 YEAR",
+   "cta": "COMMENT: NOSE",
+   "cartaoPalavra": "RHINOPLASTY",
+   "aviso": "This video does not replace a medical consultation.",
+   "avisoIA": "Made with AI tools, with human script, direction and review.",
+   "arroba": "@sutureinpixels"
+  }
+ },
+ "modelosNovos": [
+  {
+   "nome": "bel-sem-barriga",
+   "beats": [
+    "gancho",
+    "mao-unica",
+    "septo",
+    "spray",
+    "tala",
+    "mas",
+    "autorretrato",
+    "fecho"
+   ],
+   "referenciaVisual": "Tia Bel depois do parto, sem barriga. Base: bel_v14 com o morph 'Gestação avançada' em 0 (a base da malha é sem barriga); conferir vestido (foi modelado para a barriga), quadril e cinto de frente e de lado e ajustar no Blender se sobrar volume. Vale também para popup e polaroide. Exportar como bel_v15 se precisar.",
+   "tipo": "ajuste"
+  },
+  {
+   "nome": "nariz-septo-bp3d",
+   "beats": [
+    "septo",
+    "bolada",
+    "nao-so-formato",
+    "por-dentro"
+   ],
+   "referenciaVisual": "BodyParts3D: septo (FMA54375: cartilagem FMA59838 e osso FMA59837), vômer, ossos nasais FMA53647/8, cartilagens laterais FMA59512/3 e alares FMA59505/6, cornetos inferiores FMA54737/8. Estados reto, torto e endireitado; mucosa rosada lisa. Conferir as peças no zip partof.",
+   "tipo": "novo"
+  },
+  {
+   "nome": "visor-camera",
+   "beats": [
+    "septo",
+    "bolada",
+    "nao-so-formato",
+    "por-dentro"
+   ],
+   "referenciaVisual": "Moldura de visor com cantos de foco, abre e fecha de obturador; anatomia 3D dentro.",
+   "tipo": "novo"
+  },
+  {
+   "nome": "estudio-bel",
+   "beats": [
+    "gancho",
+    "septo",
+    "tala",
+    "fecho"
+   ],
+   "referenciaVisual": "Estúdio de foto de blocos: fundo de papel, tripé, softbox, porta, banquinho.",
+   "tipo": "novo"
+  },
+  {
+   "nome": "camera-fotografica",
+   "beats": [
+    "gancho",
+    "septo",
+    "autorretrato"
+   ],
+   "referenciaVisual": "Câmera de blocos com alça: pendurada no pescoço (presa ao tronco, sem atravessar colar ou vestido) e versão no tripé. Não é segurada na mão.",
+   "tipo": "novo"
+  },
+  {
+   "nome": "tala-nasal-e-roxinho",
+   "beats": [
+    "tala",
+    "mas",
+    "autorretrato",
+    "cta",
+    "fecho"
+   ],
+   "referenciaVisual": "Tala branca presa ao osso da cabeça, conferida em todos os ângulos; sombra arroxeada suave ao redor dos olhos.",
+   "tipo": "novo"
+  },
+  {
+   "nome": "popup-bebe-2D",
+   "beats": [
+    "autorretrato"
+   ],
+   "referenciaVisual": "Bebê em popup 2D (referência bebe_v4), vestido, esticando a mão.",
+   "tipo": "novo/ajuste"
+  },
+  {
+   "nome": "adesivos-2D-22",
+   "beats": [
+    "mao-unica",
+    "bolada",
+    "spray",
+    "nao-so-formato",
+    "por-dentro",
+    "bel-gosta",
+    "tala",
+    "mas",
+    "autorretrato",
+    "cta"
+   ],
+   "referenciaVisual": "Placas MÃO ÚNICA/DUPLA, foto do vôlei, spray murcho, cartão formato/respiração, setas de ar, régua, polaroide, caixa de comentário; textos por chave.",
+   "tipo": "novo"
+  }
+ ]
+}

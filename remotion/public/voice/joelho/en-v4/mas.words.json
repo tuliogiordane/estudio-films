@@ -1,0 +1,51 @@
+{
+ "text": "But jumping and running are usually off the list.",
+ "duration": 3.12,
+ "words": [
+  {
+   "t": 0.2,
+   "d": 0.12,
+   "text": "But"
+  },
+  {
+   "t": 0.32,
+   "d": 0.48,
+   "text": "jumping"
+  },
+  {
+   "t": 0.8,
+   "d": 0.16,
+   "text": "and"
+  },
+  {
+   "t": 0.96,
+   "d": 0.68,
+   "text": "running"
+  },
+  {
+   "t": 1.64,
+   "d": 0.2,
+   "text": "are"
+  },
+  {
+   "t": 1.84,
+   "d": 0.48,
+   "text": "usually"
+  },
+  {
+   "t": 2.32,
+   "d": 0.16,
+   "text": "off"
+  },
+  {
+   "t": 2.48,
+   "d": 0.28,
+   "text": "the"
+  },
+  {
+   "t": 2.76,
+   "d": 0.36,
+   "text": "list."
+  }
+ ]
+}

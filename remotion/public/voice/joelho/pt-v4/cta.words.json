@@ -1,0 +1,46 @@
+{
+ "text": "Comente JOELHO e mande pra quem ama dançar!",
+ "duration": 3.36,
+ "words": [
+  {
+   "t": 0.08,
+   "d": 0.56,
+   "text": "Comente"
+  },
+  {
+   "t": 0.64,
+   "d": 0.72,
+   "text": "JOELHO"
+  },
+  {
+   "t": 1.36,
+   "d": 0.16,
+   "text": "e"
+  },
+  {
+   "t": 1.52,
+   "d": 0.32,
+   "text": "mande"
+  },
+  {
+   "t": 1.84,
+   "d": 0.12,
+   "text": "pra"
+  },
+  {
+   "t": 1.96,
+   "d": 0.4,
+   "text": "quem"
+  },
+  {
+   "t": 2.36,
+   "d": 0.24,
+   "text": "ama"
+  },
+  {
+   "t": 2.6,
+   "d": 0.76,
+   "text": "dançar!"
+  }
+ ]
+}

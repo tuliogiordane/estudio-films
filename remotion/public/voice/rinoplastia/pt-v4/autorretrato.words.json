@@ -1,0 +1,56 @@
+{
+ "text": "Tala no nariz? O bebê vai achar que é brinquedo!",
+ "duration": 3.84,
+ "words": [
+  {
+   "t": 0.137,
+   "d": 0.343,
+   "text": "Tala"
+  },
+  {
+   "t": 0.48,
+   "d": 0.32,
+   "text": "no"
+  },
+  {
+   "t": 0.8,
+   "d": 0.88,
+   "text": "nariz?"
+  },
+  {
+   "t": 1.68,
+   "d": 0.16,
+   "text": "O"
+  },
+  {
+   "t": 1.84,
+   "d": 0.28,
+   "text": "bebê"
+  },
+  {
+   "t": 2.12,
+   "d": 0.2,
+   "text": "vai"
+  },
+  {
+   "t": 2.32,
+   "d": 0.24,
+   "text": "achar"
+  },
+  {
+   "t": 2.56,
+   "d": 0.12,
+   "text": "que"
+  },
+  {
+   "t": 2.68,
+   "d": 0.08,
+   "text": "é"
+  },
+  {
+   "t": 2.76,
+   "d": 1.08,
+   "text": "brinquedo!"
+  }
+ ]
+}

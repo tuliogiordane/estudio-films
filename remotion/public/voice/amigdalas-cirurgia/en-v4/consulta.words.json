@@ -1,0 +1,66 @@
+{
+ "text": "She checks the logged episodes, examines you, and together we decide: surgery.",
+ "duration": 5.52,
+ "words": [
+  {
+   "t": 0.0,
+   "d": 0.24,
+   "text": "She"
+  },
+  {
+   "t": 0.24,
+   "d": 0.28,
+   "text": "checks"
+  },
+  {
+   "t": 0.52,
+   "d": 0.12,
+   "text": "the"
+  },
+  {
+   "t": 0.64,
+   "d": 0.32,
+   "text": "logged"
+  },
+  {
+   "t": 0.96,
+   "d": 0.8,
+   "text": "episodes,"
+  },
+  {
+   "t": 1.76,
+   "d": 0.64,
+   "text": "examines"
+  },
+  {
+   "t": 2.4,
+   "d": 0.52,
+   "text": "you,"
+  },
+  {
+   "t": 2.92,
+   "d": 0.2,
+   "text": "and"
+  },
+  {
+   "t": 3.12,
+   "d": 0.56,
+   "text": "together"
+  },
+  {
+   "t": 3.68,
+   "d": 0.28,
+   "text": "we"
+  },
+  {
+   "t": 3.96,
+   "d": 0.84,
+   "text": "decide:"
+  },
+  {
+   "t": 4.8,
+   "d": 0.72,
+   "text": "surgery."
+  }
+ ]
+}

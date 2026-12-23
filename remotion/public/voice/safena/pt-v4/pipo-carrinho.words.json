@@ -1,0 +1,61 @@
+{
+ "text": "Vó, seu coração vai ganhar uma ponte? Posso passar de carrinho?",
+ "duration": 4.56,
+ "words": [
+  {
+   "t": 0.24,
+   "d": 0.64,
+   "text": "Vó,"
+  },
+  {
+   "t": 0.88,
+   "d": 0.24,
+   "text": "seu"
+  },
+  {
+   "t": 1.12,
+   "d": 0.4,
+   "text": "coração"
+  },
+  {
+   "t": 1.52,
+   "d": 0.16,
+   "text": "vai"
+  },
+  {
+   "t": 1.68,
+   "d": 0.32,
+   "text": "ganhar"
+  },
+  {
+   "t": 2.0,
+   "d": 0.4,
+   "text": "uma"
+  },
+  {
+   "t": 2.4,
+   "d": 0.72,
+   "text": "ponte?"
+  },
+  {
+   "t": 3.12,
+   "d": 0.32,
+   "text": "Posso"
+  },
+  {
+   "t": 3.44,
+   "d": 0.32,
+   "text": "passar"
+  },
+  {
+   "t": 3.76,
+   "d": 0.16,
+   "text": "de"
+  },
+  {
+   "t": 3.92,
+   "d": 0.64,
+   "text": "carrinho?"
+  }
+ ]
+}

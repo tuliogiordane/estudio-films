@@ -1,0 +1,61 @@
+{
+ "text": "Dança de salão está na lista, Nena. Com tempo e paciência.",
+ "duration": 4.32,
+ "words": [
+  {
+   "t": 0.2,
+   "d": 0.2,
+   "text": "Dança"
+  },
+  {
+   "t": 0.4,
+   "d": 0.08,
+   "text": "de"
+  },
+  {
+   "t": 0.48,
+   "d": 0.44,
+   "text": "salão"
+  },
+  {
+   "t": 0.92,
+   "d": 0.2,
+   "text": "está"
+  },
+  {
+   "t": 1.12,
+   "d": 0.16,
+   "text": "na"
+  },
+  {
+   "t": 1.28,
+   "d": 0.4,
+   "text": "lista,"
+  },
+  {
+   "t": 1.68,
+   "d": 0.76,
+   "text": "Nena."
+  },
+  {
+   "t": 2.44,
+   "d": 0.2,
+   "text": "Com"
+  },
+  {
+   "t": 2.64,
+   "d": 0.64,
+   "text": "tempo"
+  },
+  {
+   "t": 3.28,
+   "d": 0.213,
+   "text": "e"
+  },
+  {
+   "t": 3.493,
+   "d": 0.827,
+   "text": "paciência."
+  }
+ ]
+}

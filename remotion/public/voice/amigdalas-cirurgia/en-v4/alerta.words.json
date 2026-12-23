@@ -1,0 +1,86 @@
+{
+ "text": "One warning: for up to two weeks, bright red blood in the mouth means hospital, fast.",
+ "duration": 5.76,
+ "words": [
+  {
+   "t": 0.24,
+   "d": 0.24,
+   "text": "One"
+  },
+  {
+   "t": 0.48,
+   "d": 0.88,
+   "text": "warning:"
+  },
+  {
+   "t": 1.36,
+   "d": 0.16,
+   "text": "for"
+  },
+  {
+   "t": 1.52,
+   "d": 0.16,
+   "text": "up"
+  },
+  {
+   "t": 1.68,
+   "d": 0.16,
+   "text": "to"
+  },
+  {
+   "t": 1.84,
+   "d": 0.24,
+   "text": "two"
+  },
+  {
+   "t": 2.08,
+   "d": 0.56,
+   "text": "weeks,"
+  },
+  {
+   "t": 2.64,
+   "d": 0.32,
+   "text": "bright"
+  },
+  {
+   "t": 2.96,
+   "d": 0.24,
+   "text": "red"
+  },
+  {
+   "t": 3.2,
+   "d": 0.2,
+   "text": "blood"
+  },
+  {
+   "t": 3.4,
+   "d": 0.12,
+   "text": "in"
+  },
+  {
+   "t": 3.52,
+   "d": 0.24,
+   "text": "the"
+  },
+  {
+   "t": 3.76,
+   "d": 0.24,
+   "text": "mouth"
+  },
+  {
+   "t": 4.0,
+   "d": 0.32,
+   "text": "means"
+  },
+  {
+   "t": 4.32,
+   "d": 1.04,
+   "text": "hospital,"
+  },
+  {
+   "t": 5.36,
+   "d": 0.4,
+   "text": "fast."
+  }
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "text": "They come out through the mouth, no scratch outside. Most kids go home that day.",
+ "duration": 4.8,
+ "words": [
+  {
+   "t": 0.0,
+   "d": 0.24,
+   "text": "They"
+  },
+  {
+   "t": 0.24,
+   "d": 0.16,
+   "text": "come"
+  },
+  {
+   "t": 0.4,
+   "d": 0.24,
+   "text": "out"
+  },
+  {
+   "t": 0.64,
+   "d": 0.12,
+   "text": "through"
+  },
+  {
+   "t": 0.76,
+   "d": 0.12,
+   "text": "the"
+  },
+  {
+   "t": 0.88,
+   "d": 0.72,
+   "text": "mouth,"
+  },
+  {
+   "t": 1.6,
+   "d": 0.16,
+   "text": "no"
+  },
+  {
+   "t": 1.76,
+   "d": 0.6,
+   "text": "scratch"
+  },
+  {
+   "t": 2.36,
+   "d": 0.76,
+   "text": "outside."
+  },
+  {
+   "t": 3.12,
+   "d": 0.32,
+   "text": "Most"
+  },
+  {
+   "t": 3.44,
+   "d": 0.32,
+   "text": "kids"
+  },
+  {
+   "t": 3.76,
+   "d": 0.2,
+   "text": "go"
+  },
+  {
+   "t": 3.96,
+   "d": 0.24,
+   "text": "home"
+  },
+  {
+   "t": 4.2,
+   "d": 0.24,
+   "text": "that"
+  },
+  {
+   "t": 4.44,
+   "d": 0.36,
+   "text": "day."
+  }
+ ]
+}

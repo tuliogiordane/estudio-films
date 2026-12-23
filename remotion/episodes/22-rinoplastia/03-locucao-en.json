@@ -1,0 +1,82 @@
+{
+ "modelo": "eleven_v4",
+ "language_code": "en",
+ "nota": "Ep. 22 EN. Falas do campo en de 02-roteiro.json (conferidas com brand/ressalvas-versoes-em-ingles.md). Teto do Tulio: 5.400 caracteres nos seis (18, 19, 11, 20, 21, 22), com as marcas.",
+ "vozes": {
+  "zeca": "71UaF1rBHO8vXlliAqQg",
+  "bel": "n2a9VtkZLl8j1FSXHsL7",
+  "lupa": "GDzHdQOi6jjf8zaXhCYD"
+ },
+ "falas": [
+  {
+   "id": "gancho",
+   "quem": "zeca",
+   "texto_v4": "[surprised] Aunt Bel, you're having nose surgery? But it looks great!"
+  },
+  {
+   "id": "mao-unica",
+   "quem": "bel",
+   "texto_v4": "[amused] Thanks! It's for breathing: in here it's a one-way street."
+  },
+  {
+   "id": "septo",
+   "quem": "lupa",
+   "texto_v4": "[calm] Look inside: this wall splits the nose in two. It's the septum."
+  },
+  {
+   "id": "bolada",
+   "quem": "lupa",
+   "texto_v4": "After that volleyball to the face, it bent and squeezes one side."
+  },
+  {
+   "id": "spray",
+   "quem": "bel",
+   "texto_v4": "[sighs] And the spray just isn't cutting it."
+  },
+  {
+   "id": "nao-so-formato",
+   "quem": "lupa",
+   "texto_v4": "[warm] Rhinoplasty isn't only about shape: it can also clear the way for air."
+  },
+  {
+   "id": "por-dentro",
+   "quem": "lupa",
+   "texto_v4": "Along with it, the team straightens the septum. Cuts usually stay inside the nostrils."
+  },
+  {
+   "id": "zeca-formato",
+   "quem": "zeca",
+   "texto_v4": "[mischievously] And the shape, Auntie? Changing it?"
+  },
+  {
+   "id": "bel-gosta",
+   "quem": "bel",
+   "texto_v4": "[warm] This one's mine and I love it. I just want air on both sides!"
+  },
+  {
+   "id": "tala",
+   "quem": "lupa",
+   "texto_v4": "[calm] Afterward, a splint protects the nose for a week or two."
+  },
+  {
+   "id": "mas",
+   "quem": "lupa",
+   "texto_v4": "It may swell and bruise around the eyes. The final result takes up to a year."
+  },
+  {
+   "id": "autorretrato",
+   "quem": "bel",
+   "texto_v4": "[amused] A splint on my nose? The baby will think it's a toy!"
+  },
+  {
+   "id": "cta",
+   "quem": "zeca",
+   "texto_v4": "[excited] Comment NOSE and send it to someone who breathes on one side!"
+  },
+  {
+   "id": "fecho",
+   "quem": "lupa",
+   "texto_v4": "[warm] This video does not replace a medical consultation. Suture in Pixels."
+  }
+ ]
+}

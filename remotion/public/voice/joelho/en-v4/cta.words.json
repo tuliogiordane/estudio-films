@@ -1,0 +1,61 @@
+{
+ "text": "Comment KNEE and send this to someone who loves to dance!",
+ "duration": 3.6,
+ "words": [
+  {
+   "t": 0.08,
+   "d": 0.4,
+   "text": "Comment"
+  },
+  {
+   "t": 0.48,
+   "d": 0.4,
+   "text": "KNEE"
+  },
+  {
+   "t": 0.88,
+   "d": 0.24,
+   "text": "and"
+  },
+  {
+   "t": 1.12,
+   "d": 0.24,
+   "text": "send"
+  },
+  {
+   "t": 1.36,
+   "d": 0.16,
+   "text": "this"
+  },
+  {
+   "t": 1.52,
+   "d": 0.16,
+   "text": "to"
+  },
+  {
+   "t": 1.68,
+   "d": 0.36,
+   "text": "someone"
+  },
+  {
+   "t": 2.04,
+   "d": 0.2,
+   "text": "who"
+  },
+  {
+   "t": 2.24,
+   "d": 0.4,
+   "text": "loves"
+  },
+  {
+   "t": 2.64,
+   "d": 0.16,
+   "text": "to"
+  },
+  {
+   "t": 2.8,
+   "d": 0.8,
+   "text": "dance!"
+  }
+ ]
+}

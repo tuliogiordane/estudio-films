@@ -1,0 +1,978 @@
+{
+ "_nota": "Decupagem do Ep. 21 (ponte de safena, historinha da Vó Nena com o Pipo). Nada de voz, imagem, render ou código foi gerado. Tempos ESTIMADOS pelo tamanho da fala (os reais vêm do words.json).",
+ "formato": {
+  "plataformas": [
+   "youtube-shorts",
+   "instagram-reels",
+   "tiktok"
+  ],
+  "largura": 1080,
+  "altura": 1920,
+  "fps": 30,
+  "idiomas": [
+   "pt",
+   "en"
+  ],
+  "duracao_s_est": 76.4
+ },
+ "regras": {
+  "safeZone": "nada essencial abaixo de y 1380",
+  "legenda": "palavra a palavra, y 1240-1350",
+  "chamadas": "alto, y 170-300 (no quadro 0, o título da capa fica em y 330-560)",
+  "hud": "alto à esquerda, y 90-150",
+  "popup": "alto à direita, x 750-1040, y 340-620; só quem o roteiro indica",
+  "capa": "quadro 0 = capa, sem fade: título e assunto centralizados entre y 300 e y 1600 (essencial acima de y 1380)",
+  "sangue": "nenhum; sem bisturi",
+  "movimento": "só humano: nenhuma junta além do real; cotovelo dobra num sentido só; se o gesto não couber, muda a câmera",
+  "bracos": "os dois braços de quem está em cena ficam inteiros e visíveis (ou fora do quadro pela borda), nunca sumindo nem atravessando corpo, roupa, móvel, cama ou mesa",
+  "maosEObjetos": "personagem não segura objeto 3D: adereço é adesivo 2D ou fica apoiado sob a mão aberta (instrumento só nas mãos de luva)",
+  "roupa": "todos vestidos o tempo todo; anatomia só dentro de janela, lente, visor ou maquete à parte",
+  "anatomia": "forma real do BodyParts3D (CC BY 4.0), com o mesmo nível de realismo de órgãos dos vídeos anteriores; o que for feito por nós fica declarado em docs/licencas-modelos.md",
+  "trilha": "sfx/identidade/trilha-a.wav + efeitos de identidade, sem ambiente, -14 LUFS",
+  "planos": "beat acima de 6 s = 2 planos",
+  "nenaSentada": "Nena sentada na poltrona durante o vídeo (acabou de fazer o joelho); nunca de pé ou andando",
+  "crianca": "Pipo sempre vestido, em pé no chão ou num banquinho (não no braço da poltrona)",
+  "coracao": "sem peito aberto, sem sangue: o fluxo são bolinhas menta/vermelhas lisas; a perna só fica translúcida dentro da faixa da lente",
+  "pulsoDeLuz": "um só, quando as bolinhas passam pelo desvio pela primeira vez (ponte)"
+ },
+ "animacaoPtEn": {
+  "regra": "mesmo código, cenas e câmeras; só mudam textos (por chave) e áudio. Cada ação começa numa palavra-marca lida do words.json de cada idioma.",
+  "arquivoDeTextos": "na fase de código: src/episodes/safena21/text.ts, a partir do bloco 'textos'. Nenhum texto fixo nas cenas."
+ },
+ "fotografia": {
+  "assinatura": "travelling que segue o fluxo (lateral no coração, vertical na perna, na pista do carrinho); sala vista da altura do Pipo, em leve contra-plongée",
+  "naoUsar": "lupa mergulhando no olho ou braço (ep. 03 e 05), mesa zenital (ep. 18), tilt e grua do ep. 20, piso de salão (ep. 11)"
+ },
+ "elenco": {
+  "nena": "nena_v4, Edna, xale e óculos",
+  "pipo": "pipo_v3, Nandinha, sem balão",
+  "lupa": "lupa_v3, Raquel, jaleco"
+ },
+ "cortes": [
+  {
+   "id": "C1",
+   "nome": "A pergunta",
+   "beats": [
+    "gancho",
+    "nena-tambem",
+    "problema"
+   ],
+   "inicio_s_est": 0.0,
+   "fim_s_est": 15.8
+  },
+  {
+   "id": "C2",
+   "nome": "Por dentro ou por fora",
+   "beats": [
+    "pipo-stent",
+    "diferenca",
+    "ponte"
+   ],
+   "inicio_s_est": 15.8,
+   "fim_s_est": 30.2
+  },
+  {
+   "id": "C3",
+   "nome": "A veia da perna",
+   "beats": [
+    "de-onde",
+    "pipo-medo",
+    "reserva",
+    "vizinho"
+   ],
+   "inicio_s_est": 30.2,
+   "fim_s_est": 49.8
+  },
+  {
+   "id": "C4",
+   "nome": "O pedágio",
+   "beats": [
+    "mas",
+    "pipo-carrinho",
+    "pedagio",
+    "cta",
+    "fecho",
+    "cartao-final"
+   ],
+   "inicio_s_est": 49.8,
+   "fim_s_est": 76.4
+  }
+ ],
+ "beats": [
+  {
+   "id": "gancho",
+   "corte": "C1",
+   "fala_ref": "02-roteiro.json#gancho",
+   "quemFala": "pipo",
+   "callout": {
+    "chave": "gancho",
+    "posicao": "capa, y 330-560"
+   },
+   "popup": null,
+   "hud": null,
+   "medidor": null,
+   "adesivos": [
+    "coracaoMini"
+   ],
+   "planos": [
+    {
+     "id": "1",
+     "plano": "PM two-shot: Nena na poltrona, Pipo de pé ao lado",
+     "angulo": "contra-plongée leve (altura do Pipo)",
+     "movimento": "quadro 0 parado 1 s; depois pan curto da perna ao peito",
+     "emCena": [
+      "pipo",
+      "nena"
+     ],
+     "acao": "CAPA. Nena com a mão aberta no peito; Pipo aponta para a perna dela (braço estendido, sem tocar), olhos enormes. Um coração 2D pequeno ao lado do peito. Pergunta inteira no alto.",
+     "porque": "Perna, peito e rosto do neto na mesma diagonal.",
+     "transicaoSaida": "corte seco",
+     "sfx": [
+      "identidade/trilha-a",
+      "identidade/zoom-sai"
+     ],
+     "entra_na_palavra": null,
+     "popup": null,
+     "inicio_s_est": 0.0,
+     "fim_s_est": 5.7,
+     "duracao_s_est": 5.7
+    }
+   ]
+  },
+  {
+   "id": "nena-tambem",
+   "corte": "C1",
+   "fala_ref": "02-roteiro.json#nena-tambem",
+   "quemFala": "nena",
+   "callout": null,
+   "popup": null,
+   "hud": null,
+   "medidor": null,
+   "adesivos": [],
+   "planos": [
+    {
+     "id": "2",
+     "plano": "PP da Nena",
+     "angulo": "nível do olhar",
+     "movimento": "push-in de 3%",
+     "emCena": [
+      "nena"
+     ],
+     "acao": "Nena ri, toca de leve a haste dos óculos (cotovelo junto do corpo) e volta a mão ao peito.",
+     "porque": "Perto do rosto, a avó acolhe a dúvida.",
+     "transicaoSaida": "zoom para dentro da lente",
+     "sfx": [
+      "pop",
+      "identidade/zoom-entra"
+     ],
+     "entra_na_palavra": null,
+     "popup": null,
+     "inicio_s_est": 5.7,
+     "fim_s_est": 10.2,
+     "duracao_s_est": 4.5
+    }
+   ]
+  },
+  {
+   "id": "problema",
+   "corte": "C1",
+   "fala_ref": "02-roteiro.json#problema",
+   "quemFala": "lupa",
+   "callout": {
+    "chave": "problema",
+    "posicao": "alto, y 170-300"
+   },
+   "popup": null,
+   "hud": "etapa1",
+   "medidor": null,
+   "adesivos": [
+    "faixaObra"
+   ],
+   "planos": [
+    {
+     "id": "3",
+     "plano": "PG da maquete do coração",
+     "angulo": "três quartos, plongée 25°",
+     "movimento": "travelling lateral seguindo a artéria",
+     "emCena": [
+      "lupa"
+     ],
+     "acao": "Coração realista com coronárias na superfície, bolinhas vermelhas lisas correndo; a lupa (mão e cabo entram pela borda) passa por cima.",
+     "porque": "Primeiro o órgão inteiro, para situar.",
+     "transicaoSaida": "continuidade",
+     "sfx": [
+      "identidade/rotulo"
+     ],
+     "entra_na_palavra": null,
+     "popup": null,
+     "inicio_s_est": 10.2,
+     "fim_s_est": 13.0,
+     "duracao_s_est": 2.8
+    },
+    {
+     "id": "4",
+     "plano": "PD do trecho estreito",
+     "angulo": "frontal ao vaso",
+     "movimento": "push-in de 5% e para",
+     "emCena": [
+      "lupa"
+     ],
+     "acao": "Dentro da lente, o ramo da frente quase fecha; as bolinhas engarrafam; faixa de obra 2D.",
+     "porque": "O problema precisa ser claramente visível.",
+     "transicaoSaida": "corte seco",
+     "sfx": [
+      "tick",
+      "error"
+     ],
+     "entra_na_palavra": {
+      "pt": "fechadas",
+      "en": "blocked"
+     },
+     "popup": null,
+     "inicio_s_est": 13.0,
+     "fim_s_est": 15.8,
+     "duracao_s_est": 2.8
+    }
+   ]
+  },
+  {
+   "id": "pipo-stent",
+   "corte": "C2",
+   "fala_ref": "02-roteiro.json#pipo-stent",
+   "quemFala": "pipo",
+   "callout": null,
+   "popup": "pipo",
+   "hud": null,
+   "medidor": null,
+   "adesivos": [
+    "tubinho2D"
+   ],
+   "planos": [
+    {
+     "id": "5",
+     "plano": "PD da artéria estreita, Pipo em popup",
+     "angulo": "frontal",
+     "movimento": "estático",
+     "emCena": [],
+     "acao": "O trecho engarrafado continua na tela; o Pipo aparece no popup com um tubinho 2D junto da mão, todo orgulhoso.",
+     "porque": "A ideia dele aparece em cima do lugar onde seria usada.",
+     "transicaoSaida": "cortina para o cartão",
+     "sfx": [
+      "pop"
+     ],
+     "entra_na_palavra": null,
+     "popup": "pipo",
+     "inicio_s_est": 15.8,
+     "fim_s_est": 18.5,
+     "duracao_s_est": 2.7
+    }
+   ]
+  },
+  {
+   "id": "diferenca",
+   "corte": "C2",
+   "fala_ref": "02-roteiro.json#diferenca",
+   "quemFala": "lupa",
+   "callout": {
+    "chave": "diferenca",
+    "posicao": "alto, y 170-300"
+   },
+   "popup": null,
+   "hud": "etapa2",
+   "medidor": null,
+   "adesivos": [
+    "cartaoStentPonte"
+   ],
+   "planos": [
+    {
+     "id": "6",
+     "plano": "cartão dividido, metade esquerda",
+     "angulo": "2D com vaso 3D dentro",
+     "movimento": "estático",
+     "emCena": [],
+     "acao": "À esquerda, o vaso abre por dentro (malha miniatura); rótulo POR DENTRO.",
+     "porque": "Mostra a ideia do Pipo sem repetir o Ep. 03.",
+     "transicaoSaida": "continuidade",
+     "sfx": [
+      "unfold"
+     ],
+     "entra_na_palavra": null,
+     "popup": null,
+     "inicio_s_est": 18.5,
+     "fim_s_est": 21.4,
+     "duracao_s_est": 2.9
+    },
+    {
+     "id": "7",
+     "plano": "cartão dividido, metade direita",
+     "angulo": "2D com vaso 3D dentro",
+     "movimento": "pan curto para a direita",
+     "emCena": [],
+     "acao": "Uma seta menta contorna o trecho estreito por fora; rótulo POR FORA.",
+     "porque": "Lado a lado, a diferença se lê sem texto longo.",
+     "transicaoSaida": "zoom para dentro da metade direita",
+     "sfx": [
+      "whoosh"
+     ],
+     "entra_na_palavra": {
+      "pt": "vó",
+      "en": "Grandma"
+     },
+     "popup": null,
+     "inicio_s_est": 21.4,
+     "fim_s_est": 24.3,
+     "duracao_s_est": 2.9
+    }
+   ]
+  },
+  {
+   "id": "ponte",
+   "corte": "C2",
+   "fala_ref": "02-roteiro.json#ponte",
+   "quemFala": "lupa",
+   "callout": {
+    "chave": "ponte",
+    "posicao": "alto, y 170-300"
+   },
+   "popup": null,
+   "hud": null,
+   "medidor": null,
+   "adesivos": [],
+   "planos": [
+    {
+     "id": "8",
+     "plano": "PD do coração: aorta até depois do estreitamento",
+     "angulo": "três quartos frontal",
+     "movimento": "travelling acompanhando o vaso novo",
+     "emCena": [],
+     "acao": "O vaso novo sai da aorta, arqueia por fora e encosta na artéria depois do trecho fechado; as duas pontas ficam bem unidas.",
+     "porque": "O desvio nasce na frente do espectador.",
+     "transicaoSaida": "continuidade",
+     "sfx": [
+      "identidade/marca"
+     ],
+     "entra_na_palavra": null,
+     "popup": null,
+     "inicio_s_est": 24.3,
+     "fim_s_est": 27.3,
+     "duracao_s_est": 3.0
+    },
+    {
+     "id": "9",
+     "plano": "PM do mesmo trecho",
+     "angulo": "três quartos, mesma base",
+     "movimento": "travelling junto da primeira bolinha e para",
+     "emCena": [],
+     "acao": "Bolinhas sobem pela ponte e chegam à artéria depois do bloqueio. Único pulso de luz; o músculo abaixo fica mais vivo.",
+     "porque": "Câmera com o fluxo prova que ele passa por fora.",
+     "transicaoSaida": "corte seco",
+     "sfx": [
+      "identidade/pulso"
+     ],
+     "entra_na_palavra": {
+      "pt": "por fora",
+      "en": "around"
+     },
+     "popup": null,
+     "inicio_s_est": 27.3,
+     "fim_s_est": 30.2,
+     "duracao_s_est": 2.9
+    }
+   ]
+  },
+  {
+   "id": "de-onde",
+   "corte": "C3",
+   "fala_ref": "02-roteiro.json#de-onde",
+   "quemFala": "lupa",
+   "callout": {
+    "chave": "de-onde",
+    "posicao": "alto, y 170-300"
+   },
+   "popup": null,
+   "hud": "etapa3",
+   "medidor": null,
+   "adesivos": [
+    "marcadoresOrigem"
+   ],
+   "planos": [
+    {
+     "id": "10",
+     "plano": "PI da Nena sentada, frontal",
+     "angulo": "nível do olhar",
+     "movimento": "estático; três marcadores acendem em ordem",
+     "emCena": [
+      "nena",
+      "lupa"
+     ],
+     "acao": "Nena vestida na poltrona; marcadores 2D menta em peito, braço e perna.",
+     "porque": "Três origens no corpo que o espectador já conhece.",
+     "transicaoSaida": "continuidade",
+     "sfx": [
+      "identidade/rotulo",
+      "tick"
+     ],
+     "entra_na_palavra": null,
+     "popup": null,
+     "inicio_s_est": 30.2,
+     "fim_s_est": 33.0,
+     "duracao_s_est": 2.8
+    },
+    {
+     "id": "11",
+     "plano": "PD da perna dentro da faixa da lente",
+     "angulo": "frontal, lado de dentro da perna",
+     "movimento": "travelling vertical descendo até o tornozelo",
+     "emCena": [
+      "lupa"
+     ],
+     "acao": "A lente desce pela perna; só dentro dela a pele fica translúcida: ossos discretos e a safena realista em menta, do tornozelo à virilha.",
+     "porque": "O olhar percorre a veia inteira.",
+     "transicaoSaida": "continuidade",
+     "sfx": [
+      "identidade/zoom-entra",
+      "whoosh-low"
+     ],
+     "entra_na_palavra": {
+      "pt": "perna",
+      "en": "leg"
+     },
+     "popup": null,
+     "inicio_s_est": 33.0,
+     "fim_s_est": 35.8,
+     "duracao_s_est": 2.8
+    }
+   ]
+  },
+  {
+   "id": "pipo-medo",
+   "corte": "C3",
+   "fala_ref": "02-roteiro.json#pipo-medo",
+   "quemFala": "pipo",
+   "callout": null,
+   "popup": "pipo",
+   "hud": null,
+   "medidor": null,
+   "adesivos": [],
+   "planos": [
+    {
+     "id": "12",
+     "plano": "PD da perna na lente, Pipo em popup",
+     "angulo": "frontal",
+     "movimento": "estático",
+     "emCena": [],
+     "acao": "A safena parada; no popup o Pipo, sentado, com as duas mãos sobre a própria coxa, preocupado.",
+     "porque": "A dúvida fica ao lado da veia.",
+     "transicaoSaida": "corte seco",
+     "sfx": [
+      "pop"
+     ],
+     "entra_na_palavra": null,
+     "popup": "pipo",
+     "inicio_s_est": 35.8,
+     "fim_s_est": 39.0,
+     "duracao_s_est": 3.2
+    }
+   ]
+  },
+  {
+   "id": "reserva",
+   "corte": "C3",
+   "fala_ref": "02-roteiro.json#reserva",
+   "quemFala": "lupa",
+   "callout": {
+    "chave": "reserva",
+    "posicao": "alto, y 170-300"
+   },
+   "popup": null,
+   "hud": null,
+   "medidor": null,
+   "adesivos": [],
+   "planos": [
+    {
+     "id": "13",
+     "plano": "PD da perna",
+     "angulo": "três quartos",
+     "movimento": "estático",
+     "emCena": [],
+     "acao": "Um trecho da safena apaga no lugar e sai como peça fechada; as veias profundas e vizinhas acendem e as setas seguem por elas.",
+     "porque": "Mesmo quadro mostra que o fluxo continua.",
+     "transicaoSaida": "continuidade",
+     "sfx": [
+      "identidade/rotulo"
+     ],
+     "entra_na_palavra": null,
+     "popup": null,
+     "inicio_s_est": 39.0,
+     "fim_s_est": 42.1,
+     "duracao_s_est": 3.1
+    },
+    {
+     "id": "14",
+     "plano": "PM da perna até o peito",
+     "angulo": "frontal",
+     "movimento": "travelling vertical acompanhando o trecho que sobe",
+     "emCena": [
+      "nena"
+     ],
+     "acao": "O trecho em menta viaja até o coração pequeno no peito (desenho 2D sobre a roupa).",
+     "porque": "Liga a perna ao coração: responde o gancho.",
+     "transicaoSaida": "corte seco",
+     "sfx": [
+      "whoosh",
+      "chime"
+     ],
+     "entra_na_palavra": {
+      "pt": "trabalho",
+      "en": "job"
+     },
+     "popup": null,
+     "inicio_s_est": 42.1,
+     "fim_s_est": 45.2,
+     "duracao_s_est": 3.1
+    }
+   ]
+  },
+  {
+   "id": "vizinho",
+   "corte": "C3",
+   "fala_ref": "02-roteiro.json#vizinho",
+   "quemFala": "nena",
+   "callout": null,
+   "popup": null,
+   "hud": null,
+   "medidor": null,
+   "adesivos": [
+    "setaVizinho"
+   ],
+   "planos": [
+    {
+     "id": "15",
+     "plano": "PM da Nena",
+     "angulo": "nível do olhar",
+     "movimento": "estático",
+     "emCena": [
+      "nena"
+     ],
+     "acao": "Nena dá um tapinha na coxa com a mão aberta e depois aponta o peito, rindo.",
+     "porque": "Gesto curto, do andar de baixo para o de cima.",
+     "transicaoSaida": "corte seco",
+     "sfx": [
+      "tap",
+      "pop"
+     ],
+     "entra_na_palavra": null,
+     "popup": null,
+     "inicio_s_est": 45.2,
+     "fim_s_est": 49.8,
+     "duracao_s_est": 4.6
+    }
+   ]
+  },
+  {
+   "id": "mas",
+   "corte": "C4",
+   "fala_ref": "02-roteiro.json#mas",
+   "quemFala": "lupa",
+   "callout": null,
+   "popup": null,
+   "hud": "etapa4",
+   "medidor": null,
+   "adesivos": [
+    "cartaoHabitos"
+   ],
+   "planos": [
+    {
+     "id": "16",
+     "plano": "PC da sala: Lupa ao lado da poltrona",
+     "angulo": "nível do olhar",
+     "movimento": "pan curto da Nena para a Lupa",
+     "emCena": [
+      "lupa",
+      "nena"
+     ],
+     "acao": "Lupa séria e gentil, mão aberta.",
+     "porque": "Volta à vida real depois da anatomia.",
+     "transicaoSaida": "continuidade",
+     "sfx": [
+      "whoosh-low"
+     ],
+     "entra_na_palavra": null,
+     "popup": null,
+     "inicio_s_est": 49.8,
+     "fim_s_est": 52.8,
+     "duracao_s_est": 3.0
+    },
+    {
+     "id": "17",
+     "plano": "PD da mesinha",
+     "angulo": "plongée 45°",
+     "movimento": "estático",
+     "emCena": [],
+     "acao": "Cartão 2D com caixa de remédio e tênis de caminhada.",
+     "porque": "Os dois cuidados lado a lado.",
+     "transicaoSaida": "corte seco",
+     "sfx": [
+      "pop"
+     ],
+     "entra_na_palavra": {
+      "pt": "remédio",
+      "en": "medicine"
+     },
+     "popup": null,
+     "inicio_s_est": 52.8,
+     "fim_s_est": 55.7,
+     "duracao_s_est": 2.9
+    }
+   ]
+  },
+  {
+   "id": "pipo-carrinho",
+   "corte": "C4",
+   "fala_ref": "02-roteiro.json#pipo-carrinho",
+   "quemFala": "pipo",
+   "callout": null,
+   "popup": null,
+   "hud": null,
+   "medidor": null,
+   "adesivos": [],
+   "planos": [
+    {
+     "id": "18",
+     "plano": "PC: maquete do coração na mesinha, Pipo atrás",
+     "angulo": "nível do olhar do Pipo",
+     "movimento": "estático",
+     "emCena": [
+      "pipo"
+     ],
+     "acao": "Maquete realista do coração com a ponte por cima, como viaduto, e pistas 2D; o carrinho está apoiado na mesinha sob a mão do Pipo.",
+     "porque": "Ele vê uma pista onde há uma ponte.",
+     "transicaoSaida": "continuidade",
+     "sfx": [
+      "pop"
+     ],
+     "entra_na_palavra": null,
+     "popup": null,
+     "inicio_s_est": 55.7,
+     "fim_s_est": 58.5,
+     "duracao_s_est": 2.8
+    },
+    {
+     "id": "19",
+     "plano": "PD do carrinho na subida do desvio",
+     "angulo": "rente à mesa, três quartos",
+     "movimento": "travelling acompanhando o carrinho",
+     "emCena": [],
+     "acao": "O carrinho de brinquedo sobe o viaduto e para diante da cancela.",
+     "porque": "A câmera segue o último caminho.",
+     "transicaoSaida": "corte seco",
+     "sfx": [
+      "tick"
+     ],
+     "entra_na_palavra": {
+      "pt": "Posso",
+      "en": "Can I"
+     },
+     "popup": null,
+     "inicio_s_est": 58.5,
+     "fim_s_est": 61.3,
+     "duracao_s_est": 2.8
+    }
+   ]
+  },
+  {
+   "id": "pedagio",
+   "corte": "C4",
+   "fala_ref": "02-roteiro.json#pedagio",
+   "quemFala": "nena",
+   "callout": null,
+   "popup": null,
+   "hud": null,
+   "medidor": null,
+   "adesivos": [
+    "placaAbraco"
+   ],
+   "planos": [
+    {
+     "id": "20",
+     "plano": "PM two-shot",
+     "angulo": "nível do olhar",
+     "movimento": "dolly in de 4%",
+     "emCena": [
+      "nena",
+      "pipo"
+     ],
+     "acao": "A cancela com a placa ABRAÇO fecha em primeiro plano; Nena abre os braços e Pipo se encosta ao lado dela (abraço simples, um braço dela nas costas dele).",
+     "porque": "Fim afetivo; o abraço abre a cancela.",
+     "transicaoSaida": "corte seco",
+     "sfx": [
+      "pop",
+      "chime"
+     ],
+     "entra_na_palavra": null,
+     "popup": null,
+     "inicio_s_est": 61.3,
+     "fim_s_est": 64.3,
+     "duracao_s_est": 3.0
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "corte": "C4",
+   "fala_ref": "02-roteiro.json#cta",
+   "quemFala": "pipo",
+   "callout": {
+    "chave": "cta",
+    "posicao": "alto, y 170-300"
+   },
+   "popup": null,
+   "hud": null,
+   "medidor": null,
+   "adesivos": [
+    "caixaComentario"
+   ],
+   "planos": [
+    {
+     "id": "21",
+     "plano": "PM de Pipo encostado na Nena",
+     "angulo": "nível do olhar",
+     "movimento": "estático",
+     "emCena": [
+      "pipo",
+      "nena"
+     ],
+     "acao": "Pipo, ainda junto dela, aponta para cima, para a caixa de comentário 2D com PONTE.",
+     "porque": "O gesto leva o olho à caixa.",
+     "transicaoSaida": "corte seco",
+     "sfx": [
+      "ding"
+     ],
+     "entra_na_palavra": null,
+     "popup": null,
+     "inicio_s_est": 64.3,
+     "fim_s_est": 68.4,
+     "duracao_s_est": 4.1
+    }
+   ]
+  },
+  {
+   "id": "fecho",
+   "corte": "C4",
+   "fala_ref": "02-roteiro.json#fecho",
+   "quemFala": "lupa",
+   "callout": {
+    "chave": "aviso",
+    "posicao": "alto, y 150-260"
+   },
+   "popup": null,
+   "hud": null,
+   "medidor": null,
+   "adesivos": [],
+   "planos": [
+    {
+     "id": "22",
+     "plano": "PC da sala",
+     "angulo": "contra-plongée leve",
+     "movimento": "dolly out de 8%",
+     "emCena": [
+      "lupa",
+      "nena",
+      "pipo"
+     ],
+     "acao": "Lupa acena com a lupa ao lado da poltrona. Aviso no alto.",
+     "porque": "Afasta para encerrar a visita.",
+     "transicaoSaida": "corte seco",
+     "sfx": [
+      "identidade/zoom-sai"
+     ],
+     "entra_na_palavra": null,
+     "popup": null,
+     "inicio_s_est": 68.4,
+     "fim_s_est": 73.6,
+     "duracao_s_est": 5.2
+    }
+   ]
+  },
+  {
+   "id": "cartao-final",
+   "corte": "C4",
+   "fala_ref": null,
+   "quemFala": null,
+   "callout": null,
+   "popup": null,
+   "hud": null,
+   "medidor": null,
+   "adesivos": [
+    "cartaoFinal"
+   ],
+   "planos": [
+    {
+     "id": "23",
+     "plano": "cartão 2D em tela cheia",
+     "angulo": "2D frontal",
+     "movimento": "estático; palavra digitada letra a letra",
+     "emCena": [],
+     "acao": "Palavra PONTE / BYPASS, sublinhado menta ondulado, linha branca, @ do canal e aviso de IA; fade suave para preto.",
+     "porque": "Fecha a identidade e traz o aviso de IA.",
+     "transicaoSaida": "fade para preto",
+     "sfx": [
+      "type",
+      "identidade/marca"
+     ],
+     "entra_na_palavra": null,
+     "popup": null,
+     "inicio_s_est": 73.6,
+     "fim_s_est": 76.4,
+     "duracao_s_est": 2.8
+    }
+   ]
+  }
+ ],
+ "textos": {
+  "pt": {
+   "etapa1": "1/4 · Problema",
+   "etapa2": "2/4 · Desvio",
+   "etapa3": "3/4 · A veia",
+   "etapa4": "4/4 · Depois",
+   "rotArteria": "ARTÉRIA DO CORAÇÃO",
+   "rotDentro": "POR DENTRO",
+   "rotFora": "POR FORA",
+   "rotPeito": "PEITO",
+   "rotBraco": "BRAÇO",
+   "rotPerna": "PERNA",
+   "placaPedagio": "ABRAÇO",
+   "digitado": "PONTE",
+   "gancho": "VEIA DA PERNA NO CORAÇÃO?",
+   "problema": "ARTÉRIA ESTREITA",
+   "diferenca": "STENT: POR DENTRO · PONTE: POR FORA",
+   "ponte": "PONTE = DESVIO",
+   "de-onde": "VEIA SAFENA",
+   "reserva": "VEIA DE RESERVA",
+   "cta": "COMENTE: PONTE",
+   "cartaoPalavra": "PONTE",
+   "aviso": "Este vídeo não substitui consulta médica.",
+   "avisoIA": "Vídeo produzido com ferramentas de IA, com roteiro, direção e revisão humanos.",
+   "arroba": "@suturaempixel"
+  },
+  "en": {
+   "etapa1": "1/4 · Problem",
+   "etapa2": "2/4 · Detour",
+   "etapa3": "3/4 · The vein",
+   "etapa4": "4/4 · After",
+   "rotArteria": "HEART ARTERY",
+   "rotDentro": "INSIDE",
+   "rotFora": "AROUND",
+   "rotPeito": "CHEST",
+   "rotBraco": "ARM",
+   "rotPerna": "LEG",
+   "placaPedagio": "HUG",
+   "digitado": "BYPASS",
+   "gancho": "A LEG VEIN FOR THE HEART?",
+   "problema": "NARROWED ARTERY",
+   "diferenca": "STENT: INSIDE · BYPASS: AROUND",
+   "ponte": "BYPASS = DETOUR",
+   "de-onde": "SAPHENOUS VEIN",
+   "reserva": "A SPARE VEIN",
+   "cta": "COMMENT: BYPASS",
+   "cartaoPalavra": "BYPASS",
+   "aviso": "This video does not replace a medical consultation.",
+   "avisoIA": "Made with AI tools, with human script, direction and review.",
+   "arroba": "@sutureinpixels"
+  }
+ },
+ "modelosNovos": [
+  {
+   "nome": "coracao-coronarias-bp3d",
+   "beats": [
+    "problema",
+    "pipo-stent",
+    "ponte",
+    "reserva",
+    "pipo-carrinho",
+    "pedagio"
+   ],
+   "referenciaVisual": "Coração do BodyParts3D (as peças do conceito 'heart', já usadas no Ep. 16) com aorta e coronárias reais: FMA50040/50039, ramo interventricular anterior FMA3862, circunflexa FMA3895. Estado com um ramo quase fechado. Nível de realismo dos órgãos anteriores.",
+   "tipo": "novo"
+  },
+  {
+   "nome": "vaso-da-ponte",
+   "beats": [
+    "diferenca",
+    "ponte",
+    "pipo-carrinho",
+    "pedagio"
+   ],
+   "referenciaVisual": "Enxerto de safena da aorta até depois do estreitamento, feito por nós, sem atravessar o músculo; bolinhas de fluxo.",
+   "tipo": "novo"
+  },
+  {
+   "nome": "safena-bp3d-perna-nena",
+   "beats": [
+    "de-onde",
+    "pipo-medo",
+    "reserva"
+   ],
+   "referenciaVisual": "Veia safena magna (FMA21379, conjunto isa do BodyParts3D, ainda não extraído do zip) com ossos da perna e veias profundas discretas (FMA21188), ajustada à perna curta do nena_v4, como no joelho do Ep. 11.",
+   "tipo": "novo"
+  },
+  {
+   "nome": "cartao-stent-ponte",
+   "beats": [
+    "diferenca"
+   ],
+   "referenciaVisual": "Cartão dividido com dois cortes de artéria; miniatura de stent reaproveitada do Ep. 03.",
+   "tipo": "novo/ajuste"
+  },
+  {
+   "nome": "sala-nena-poltrona",
+   "beats": [
+    "gancho",
+    "nena-tambem",
+    "de-onde",
+    "mas",
+    "pipo-carrinho",
+    "pedagio",
+    "cta",
+    "fecho"
+   ],
+   "referenciaVisual": "Sala de casa com poltrona, mesinha e banquinho do Pipo; base em cenario_sala_v1.",
+   "tipo": "novo/ajuste"
+  },
+  {
+   "nome": "poses-nena-pipo",
+   "beats": [
+    "gancho",
+    "nena-tambem",
+    "vizinho",
+    "pedagio",
+    "cta"
+   ],
+   "referenciaVisual": "Nena sentada (mão no peito, tapinha na coxa, braços abertos, abraço), Pipo apontando e encostado; mãos conferidas sem atravessar xale ou poltrona.",
+   "tipo": "ajuste"
+  },
+  {
+   "nome": "carrinho-e-cancela",
+   "beats": [
+    "pipo-carrinho",
+    "pedagio"
+   ],
+   "referenciaVisual": "Carrinho de brinquedo de blocos, cancela com placa ABRAÇO, pistas 2D.",
+   "tipo": "novo"
+  },
+  {
+   "nome": "adesivos-2D-21",
+   "beats": [
+    "gancho",
+    "problema",
+    "pipo-stent",
+    "de-onde",
+    "vizinho",
+    "mas",
+    "cta"
+   ],
+   "referenciaVisual": "Coração mini, faixa de obra, tubinho, marcadores de origem, seta, remédio e tênis, caixa de comentário; textos por chave.",
+   "tipo": "novo"
+  }
+ ]
+}

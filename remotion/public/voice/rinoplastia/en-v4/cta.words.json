@@ -1,0 +1,66 @@
+{
+ "text": "Comment NOSE and send it to someone who breathes on one side!",
+ "duration": 3.52,
+ "words": [
+  {
+   "t": 0.08,
+   "d": 0.44,
+   "text": "Comment"
+  },
+  {
+   "t": 0.52,
+   "d": 0.36,
+   "text": "NOSE"
+  },
+  {
+   "t": 0.88,
+   "d": 0.24,
+   "text": "and"
+  },
+  {
+   "t": 1.12,
+   "d": 0.16,
+   "text": "send"
+  },
+  {
+   "t": 1.28,
+   "d": 0.16,
+   "text": "it"
+  },
+  {
+   "t": 1.44,
+   "d": 0.2,
+   "text": "to"
+  },
+  {
+   "t": 1.64,
+   "d": 0.2,
+   "text": "someone"
+  },
+  {
+   "t": 1.84,
+   "d": 0.16,
+   "text": "who"
+  },
+  {
+   "t": 2.0,
+   "d": 0.4,
+   "text": "breathes"
+  },
+  {
+   "t": 2.4,
+   "d": 0.16,
+   "text": "on"
+  },
+  {
+   "t": 2.56,
+   "d": 0.4,
+   "text": "one"
+  },
+  {
+   "t": 2.96,
+   "d": 0.56,
+   "text": "side!"
+  }
+ ]
+}

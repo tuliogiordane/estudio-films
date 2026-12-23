@@ -1,0 +1,41 @@
+{
+ "text": "Will it hurt while they do it?",
+ "duration": 2.48,
+ "words": [
+  {
+   "t": 0.24,
+   "d": 0.32,
+   "text": "Will"
+  },
+  {
+   "t": 0.56,
+   "d": 0.32,
+   "text": "it"
+  },
+  {
+   "t": 0.88,
+   "d": 0.4,
+   "text": "hurt"
+  },
+  {
+   "t": 1.28,
+   "d": 0.24,
+   "text": "while"
+  },
+  {
+   "t": 1.52,
+   "d": 0.16,
+   "text": "they"
+  },
+  {
+   "t": 1.68,
+   "d": 0.28,
+   "text": "do"
+  },
+  {
+   "t": 1.96,
+   "d": 0.52,
+   "text": "it?"
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "text": "O andador, meu filho. Até ele se aposentar!",
+ "duration": 3.92,
+ "words": [
+  {
+   "t": 0.16,
+   "d": 0.16,
+   "text": "O"
+  },
+  {
+   "t": 0.32,
+   "d": 0.88,
+   "text": "andador,"
+  },
+  {
+   "t": 1.2,
+   "d": 0.36,
+   "text": "meu"
+  },
+  {
+   "t": 1.56,
+   "d": 0.867,
+   "text": "filho."
+  },
+  {
+   "t": 2.427,
+   "d": 0.213,
+   "text": "Até"
+  },
+  {
+   "t": 2.64,
+   "d": 0.2,
+   "text": "ele"
+  },
+  {
+   "t": 2.84,
+   "d": 0.12,
+   "text": "se"
+  },
+  {
+   "t": 2.96,
+   "d": 0.96,
+   "text": "aposentar!"
+  }
+ ]
+}

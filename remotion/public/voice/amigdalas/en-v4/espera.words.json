@@ -1,0 +1,66 @@
+{
+ "text": "Three this year. For now, we wait and keep writing them down.",
+ "duration": 4.64,
+ "words": [
+  {
+   "t": 0.16,
+   "d": 0.32,
+   "text": "Three"
+  },
+  {
+   "t": 0.48,
+   "d": 0.24,
+   "text": "this"
+  },
+  {
+   "t": 0.72,
+   "d": 0.8,
+   "text": "year."
+  },
+  {
+   "t": 1.52,
+   "d": 0.16,
+   "text": "For"
+  },
+  {
+   "t": 1.68,
+   "d": 0.68,
+   "text": "now,"
+  },
+  {
+   "t": 2.36,
+   "d": 0.32,
+   "text": "we"
+  },
+  {
+   "t": 2.68,
+   "d": 0.28,
+   "text": "wait"
+  },
+  {
+   "t": 2.96,
+   "d": 0.36,
+   "text": "and"
+  },
+  {
+   "t": 3.32,
+   "d": 0.28,
+   "text": "keep"
+  },
+  {
+   "t": 3.6,
+   "d": 0.24,
+   "text": "writing"
+  },
+  {
+   "t": 3.84,
+   "d": 0.24,
+   "text": "them"
+  },
+  {
+   "t": 4.08,
+   "d": 0.56,
+   "text": "down."
+  }
+ ]
+}

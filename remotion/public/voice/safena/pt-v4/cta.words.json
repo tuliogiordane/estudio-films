@@ -1,0 +1,46 @@
+{
+ "text": "Comente PONTE e mande pra quem ficou curioso!",
+ "duration": 3.36,
+ "words": [
+  {
+   "t": 0.08,
+   "d": 0.56,
+   "text": "Comente"
+  },
+  {
+   "t": 0.64,
+   "d": 0.64,
+   "text": "PONTE"
+  },
+  {
+   "t": 1.28,
+   "d": 0.16,
+   "text": "e"
+  },
+  {
+   "t": 1.44,
+   "d": 0.4,
+   "text": "mande"
+  },
+  {
+   "t": 1.84,
+   "d": 0.12,
+   "text": "pra"
+  },
+  {
+   "t": 1.96,
+   "d": 0.2,
+   "text": "quem"
+  },
+  {
+   "t": 2.16,
+   "d": 0.24,
+   "text": "ficou"
+  },
+  {
+   "t": 2.4,
+   "d": 0.96,
+   "text": "curioso!"
+  }
+ ]
+}

@@ -1,5 +1,5 @@
 {
- "_nota": "Decupagem do Ep. 11 (prótese total de joelho), vertical 1080x1920, 30 fps, só PT. Gerada pela Direção (Opus) em 2026-12-10 a partir do 02-roteiro.json revisado. Tempos ESTIMADOS (~15,5 caracteres/s + 0,4 s; beats com ação essencial ganham respiro); os reais vêm da voz. Plano legível em 04c-plano-direcao.md. Nada foi gerado nem renderizado.",
+ "_nota": "Decupagem do Ep. 11 para o roteiro de 2026-12-17 (substitui a de 2026-12-10, em antigo/). Nada de voz, imagem, render ou código foi gerado. Tempos ESTIMADOS (os reais vêm do words.json).",
  "formato": {
   "plataformas": [
    "youtube-shorts",
@@ -9,702 +9,853 @@
   "largura": 1080,
   "altura": 1920,
   "fps": 30,
-  "idioma_render": "pt"
+  "idiomas": [
+   "pt",
+   "en"
+  ],
+  "duracao_s_est": 72.7
  },
  "regras": {
   "safeZone": "nada essencial abaixo de y 1380",
   "legenda": "palavra a palavra, y 1240-1350",
-  "chamadasEAvisos": "alto, y 150-300",
-  "pulsoDeLuz": "um só, no clique de surpresa1c",
-  "sangue": "nenhum (a cirurgia é só peças de um esquema, sem pele aberta)",
-  "adereços": "só adesivo/popup 2D",
-  "movimento": "só humano; resolver com câmera",
-  "trilha": "A + efeitos de identidade; sem ambiente; mix -14 LUFS"
+  "chamadas": "alto, y 170-300 (no quadro 0, o título da capa fica em y 330-560)",
+  "hud": "alto à esquerda, y 90-150",
+  "popup": "alto à direita, x 750-1040, y 340-620; só quem o roteiro indica",
+  "capa": "quadro 0 = capa, sem fade: título e assunto centralizados entre y 300 e y 1600 (essencial acima de y 1380)",
+  "sangue": "nenhum",
+  "movimento": "só humano: nenhuma junta além do real; cotovelo dobra num sentido só; se o gesto não couber, muda a câmera",
+  "bracos": "os dois braços de quem está em cena ficam inteiros e visíveis (ou fora do quadro pela borda), nunca sumindo dentro de corpo, roupa, cama ou mesa",
+  "maosEObjetos": "personagem não segura objeto 3D: papel e adereço são adesivos 2D ou ficam apoiados sob a mão aberta",
+  "roupa": "todos vestidos o tempo todo; anatomia só dentro de janela, lente ou modelo à parte",
+  "trilha": "sfx/identidade/trilha-a.wav + efeitos de identidade, sem ambiente, -14 LUFS",
+  "planos": "beat acima de 6 s = 2 planos",
+  "joelho": "sempre o joelho direito; dobra só para trás, dentro do normal",
+  "danca": "passinhos com os pés no chão; sem salto, sem girar sobre um pé plantado",
+  "pulsoDeLuz": "um só, no clique do joelho novo"
+ },
+ "animacaoPtEn": {
+  "regra": "mesmo código, cenas e câmeras; só mudam textos (por chave) e áudio. Cada ação começa numa palavra-marca lida do words.json de cada idioma.",
+  "arquivoDeTextos": "na fase de código: src/episodes/joelho11/text.ts, a partir do bloco 'textos'. Nenhum texto fixo nas cenas."
+ },
+ "fotografia": {
+  "assinatura": "a pista: câmera baixa, na altura do joelho e dos pés, com o piso xadrez como régua de distância e de tempo; o joelho por dentro só em janela parada e em desmontagem vertical com câmera travada",
+  "naoUsar": "mesa zenital (ep. 18), POV de caderno (ep. 19), órbita (ep. 17), mergulho de lupa"
  },
  "elenco": {
-  "nena": "nena_v4, Edna, paciente (avental liso)",
+  "nena": "nena_v4, Edna, roupa de sempre com xale (avental liso só na maca)",
   "lupa": "lupa_v3, Raquel, jaleco",
-  "zeca": "zeca_v3, Andre Luiz, piada e CTA",
-  "pixel": "pixel_v2, cameo no CTA",
-  "maos": "maos.glb, só no exercício (popup)"
+  "zeca": "zeca_v3, Andre Luiz, popup"
  },
- "mecanismoDeRevelacao": {
-  "nome": "Janela da lupa + joelho desmontado na vertical",
-  "resumo": "1) A lente da Lupa para na frente do joelho e vira uma janela fixa: dentro dela o joelho aparece por dentro, de perfil, e a perna se move atrás da janela (cartilagem lisa x gasta). 2) Fundo liso: os ossos se separam na vertical como uma casa erguida da fundação; a camada gasta sai, capas de metal encaixam, um plástico entra de lado como gaveta e tudo fecha com um clique (pulso de luz).",
-  "diferencaDosAnteriores": "Stent: túnel na artéria, grua subindo. Apendicite: barriga de vidro vista de cima (zenital), ponto que desce. Aqui: perfil a nível do joelho, janela fixa que não se espalha, e montagem/desmontagem mecânica vertical; nenhum órgão translúcido, nenhum mergulho. Diferente também da hérnia (Ep. 12: camadas que abrem como páginas e câmera que gira)."
- },
- "duracaoEstimada_s": 78.2,
  "cortes": [
   {
    "id": "C1",
-   "nome": "A pergunta e o joelho por dentro",
+   "nome": "O baile e o problema",
    "beats": [
     "gancho",
-    "acolhe",
-    "cartilagem",
-    "artrose",
+    "lista",
     "antes",
-    "limita"
+    "cartilagem"
    ],
-   "descricao": "Capa, acolhimento, janela da lupa no joelho (cartilagem lisa x gasta), antes da cirurgia, o degrau",
-   "cenarios": [
-    "cenario_sala_v1 (maca)",
-    "janela da lupa (novo)",
-    "degrau (novo)"
-   ],
-   "inicio_s": 0.0,
-   "fim_s": 25.9,
-   "duracao_s": 25.9,
-   "frames": 777
+   "inicio_s_est": 0.0,
+   "fim_s_est": 19.6
   },
   {
    "id": "C2",
    "nome": "O joelho desmontado",
    "beats": [
-    "surpresa1a",
-    "surpresa1b",
-    "surpresa1c"
+    "surpresa",
+    "pecas",
+    "bionica"
    ],
-   "descricao": "Vista explodida vertical: capas de metal e plástico no meio; pulso de luz no clique",
-   "cenarios": [
-    "fundo liso azul-petróleo",
-    "ossos e prótese (novos)"
-   ],
-   "inicio_s": 25.9,
-   "fim_s": 39.5,
-   "duracao_s": 13.6,
-   "frames": 408
+   "inicio_s_est": 19.6,
+   "fim_s_est": 35.3
   },
   {
    "id": "C3",
-   "nome": "Primeiros passos",
+   "nome": "Depois",
    "beats": [
-    "surpresa2a",
-    "surpresa2b",
-    "pergunta",
-    "surpresa3a",
-    "surpresa3b"
+    "andador",
+    "tempo",
+    "mas"
    ],
-   "descricao": "Corredor com andador; porta de casa; régua do tempo",
-   "cenarios": [
-    "corredor do hospital (novo)",
-    "régua no chão (novo)"
-   ],
-   "inicio_s": 39.5,
-   "fim_s": 55.9,
-   "duracao_s": 16.4,
-   "frames": 492
+   "inicio_s_est": 35.3,
+   "fim_s_est": 50.6
   },
   {
    "id": "C4",
-   "nome": "O segredo e o fecho",
+   "nome": "Pista, me aguarde",
    "beats": [
-    "mas",
-    "mas2",
+    "decisao",
     "piada",
     "resposta-piada",
     "cta",
-    "fecho"
+    "fecho",
+    "cartao-final"
    ],
-   "descricao": "Exercício desde o 1º dia, piada do ciborgue, CTA e aviso",
-   "cenarios": [
-    "cenario_sala_v1"
-   ],
-   "inicio_s": 55.9,
-   "fim_s": 78.2,
-   "duracao_s": 22.3,
-   "frames": 669
+   "inicio_s_est": 50.6,
+   "fim_s_est": 72.7
   }
  ],
  "beats": [
   {
    "id": "gancho",
-   "quem": "nena",
-   "fala": "Vou operar o joelho. Será que eu volto a andar logo?",
-   "callout": "DÁ PRA ANDAR LOGO?",
-   "inicio_s": 0.0,
-   "fim_s": 3.8,
-   "duracao_s": 3.8,
-   "cena": "QUADRO 0 = CAPA. Consultório. Vó Nena sentada na beirada da maca (quadril na beirada, pernas penduradas), mão direita sobre o joelho direito, olhar preocupado para a lente. Pergunta inteira no alto.",
-   "plano": "PM (corta na cintura, joelho no quadro: a maca é baixa e a câmera inclui o joelho)",
-   "angulo": "plongée leve (10°)",
-   "movimento": "estático no quadro 0; push-in de 3% depois",
-   "lente": "35 mm",
-   "porque": "de cima ela parece frágil e o joelho fica no centro do quadro, que é o assunto",
-   "elenco": [
-    "nena_v4 (roupa de paciente, avental liso)"
-   ],
-   "sfx": [
-    "zoom-sai baixo no quadro 0"
-   ],
-   "transicaoSaida": "corte seco",
-   "hud": "mini-silhueta da Nena no canto sup. direito com o joelho direito em menta (fixa até o fim do C2)"
+   "corte": "C1",
+   "fala_ref": "02-roteiro.json#gancho",
+   "quemFala": "nena",
+   "callout": {
+    "chave": "gancho",
+    "posicao": "capa, y 330-560"
+   },
+   "popup": null,
+   "hud": null,
+   "medidor": null,
+   "adesivos": [],
+   "planos": [
+    {
+     "id": "1",
+     "plano": "PA da Nena na beirada da maca",
+     "angulo": "nível do olhar, levemente baixa",
+     "movimento": "quadro 0 parado 1 s; depois push-in de 4%",
+     "emCena": [
+      "nena"
+     ],
+     "acao": "CAPA. Nena sentada com o quadril na beirada, pernas penduradas, mão direita sobre o joelho direito (cotovelo levemente dobrado), olhar preocupado. Pergunta inteira no alto.",
+     "porque": "Rosto e joelho juntos no centro do quadro.",
+     "transicaoSaida": "corte seco",
+     "sfx": [
+      "identidade/trilha-a",
+      "identidade/zoom-sai"
+     ],
+     "entra_na_palavra": null,
+     "inicio_s_est": 0.0,
+     "fim_s_est": 4.5,
+     "duracao_s_est": 4.5
+    }
+   ]
   },
   {
-   "id": "acolhe",
-   "quem": "lupa",
-   "fala": "Volta, sim, dona Nena. E antes do que muita gente imagina.",
+   "id": "lista",
+   "corte": "C1",
+   "fala_ref": "02-roteiro.json#lista",
+   "quemFala": "lupa",
    "callout": null,
-   "inicio_s": 3.8,
-   "fim_s": 7.9,
-   "duracao_s": 4.1,
-   "cena": "Lupa de jaleco entra pela direita e para ao lado da maca; sorriso calmo para a Nena.",
-   "plano": "PM two-shot",
-   "angulo": "nível do olhar",
-   "movimento": "pan curto acompanhando a entrada da Lupa, depois estático",
-   "lente": "35 mm",
-   "porque": "mostra a relação médica-paciente e acalma depois do gancho",
-   "elenco": [
-    "lupa_v3 (jaleco)",
-    "nena_v4"
+   "popup": null,
+   "hud": null,
+   "medidor": null,
+   "adesivos": [
+    "cartaoDanca"
    ],
-   "sfx": [
-    "whoosh-low na entrada"
-   ],
-   "transicaoSaida": "corte seco para o PD do joelho"
-  },
-  {
-   "id": "cartilagem",
-   "quem": "lupa",
-   "fala": "Na ponta dos ossos do joelho tem uma camada lisinha: a cartilagem.",
-   "callout": "CARTILAGEM",
-   "inicio_s": 7.9,
-   "fim_s": 12.6,
-   "duracao_s": 4.7,
-   "cena": "MECANISMO 1 (janela da lupa): só a lente quadrada e a mão da Lupa entram pelo alto e param na frente do joelho. Dentro do quadrado, o joelho aparece por dentro, de perfil: fêmur, tíbia, patela claros e a cartilagem como faixa menta lisa. Fora da lente, a perna continua opaca.",
-   "plano": "PD do joelho (perfil)",
-   "angulo": "nível do joelho (câmera baixa, lateral)",
-   "movimento": "estático; a lente desliza 10 cm e para",
-   "lente": "50 mm",
-   "porque": "a lente aponta exatamente para o joelho (coerência); a janela mostra o escondido sem mergulhar",
-   "elenco": [
-    "nena_v4 (perna)",
-    "lupa_v3 (só mão e lente)"
-   ],
-   "sfx": [
-    "zoom-entra quando a janela abre",
-    "rotulo"
-   ],
-   "transicaoSaida": "continuidade",
-   "hud": "indicador de etapa: 1/4 · O PROBLEMA"
-  },
-  {
-   "id": "artrose",
-   "quem": "lupa",
-   "fala": "Na artrose, ela vai se gastando. O joelho dói e endurece.",
-   "callout": "ARTROSE: CARTILAGEM GASTA",
-   "inicio_s": 12.6,
-   "fim_s": 17.3,
-   "duracao_s": 4.7,
-   "cena": "Nena dobra e estica a perna devagar (balanço da perna pendurada, só do joelho). Na janela, a faixa menta afina, fica áspera e menta-escura; os ossos quase se tocam no ponto gasto.",
-   "plano": "PD do joelho (perfil)",
-   "angulo": "nível do joelho",
-   "movimento": "estático (o espectador precisa ver o movimento do joelho até o fim)",
-   "lente": "50 mm",
-   "porque": "câmera parada para comparar liso x gasto no mesmo lugar",
-   "elenco": [
-    "nena_v4 (perna)",
-    "lupa_v3 (lente)"
-   ],
-   "sfx": [
-    "tick suave a cada dobra"
-   ],
-   "transicaoSaida": "corte seco"
+   "planos": [
+    {
+     "id": "2",
+     "plano": "PI no salão",
+     "angulo": "contra-plongée baixa (altura do joelho)",
+     "movimento": "travelling lateral seguindo a Lupa que entra",
+     "emCena": [
+      "nena",
+      "lupa"
+     ],
+     "acao": "Salão de blocos: a Nena de pé, a Lupa entra ao lado. O cartão DANÇA DE SALÃO ganha um visto.",
+     "porque": "Do chão, o piso e os pés anunciam a dança.",
+     "transicaoSaida": "corte seco",
+     "sfx": [
+      "whoosh-low",
+      "ding"
+     ],
+     "entra_na_palavra": null,
+     "inicio_s_est": 4.5,
+     "fim_s_est": 9.7,
+     "duracao_s_est": 5.2
+    }
+   ]
   },
   {
    "id": "antes",
-   "quem": "lupa",
-   "fala": "Primeiro, o médico tenta remédio e fisioterapia.",
+   "corte": "C1",
+   "fala_ref": "02-roteiro.json#antes",
+   "quemFala": "nena",
    "callout": null,
-   "inicio_s": 17.3,
-   "fim_s": 20.8,
-   "duracao_s": 3.5,
-   "cena": "Lupa conta nos dedos; adesivos 2D de comprimido e faixa elástica pipocam ao lado dela.",
-   "plano": "PM",
-   "angulo": "nível do olhar",
-   "movimento": "estático",
-   "lente": "35 mm",
-   "porque": "respiro entre dois planos internos; o foco é a lista",
-   "elenco": [
-    "lupa_v3"
-   ],
-   "sfx": [
-    "pop x2"
-   ],
-   "transicaoSaida": "corte seco",
+   "popup": null,
+   "hud": null,
+   "medidor": null,
    "adesivos": [
-    "comprimido 2D",
-    "faixa elástica 2D"
+    "comprimido2D",
+    "faixa2D"
+   ],
+   "planos": [
+    {
+     "id": "3",
+     "plano": "PM da Nena na maca",
+     "angulo": "nível do olhar",
+     "movimento": "estático",
+     "emCena": [
+      "nena"
+     ],
+     "acao": "Ela suspira e apoia a mão no joelho; comprimido e faixa elástica 2D pipocam e murcham. Sem contar nos dedos (mão rígida).",
+     "porque": "Parado, o cansaço e os adesivos se leem.",
+     "transicaoSaida": "corte seco",
+     "sfx": [
+      "pop",
+      "pop"
+     ],
+     "entra_na_palavra": null,
+     "inicio_s_est": 9.7,
+     "fim_s_est": 14.4,
+     "duracao_s_est": 4.7
+    }
    ]
   },
   {
-   "id": "limita",
-   "quem": "lupa",
-   "fala": "Se a dor continua e atrapalha andar e subir escada, a prótese vira opção.",
-   "callout": null,
-   "inicio_s": 20.8,
-   "fim_s": 25.9,
-   "duracao_s": 5.1,
-   "cena": "Popup redondo (borda menta) no alto: Nena diante de um degrau de blocos, para e põe a mão no joelho. Fundo: Nena na maca, desfocada.",
-   "plano": "PA no popup (pés no degrau visíveis)",
-   "angulo": "contra-plongée leve no popup (o degrau parece alto)",
-   "movimento": "estático",
-   "lente": "35 mm",
-   "porque": "o degrau visto de baixo parece maior, como é para quem tem dor",
-   "elenco": [
-    "nena_v4"
-   ],
-   "sfx": [
-    "pop na abertura do popup"
-   ],
-   "transicaoSaida": "whip pan vertical (para cima) para a vista explodida",
-   "popup": "popup da Nena no degrau, canto sup. esquerdo"
-  },
-  {
-   "id": "surpresa1a",
-   "quem": "lupa",
-   "fala": "E olha a surpresa: o joelho não é trocado inteiro.",
-   "callout": "NÃO TROCA O JOELHO INTEIRO",
-   "inicio_s": 25.9,
-   "fim_s": 29.5,
-   "duracao_s": 3.6,
-   "cena": "MECANISMO 2 (joelho desmontado): fundo azul-petróleo, só os ossos do joelho direito de perfil, em pé no centro. O fêmur sobe e a tíbia desce (como uma casa erguida da fundação); as duas pontas gastas ficam frente a frente, com um vão no meio.",
-   "plano": "PD dos ossos (vertical inteiro: fêmur distal até tíbia proximal)",
-   "angulo": "nível do olhar (do vão)",
-   "movimento": "estático; o enquadramento vertical cabe a separação inteira",
-   "lente": "50 mm",
-   "porque": "o quadro vertical do celular é perfeito para uma separação vertical; câmera parada para o olho seguir a subida e a descida",
-   "elenco": [
-    "ossos do joelho (novo)"
-   ],
-   "sfx": [
-    "unfold na separação",
-    "rotulo"
-   ],
-   "transicaoSaida": "continuidade",
-   "hud": "indicador: 2/4 · A PRÓTESE"
-  },
-  {
-   "id": "surpresa1b",
-   "quem": "lupa",
-   "fala": "Sai só a superfície gasta, e as pontas dos ossos ganham capas de metal.",
-   "callout": "CAPAS DE METAL",
-   "inicio_s": 29.5,
-   "fim_s": 34.5,
-   "duracao_s": 5.0,
-   "cena": "A camada gasta descola das pontas como um adesivo e sai do quadro. Capas de metal (cinza-claro, brilho suave) descem sobre a ponta do fêmur e sobem sobre a ponta da tíbia.",
-   "plano": "PD dos ossos",
-   "angulo": "nível do olhar",
-   "movimento": "push-in de 4% para as pontas",
-   "lente": "50 mm",
-   "porque": "aproxima no momento em que a peça encaixa, para o espectador ver que é capa e não osso novo",
-   "elenco": [
-    "ossos do joelho",
-    "capa femoral",
-    "bandeja tibial"
-   ],
-   "sfx": [
-    "tap em cada encaixe",
-    "rotulo"
-   ],
-   "transicaoSaida": "continuidade"
-  },
-  {
-   "id": "surpresa1c",
-   "quem": "lupa",
-   "fala": "No meio entra um plástico liso, para o joelho deslizar de novo.",
-   "callout": "PLÁSTICO NO MEIO",
-   "inicio_s": 34.5,
-   "fim_s": 39.5,
-   "duracao_s": 5.0,
-   "cena": "Um espaçador de plástico branco entra pela lateral, como gaveta, entre as capas. Os ossos se fecham com um clique: ÚNICO PULSO DE LUZ do episódio. Fica 0,5 s parado mostrando o joelho novo.",
-   "plano": "PD dos ossos",
-   "angulo": "nível do olhar",
-   "movimento": "estático; leve pull-back de 3% depois do clique",
-   "lente": "50 mm",
-   "porque": "o clique é a mudança decisiva; câmera parada para o pulso ler",
-   "elenco": [
-    "ossos",
-    "capas",
-    "espaçador"
-   ],
-   "sfx": [
-    "pulso (único)",
-    "marca"
-   ],
-   "transicaoSaida": "corte seco"
-  },
-  {
-   "id": "surpresa2a",
-   "quem": "lupa",
-   "fala": "Muita gente já anda, com andador ou muletas, em até dois dias.",
-   "callout": "ANDANDO EM ATÉ 2 DIAS",
-   "inicio_s": 39.5,
-   "fim_s": 43.9,
-   "duracao_s": 4.4,
-   "cena": "Corredor do hospital de blocos com corrimão. Abre nos pés da Nena e nas rodinhas do andador dando um passo curto; a câmera sobe até o rosto sorridente. Lupa ao lado, um passo atrás.",
-   "plano": "PD dos pés → PA",
-   "angulo": "contra-plongée baixa (câmera rente ao chão) → nível do olhar",
-   "movimento": "tilt para cima de baixo até o rosto",
-   "lente": "28 mm",
-   "porque": "os primeiros passos começam pelos pés; o tilt revela quem está andando",
-   "elenco": [
-    "nena_v4 (andador)",
-    "lupa_v3"
-   ],
-   "sfx": [
-    "tap leve a cada passo",
-    "chime no sorriso"
-   ],
-   "transicaoSaida": "corte seco",
-   "hud": "indicador: 3/4 · DEPOIS"
-  },
-  {
-   "id": "surpresa2b",
-   "quem": "lupa",
-   "fala": "E costuma ir para casa pouco depois.",
-   "callout": "ALTA EM POUCOS DIAS",
-   "inicio_s": 43.9,
-   "fim_s": 46.6,
-   "duracao_s": 2.7,
-   "cena": "A porta do fim do corredor abre para a luz; adesivo 2D de casinha pipoca.",
-   "plano": "PG do corredor",
-   "angulo": "nível do olhar",
-   "movimento": "dolly in lento para a porta",
-   "lente": "28 mm",
-   "porque": "a porta aberta diz \"vai para casa\" sem texto extra",
-   "elenco": [
-    "nena_v4 (de costas, andando)"
-   ],
-   "sfx": [
-    "ding na casinha"
-   ],
-   "transicaoSaida": "corte seco",
-   "adesivos": [
-    "casinha 2D"
+   "id": "cartilagem",
+   "corte": "C1",
+   "fala_ref": "02-roteiro.json#cartilagem",
+   "quemFala": "lupa",
+   "callout": {
+    "chave": "cartilagem",
+    "posicao": "alto, y 170-300"
+   },
+   "popup": null,
+   "hud": "etapa1",
+   "medidor": null,
+   "adesivos": [],
+   "planos": [
+    {
+     "id": "4",
+     "plano": "PD do joelho direito, de perfil, com a lupa",
+     "angulo": "nível do joelho",
+     "movimento": "estático",
+     "emCena": [
+      "nena",
+      "lupa"
+     ],
+     "acao": "A lente entra com a mão da Lupa pela borda e para na frente do joelho. Dentro: fêmur, tíbia, patela e a faixa menta fina e falhada. A perna balança devagar só no joelho.",
+     "porque": "A lente está exatamente sobre o joelho; câmera parada para ver o gasto.",
+     "transicaoSaida": "whip pan vertical",
+     "sfx": [
+      "identidade/zoom-entra",
+      "identidade/rotulo"
+     ],
+     "entra_na_palavra": null,
+     "inicio_s_est": 14.4,
+     "fim_s_est": 19.6,
+     "duracao_s_est": 5.2
+    }
    ]
   },
   {
-   "id": "pergunta",
-   "quem": "nena",
-   "fala": "Ai, doutora... e quando eu largo o apoio?",
+   "id": "surpresa",
+   "corte": "C2",
+   "fala_ref": "02-roteiro.json#surpresa",
+   "quemFala": "lupa",
+   "callout": {
+    "chave": "surpresa",
+    "posicao": "alto, y 170-300"
+   },
+   "popup": null,
+   "hud": "etapa2",
+   "medidor": null,
+   "adesivos": [],
+   "planos": [
+    {
+     "id": "5",
+     "plano": "PD dos ossos, inteiro na vertical",
+     "angulo": "nível do olhar (do vão)",
+     "movimento": "estático",
+     "emCena": [],
+     "acao": "Só os ossos, de perfil, fundo liso: o fêmur sobe, a tíbia desce e a camada gasta descola das pontas como um adesivo.",
+     "porque": "Separação vertical cabe no quadro do celular com a câmera travada.",
+     "transicaoSaida": "continuidade",
+     "sfx": [
+      "unfold"
+     ],
+     "entra_na_palavra": null,
+     "inicio_s_est": 19.6,
+     "fim_s_est": 22.7,
+     "duracao_s_est": 3.1
+    },
+    {
+     "id": "6",
+     "plano": "PD das duas pontas dos ossos",
+     "angulo": "nível do olhar",
+     "movimento": "estático",
+     "emCena": [],
+     "acao": "A camada gasta sai como um adesivo; o resto do osso fica inteiro.",
+     "porque": "De perto se vê que sai só a superfície.",
+     "transicaoSaida": "corte seco",
+     "sfx": [
+      "pop"
+     ],
+     "entra_na_palavra": {
+      "pt": "Só a superfície",
+      "en": "Only the worn"
+     },
+     "inicio_s_est": 22.7,
+     "fim_s_est": 25.7,
+     "duracao_s_est": 3.0
+    }
+   ]
+  },
+  {
+   "id": "pecas",
+   "corte": "C2",
+   "fala_ref": "02-roteiro.json#pecas",
+   "quemFala": "lupa",
+   "callout": {
+    "chave": "pecas",
+    "posicao": "alto, y 170-300"
+   },
+   "popup": null,
+   "hud": null,
+   "medidor": null,
+   "adesivos": [],
+   "planos": [
+    {
+     "id": "7",
+     "plano": "PD dos ossos",
+     "angulo": "nível do olhar",
+     "movimento": "push-in de 4% para as pontas",
+     "emCena": [],
+     "acao": "Capas de metal descem no fêmur e sobem na tíbia.",
+     "porque": "Aproximar mostra que é capa, não osso novo.",
+     "transicaoSaida": "continuidade",
+     "sfx": [
+      "tap",
+      "tap"
+     ],
+     "entra_na_palavra": null,
+     "inicio_s_est": 25.7,
+     "fim_s_est": 29.1,
+     "duracao_s_est": 3.4
+    },
+    {
+     "id": "8",
+     "plano": "PD dos ossos",
+     "angulo": "nível do olhar",
+     "movimento": "estático; pull-back de 3% depois do clique",
+     "emCena": [],
+     "acao": "O plástico entra de lado como gaveta, os ossos se fecham com um clique e um único pulso de luz.",
+     "porque": "Câmera parada para o clique ler.",
+     "transicaoSaida": "corte seco",
+     "sfx": [
+      "identidade/pulso",
+      "identidade/marca"
+     ],
+     "entra_na_palavra": {
+      "pt": "plástico",
+      "en": "plastic"
+     },
+     "inicio_s_est": 29.1,
+     "fim_s_est": 32.6,
+     "duracao_s_est": 3.5
+    }
+   ]
+  },
+  {
+   "id": "bionica",
+   "corte": "C2",
+   "fala_ref": "02-roteiro.json#bionica",
+   "quemFala": "nena",
    "callout": null,
-   "inicio_s": 46.6,
-   "fim_s": 49.6,
-   "duracao_s": 3.0,
-   "cena": "Régua de blocos no chão (DIAS, SEMANAS, MESES). Nena no começo, apoiada no andador, olha para a câmera.",
-   "plano": "PM",
-   "angulo": "nível do olhar",
-   "movimento": "estático",
-   "lente": "35 mm",
-   "porque": "apresenta a régua antes de percorrê-la",
-   "elenco": [
-    "nena_v4 (andador)"
+   "popup": null,
+   "hud": null,
+   "medidor": null,
+   "adesivos": [
+    "brilhoRobo2D"
    ],
-   "sfx": [
-    "tick"
-   ],
-   "transicaoSaida": "continuidade"
+   "planos": [
+    {
+     "id": "9",
+     "plano": "PP da Nena rindo",
+     "angulo": "nível do olhar",
+     "movimento": "estático",
+     "emCena": [
+      "nena"
+     ],
+     "acao": "Nena ri; brilho 2D de robô aparece na altura do adesivo de joelho ao lado.",
+     "porque": "O riso alivia depois da anatomia.",
+     "transicaoSaida": "corte seco",
+     "sfx": [
+      "pop",
+      "shimmer"
+     ],
+     "entra_na_palavra": null,
+     "inicio_s_est": 32.6,
+     "fim_s_est": 35.3,
+     "duracao_s_est": 2.7
+    }
+   ]
   },
   {
-   "id": "surpresa3a",
-   "quem": "lupa",
-   "fala": "Andar sem apoio leva, em geral, de um a dois meses.",
-   "callout": "SEM APOIO: 1 A 2 MESES",
-   "inicio_s": 49.6,
-   "fim_s": 53.3,
-   "duracao_s": 3.7,
-   "cena": "Nena anda pela régua; na marca 1 A 2 MESES solta o andador, que fica para trás.",
-   "plano": "PI (corpo inteiro, régua visível)",
-   "angulo": "nível do olhar, lateral",
-   "movimento": "travelling lateral acompanhando a Nena (câmera anda junto)",
-   "lente": "35 mm",
-   "porque": "andar ao lado dela faz o tempo passar como distância",
-   "elenco": [
-    "nena_v4"
-   ],
-   "sfx": [
-    "whoosh-low curto",
-    "pop no andador ficando"
-   ],
-   "transicaoSaida": "continuidade"
+   "id": "andador",
+   "corte": "C3",
+   "fala_ref": "02-roteiro.json#andador",
+   "quemFala": "lupa",
+   "callout": {
+    "chave": "andador",
+    "posicao": "alto, y 170-300"
+   },
+   "popup": null,
+   "hud": "etapa3",
+   "medidor": null,
+   "adesivos": [],
+   "planos": [
+    {
+     "id": "10",
+     "plano": "PD dos pés e do andador, subindo ao rosto",
+     "angulo": "rente ao chão até o nível do olhar",
+     "movimento": "tilt para cima",
+     "emCena": [
+      "nena",
+      "lupa"
+     ],
+     "acao": "Primeiros passos no corredor: as duas mãos nos punhos, andador à frente, passo curto; a Lupa um passo atrás.",
+     "porque": "Começa pelo passo e revela quem anda.",
+     "transicaoSaida": "corte seco",
+     "sfx": [
+      "tap",
+      "chime"
+     ],
+     "entra_na_palavra": null,
+     "inicio_s_est": 35.3,
+     "fim_s_est": 39.4,
+     "duracao_s_est": 4.1
+    }
+   ]
   },
   {
-   "id": "surpresa3b",
-   "quem": "lupa",
-   "fala": "A recuperação completa leva meses.",
-   "callout": "RECUPERAÇÃO: MESES",
-   "inicio_s": 53.3,
-   "fim_s": 55.9,
-   "duracao_s": 2.6,
-   "cena": "A régua continua até MESES; Nena caminha firme e sai do quadro pela direita.",
-   "plano": "PG",
-   "angulo": "nível do olhar",
-   "movimento": "travelling desacelera e para; a Nena sai do quadro",
-   "lente": "28 mm",
-   "porque": "a câmera para e deixa ela ir: a recuperação continua depois do vídeo",
-   "elenco": [
-    "nena_v4"
-   ],
-   "sfx": [
-    "chime"
-   ],
-   "transicaoSaida": "corte seco"
+   "id": "tempo",
+   "corte": "C3",
+   "fala_ref": "02-roteiro.json#tempo",
+   "quemFala": "lupa",
+   "callout": {
+    "chave": "tempo",
+    "posicao": "alto, y 170-300",
+    "trocaPara": "tempoTotal no plano do salão"
+   },
+   "popup": null,
+   "hud": null,
+   "medidor": null,
+   "adesivos": [],
+   "planos": [
+    {
+     "id": "11",
+     "plano": "PI da Nena sobre a régua",
+     "angulo": "lateral, altura do joelho",
+     "movimento": "travelling lateral junto com ela",
+     "emCena": [
+      "nena"
+     ],
+     "acao": "Ela anda pela régua de blocos com o andador; na marca de 3 a 6 SEMANAS acende o ícone 2D de casa e rotina (o andador segue com ela).",
+     "porque": "Andar ao lado transforma tempo em distância.",
+     "transicaoSaida": "continuidade",
+     "sfx": [
+      "tick"
+     ],
+     "entra_na_palavra": null,
+     "inicio_s_est": 39.4,
+     "fim_s_est": 43.0,
+     "duracao_s_est": 3.6
+    },
+    {
+     "id": "12",
+     "plano": "PG da pista-régua até o salão",
+     "angulo": "nível do olhar",
+     "movimento": "travelling desacelera e para",
+     "emCena": [
+      "nena"
+     ],
+     "acao": "A régua segue até MESES e desemboca no salão; ela caminha firme até lá.",
+     "porque": "Ver o salão ao fim liga o prazo à pergunta.",
+     "transicaoSaida": "corte seco",
+     "sfx": [
+      "chime"
+     ],
+     "entra_na_palavra": {
+      "pt": "Recuperação",
+      "en": "Full recovery"
+     },
+     "inicio_s_est": 43.0,
+     "fim_s_est": 46.6,
+     "duracao_s_est": 3.6
+    }
+   ]
   },
   {
    "id": "mas",
-   "quem": "lupa",
-   "fala": "Mas a prótese sozinha não basta.",
-   "callout": null,
-   "inicio_s": 55.9,
-   "fim_s": 58.4,
-   "duracao_s": 2.5,
-   "cena": "Consultório. Lupa séria e gentil, ao lado da maca.",
-   "plano": "PP",
-   "angulo": "nível do olhar",
-   "movimento": "dolly in de 4%",
-   "lente": "50 mm",
-   "porque": "o \"mas\" pede rosto perto",
-   "elenco": [
-    "lupa_v3"
+   "corte": "C3",
+   "fala_ref": "02-roteiro.json#mas",
+   "quemFala": "lupa",
+   "callout": {
+    "chave": "mas",
+    "posicao": "alto, y 170-300"
+   },
+   "popup": null,
+   "hud": null,
+   "medidor": null,
+   "adesivos": [
+    "iconesSaltoCorrida"
    ],
-   "sfx": [
-    "tick"
-   ],
-   "transicaoSaida": "corte seco",
-   "hud": "indicador: 4/4 · O SEGREDO"
+   "planos": [
+    {
+     "id": "13",
+     "plano": "PM two-shot no salão",
+     "angulo": "nível do olhar",
+     "movimento": "dolly in de 4%",
+     "emCena": [
+      "nena",
+      "lupa"
+     ],
+     "acao": "A Lupa, séria e gentil, ao lado; dois ícones 2D (salto e corrida) com um traço suave. A Nena de pé, pés no chão.",
+     "porque": "O limite é dito de perto, sem assustar.",
+     "transicaoSaida": "corte seco",
+     "sfx": [
+      "tick"
+     ],
+     "entra_na_palavra": null,
+     "inicio_s_est": 46.6,
+     "fim_s_est": 50.6,
+     "duracao_s_est": 4.0
+    }
+   ]
   },
   {
-   "id": "mas2",
-   "quem": "lupa",
-   "fala": "O exercício começa já no primeiro dia, e é ele que devolve o movimento.",
-   "callout": "EXERCÍCIO DESDE O 1º DIA",
-   "inicio_s": 58.4,
-   "fim_s": 63.4,
-   "duracao_s": 5.0,
-   "cena": "Popup redondo: mãos de luva lilás seguram o tornozelo da Nena deitada e ajudam a dobrar o joelho (só joelho e quadril, ângulos reais). Adesivo 2D de relógio com \"1º DIA\".",
-   "plano": "PD da perna no popup",
-   "angulo": "plongée leve",
-   "movimento": "estático",
-   "lente": "50 mm",
-   "porque": "mostrar o exercício guiado sem rosto de terapeuta (equipe só como mãos)",
-   "elenco": [
-    "nena_v4 (deitada)",
-    "maos.glb"
-   ],
-   "sfx": [
-    "pop",
-    "rotulo"
-   ],
-   "transicaoSaida": "corte seco",
-   "popup": "popup das mãos guiando, canto sup. direito",
-   "adesivos": [
-    "relógio 1º DIA 2D"
+   "id": "decisao",
+   "corte": "C4",
+   "fala_ref": "02-roteiro.json#decisao",
+   "quemFala": "nena",
+   "callout": null,
+   "popup": null,
+   "hud": null,
+   "medidor": null,
+   "adesivos": [],
+   "planos": [
+    {
+     "id": "14",
+     "plano": "PI da Nena no salão",
+     "angulo": "contra-plongée baixa",
+     "movimento": "dolly in de 5%",
+     "emCena": [
+      "nena"
+     ],
+     "acao": "Nena ajeita o xale (mão não atravessa o ombro) e dá um passinho lateral, os pés no chão.",
+     "porque": "De baixo, ela fica decidida e grande.",
+     "transicaoSaida": "corte seco",
+     "sfx": [
+      "chime"
+     ],
+     "entra_na_palavra": null,
+     "inicio_s_est": 50.6,
+     "fim_s_est": 54.3,
+     "duracao_s_est": 3.7
+    }
    ]
   },
   {
    "id": "piada",
-   "quem": "zeca",
-   "fala": "Vó, então agora a senhora é ciborgue?",
+   "corte": "C4",
+   "fala_ref": "02-roteiro.json#piada",
+   "quemFala": "zeca",
    "callout": null,
-   "inicio_s": 63.4,
-   "fim_s": 66.2,
-   "duracao_s": 2.8,
-   "cena": "Zeca encostado no batente da porta do consultório, olhos arregalados; adesivo 2D de robô pipoca ao lado. Popup redondo só do Zeca (quem faz a piada).",
-   "plano": "PM",
-   "angulo": "contra-plongée leve (Zeca é alto)",
-   "movimento": "estático",
-   "lente": "35 mm",
-   "porque": "Zeca alto e exagerado no batente, sem invadir a cena da Nena",
-   "elenco": [
-    "zeca_v3"
-   ],
-   "sfx": [
-    "pop no robô"
-   ],
-   "transicaoSaida": "corte seco"
+   "popup": "zeca",
+   "hud": null,
+   "medidor": null,
+   "adesivos": [],
+   "planos": [
+    {
+     "id": "15",
+     "plano": "PM da Nena ouvindo, com o Zeca no popup",
+     "angulo": "nível do olhar",
+     "movimento": "estático",
+     "emCena": [
+      "nena",
+      "zeca"
+     ],
+     "acao": "Nena vira a cabeça na direção do popup (menos de 45°).",
+     "porque": "A pergunta vem do popup e a reação fica no quadro.",
+     "transicaoSaida": "corte seco",
+     "sfx": [
+      "pop"
+     ],
+     "entra_na_palavra": null,
+     "inicio_s_est": 54.3,
+     "fim_s_est": 56.9,
+     "duracao_s_est": 2.6
+    }
+   ]
   },
   {
    "id": "resposta-piada",
-   "quem": "nena",
-   "fala": "Ai, meu filho... é só uma capinha nova no joelho.",
+   "corte": "C4",
+   "fala_ref": "02-roteiro.json#resposta-piada",
+   "quemFala": "nena",
    "callout": null,
-   "inicio_s": 66.2,
-   "fim_s": 69.8,
-   "duracao_s": 3.6,
-   "cena": "Nena ri na maca; o robô ganha um X e vira uma capinha brilhante (callback da surpresa 1).",
-   "plano": "PP",
-   "angulo": "nível do olhar",
-   "movimento": "estático",
-   "lente": "50 mm",
-   "porque": "o riso dela fecha a piada e lembra a capa",
-   "elenco": [
-    "nena_v4"
-   ],
-   "sfx": [
-    "pop",
-    "chime"
-   ],
-   "transicaoSaida": "corte seco",
+   "popup": null,
+   "hud": null,
+   "medidor": null,
    "adesivos": [
-    "X sobre o robô",
-    "capinha brilhante 2D"
+    "confete2D"
+   ],
+   "planos": [
+    {
+     "id": "16",
+     "plano": "PI da Nena com o andador",
+     "angulo": "plongée leve",
+     "movimento": "estático",
+     "emCena": [
+      "nena"
+     ],
+     "acao": "Ela ri e faz uma volta lenta em passinhos, as duas mãos no andador; confete 2D.",
+     "porque": "De cima se vê o círculo inteiro sem precisar girar a câmera.",
+     "transicaoSaida": "corte seco",
+     "sfx": [
+      "pop",
+      "ding"
+     ],
+     "entra_na_palavra": null,
+     "inicio_s_est": 56.9,
+     "fim_s_est": 60.8,
+     "duracao_s_est": 3.9
+    }
    ]
   },
   {
    "id": "cta",
-   "quem": "zeca",
-   "fala": "Comente JOELHO e mande pra quem vai operar!",
-   "callout": "COMENTE: JOELHO",
-   "inicio_s": 69.8,
-   "fim_s": 73.0,
-   "duracao_s": 3.2,
-   "cena": "Zeca aponta para uma caixa de comentário 2D no alto; Pixel entra pelo canto.",
-   "plano": "PM",
-   "angulo": "nível do olhar",
-   "movimento": "estático",
-   "lente": "35 mm",
-   "porque": "fim alegre; CTA só nos 2 últimos beats",
-   "elenco": [
-    "zeca_v3",
-    "pixel_v2"
-   ],
-   "sfx": [
-    "pop",
-    "ding"
-   ],
-   "transicaoSaida": "corte seco",
+   "corte": "C4",
+   "fala_ref": "02-roteiro.json#cta",
+   "quemFala": "zeca",
+   "callout": {
+    "chave": "cta",
+    "posicao": "alto, y 170-300"
+   },
+   "popup": "zeca",
+   "hud": null,
+   "medidor": null,
    "adesivos": [
-    "caixa de comentário 2D"
+    "caixaComentario"
+   ],
+   "planos": [
+    {
+     "id": "17",
+     "plano": "PM do salão com o Zeca no popup",
+     "angulo": "nível do olhar",
+     "movimento": "estático",
+     "emCena": [
+      "zeca"
+     ],
+     "acao": "Zeca, no popup, aponta para a caixa de comentário 2D JOELHO; o salão vazio e calmo atrás.",
+     "porque": "A caixa fica livre no alto.",
+     "transicaoSaida": "corte seco",
+     "sfx": [
+      "pop",
+      "ding"
+     ],
+     "entra_na_palavra": null,
+     "inicio_s_est": 60.8,
+     "fim_s_est": 64.7,
+     "duracao_s_est": 3.9
+    }
    ]
   },
   {
    "id": "fecho",
-   "quem": "lupa",
-   "fala": "Este vídeo não substitui consulta médica. Quem decide é o seu ortopedista.",
+   "corte": "C4",
+   "fala_ref": "02-roteiro.json#fecho",
+   "quemFala": "lupa",
+   "callout": {
+    "chave": "aviso",
+    "posicao": "alto, y 150-260"
+   },
+   "popup": null,
+   "hud": null,
+   "medidor": null,
+   "adesivos": [],
+   "planos": [
+    {
+     "id": "18",
+     "plano": "PC no salão",
+     "angulo": "nível do olhar",
+     "movimento": "dolly out de 8%",
+     "emCena": [
+      "nena",
+      "lupa"
+     ],
+     "acao": "A Lupa acena com a lupa; a Nena ao fundo com o andador. Aviso no alto.",
+     "porque": "Volta à pista para encerrar.",
+     "transicaoSaida": "corte seco",
+     "sfx": [
+      "identidade/zoom-sai"
+     ],
+     "entra_na_palavra": null,
+     "inicio_s_est": 64.7,
+     "fim_s_est": 69.9,
+     "duracao_s_est": 5.2
+    }
+   ]
+  },
+  {
+   "id": "cartao-final",
+   "corte": "C4",
+   "fala_ref": null,
+   "quemFala": null,
    "callout": null,
-   "inicio_s": 73.0,
-   "fim_s": 78.2,
-   "duracao_s": 5.2,
-   "cena": "Lupa acena com a lupa; Nena ao fundo de pé, sem andador. Aviso escrito no alto (y 150 a 260).",
-   "plano": "PM two-shot",
-   "angulo": "nível do olhar",
-   "movimento": "dolly out leve",
-   "lente": "35 mm",
-   "porque": "fecha calmo com a paciente de pé ao fundo (o \"depois\")",
-   "elenco": [
-    "lupa_v3",
-    "nena_v4"
+   "popup": null,
+   "hud": null,
+   "medidor": null,
+   "adesivos": [
+    "cartaoFinal"
    ],
-   "sfx": [
-    "marca"
-   ],
-   "transicaoSaida": "fade curto no fim"
+   "planos": [
+    {
+     "id": "19",
+     "plano": "cartão 2D em tela cheia",
+     "angulo": "2D frontal",
+     "movimento": "estático; palavra digitada letra a letra",
+     "emCena": [],
+     "acao": "Palavra JOELHO, sublinhado menta, @ do canal e aviso de IA; fade suave para preto.",
+     "porque": "Fecha a identidade e traz o aviso de IA.",
+     "transicaoSaida": "fade para preto",
+     "sfx": [
+      "type",
+      "identidade/marca"
+     ],
+     "entra_na_palavra": null,
+     "inicio_s_est": 69.9,
+     "fim_s_est": 72.7,
+     "duracao_s_est": 2.8
+    }
+   ]
   }
  ],
+ "textos": {
+  "pt": {
+   "etapa1": "1/3 · O problema",
+   "etapa2": "2/3 · A prótese",
+   "etapa3": "3/3 · Depois",
+   "cartaoDanca": "DANÇA DE SALÃO",
+   "tempo": "DIA A DIA: 3 A 6 SEMANAS",
+   "tempoTotal": "TUDO: MESES",
+   "reguaSemanas": "SEMANAS",
+   "reguaMeses": "MESES",
+   "mas": "PULAR E CORRER: EM GERAL, NÃO",
+   "digitado": "JOELHO",
+   "cartaoPalavra": "JOELHO",
+   "gancho": "AINDA VOU PRO BAILE?",
+   "cartilagem": "ARTROSE: CARTILAGEM GASTA",
+   "surpresa": "SÓ A SUPERFÍCIE SAI",
+   "pecas": "METAL + PLÁSTICO NO MEIO",
+   "andador": "ANDANDO CEDO",
+   "cta": "COMENTE: JOELHO",
+   "aviso": "Este vídeo não substitui consulta médica.",
+   "avisoIA": "Vídeo produzido com ferramentas de IA, com roteiro, direção e revisão humanos.",
+   "arroba": "@suturaempixel"
+  },
+  "en": {
+   "etapa1": "1/3 · The problem",
+   "etapa2": "2/3 · The implant",
+   "etapa3": "3/3 · After",
+   "cartaoDanca": "BALLROOM",
+   "tempo": "DAILY LIFE: 3-6 WEEKS",
+   "tempoTotal": "FULL RECOVERY: MONTHS",
+   "reguaSemanas": "WEEKS",
+   "reguaMeses": "MONTHS",
+   "mas": "JUMPING AND RUNNING: USUALLY NOT",
+   "digitado": "KNEE",
+   "cartaoPalavra": "KNEE",
+   "gancho": "CAN I STILL GO DANCING?",
+   "cartilagem": "OSTEOARTHRITIS: WORN CARTILAGE",
+   "surpresa": "ONLY THE SURFACE COMES OFF",
+   "pecas": "METAL + PLASTIC IN BETWEEN",
+   "andador": "WALKING EARLY",
+   "cta": "COMMENT: KNEE",
+   "aviso": "This video does not replace a medical consultation.",
+   "avisoIA": "Made with AI tools, with human script, direction and review.",
+   "arroba": "@sutureinpixels"
+  }
+ },
  "modelosNovos": [
   {
-   "nome": "ossos do joelho direito (fêmur distal, tíbia e fíbula proximais, patela)",
-   "paraBeat": [
+   "nome": "ossos-do-joelho-bp3d",
+   "beats": [
     "cartilagem",
-    "artrose",
-    "surpresa1a",
-    "surpresa1b",
-    "surpresa1c"
+    "surpresa",
+    "pecas"
    ],
-   "origemPossivel": "BodyParts3D (CC BY 4.0, conferido em 2026-12-10; creditar) simplificado no Blender, ou modelagem própria (formas limpas)",
-   "existe": "não (organs.glb só tem abdômen)"
+   "referenciaVisual": "Fêmur distal, tíbia e fíbula proximais e patela do joelho direito (BodyParts3D), simplificados e ajustados à perna da nena_v4; cartilagem como camada menta por nós, estados lisa, gasta e solta.",
+   "tipo": "novo"
   },
   {
-   "nome": "cartilagem (camada sobre as pontas) em 2 estados: lisa e gasta",
-   "paraBeat": [
-    "cartilagem",
-    "artrose"
+   "nome": "protese-em-tres-pecas",
+   "beats": [
+    "pecas"
    ],
-   "origemPossivel": "modelagem própria (casca fina sobre o osso, morph liso→áspero)",
-   "existe": "não"
+   "referenciaVisual": "Capa do fêmur, base da tíbia em metal e plástico branco no meio; encaixe sem atravessar o osso. Patela sem capa.",
+   "tipo": "novo"
   },
   {
-   "nome": "prótese: capa femoral, bandeja tibial, espaçador de plástico",
-   "paraBeat": [
-    "surpresa1b",
-    "surpresa1c"
+   "nome": "janela-da-lupa",
+   "beats": [
+    "cartilagem"
    ],
-   "origemPossivel": "modelagem própria (formas simples, sem marca comercial)",
-   "existe": "não"
+   "referenciaVisual": "Recorte em código dentro da lente, alinhado aos ossos com a perna parada e em balanço.",
+   "tipo": "novo"
   },
   {
-   "nome": "janela da lupa (máscara: dentro da lente mostra os ossos; fora, a perna opaca)",
-   "paraBeat": [
-    "cartilagem",
-    "artrose"
-   ],
-   "origemPossivel": "código (R3F, stencil/portal) com lupa_v3",
-   "existe": "não (MergulhoLupa.tsx é mergulho, não janela fixa)"
-  },
-  {
-   "nome": "andador de blocos",
-   "paraBeat": [
-    "surpresa2a",
-    "pergunta",
-    "surpresa3a"
-   ],
-   "origemPossivel": "modelagem própria",
-   "existe": "não"
-  },
-  {
-   "nome": "corredor de hospital com corrimão e porta de saída",
-   "paraBeat": [
-    "surpresa2a",
-    "surpresa2b"
-   ],
-   "origemPossivel": "modelagem própria no estilo cenario_sala_v1",
-   "existe": "não"
-  },
-  {
-   "nome": "régua de tempo no chão (DIAS, SEMANAS, MESES)",
-   "paraBeat": [
-    "pergunta",
-    "surpresa3a",
-    "surpresa3b"
-   ],
-   "origemPossivel": "modelagem própria (blocos)",
-   "existe": "não"
-  },
-  {
-   "nome": "degrau de blocos",
-   "paraBeat": [
-    "limita"
-   ],
-   "origemPossivel": "modelagem própria",
-   "existe": "não"
-  },
-  {
-   "nome": "poses: Nena sentada na beirada com mão no joelho; Nena balançando a perna (só joelho); Nena andando com andador (passo curto); Nena deitada com joelho dobrado; Zeca no batente",
-   "paraBeat": [
-    "gancho",
-    "artrose",
-    "surpresa2a",
-    "surpresa3a",
-    "mas2",
-    "piada"
-   ],
-   "origemPossivel": "poses por osso no Cast3D (nena_v4, zeca_v3); conferir juntas quadro a quadro",
-   "existe": "não"
-  },
-  {
-   "nome": "adesivos 2D: comprimido, faixa elástica, casinha, relógio 1º DIA, robô, X, capinha brilhante, caixa de comentário; mini-silhueta da Nena com joelho",
-   "paraBeat": [
-    "antes",
-    "surpresa2b",
-    "mas2",
-    "piada",
+   "nome": "salao-de-blocos",
+   "beats": [
+    "lista",
+    "mas",
+    "decisao",
     "resposta-piada",
     "cta",
-    "gancho"
+    "fecho"
    ],
-   "origemPossivel": "código 2D (SVG); comprimido e caixa já existem do Ep. 06",
-   "existe": "parcial"
+   "referenciaVisual": "Piso xadrez menta, parede azul-petróleo, poucas luzes de baile.",
+   "tipo": "novo"
+  },
+  {
+   "nome": "corredor-e-andador",
+   "beats": [
+    "andador",
+    "tempo",
+    "resposta-piada",
+    "fecho"
+   ],
+   "referenciaVisual": "Corredor de hospital de blocos e andador com punhos na altura das mãos da Nena.",
+   "tipo": "novo"
+  },
+  {
+   "nome": "pista-regua",
+   "beats": [
+    "tempo"
+   ],
+   "referenciaVisual": "Régua no xadrez: SEMANAS, MESES, terminando no salão.",
+   "tipo": "novo"
+  },
+  {
+   "nome": "poses-nena",
+   "beats": [
+    "gancho",
+    "antes",
+    "andador",
+    "tempo",
+    "decisao",
+    "resposta-piada"
+   ],
+   "referenciaVisual": "Sentada com mão no joelho e perna balançando, andando com andador, ajeitando o xale, passinho.",
+   "tipo": "ajuste"
+  },
+  {
+   "nome": "adesivos-2D-11",
+   "beats": [
+    "lista",
+    "antes",
+    "bionica",
+    "mas",
+    "resposta-piada",
+    "cta"
+   ],
+   "referenciaVisual": "Cartão com visto, comprimido, faixa, brilho de robô, ícones salto e corrida, confete, caixa de comentário.",
+   "tipo": "novo"
   }
  ]
 }

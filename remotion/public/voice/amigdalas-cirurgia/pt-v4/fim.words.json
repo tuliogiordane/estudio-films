@@ -1,0 +1,36 @@
+{
+ "text": "Tchau, amígdalas! Obrigado pelos sete sustos.",
+ "duration": 4.0,
+ "words": [
+  {
+   "t": 0.08,
+   "d": 0.4,
+   "text": "Tchau,"
+  },
+  {
+   "t": 0.48,
+   "d": 1.04,
+   "text": "amígdalas!"
+  },
+  {
+   "t": 1.52,
+   "d": 0.72,
+   "text": "Obrigado"
+  },
+  {
+   "t": 2.24,
+   "d": 0.4,
+   "text": "pelos"
+  },
+  {
+   "t": 2.64,
+   "d": 0.48,
+   "text": "sete"
+  },
+  {
+   "t": 3.12,
+   "d": 0.88,
+   "text": "sustos."
+  }
+ ]
+}

@@ -1,0 +1,242 @@
+{
+  "_nota": "Roteiro do episódio 22 (rinoplastia), PT-BR e EN, escrito em 2026-12-17 com historinha: a TIA BEL (adulta, fotógrafa) vai operar o nariz para RESPIRAR melhor; o ZECA estranha ('mas ele é tão bonito!') e faz o CTA; a LUPA (irmã da Bel) explica; a cirurgia é feita só pelas Mãos. Sem ridicularizar aparência: ninguém fala mal de nariz; a Bel diz que gosta do dela e quer só o ar dos dois lados; a mudança de formato é tratada como escolha, sem juízo. Respiração e septo entram porque as fontes sustentam (rinoplastia funcional; septo desviado por pancada; cirurgia do septo junto). A 'bolada no vôlei' é a história da personagem, não um dado. Sem prazos de volta ao trabalho, esporte ou idade. Fatos e fontes: 01-pesquisa.md, sources/rinoplastia.md e 03-direcao-roteiro.md. Plataforma: youtube-shorts (1080x1920). Sem voz gerada. Sem sangue, sem país, lei, preço, plano ou sistema de saúde. Revisão de um otorrino ou cirurgião plástico antes de publicar. ATENÇÃO: o modelo 3D da Bel (bel_v11) está grávida; este episódio pede a Bel sem barriga (depois do Ep. 07).",
+  "voices": {
+    "model": "eleven_v4",
+    "lupa": {
+      "nome": "Raquel",
+      "id": "GDzHdQOi6jjf8zaXhCYD"
+    },
+    "bel": {
+      "nome": "Sofia - Natural & Expressive",
+      "id": "n2a9VtkZLl8j1FSXHsL7"
+    },
+    "zeca": {
+      "nome": "Andre Luiz",
+      "id": "71UaF1rBHO8vXlliAqQg"
+    }
+  },
+  "baseRate": "+0%",
+  "comentario": {
+    "pt": "NARIZ",
+    "en": "NOSE"
+  },
+  "mecanismoDeRevelacao": "O visor da câmera da Bel vira a lente da Lupa: no visor aparece o nariz por dentro, visto de frente, como dois túneis com uma parede no meio (o septo), torta. O ar é feito de bolinhas menta que só passam por um túnel, com uma placa de trânsito 'MÃO ÚNICA' (a piada da Bel). As Mãos endireitam a parede como quem desentorta uma régua de blocos; a placa vira 'MÃO DUPLA' e as bolinhas passam pelos dois lados. No fim, um clique do obturador: a Bel de tala faz o autorretrato, que vira a foto da capa do cartão final.",
+  "cenasNovas": [
+    "estudio-bel: capa; Tia Bel no estúdio de fotografia dela, câmera no pescoço, mão no lado esquerdo do nariz; Zeca de skate na porta, surpreso; pergunta no alto.",
+    "visor-camera: o visor da câmera ocupa a tela; dentro dele, o nariz por dentro, de frente: dois túneis e a parede do meio.",
+    "septo-torto: a parede do meio torta, apertando um túnel; bolinhas menta de ar só passam pelo outro; placa MÃO ÚNICA.",
+    "spray-murcho: adesivo 2D de spray nasal que pipoca e murcha.",
+    "septo-reto: as Mãos endireitam a parede; placa vira MÃO DUPLA; ar pelos dois lados; cortes indicados por um tracinho DENTRO da narina.",
+    "tala-recuperacao: Bel de tala branca no nariz, leve arroxeado em volta dos olhos (suave, sem exagero), régua 2D de 1-2 semanas até 1 ano.",
+    "bebê: popup 2D do bebê esticando a mão para a tala; Bel ri e afasta o rosto. (A cena mantém o id 'autorretrato'.)",
+    "popup-bel / popup-zeca: popups redondos para reações e piadas."
+  ],
+  "beats": [
+    {
+      "id": "gancho",
+      "estrutura": "gancho",
+      "quem": "zeca",
+      "scene": "estudio-bel",
+      "cena": "Capa: Zeca para o skate na porta do estúdio, boca aberta; Bel, de câmera no pescoço, sorri; pergunta no alto.",
+      "pt": "[surprised] Tia Bel, você vai operar o nariz? Mas ele é tão bonito!",
+      "en": "[surprised] Aunt Bel, you're having nose surgery? But it looks great!",
+      "callout": {
+        "pt": "OPERAR O NARIZ?",
+        "en": "NOSE SURGERY?"
+      },
+      "fontes": []
+    },
+    {
+      "id": "mao-unica",
+      "estrutura": "personagem",
+      "quem": "bel",
+      "scene": "popup-bel",
+      "cena": "Bel aperta uma narina com o dedo e respira fundo pela outra, fazendo careta engraçada.",
+      "pt": "[amused] Obrigada! É pra respirar: aqui dentro virou mão única.",
+      "en": "[amused] Thanks! It's for breathing: in here it's a one-way street.",
+      "fontes": [
+        "R1",
+        "R2"
+      ]
+    },
+    {
+      "id": "septo",
+      "estrutura": "problema",
+      "quem": "lupa",
+      "scene": "visor-camera",
+      "cena": "Lupa encosta a lupa no visor da câmera; dentro dele, dois túneis e a parede do meio.",
+      "pt": "[calm] Olha por dentro: essa parede divide o nariz em dois. É o septo.",
+      "en": "[calm] Look inside: this wall splits the nose in two. It's the septum.",
+      "callout": {
+        "pt": "SEPTO",
+        "en": "SEPTUM"
+      },
+      "fontes": [
+        "R5",
+        "R6",
+        "R4"
+      ]
+    },
+    {
+      "id": "bolada",
+      "estrutura": "problema",
+      "quem": "lupa",
+      "scene": "septo-torto",
+      "cena": "Flashback 2D de uma bola de vôlei; a parede entorta e aperta um túnel; o ar só passa pelo outro; placa MÃO ÚNICA.",
+      "pt": "Depois daquela bolada no vôlei, ele entortou e aperta um lado.",
+      "en": "After that volleyball to the face, it bent and squeezes one side.",
+      "callout": {
+        "pt": "SEPTO DESVIADO",
+        "en": "DEVIATED SEPTUM"
+      },
+      "fontes": [
+        "R5",
+        "R2",
+        "R6"
+      ]
+    },
+    {
+      "id": "spray",
+      "estrutura": "problema",
+      "quem": "bel",
+      "scene": "spray-murcho",
+      "cena": "Bel balança um spray 2D que murcha como balão.",
+      "pt": "[sighs] E o spray já não dá conta.",
+      "en": "[sighs] And the spray just isn't cutting it.",
+      "fontes": [
+        "R5",
+        "R2"
+      ]
+    },
+    {
+      "id": "nao-so-formato",
+      "estrutura": "surpresa 1",
+      "quem": "lupa",
+      "scene": "visor-camera",
+      "cena": "No visor, um cartão 2D: 'FORMATO' e 'RESPIRAÇÃO', os dois com visto.",
+      "pt": "[warm] Rinoplastia não é só formato: ela também pode abrir caminho pro ar.",
+      "en": "[warm] Rhinoplasty isn't only about shape: it can also clear the way for air.",
+      "callout": {
+        "pt": "TAMBÉM PRA RESPIRAR",
+        "en": "ALSO FOR BREATHING"
+      },
+      "fontes": [
+        "R1",
+        "R2",
+        "R3",
+        "R4",
+        "R7"
+      ]
+    },
+    {
+      "id": "por-dentro",
+      "estrutura": "surpresa 2",
+      "quem": "lupa",
+      "scene": "septo-reto",
+      "cena": "As Mãos endireitam a parede; a placa vira MÃO DUPLA; ar pelos dois lados; um tracinho mostra o corte dentro da narina.",
+      "pt": "Junto, a equipe endireita o septo. Os cortes costumam ficar por dentro das narinas.",
+      "en": "Along with it, the team straightens the septum. Cuts usually stay inside the nostrils.",
+      "callout": {
+        "pt": "CORTES POR DENTRO",
+        "en": "CUTS ON THE INSIDE"
+      },
+      "fontes": [
+        "R1",
+        "R5",
+        "R2",
+        "R3",
+        "R4"
+      ]
+    },
+    {
+      "id": "zeca-formato",
+      "estrutura": "pergunta",
+      "quem": "zeca",
+      "scene": "popup-zeca",
+      "cena": "Zeca de sobrancelha levantada, girando o boné.",
+      "pt": "[mischievously] E o formato, tia? Vai mudar?",
+      "en": "[mischievously] And the shape, Auntie? Changing it?",
+      "fontes": []
+    },
+    {
+      "id": "bel-gosta",
+      "estrutura": "personagem",
+      "quem": "bel",
+      "scene": "popup-bel",
+      "cena": "Bel dá um toquinho carinhoso na ponta do próprio nariz, sorrindo.",
+      "pt": "[warm] Esse é meu e eu adoro. Quero é ar dos dois lados!",
+      "en": "[warm] This one's mine and I love it. I just want air on both sides!",
+      "fontes": []
+    },
+    {
+      "id": "tala",
+      "estrutura": "surpresa 3",
+      "quem": "lupa",
+      "scene": "tala-recuperacao",
+      "cena": "Bel aparece com tala branca no nariz; régua 2D marca 1 a 2 semanas.",
+      "pt": "[calm] Depois, uma tala protege o nariz por uma ou duas semanas.",
+      "en": "[calm] Afterward, a splint protects the nose for a week or two.",
+      "callout": {
+        "pt": "TALA: 1 A 2 SEMANAS",
+        "en": "SPLINT: 1-2 WEEKS"
+      },
+      "fontes": [
+        "R1",
+        "R4",
+        "R3",
+        "R2"
+      ]
+    },
+    {
+      "id": "mas",
+      "estrutura": "mas",
+      "quem": "lupa",
+      "scene": "tala-recuperacao",
+      "cena": "Leve arroxeado em volta dos olhos da Bel (suave); a régua se estica até 1 ANO.",
+      "pt": "Pode inchar e arroxear em volta dos olhos. O resultado final leva até um ano.",
+      "en": "It may swell and bruise around the eyes. The final result takes up to a year.",
+      "callout": {
+        "pt": "RESULTADO FINAL: ATÉ 1 ANO",
+        "en": "FINAL RESULT: UP TO 1 YEAR"
+      },
+      "fontes": [
+        "R1",
+        "R2",
+        "R4"
+      ]
+    },
+    {
+      "id": "autorretrato",
+      "estrutura": "piada",
+      "quem": "bel",
+      "scene": "autorretrato",
+      "cena": "Bel de tala vira a câmera para si; flash; polaroide 2D cai na mão do Zeca.",
+      "pt": "[amused] Tala no nariz? O bebê vai achar que é brinquedo!",
+      "en": "[amused] A splint on my nose? The baby will think it's a toy!",
+      "fontes": []
+    },
+    {
+      "id": "cta",
+      "estrutura": "fecho (CTA)",
+      "quem": "zeca",
+      "scene": "popup-zeca",
+      "cena": "Zeca segura o polaroide e aponta para a caixa de comentário 2D no alto.",
+      "pt": "[excited] Comente NARIZ e mande pra quem respira por um lado só!",
+      "en": "[excited] Comment NOSE and send it to someone who breathes on one side!",
+      "callout": {
+        "pt": "COMENTE: NARIZ",
+        "en": "COMMENT: NOSE"
+      }
+    },
+    {
+      "id": "fecho",
+      "estrutura": "fecho",
+      "quem": "lupa",
+      "scene": "estudio-bel",
+      "cena": "Lupa acena com a lupa ao lado da Bel; aviso escrito no ALTO da tela (y 150 a 260), não no rodapé.",
+      "pt": "[warm] Este vídeo não substitui consulta médica. Sutura em Pixel.",
+      "en": "[warm] This video does not replace a medical consultation. Suture in Pixels.",
+      "fontes": []
+    }
+  ]
+}

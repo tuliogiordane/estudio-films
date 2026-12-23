@@ -1,0 +1,36 @@
+{
+ "text": "And who's your dance partner, Grandma?",
+ "duration": 2.4,
+ "words": [
+  {
+   "t": 0.08,
+   "d": 0.24,
+   "text": "And"
+  },
+  {
+   "t": 0.32,
+   "d": 0.24,
+   "text": "who's"
+  },
+  {
+   "t": 0.56,
+   "d": 0.24,
+   "text": "your"
+  },
+  {
+   "t": 0.8,
+   "d": 0.4,
+   "text": "dance"
+  },
+  {
+   "t": 1.2,
+   "d": 0.4,
+   "text": "partner,"
+  },
+  {
+   "t": 1.6,
+   "d": 0.8,
+   "text": "Grandma?"
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "text": "Afterward, a splint protects the nose for a week or two.",
+ "duration": 3.76,
+ "words": [
+  {
+   "t": 0.08,
+   "d": 0.96,
+   "text": "Afterward,"
+  },
+  {
+   "t": 1.04,
+   "d": 0.16,
+   "text": "a"
+  },
+  {
+   "t": 1.2,
+   "d": 0.4,
+   "text": "splint"
+  },
+  {
+   "t": 1.6,
+   "d": 0.44,
+   "text": "protects"
+  },
+  {
+   "t": 2.04,
+   "d": 0.12,
+   "text": "the"
+  },
+  {
+   "t": 2.16,
+   "d": 0.4,
+   "text": "nose"
+  },
+  {
+   "t": 2.56,
+   "d": 0.16,
+   "text": "for"
+  },
+  {
+   "t": 2.72,
+   "d": 0.08,
+   "text": "a"
+  },
+  {
+   "t": 2.8,
+   "d": 0.24,
+   "text": "week"
+  },
+  {
+   "t": 3.04,
+   "d": 0.2,
+   "text": "or"
+  },
+  {
+   "t": 3.24,
+   "d": 0.52,
+   "text": "two."
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "text": "And the spray just isn't cutting it.",
+ "duration": 3.2,
+ "words": [
+  {
+   "t": 0.8,
+   "d": 0.2,
+   "text": "And"
+  },
+  {
+   "t": 1.0,
+   "d": 0.12,
+   "text": "the"
+  },
+  {
+   "t": 1.12,
+   "d": 0.48,
+   "text": "spray"
+  },
+  {
+   "t": 1.6,
+   "d": 0.4,
+   "text": "just"
+  },
+  {
+   "t": 2.0,
+   "d": 0.44,
+   "text": "isn't"
+  },
+  {
+   "t": 2.44,
+   "d": 0.44,
+   "text": "cutting"
+  },
+  {
+   "t": 2.88,
+   "d": 0.32,
+   "text": "it."
+  }
+ ]
+}

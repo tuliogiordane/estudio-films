@@ -1,0 +1,76 @@
+{
+ "text": "It stays inside, off to the side. Food just doesn't pass through it anymore.",
+ "duration": 4.88,
+ "words": [
+  {
+   "t": 0.133,
+   "d": 0.067,
+   "text": "It"
+  },
+  {
+   "t": 0.2,
+   "d": 0.56,
+   "text": "stays"
+  },
+  {
+   "t": 0.76,
+   "d": 0.52,
+   "text": "inside,"
+  },
+  {
+   "t": 1.28,
+   "d": 0.2,
+   "text": "off"
+  },
+  {
+   "t": 1.48,
+   "d": 0.12,
+   "text": "to"
+  },
+  {
+   "t": 1.6,
+   "d": 0.28,
+   "text": "the"
+  },
+  {
+   "t": 1.88,
+   "d": 0.68,
+   "text": "side."
+  },
+  {
+   "t": 2.56,
+   "d": 0.32,
+   "text": "Food"
+  },
+  {
+   "t": 2.88,
+   "d": 0.32,
+   "text": "just"
+  },
+  {
+   "t": 3.2,
+   "d": 0.32,
+   "text": "doesn't"
+  },
+  {
+   "t": 3.52,
+   "d": 0.24,
+   "text": "pass"
+  },
+  {
+   "t": 3.76,
+   "d": 0.2,
+   "text": "through"
+  },
+  {
+   "t": 3.96,
+   "d": 0.12,
+   "text": "it"
+  },
+  {
+   "t": 4.08,
+   "d": 0.8,
+   "text": "anymore."
+  }
+ ]
+}

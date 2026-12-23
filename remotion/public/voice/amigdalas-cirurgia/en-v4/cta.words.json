@@ -1,0 +1,66 @@
+{
+ "text": "Comment ICE CREAM and send this to a family going through it!",
+ "duration": 3.44,
+ "words": [
+  {
+   "t": 0.08,
+   "d": 0.4,
+   "text": "Comment"
+  },
+  {
+   "t": 0.48,
+   "d": 0.24,
+   "text": "ICE"
+  },
+  {
+   "t": 0.72,
+   "d": 0.32,
+   "text": "CREAM"
+  },
+  {
+   "t": 1.04,
+   "d": 0.28,
+   "text": "and"
+  },
+  {
+   "t": 1.32,
+   "d": 0.2,
+   "text": "send"
+  },
+  {
+   "t": 1.52,
+   "d": 0.12,
+   "text": "this"
+  },
+  {
+   "t": 1.64,
+   "d": 0.12,
+   "text": "to"
+  },
+  {
+   "t": 1.76,
+   "d": 0.28,
+   "text": "a"
+  },
+  {
+   "t": 2.04,
+   "d": 0.36,
+   "text": "family"
+  },
+  {
+   "t": 2.4,
+   "d": 0.28,
+   "text": "going"
+  },
+  {
+   "t": 2.68,
+   "d": 0.2,
+   "text": "through"
+  },
+  {
+   "t": 2.88,
+   "d": 0.56,
+   "text": "it!"
+  }
+ ]
+}

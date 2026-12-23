@@ -1,0 +1,46 @@
+{
+ "text": "Metal? I'm going to be a bionic grandma!",
+ "duration": 3.68,
+ "words": [
+  {
+   "t": 0.32,
+   "d": 0.96,
+   "text": "Metal?"
+  },
+  {
+   "t": 1.28,
+   "d": 0.36,
+   "text": "I'm"
+  },
+  {
+   "t": 1.64,
+   "d": 0.16,
+   "text": "going"
+  },
+  {
+   "t": 1.8,
+   "d": 0.12,
+   "text": "to"
+  },
+  {
+   "t": 1.92,
+   "d": 0.16,
+   "text": "be"
+  },
+  {
+   "t": 2.08,
+   "d": 0.12,
+   "text": "a"
+  },
+  {
+   "t": 2.2,
+   "d": 0.72,
+   "text": "bionic"
+  },
+  {
+   "t": 2.92,
+   "d": 0.76,
+   "text": "grandma!"
+  }
+ ]
+}

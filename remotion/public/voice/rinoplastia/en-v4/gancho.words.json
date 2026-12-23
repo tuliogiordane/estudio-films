@@ -1,0 +1,56 @@
+{
+ "text": "Aunt Bel, you're having nose surgery? But it looks great!",
+ "duration": 4.0,
+ "words": [
+  {
+   "t": 0.08,
+   "d": 0.32,
+   "text": "Aunt"
+  },
+  {
+   "t": 0.4,
+   "d": 0.64,
+   "text": "Bel,"
+  },
+  {
+   "t": 1.04,
+   "d": 0.16,
+   "text": "you're"
+  },
+  {
+   "t": 1.2,
+   "d": 0.32,
+   "text": "having"
+  },
+  {
+   "t": 1.52,
+   "d": 0.32,
+   "text": "nose"
+  },
+  {
+   "t": 1.84,
+   "d": 0.8,
+   "text": "surgery?"
+  },
+  {
+   "t": 2.64,
+   "d": 0.12,
+   "text": "But"
+  },
+  {
+   "t": 2.76,
+   "d": 0.16,
+   "text": "it"
+  },
+  {
+   "t": 2.92,
+   "d": 0.2,
+   "text": "looks"
+  },
+  {
+   "t": 3.12,
+   "d": 0.88,
+   "text": "great!"
+  }
+ ]
+}

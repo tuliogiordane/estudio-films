@@ -1,0 +1,36 @@
+{
+ "text": "Metal? Vou virar a vó biônica!",
+ "duration": 3.68,
+ "words": [
+  {
+   "t": 0.4,
+   "d": 1.12,
+   "text": "Metal?"
+  },
+  {
+   "t": 1.52,
+   "d": 0.24,
+   "text": "Vou"
+  },
+  {
+   "t": 1.76,
+   "d": 0.4,
+   "text": "virar"
+  },
+  {
+   "t": 2.16,
+   "d": 0.16,
+   "text": "a"
+  },
+  {
+   "t": 2.32,
+   "d": 0.24,
+   "text": "vó"
+  },
+  {
+   "t": 2.56,
+   "d": 1.12,
+   "text": "biônica!"
+  }
+ ]
+}

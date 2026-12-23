@@ -1,0 +1,86 @@
+{
+ "text": "Em 3 a 6 semanas, o dia a dia costuma voltar. Recuperação completa, só em meses.",
+ "duration": 6.32,
+ "words": [
+  {
+   "t": 0.137,
+   "d": 0.103,
+   "text": "Em"
+  },
+  {
+   "t": 0.24,
+   "d": 0.32,
+   "text": "3"
+  },
+  {
+   "t": 0.56,
+   "d": 0.2,
+   "text": "a"
+  },
+  {
+   "t": 0.76,
+   "d": 0.2,
+   "text": "6"
+  },
+  {
+   "t": 0.96,
+   "d": 0.8,
+   "text": "semanas,"
+  },
+  {
+   "t": 1.76,
+   "d": 0.16,
+   "text": "o"
+  },
+  {
+   "t": 1.92,
+   "d": 0.16,
+   "text": "dia"
+  },
+  {
+   "t": 2.08,
+   "d": 0.16,
+   "text": "a"
+  },
+  {
+   "t": 2.24,
+   "d": 0.16,
+   "text": "dia"
+  },
+  {
+   "t": 2.4,
+   "d": 0.4,
+   "text": "costuma"
+  },
+  {
+   "t": 2.8,
+   "d": 0.88,
+   "text": "voltar."
+  },
+  {
+   "t": 3.68,
+   "d": 0.64,
+   "text": "Recuperação"
+  },
+  {
+   "t": 4.32,
+   "d": 0.96,
+   "text": "completa,"
+  },
+  {
+   "t": 5.28,
+   "d": 0.24,
+   "text": "só"
+  },
+  {
+   "t": 5.52,
+   "d": 0.2,
+   "text": "em"
+  },
+  {
+   "t": 5.72,
+   "d": 0.6,
+   "text": "meses."
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "text": "And his snoring, Mom? Total tractor!",
+ "duration": 3.44,
+ "words": [
+  {
+   "t": 0.217,
+   "d": 0.183,
+   "text": "And"
+  },
+  {
+   "t": 0.4,
+   "d": 0.28,
+   "text": "his"
+  },
+  {
+   "t": 0.68,
+   "d": 0.52,
+   "text": "snoring,"
+  },
+  {
+   "t": 1.2,
+   "d": 0.64,
+   "text": "Mom?"
+  },
+  {
+   "t": 1.84,
+   "d": 0.56,
+   "text": "Total"
+  },
+  {
+   "t": 2.4,
+   "d": 1.04,
+   "text": "tractor!"
+  }
+ ]
+}

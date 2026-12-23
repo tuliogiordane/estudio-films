@@ -1,0 +1,66 @@
+{
+ "text": "O intestino fica como está: a comida faz o caminho de sempre.",
+ "duration": 4.24,
+ "words": [
+  {
+   "t": 0.0,
+   "d": 0.16,
+   "text": "O"
+  },
+  {
+   "t": 0.16,
+   "d": 0.64,
+   "text": "intestino"
+  },
+  {
+   "t": 0.8,
+   "d": 0.32,
+   "text": "fica"
+  },
+  {
+   "t": 1.12,
+   "d": 0.28,
+   "text": "como"
+  },
+  {
+   "t": 1.4,
+   "d": 0.64,
+   "text": "está:"
+  },
+  {
+   "t": 2.04,
+   "d": 0.12,
+   "text": "a"
+  },
+  {
+   "t": 2.16,
+   "d": 0.56,
+   "text": "comida"
+  },
+  {
+   "t": 2.72,
+   "d": 0.28,
+   "text": "faz"
+  },
+  {
+   "t": 3.0,
+   "d": 0.12,
+   "text": "o"
+  },
+  {
+   "t": 3.12,
+   "d": 0.32,
+   "text": "caminho"
+  },
+  {
+   "t": 3.44,
+   "d": 0.16,
+   "text": "de"
+  },
+  {
+   "t": 3.6,
+   "d": 0.64,
+   "text": "sempre."
+  }
+ ]
+}

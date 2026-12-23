@@ -1,0 +1,76 @@
+{
+ "text": "Along with it, the team straightens the septum. Cuts usually stay inside the nostrils.",
+ "duration": 5.68,
+ "words": [
+  {
+   "t": 0.0,
+   "d": 0.48,
+   "text": "Along"
+  },
+  {
+   "t": 0.48,
+   "d": 0.16,
+   "text": "with"
+  },
+  {
+   "t": 0.64,
+   "d": 0.36,
+   "text": "it,"
+  },
+  {
+   "t": 1.0,
+   "d": 0.12,
+   "text": "the"
+  },
+  {
+   "t": 1.12,
+   "d": 0.32,
+   "text": "team"
+  },
+  {
+   "t": 1.44,
+   "d": 0.52,
+   "text": "straightens"
+  },
+  {
+   "t": 1.96,
+   "d": 0.12,
+   "text": "the"
+  },
+  {
+   "t": 2.08,
+   "d": 1.04,
+   "text": "septum."
+  },
+  {
+   "t": 3.12,
+   "d": 0.4,
+   "text": "Cuts"
+  },
+  {
+   "t": 3.52,
+   "d": 0.48,
+   "text": "usually"
+  },
+  {
+   "t": 4.0,
+   "d": 0.32,
+   "text": "stay"
+  },
+  {
+   "t": 4.32,
+   "d": 0.48,
+   "text": "inside"
+  },
+  {
+   "t": 4.8,
+   "d": 0.08,
+   "text": "the"
+  },
+  {
+   "t": 4.88,
+   "d": 0.8,
+   "text": "nostrils."
+  }
+ ]
+}

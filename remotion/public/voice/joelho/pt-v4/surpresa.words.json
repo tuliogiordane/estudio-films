@@ -1,0 +1,66 @@
+{
+ "text": "Surpresa: o joelho não é trocado inteiro. Só a superfície gasta sai.",
+ "duration": 5.04,
+ "words": [
+  {
+   "t": 0.16,
+   "d": 1.12,
+   "text": "Surpresa:"
+  },
+  {
+   "t": 1.28,
+   "d": 0.08,
+   "text": "o"
+  },
+  {
+   "t": 1.36,
+   "d": 0.4,
+   "text": "joelho"
+  },
+  {
+   "t": 1.76,
+   "d": 0.16,
+   "text": "não"
+  },
+  {
+   "t": 1.92,
+   "d": 0.12,
+   "text": "é"
+  },
+  {
+   "t": 2.04,
+   "d": 0.52,
+   "text": "trocado"
+  },
+  {
+   "t": 2.56,
+   "d": 0.72,
+   "text": "inteiro."
+  },
+  {
+   "t": 3.28,
+   "d": 0.12,
+   "text": "Só"
+  },
+  {
+   "t": 3.4,
+   "d": 0.12,
+   "text": "a"
+  },
+  {
+   "t": 3.52,
+   "d": 0.72,
+   "text": "superfície"
+  },
+  {
+   "t": 4.24,
+   "d": 0.4,
+   "text": "gasta"
+  },
+  {
+   "t": 4.64,
+   "d": 0.4,
+   "text": "sai."
+  }
+ ]
+}

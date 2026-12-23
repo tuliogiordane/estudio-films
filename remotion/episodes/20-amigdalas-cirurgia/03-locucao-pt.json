@@ -1,0 +1,81 @@
+{
+ "modelo": "eleven_v4",
+ "nota": "Ep. 20 PT-BR. Falas tiradas de 02-roteiro.json (roteiro aprovado). Teto do Tulio: 2.800 caracteres no lote 20+21+22.",
+ "vozes": {
+  "pipo": "2X9Z76WMMBAwEqPIZQjd",
+  "lupa": "GDzHdQOi6jjf8zaXhCYD",
+  "zeca": "71UaF1rBHO8vXlliAqQg"
+ },
+ "falas": [
+  {
+   "id": "gancho",
+   "quem": "pipo",
+   "texto_v4": "[worried] Mãe, chegou a sete! Agora vão tirar minhas amígdalas?"
+  },
+  {
+   "id": "considerar",
+   "quem": "lupa",
+   "texto_v4": "[calm] Esse número faz pensar em cirurgia. Mas antes, a especialista avalia."
+  },
+  {
+   "id": "consulta",
+   "quem": "lupa",
+   "texto_v4": "Ela confere as crises anotadas, examina você, e a gente decide junto: vai operar."
+  },
+  {
+   "id": "medo",
+   "quem": "pipo",
+   "texto_v4": "[nervous] E vai doer na hora?"
+  },
+  {
+   "id": "anestesia",
+   "quem": "lupa",
+   "texto_v4": "[warm] Fica tranquilo: com a anestesia, você dorme fundo e não sente nada."
+  },
+  {
+   "id": "como",
+   "quem": "lupa",
+   "texto_v4": "Elas saem pela boca: por fora, nem um arranhão. Em geral, volta pra casa no mesmo dia."
+  },
+  {
+   "id": "recuperacao",
+   "quem": "lupa",
+   "texto_v4": "[calm] Depois, engolir fica dolorido um tempo. Beber bastante ajuda a sarar."
+  },
+  {
+   "id": "premio",
+   "quem": "pipo",
+   "texto_v4": "[hopeful] E o meu prêmio, mãe?"
+  },
+  {
+   "id": "gelado",
+   "quem": "lupa",
+   "texto_v4": "[amused] Agora sim! Gelado alivia: sorvete, picolé, gelatina. Crocante fica pra depois."
+  },
+  {
+   "id": "piada-zeca",
+   "quem": "zeca",
+   "texto_v4": "[mischievously] Doce no café da manhã? Me empresta uma amígdala aí!"
+  },
+  {
+   "id": "alerta",
+   "quem": "lupa",
+   "texto_v4": "[serious] Um aviso: por até duas semanas, sangue vermelho vivo na boca é hospital na hora."
+  },
+  {
+   "id": "fim",
+   "quem": "pipo",
+   "texto_v4": "[happy] Tchau, amígdalas! Obrigado pelos sete sustos."
+  },
+  {
+   "id": "cta",
+   "quem": "zeca",
+   "texto_v4": "[excited] Comente SORVETE e mande pra família que está nessa fase!"
+  },
+  {
+   "id": "fecho",
+   "quem": "lupa",
+   "texto_v4": "[warm] Este vídeo não substitui consulta médica. Sutura em Pixel."
+  }
+ ]
+}

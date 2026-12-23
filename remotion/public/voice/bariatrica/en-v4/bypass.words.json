@@ -1,0 +1,76 @@
+{
+ "text": "In bypass, the surgeon separates a small pouch at the top of the stomach.",
+ "duration": 4.64,
+ "words": [
+  {
+   "t": 0.08,
+   "d": 0.24,
+   "text": "In"
+  },
+  {
+   "t": 0.32,
+   "d": 0.88,
+   "text": "bypass,"
+  },
+  {
+   "t": 1.2,
+   "d": 0.16,
+   "text": "the"
+  },
+  {
+   "t": 1.36,
+   "d": 0.48,
+   "text": "surgeon"
+  },
+  {
+   "t": 1.84,
+   "d": 0.48,
+   "text": "separates"
+  },
+  {
+   "t": 2.32,
+   "d": 0.16,
+   "text": "a"
+  },
+  {
+   "t": 2.48,
+   "d": 0.4,
+   "text": "small"
+  },
+  {
+   "t": 2.88,
+   "d": 0.44,
+   "text": "pouch"
+  },
+  {
+   "t": 3.32,
+   "d": 0.12,
+   "text": "at"
+  },
+  {
+   "t": 3.44,
+   "d": 0.2,
+   "text": "the"
+  },
+  {
+   "t": 3.64,
+   "d": 0.16,
+   "text": "top"
+  },
+  {
+   "t": 3.8,
+   "d": 0.12,
+   "text": "of"
+  },
+  {
+   "t": 3.92,
+   "d": 0.08,
+   "text": "the"
+  },
+  {
+   "t": 4.0,
+   "d": 0.64,
+   "text": "stomach."
+  }
+ ]
+}

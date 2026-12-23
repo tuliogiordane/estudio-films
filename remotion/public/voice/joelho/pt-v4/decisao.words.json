@@ -1,0 +1,41 @@
+{
+ "text": "Tá decidido: eu opero. Pista, me aguarde!",
+ "duration": 3.76,
+ "words": [
+  {
+   "t": 0.067,
+   "d": 0.093,
+   "text": "Tá"
+  },
+  {
+   "t": 0.16,
+   "d": 0.96,
+   "text": "decidido:"
+  },
+  {
+   "t": 1.12,
+   "d": 0.16,
+   "text": "eu"
+  },
+  {
+   "t": 1.28,
+   "d": 0.88,
+   "text": "opero."
+  },
+  {
+   "t": 2.16,
+   "d": 0.64,
+   "text": "Pista,"
+  },
+  {
+   "t": 2.8,
+   "d": 0.16,
+   "text": "me"
+  },
+  {
+   "t": 2.96,
+   "d": 0.8,
+   "text": "aguarde!"
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "text": "Depois, engolir fica dolorido um tempo. Beber bastante ajuda a sarar.",
+ "duration": 5.6,
+ "words": [
+  {
+   "t": 0.16,
+   "d": 1.04,
+   "text": "Depois,"
+  },
+  {
+   "t": 1.2,
+   "d": 0.64,
+   "text": "engolir"
+  },
+  {
+   "t": 1.84,
+   "d": 0.24,
+   "text": "fica"
+  },
+  {
+   "t": 2.08,
+   "d": 0.56,
+   "text": "dolorido"
+  },
+  {
+   "t": 2.64,
+   "d": 0.24,
+   "text": "um"
+  },
+  {
+   "t": 2.88,
+   "d": 0.72,
+   "text": "tempo."
+  },
+  {
+   "t": 3.6,
+   "d": 0.32,
+   "text": "Beber"
+  },
+  {
+   "t": 3.92,
+   "d": 0.72,
+   "text": "bastante"
+  },
+  {
+   "t": 4.64,
+   "d": 0.28,
+   "text": "ajuda"
+  },
+  {
+   "t": 4.92,
+   "d": 0.16,
+   "text": "a"
+  },
+  {
+   "t": 5.08,
+   "d": 0.52,
+   "text": "sarar."
+  }
+ ]
+}

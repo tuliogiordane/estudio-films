@@ -1,0 +1,61 @@
+{
+ "text": "Esse número faz pensar em cirurgia. Mas antes, a especialista avalia.",
+ "duration": 5.04,
+ "words": [
+  {
+   "t": 0.137,
+   "d": 0.183,
+   "text": "Esse"
+  },
+  {
+   "t": 0.32,
+   "d": 0.44,
+   "text": "número"
+  },
+  {
+   "t": 0.76,
+   "d": 0.28,
+   "text": "faz"
+  },
+  {
+   "t": 1.04,
+   "d": 0.32,
+   "text": "pensar"
+  },
+  {
+   "t": 1.36,
+   "d": 0.2,
+   "text": "em"
+  },
+  {
+   "t": 1.56,
+   "d": 1.2,
+   "text": "cirurgia."
+  },
+  {
+   "t": 2.76,
+   "d": 0.2,
+   "text": "Mas"
+  },
+  {
+   "t": 2.96,
+   "d": 0.56,
+   "text": "antes,"
+  },
+  {
+   "t": 3.52,
+   "d": 0.08,
+   "text": "a"
+  },
+  {
+   "t": 3.6,
+   "d": 0.64,
+   "text": "especialista"
+  },
+  {
+   "t": 4.24,
+   "d": 0.8,
+   "text": "avalia."
+  }
+ ]
+}
